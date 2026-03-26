@@ -1,0 +1,11 @@
+{
+  "marka": "VESTEL",
+  "slug": "vestel",
+  "modeller": [
+    {
+      "model": "Confy",
+      "slug": "confy",
+      "ariza_kodu_sayisi": 0
+    }
+  ]
+}

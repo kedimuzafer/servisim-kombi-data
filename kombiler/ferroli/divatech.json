@@ -1,0 +1,8 @@
+{
+  "marka": "FERROLI",
+  "model": "DIVAtech",
+  "slug": "divatech",
+  "ariza_kodu_sayisi": 0,
+  "ariza_kodlari": [],
+  "ham_icerik": "A01 Hata Kodu : Ateşleme Hatası A02 Hata Kodu : Yanlış Alev Hatası A03 Hata Kodu : Arı Isınma Uyarısı F04/F07/A23/A24 Hata Kodu : Kart Hatası A05 Hata Kodu : Fan arızası A06 Hata Kodu : Alev Yok A09/A16/F50 Hata Kodu : Gaz valfi sorunu F10/F14 Hata Kodu : Kalorifer NTC Arızası F11 Hata Kodu : Sıcak su NTC Arızası F20 Hata Kodu : Yanma kontrol sorunu A21/A51 Hata Kodu : Uygunsuz yanma durumu F34 Hata Kodu : Düşük voltaj hatası F35 Hata Kodu : Şebeke frekansı normal değil F37 Hata Kodu : Tesisat su basıncı düşük F39 Hata Kodu : Harici sensör arızası A41 Hata Kodu : Sensör konumlandırılmasında sorun F42 Hata Kodu : Isıtma sensör arızası F43 Hata Kodu : Eşanjör koruması devrede"
+}

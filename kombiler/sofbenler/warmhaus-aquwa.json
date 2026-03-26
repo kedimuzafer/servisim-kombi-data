@@ -1,0 +1,8 @@
+{
+  "marka": "Şofbenler",
+  "model": "Warmhaus AQUWA",
+  "slug": "warmhaus-aquwa",
+  "ariza_kodu_sayisi": 0,
+  "ariza_kodlari": [],
+  "ham_icerik": "E04 Hatası : Sıcak su NTC arızası E05 Hatası : Sıcak su Emniyet sensörü arızası E06 Hatası : Ateşleme hatası E07 Hatası : Aşırı ısınma E08 Hatası : Alev devresi arızası E09 Hatası : Sistemde su sirkülasyonu yok E11 Hatası : Gaz vanası modülatörü bağlı değil E15 Hatası : Fan arızası ( Geri bildirim / tedarik ) E17 Hatası : Gidiş ve Limit termostat arasındaki sıcaklık farkı E20 Hatası : Kalorifer aşırı sıcaklık arızası, kalorifer ısıtma sıcaklığı TSP 81 sıcaklık ayar değerini aştı E37 Hatası : Düşük Voltaj E40 Hatası : Şebeke Frekansı hatası E41 Hatası : Ard arda 6 kereden fazla ateşleme kaybı E72 Hatası : Ateşleme sonrası giriş çıkış sıcaklık farkı algılanmadı E80 Hatası : Gaz valfi sürücüsünde sorun E81 Hatası : Başlangıçta yanma kilitlenmesi / Blokaj sorunu E82 Hatası : Yanma problemi E83 Hatası : Geçici kötü yanma E87 Hatası : Gaz valfi hatası E88 Hatası : Gaz valfi bağlantı hatası"
+}

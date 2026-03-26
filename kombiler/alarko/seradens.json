@@ -1,0 +1,33 @@
+{
+  "marka": "ALARKO",
+  "model": "Seradens",
+  "slug": "seradens",
+  "ariza_kodu_sayisi": 6,
+  "ariza_kodlari": [
+    {
+      "kod": "E01",
+      "aciklama": "Ateşleme Sorunu Alarko Seradens E02 Arızası : Limit Termostat Sorunu Alarko Seradens E03 Arızası : A"
+    },
+    {
+      "kod": "E04",
+      "aciklama": "Düşük Su Basınç Sorunu Alarko Seradens H20 Arızası : Düşük Su Basınç Sorunu Alarko Seradens E05 Arız"
+    },
+    {
+      "kod": "E06",
+      "aciklama": "Kullanım Suyu Sensör Sorunu Alarko Seradens E15 Arızası : Kalorifer Dönüş Suyu Sensör Sorunu Alarko"
+    },
+    {
+      "kod": "E16",
+      "aciklama": "Fan Sorunu Alarko Seradens E22 Arızası : Elektronik Kartta Mikro Işlemci Sorunu Alarko Seradens E31"
+    },
+    {
+      "kod": "E32",
+      "aciklama": "Ekran Kartı Sorunu Alarko Seradens E35 Arızası : Alev Algılama Sorunu Alarko Seradens E46 Arızası :"
+    },
+    {
+      "kod": "E47",
+      "aciklama": "Yüksek Su Basınç Sorunu Alarko Seradens E98 Arızası : Ana Besleme Sorunu Alarko Seradens E99 Arızası"
+    }
+  ],
+  "ham_icerik": "Alarko Seradens E01 Arızası : Ateşleme Sorunu Alarko Seradens E02 Arızası : Limit Termostat Sorunu Alarko Seradens E03 Arızası : Atık Gaz Sistemi Sorunu Alarko Seradens E04 Arızası : Düşük Su Basınç Sorunu Alarko Seradens H20 Arızası : Düşük Su Basınç Sorunu Alarko Seradens E05 Arızası : Kalorifer Gidiş Suyu Sensör Sorunu Alarko Seradens E06 Arızası : Kullanım Suyu Sensör Sorunu Alarko Seradens E15 Arızası : Kalorifer Dönüş Suyu Sensör Sorunu Alarko Seradens E16 Arızası : Fan Sorunu Alarko Seradens E22 Arızası : Elektronik Kartta Mikro Işlemci Sorunu Alarko Seradens E31 Arızası : Uzaktan Kumanda Sorunu Alarko Seradens E32 Arızası : Ekran Kartı Sorunu Alarko Seradens E35 Arızası : Alev Algılama Sorunu Alarko Seradens E46 Arızası : Basınç Sensör Sorunu Alarko Seradens E47 Arızası :Yüksek Su Basınç Sorunu Alarko Seradens E98 Arızası : Ana Besleme Sorunu Alarko Seradens E99 Arızası : Güvenlik Sorunu Alarko Seradens — Arızası : Ana Güç Kaynağı Sorunu"
+}

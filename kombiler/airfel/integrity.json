@@ -1,0 +1,53 @@
+{
+  "marka": "AIRFEL",
+  "model": "İntegrity",
+  "slug": "integrity",
+  "ariza_kodu_sayisi": 11,
+  "ariza_kodlari": [
+    {
+      "kod": "LP",
+      "aciklama": "Düşük"
+    },
+    {
+      "kod": "HP",
+      "aciklama": "Yüksek"
+    },
+    {
+      "kod": "HL",
+      "aciklama": "Aşırı"
+    },
+    {
+      "kod": "AF",
+      "aciklama": "Baca"
+    },
+    {
+      "kod": "HB",
+      "aciklama": "Kalorifer"
+    },
+    {
+      "kod": "DB",
+      "aciklama": "Kullanım"
+    },
+    {
+      "kod": "BC",
+      "aciklama": "Ateşleme"
+    },
+    {
+      "kod": "A5",
+      "aciklama": "Prosestat"
+    },
+    {
+      "kod": "FP",
+      "aciklama": "Donma sorunu"
+    },
+    {
+      "kod": "HE",
+      "aciklama": "Kalorifer"
+    },
+    {
+      "kod": "LE",
+      "aciklama": "Düşük"
+    }
+  ],
+  "ham_icerik": "LP Arıza Kodu : Düşük Su Basıncı HP Arıza Kodu : Yüksek Su Basıncı HL Arıza Kodu : Aşırı Isınma Sorunu AF Arıza Kodu : Baca Sistem Hatası HB Arıza Kodu : Kalorifer Sensör Hatası DB Arıza Kodu : Kullanım Suyu Sensör Arızası. BC Arıza Kodu : Ateşleme Problemi GI Arıza Kodu : Gaz Valfi Modülasyon Problemi. A5 Arıza Kodu : Prosestat Kontağı Kapalı veya Kararsızlık Sorunu. FP Arıza Kodu : Donma sorunu. HE Arıza Kodu : Kalorifer Sensöründe Aşırı Isınma LE Arıza Kodu : Düşük Voltaj Hatası"
+}

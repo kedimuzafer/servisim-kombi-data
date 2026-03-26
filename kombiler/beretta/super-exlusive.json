@@ -1,0 +1,37 @@
+{
+  "marka": "BERETTA",
+  "model": "Süper Exlusive",
+  "slug": "super-exlusive",
+  "ariza_kodu_sayisi": 7,
+  "ariza_kodlari": [
+    {
+      "kod": "01",
+      "aciklama": "Ateşleme"
+    },
+    {
+      "kod": "02",
+      "aciklama": "Limit"
+    },
+    {
+      "kod": "03",
+      "aciklama": "Baca"
+    },
+    {
+      "kod": "04",
+      "aciklama": "Düşük"
+    },
+    {
+      "kod": "05",
+      "aciklama": "Uzaktan"
+    },
+    {
+      "kod": "06",
+      "aciklama": "Kullanım"
+    },
+    {
+      "kod": "07",
+      "aciklama": "Kalorifer"
+    }
+  ],
+  "ham_icerik": "01 Arıza Kodu : Ateşleme Hatası 02 Arıza Kodu : Limit Termostat Uyarısı 03 Arıza Kodu : Baca Sistemi Arızası. 04 Arıza Kodu : Düşük Su Basıncı Uyarısı 05 Arıza Kodu : Uzaktan Kumanda Hatası 06 Arıza Kodu : Kullanım Suyu NTC Arızası 07 Arıza Kodu : Kalorifer NTC Hatası."
+}

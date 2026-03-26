@@ -1,0 +1,17 @@
+{
+  "marka": "Şofbenler",
+  "model": "Armoni",
+  "slug": "armoni",
+  "ariza_kodu_sayisi": 2,
+  "ariza_kodlari": [
+    {
+      "kod": "E0",
+      "aciklama": "Su Akış Sensörü Arızası E1 Arızası : Artık Alev Koruması E2 Arızası : Gaz valfi Arızası E3 Arızası :"
+    },
+    {
+      "kod": "E4",
+      "aciklama": "Sıcaklık Sensör Arızası E5 Arızası : Aşırı Isınma Koruması E6 Arızası : Hava Sensör Hatası E7 Arızas"
+    }
+  ],
+  "ham_icerik": "E0 Arızası : Su Akış Sensörü Arızası E1 Arızası : Artık Alev Koruması E2 Arızası : Gaz valfi Arızası E3 Arızası : Ateşleme Hatası E4 Arızası : Sıcaklık Sensör Arızası E5 Arızası : Aşırı Isınma Koruması E6 Arızası : Hava Sensör Hatası E7 Arızası : Hava Sensör Kısa Devre"
+}

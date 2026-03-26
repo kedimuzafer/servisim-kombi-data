@@ -1,0 +1,29 @@
+{
+  "marka": "ARISTON",
+  "model": "Clas",
+  "slug": "clas",
+  "ariza_kodu_sayisi": 5,
+  "ariza_kodlari": [
+    {
+      "kod": "101",
+      "aciklama": "Aşırı"
+    },
+    {
+      "kod": "501",
+      "aciklama": "Ateşleme"
+    },
+    {
+      "kod": "107",
+      "aciklama": "Yetersiz"
+    },
+    {
+      "kod": "601",
+      "aciklama": "Atık"
+    },
+    {
+      "kod": "307",
+      "aciklama": "Elektronik"
+    }
+  ],
+  "ham_icerik": "Ariston Clas 101 Arıza Kodu : Aşırı Isınma Sorunu Ariston Clas 501 Arıza Kodu : Ateşleme Sorunu Ariston Clas 103/104/105/106/107 Arıza Kodu : Yetersiz Su Dolaşımı. Ariston Clas 601 Arıza Kodu : Atık Gaz Tahliye Sorunu Ariston Clas 305/306/307 Arıza Kodu : Elektronik Kart Sorunu"
+}

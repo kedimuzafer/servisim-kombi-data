@@ -1,0 +1,21 @@
+{
+  "marka": "BEKO",
+  "model": "BK 20 HR LCD",
+  "slug": "bk-20-hr-lcd",
+  "ariza_kodu_sayisi": 3,
+  "ariza_kodlari": [
+    {
+      "kod": "E01",
+      "aciklama": "Başarısız Ateşleme E02 Arızası : Aşırı Isınma E03 Arızası : Hava Prosestat Sorunu E04 Arızası : Alev"
+    },
+    {
+      "kod": "E05",
+      "aciklama": "Kalorifer NTC Sensör Sorunu E06 Arızası : Sıcak Su NTC Sensör Sorunu E10 Arızası : Düşük Su Basıncı"
+    },
+    {
+      "kod": "E26",
+      "aciklama": "Pompa Blokaj Hatası E35 Arızası : Alev Yok E96 Arızası : Düşük Voltaj Sorunu"
+    }
+  ],
+  "ham_icerik": "E01 Arızası : Başarısız Ateşleme E02 Arızası : Aşırı Isınma E03 Arızası : Hava Prosestat Sorunu E04 Arızası : Alev Kaybı E05 Arızası : Kalorifer NTC Sensör Sorunu E06 Arızası : Sıcak Su NTC Sensör Sorunu E10 Arızası : Düşük Su Basıncı E25 / E26 Arızası : Pompa Blokaj Hatası E35 Arızası : Alev Yok E96 Arızası : Düşük Voltaj Sorunu"
+}

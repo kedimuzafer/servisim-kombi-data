@@ -1,0 +1,141 @@
+{
+  "marka": "DEMİRDÖKÜM",
+  "model": "Atromix",
+  "slug": "atromix",
+  "ariza_kodu_sayisi": 33,
+  "ariza_kodlari": [
+    {
+      "kod": "F00",
+      "aciklama": "Kalorifer"
+    },
+    {
+      "kod": "F01",
+      "aciklama": "Kalorifer"
+    },
+    {
+      "kod": "F10",
+      "aciklama": "Kalorifer"
+    },
+    {
+      "kod": "F11",
+      "aciklama": "Kalorifer"
+    },
+    {
+      "kod": "F91",
+      "aciklama": "Boyler sıcaklık sensörü kısa devre sorunu. F13"
+    },
+    {
+      "kod": "F13",
+      "aciklama": "Sıcak su boyleri sıcaklık sensörü kısa devre sorunu. F20"
+    },
+    {
+      "kod": "F20",
+      "aciklama": "Aşırı ısıtma sıcaklığına ulaşıldı. F22"
+    },
+    {
+      "kod": "F23",
+      "aciklama": "Aşırı"
+    },
+    {
+      "kod": "F24",
+      "aciklama": "Sıcaklık artışı çok hızlı. F25"
+    },
+    {
+      "kod": "F25",
+      "aciklama": "Baca"
+    },
+    {
+      "kod": "F27",
+      "aciklama": "Alev"
+    },
+    {
+      "kod": "F28",
+      "aciklama": "Başarısız"
+    },
+    {
+      "kod": "F29",
+      "aciklama": "Alev sönmesi F32"
+    },
+    {
+      "kod": "F32",
+      "aciklama": "Fan devir sayısı tolerans değerleri dışında. F49"
+    },
+    {
+      "kod": "F49",
+      "aciklama": "Gerilim çok düşük. F61"
+    },
+    {
+      "kod": "F61",
+      "aciklama": "Gaz armatörü kumandası sorunu. F62"
+    },
+    {
+      "kod": "F62",
+      "aciklama": "Gaz vanası kapatma kumandası. F63"
+    },
+    {
+      "kod": "F63",
+      "aciklama": "EEPROM sorunu. F64"
+    },
+    {
+      "kod": "F64",
+      "aciklama": "Elektronik / sensör / analog-dijital dönüştürücü sorunu. F65"
+    },
+    {
+      "kod": "F65",
+      "aciklama": "Elektronik sıcaklığı çok yüksek. F67"
+    },
+    {
+      "kod": "F67",
+      "aciklama": "ASIC tarafından geri gönderilen değer (alev sinyali) hatalı. F68"
+    },
+    {
+      "kod": "F68",
+      "aciklama": "Alev sabit değil. F70"
+    },
+    {
+      "kod": "F70",
+      "aciklama": "Ürün kodu geçersiz. F71"
+    },
+    {
+      "kod": "F71",
+      "aciklama": "Gidiş-dönüş devresi sıcaklık sensörü arızası. F72"
+    },
+    {
+      "kod": "F72",
+      "aciklama": "Su basınç sensörü / dönüş devresi sıcaklık sensörü sapması. F73"
+    },
+    {
+      "kod": "F73",
+      "aciklama": "Su basınç sensörü bağlı değil ya da kısa devre var. F74"
+    },
+    {
+      "kod": "F74",
+      "aciklama": "Su basınç sensöründe elektrik sorunu. F75"
+    },
+    {
+      "kod": "F75",
+      "aciklama": "Basınç sensörü arızası. F76"
+    },
+    {
+      "kod": "F76",
+      "aciklama": "Isı eşanjöründeki emniyet termostatı arızalı. F77"
+    },
+    {
+      "kod": "F77",
+      "aciklama": "Yoğuşma ya da duman sorunu. F78"
+    },
+    {
+      "kod": "F78",
+      "aciklama": "Harici reglerde kullanım suyu çıkış sensörü kesintisi. F83"
+    },
+    {
+      "kod": "F83",
+      "aciklama": "Kuru yanma problemi. F84"
+    },
+    {
+      "kod": "F84",
+      "aciklama": "Gidiş/dönüş devresi sıcaklık sensörü arızası"
+    }
+  ],
+  "ham_icerik": "F00 Arıza Kodu : Kalorifer Gidiş NTC Hatası F01 Arıza Kodu : Kalorifer Dönüş NTC Hatası F10 Arıza Kodu : Kalorifer Gidiş NTC Kısa Devre F11 Arıza Kodu : Kalorifer Dönüş NTC Kısa Devre F12 – F91 Arıza Kodu : Boyler sıcaklık sensörü kısa devre sorunu. F13 Arıza Kodu : Sıcak su boyleri sıcaklık sensörü kısa devre sorunu. F20 Arıza Kodu : Aşırı ısıtma sıcaklığına ulaşıldı. F22 Arıza Kodu : Su Basıncı Düşük F23 Arıza Kodu : Aşırı Isınma F24 Arıza Kodu : Sıcaklık artışı çok hızlı. F25 Arıza Kodu : Baca Sıcaklığı Çok Yüksek F27 Arıza Kodu : Alev Yok F28 Arıza Kodu : Başarısız Ateşleme F29 Arıza Kodu : Alev sönmesi F32 Arıza Kodu : Fan devir sayısı tolerans değerleri dışında. F49 Arıza Kodu : Gerilim çok düşük. F61 Arıza Kodu : Gaz armatörü kumandası sorunu. F62 Arıza Kodu : Gaz vanası kapatma kumandası. F63 Arıza Kodu : EEPROM sorunu. F64 Arıza Kodu : Elektronik / sensör / analog-dijital dönüştürücü sorunu. F65 Arıza Kodu : Elektronik sıcaklığı çok yüksek. F67 Arıza Kodu : ASIC tarafından geri gönderilen değer (alev sinyali) hatalı. F68 Arıza Kodu : Alev sabit değil. F70 Arıza Kodu : Ürün kodu geçersiz. F71 Arıza Kodu : Gidiş-dönüş devresi sıcaklık sensörü arızası. F72 Arıza Kodu : Su basınç sensörü / dönüş devresi sıcaklık sensörü sapması. F73 Arıza Kodu : Su basınç sensörü bağlı değil ya da kısa devre var. F74 Arıza Kodu : Su basınç sensöründe elektrik sorunu. F75 Arıza Kodu : Basınç sensörü arızası. F76 Arıza Kodu : Isı eşanjöründeki emniyet termostatı arızalı. F77 Arıza Kodu : Yoğuşma ya da duman sorunu. F78 Arıza Kodu : Harici reglerde kullanım suyu çıkış sensörü kesintisi. F83 Arıza Kodu : Kuru yanma problemi. F84 Arıza Kodu : Gidiş/dönüş devresi sıcaklık sensörü arızası."
+}

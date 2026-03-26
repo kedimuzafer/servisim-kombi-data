@@ -1,0 +1,8 @@
+{
+  "marka": "BAYMAK",
+  "model": "Duo Tec",
+  "slug": "duo-tec",
+  "ariza_kodu_sayisi": 0,
+  "ariza_kodlari": [],
+  "ham_icerik": "Baymak Duo Tec E01 Hatası : Kombide başarısız ateşleme Baymak Duo Tec E02 Hatası : Hatalı alev oluşumu Baymak Duo Tec E03 Hatası : Aşırı ısınma sorunu olarak bilinir. Baymak Duo Tec E05 Hatası : Baca sistemi problemi Baymak Duo Tec E08 Hatası : Ateşleme arızası Baymak Duo Tec E09 Hatası : Gaz valfi arızası Baymak Duo Tec E12 Hatası : EEPROM hatası anlamına gelir. Baymak Duo Tec E21 Hatası : Elektronik kart sorunu Baymak Duo Tec F13 Hatası : Reset kilitlenmesi Baymak Duo Tec F34 Hatası : Düşük besleme sorunu Baymak Duo Tec F35 Hatası : Kalorifer suyu NTC hatası Baymak Duo Tec F37 Hatası : Düşük su basıncı Baymak Duo Tec F39 Hatası : Dış hava sensör sorunu Baymak Duo Tec F50 Hatası : Sıcak su boyler sensör hatası Baymak Duo Tec F51 Hatası : PT1000 sensör sorunu demektir. Baymak Duo Tec F52 Hatası : Kullanım suyu NTC hatası Baymak Duo Tec F53 Hatası : Termal sigorta kapalı"
+}

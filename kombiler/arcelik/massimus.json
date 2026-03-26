@@ -1,0 +1,8 @@
+{
+  "marka": "ARÇELİK",
+  "model": "Massimus",
+  "slug": "massimus",
+  "ariza_kodu_sayisi": 0,
+  "ariza_kodlari": [],
+  "ham_icerik": "E01 Arıza Kodu Alev Yok veya Sahte Alev E02 Arıza Kodu Limit Termostat Hatası E03 Arıza Kodu Baca Sigortası Hatası E04 Arıza Kodu Düşük Su Basıncı Hatası E05 Arıza Kodu Kalorifer Gidiş Suyu Sensörü Arızası E06 Arıza Kodu Kullanım Suyu Sensörü Arızası E16 Arıza Kodu Fan Arızası E22 Arıza Kodu Elektronik Kart Mikro İşlemci Arızası E31 Arıza Kodu Uzaktan Kumanda Arızası E32 Arıza Kodu Ana Kart İletişim Arızası E35 Arıza Kodu Alev Algılama Hatası E41 Arıza Kodu Eşanjör Sensörü Arızası E44 Arıza Kodu Eşanjör Sensörü Arızası E46 Arıza Kodu Basınç Sensörü Arızası E47 Arıza Kodu Yüksek Tesisat Suyu Basıncı Arızası E62 Arıza Kodu Ekran Kartı İletişim Arızası E98 Arıza Kodu Ana Besleme Arızası E99 Arıza Kodu Güvenlik Arızası — Arıza Kodu Ana Güç Kaynağı Hatası"
+}

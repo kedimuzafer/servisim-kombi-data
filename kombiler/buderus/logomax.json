@@ -1,0 +1,81 @@
+{
+  "marka": "BUDERUS",
+  "model": "Logomax",
+  "slug": "logomax",
+  "ariza_kodu_sayisi": 18,
+  "ariza_kodlari": [
+    {
+      "kod": "CL",
+      "aciklama": "Sıcak kullanım suyu sıcaklık sensörü arızalı (Logamax"
+    },
+    {
+      "kod": "SH",
+      "aciklama": "EMS işletiminde kesinti"
+    },
+    {
+      "kod": "CL",
+      "aciklama": "Kullanım suyu sıcaklık sensörü doğru monte edilmemiş (Logamax"
+    },
+    {
+      "kod": "CP",
+      "aciklama": "Boyler sensörü algılanmıyor"
+    },
+    {
+      "kod": "C",
+      "aciklama": "Kod anahtarı algılanmıyor"
+    },
+    {
+      "kod": "A",
+      "aciklama": "Difransiyel basınç şalteri işletme esnasında açıyor (Fan devir hızı sağlanamıyor)"
+    },
+    {
+      "kod": "QP",
+      "aciklama": "Hava basınç şalteri düzgün açmıyor"
+    },
+    {
+      "kod": "C",
+      "aciklama": "Hava akış problemi"
+    },
+    {
+      "kod": "E",
+      "aciklama": "Isıtma tesisatı su basıncı düşük"
+    },
+    {
+      "kod": "Y",
+      "aciklama": "8 – 9 köprüsü algılanmıyor"
+    },
+    {
+      "kod": "P",
+      "aciklama": "Isıtma devresinde ani veya çok hızlı sıcaklık yükselmesi"
+    },
+    {
+      "kod": "Y",
+      "aciklama": "Gidiş suyu sıcaklık sensörü arızalı"
+    },
+    {
+      "kod": "C",
+      "aciklama": "Emniyet termostatı (STB) devreye girmiş"
+    },
+    {
+      "kod": "A",
+      "aciklama": "Alev algılanmıyor"
+    },
+    {
+      "kod": "EC",
+      "aciklama": "Dahili hata"
+    },
+    {
+      "kod": "EL",
+      "aciklama": "Referans gerilimi (dahili düşük voltaj) hatalı"
+    },
+    {
+      "kod": "C",
+      "aciklama": "Cihaz kapandığı halde alev algılanmaya devam ediyor"
+    },
+    {
+      "kod": "EP",
+      "aciklama": "Yanlışlıkla uzun süreli reset butonuna basılmış (30 saniyeden"
+    }
+  ],
+  "ham_icerik": "Buderus Logomax CL Arıza Kodu : Sıcak kullanım suyu sıcaklık sensörü arızalı (Logamax UOS2-24/28K) Buderus Logomax SH Arıza Kodu : EMS işletiminde kesinti Buderus Logomax CL Arıza Kodu : Kullanım suyu sıcaklık sensörü doğru monte edilmemiş (Logamax UOS2-24/28K). Buderus Logomax CP Arıza Kodu : Boyler sensörü algılanmıyor. Buderus Logomax 9C Arıza Kodu : Kod anahtarı algılanmıyor. Buderus Logomax 3A Arıza Kodu : Difransiyel basınç şalteri işletme esnasında açıyor (Fan devir hızı sağlanamıyor). Buderus Logomax QP Arıza Kodu : Hava basınç şalteri düzgün açmıyor. Buderus Logomax 3C Arıza Kodu : Hava akış problemi. Buderus Logomax – Arızası : Dış hava termostatı algılanmıyor. Buderus Logomax 2E Arıza Kodu : Isıtma tesisatı su basıncı düşük. Buderus Logomax 8Y Arıza Kodu : 8 – 9 köprüsü algılanmıyor. Buderus Logomax 2P Arıza Kodu : Isıtma devresinde ani veya çok hızlı sıcaklık yükselmesi. Buderus Logomax 4Y Arıza Kodu : Gidiş suyu sıcaklık sensörü arızalı. Buderus Logomax 4C Arıza Kodu : Emniyet termostatı (STB) devreye girmiş. Buderus Logomax 6A Arıza Kodu : Alev algılanmıyor. Buderus Logomax EC Arıza Kodu : Dahili hata. Elektronik kart arızalı olabilir. Buderus Logomax EL Arıza Kodu : Referans gerilimi (dahili düşük voltaj) hatalı Buderus Logomax 6C Arıza Kodu : Cihaz kapandığı halde alev algılanmaya devam ediyor. Buderus Logomax EP Arıza Kodu : Yanlışlıkla uzun süreli reset butonuna basılmış (30 saniyeden Fazla Basılmış)."
+}

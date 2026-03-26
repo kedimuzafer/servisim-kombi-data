@@ -1,0 +1,21 @@
+{
+  "marka": "ALARKO",
+  "model": "Wolf",
+  "slug": "wolf",
+  "ariza_kodu_sayisi": 3,
+  "ariza_kodlari": [
+    {
+      "kod": "E01",
+      "aciklama": "Ateşleme"
+    },
+    {
+      "kod": "E02",
+      "aciklama": "Aşırı"
+    },
+    {
+      "kod": "H20",
+      "aciklama": "Su basıncı"
+    }
+  ],
+  "ham_icerik": "Alarko Wolf Kombi E01 Arıza Kodu : Ateşleme Yok Alarko Wolf E02 Arıza Kodu : Aşırı Isınma H20 Arıza Kodu : Su basıncı Düşük"
+}

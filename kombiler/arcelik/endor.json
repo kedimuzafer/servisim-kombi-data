@@ -1,0 +1,8 @@
+{
+  "marka": "ARÇELİK",
+  "model": "Endor",
+  "slug": "endor",
+  "ariza_kodu_sayisi": 0,
+  "ariza_kodlari": [],
+  "ham_icerik": "E01 Başarısız ateşlemeE02 Hatalı alev oluşumuE03 Sensör aşırı ısınma hatasıE05 Fan geri besleme hatasıE08 Ateşleme devresi hatasıE09 Gaz valfi geri besleme arızasıE12 EEPROM (yazılım) arızasıE15 Sensor sıcaklık değişim hatasıE16 Dönüş sıcaklık sensör kilitlenme hatasıE17 Çıkış sıcaklık sensör kilitlenme hatasıE18 NTC sensör çatlak test hatasıE21 Elektronik kart arızasıE33 Dönüş sıcaklık sensörü arızasıE35 Çıkış sıcaklık sensörü arızasıF13 Reset kilitlenmesi (cihaz elektrik beslemesini açıp kapatın.)F34 Düşük besleme gerilimiF37 Düşük su basıncıF39 Dış hava sensör arızasıF40 Yüksek su basıncıF41 Otomatik doldurma devredeF42 Otomatik doldurma tamamlanamadıF43 Otomatik doldurma sonrası düşük su basıncıF47 Su basınç anahtarı bağlı değilF50 Sıcak su boyler sensör arızasıF51 PT1000 sensör arızasıF52 Kullanım suyu sensör arızasıF53 Ana eşanjör ısı sigorası arızasıF81 Sensör test arızası"
+}

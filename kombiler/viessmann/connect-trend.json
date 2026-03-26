@@ -1,0 +1,393 @@
+{
+  "marka": "VIESSMANN",
+  "model": "Connect - Trend",
+  "slug": "connect-trend",
+  "ariza_kodu_sayisi": 96,
+  "ariza_kodlari": [
+    {
+      "kod": "7",
+      "aciklama": "Boyler sıcaklık sensöründe kesinti"
+    },
+    {
+      "kod": "8",
+      "aciklama": "Boyler sıcaklık sensöründe kısa devre"
+    },
+    {
+      "kod": "13",
+      "aciklama": "Dış hava sensöründe temassızlık"
+    },
+    {
+      "kod": "14",
+      "aciklama": "Dış hava sensöründe kısa devre"
+    },
+    {
+      "kod": "49",
+      "aciklama": "Baca gazı sıcaklık sensöründe temassızlık 50"
+    },
+    {
+      "kod": "50",
+      "aciklama": "Baca gazı sıcaklık sensöründe kısa devre 57"
+    },
+    {
+      "kod": "57",
+      "aciklama": "Oda sıcaklık sensöründe temazsızlık"
+    },
+    {
+      "kod": "58",
+      "aciklama": "Oda sıcaklık sensöründe kısa devre"
+    },
+    {
+      "kod": "59",
+      "aciklama": "Akım beslemesinde düşük gerilim"
+    },
+    {
+      "kod": "62",
+      "aciklama": "Emniyet termostatı tetiklendi"
+    },
+    {
+      "kod": "63",
+      "aciklama": "Baca gazı emniyet termostatı atmış"
+    },
+    {
+      "kod": "67",
+      "aciklama": "İyonizasyon akımı geçerli aralıkta değil"
+    },
+    {
+      "kod": "68",
+      "aciklama": "Brülör çalışmaya başladığında alev sinyali mevcut"
+    },
+    {
+      "kod": "69",
+      "aciklama": "İyonizasyon akımı geçerli aralıkta değil"
+    },
+    {
+      "kod": "70",
+      "aciklama": "Anakart arızası 71"
+    },
+    {
+      "kod": "71",
+      "aciklama": "Fan hızı çok düşük"
+    },
+    {
+      "kod": "73",
+      "aciklama": "Dahili iletişim hatası"
+    },
+    {
+      "kod": "74",
+      "aciklama": "Sistem basıncı çok düşük"
+    },
+    {
+      "kod": "77",
+      "aciklama": "Merkezi elektronik modülü"
+    },
+    {
+      "kod": "89",
+      "aciklama": "Devir daim pompası kilitli"
+    },
+    {
+      "kod": "91",
+      "aciklama": "Elektronik modül"
+    },
+    {
+      "kod": "92",
+      "aciklama": "Elektronik modül"
+    },
+    {
+      "kod": "95",
+      "aciklama": "Open"
+    },
+    {
+      "kod": "100",
+      "aciklama": "PlusBus gerilim hatası merkezi elektronik modül"
+    },
+    {
+      "kod": "102",
+      "aciklama": "İletişim modülünde hata. internet bağlantısı yok"
+    },
+    {
+      "kod": "103",
+      "aciklama": "Kumanda ünitesinde dahili iletişim hatası"
+    },
+    {
+      "kod": "104",
+      "aciklama": "Harici arıza mesajı girişi etkin"
+    },
+    {
+      "kod": "142",
+      "aciklama": "CAN-BUS ta iletişim kısıtlaması -"
+    },
+    {
+      "kod": "160",
+      "aciklama": "CAN-BUS iletişim hatası 161"
+    },
+    {
+      "kod": "161",
+      "aciklama": "Merkezi elektronik modülü"
+    },
+    {
+      "kod": "163",
+      "aciklama": "Merkezi elektronik modülü"
+    },
+    {
+      "kod": "182",
+      "aciklama": "Çıkış sıcaklık sesöründe kısa devre ( varsa )"
+    },
+    {
+      "kod": "183",
+      "aciklama": "Çıkış sıcaklık sesöründe temassızlık ( varsa ) 184"
+    },
+    {
+      "kod": "184",
+      "aciklama": "Gidiş sıcaklık sesörü / emniyet termostatında kısa devre"
+    },
+    {
+      "kod": "185",
+      "aciklama": "Gidiş sıcaklık sesörü / emniyet termostatında temassızlık"
+    },
+    {
+      "kod": "299",
+      "aciklama": "Gerçek saat hatası"
+    },
+    {
+      "kod": "345",
+      "aciklama": "Limit termostat atmış"
+    },
+    {
+      "kod": "346",
+      "aciklama": "İyonizasyon hatası"
+    },
+    {
+      "kod": "347",
+      "aciklama": "Baca gazı geri tepmesi"
+    },
+    {
+      "kod": "348",
+      "aciklama": "Gaz modülasyon vanası -"
+    },
+    {
+      "kod": "349",
+      "aciklama": "Fan ünitesinde hava kütlesi akımı doğru algılanmıyor"
+    },
+    {
+      "kod": "351",
+      "aciklama": "İyonizasyon akımı geçerli aralıkta değil"
+    },
+    {
+      "kod": "352",
+      "aciklama": "CO sınır değeri aşılmış"
+    },
+    {
+      "kod": "353",
+      "aciklama": "Yetersiz gaz beslemesi, dönüşümlü brülör gücü"
+    },
+    {
+      "kod": "354",
+      "aciklama": "Gaz modülasyon valfi toleransı geçerli aralıkta değil"
+    },
+    {
+      "kod": "355",
+      "aciklama": "Analog sinyal referans kontrolü:"
+    },
+    {
+      "kod": "359",
+      "aciklama": "Ateşleme kıvılcımı yok"
+    },
+    {
+      "kod": "361",
+      "aciklama": "Brülör devreye girerken alev sinyali yok veya çok az"
+    },
+    {
+      "kod": "364",
+      "aciklama": "Dahili hata"
+    },
+    {
+      "kod": "365",
+      "aciklama": "Röle kontağı gaz vanasının geri bildirimi mantıksız"
+    },
+    {
+      "kod": "367",
+      "aciklama": "Gaz vanasına giden akım beslemesi kapanmıyor"
+    },
+    {
+      "kod": "369",
+      "aciklama": "Alev oluştuktan hemen sonra kayboluyor"
+    },
+    {
+      "kod": "370",
+      "aciklama": "Gaz vanası veya modülasyon vanası kapanmıyor 371"
+    },
+    {
+      "kod": "371",
+      "aciklama": "Fan hızı çok düşük"
+    },
+    {
+      "kod": "372",
+      "aciklama": "Kalibrasyon esnasında alevin yeniden sönmesi"
+    },
+    {
+      "kod": "373",
+      "aciklama": "Kalibrasyon esnasında yeterli miktarda ısı alımı yok"
+    },
+    {
+      "kod": "374",
+      "aciklama": "İyonizasyon akımı kalibrasyonu için hazırlık:"
+    },
+    {
+      "kod": "375",
+      "aciklama": "İzolasyon akımı kalibrasyonunun yapılması:"
+    },
+    {
+      "kod": "376",
+      "aciklama": "İzolasyon akımının önceki değerle farkı makul değil"
+    },
+    {
+      "kod": "377",
+      "aciklama": "İşlem sonrası iyonizasyon akımı kalibrasyonu:"
+    },
+    {
+      "kod": "378",
+      "aciklama": "Dengeleme veya işletim aşamasında alevin sönmesi"
+    },
+    {
+      "kod": "379",
+      "aciklama": "Alev sinyali yok veya çok az"
+    },
+    {
+      "kod": "380",
+      "aciklama": "Alev oluştuktan hemen sonra kayboluyor (emniyet süresi içinde)"
+    },
+    {
+      "kod": "381",
+      "aciklama": "İşletim aşamasında alevin sönmesi"
+    },
+    {
+      "kod": "382",
+      "aciklama": "Hata sayacı sınır değeri aştı"
+    },
+    {
+      "kod": "384",
+      "aciklama": "Gaz hattında olası kirlenme"
+    },
+    {
+      "kod": "385",
+      "aciklama": "İyonizasyon akımı sinyal 1'de kısa devre"
+    },
+    {
+      "kod": "386",
+      "aciklama": "Merkezi elektronik modülü"
+    },
+    {
+      "kod": "387",
+      "aciklama": "İyonizasyon akımı topraklama hatası, merkezi elektro nik modülü"
+    },
+    {
+      "kod": "388",
+      "aciklama": "Merkezi elektronik modülü"
+    },
+    {
+      "kod": "393",
+      "aciklama": "Baca gazı sıcaklık sensörü 2'de kısa devre"
+    },
+    {
+      "kod": "394",
+      "aciklama": "Baca gazı sıcaklık sensörü 2'de kesinti"
+    },
+    {
+      "kod": "399",
+      "aciklama": "IO elektrodu topraklama hatası, merkezi elektronik modülü"
+    },
+    {
+      "kod": "400",
+      "aciklama": "Merkezi elektronik modülü"
+    },
+    {
+      "kod": "401",
+      "aciklama": "IO elektrodu topraklama hatası, merkezi elektronik modülü"
+    },
+    {
+      "kod": "402",
+      "aciklama": "Merkezi elektronik modülü"
+    },
+    {
+      "kod": "403",
+      "aciklama": "İyonizasyon elektrodu topraklama hatası, merkezi elektronik modülü"
+    },
+    {
+      "kod": "404",
+      "aciklama": "Merkezi elektronik modülü"
+    },
+    {
+      "kod": "405",
+      "aciklama": "İyonizasyon elektrodu topraklama hatası, merkezi elektronik modülü"
+    },
+    {
+      "kod": "410",
+      "aciklama": "Merkezi elektronik modülü"
+    },
+    {
+      "kod": "416",
+      "aciklama": "Baca gazı sıcaklık sensörünün konumu doğru değil"
+    },
+    {
+      "kod": "418",
+      "aciklama": "Merkezi elektronik modülü"
+    },
+    {
+      "kod": "425",
+      "aciklama": "Zaman senkranizasyonu hatalı"
+    },
+    {
+      "kod": "446",
+      "aciklama": "Isı üreticisinin gidiş sıcaklığı sensörü / emniyet termostatında sapma"
+    },
+    {
+      "kod": "448",
+      "aciklama": "İyonizasyon gerilimi / iyanizasyon akımı sinyalinde sapma"
+    },
+    {
+      "kod": "452",
+      "aciklama": "Zamansal program çalışması denetiminde hata"
+    },
+    {
+      "kod": "453",
+      "aciklama": "Senkronizasyon hatası dizisi"
+    },
+    {
+      "kod": "454",
+      "aciklama": "Merkezi elektronik modülü"
+    },
+    {
+      "kod": "456",
+      "aciklama": "Program çalışması denetiminde hata"
+    },
+    {
+      "kod": "457",
+      "aciklama": "Fan zor çalışıyor ya da bloke edilmiş"
+    },
+    {
+      "kod": "458",
+      "aciklama": "Açma"
+    },
+    {
+      "kod": "461",
+      "aciklama": "Baca"
+    },
+    {
+      "kod": "462",
+      "aciklama": "Harici gaz emniyet valfinden gelen geri besleme girişi, brülör başlama sayısının iptaline neden olur"
+    },
+    {
+      "kod": "464",
+      "aciklama": "Kalibrasyon sırasında iyonizasyon akımı çok düşük"
+    },
+    {
+      "kod": "467",
+      "aciklama": "Kalibrasyon sırasında gaz beslemesi yetersiz"
+    },
+    {
+      "kod": "468",
+      "aciklama": "Kalibrasyon esnasında iyonizasyon akımı çok yüksek"
+    }
+  ],
+  "ham_icerik": "7 Arıza Kodu : Boyler sıcaklık sensöründe kesinti Sıcak su ayarını devreye alma asisatnından kontrol edin, gerekirse düzeltin. Boyler sıcaklık sensörünü kontrol edin, gerekirse değiştirin 8 Arıza Kodu : Boyler sıcaklık sensöründe kısa devre Boyler sıcaklık sensörünü kontrol edin, gerekirse değiştirin 13 Arıza Kodu : Dış hava sensöründe temassızlık Devreye alma asistanının ayarlarını kontrol edin, gerekirse düzeltin Dış hava sıcaklık sensörünü ve bağlantılarını kontrol edin, gerekirse değiştirin. 14 Arıza Kodu : Dış hava sensöründe kısa devre Dış hava sıcaklık sensörünü ve bağlantılarını kontrol edin, gerekirse değiştirin. 49 Arıza Kodu : Baca gazı sıcaklık sensöründe temassızlık 50 Arıza Kodu : Baca gazı sıcaklık sensöründe kısa devre 57 Arıza Kodu : Oda sıcaklık sensöründe temazsızlık Uzaktan kumandanın devreya alma ayarlarını kontrol edin Isıtma devresi harici oda sıcaklık sensörünün konnektörünü ve kablosunu kontrol edin. Harici oda sıcaklık sensörü yoksa kullanım ünitesini değiştirin 58 Arıza Kodu : Oda sıcaklık sensöründe kısa devre Isıtma devresi harici oda sıcaklık sensörünün konnektörünü ve kablosunu kontrol edin. Harici oda sıcaklık sensörü yoksa kullanım ünitesini değiştirin 59 Arıza Kodu : Akım beslemesinde düşük gerilim Şebeke gerilimini kontrol edin Gerilimde problem yoksa ve hata tekrarlanıyor ise fan ünitesini değiştirin 62 Arıza Kodu : Emniyet termostatı tetiklendi Kalorifer tesisat basıncını kontrol edin Kalorifer tesisatının hava yapmadığından emin olun Pompanın çalıştığından emin olun 3 yollu vananın çalıştığından emin olun Emniyet termostatını kontrol edin 63 Arıza Kodu : Baca gazı emniyet termostatı atmış Kalorifer tesisatının basıncını kontrol edin Kalorifer tesisatının hava yapmadığından emin olun Pompanın çalıştığından emin olun 3 yollu vananın çalıştığından emin olun Baca gazı emniyet termostatını kontrol edin 67 Arıza Kodu : İyonizasyon akımı geçerli aralıkta değil Gaz beslemesini ( gaz basıncı ve gaz akış sensörü ) kombine gaz regülatörünü ve giriş filtresini kotrol edin İyonizasyon elektrodunu kontrol edin : Alev gövdesine olan mesafe, elektrodun üzerindeki kurum kontrolü Belirtilen önlemler yardımcı olmazsa fan ünitesini değiştirin 68 Arıza Kodu : Brülör çalışmaya başladığında alev sinyali mevcut Kombi gaz giriş vanasını kapatın, iyonizasyon elektrodunu ve bağlantı kablosunu çıkartın, cihazı açın : arıza devam ederse anakartı değiştirin. 69 Arıza Kodu : İyonizasyon akımı geçerli aralıkta değil İyonizasyon elektrotunu kontrol edin. Gaz valfini kontrol edin Anakartı Kontrol edin Fanı kontrol edin 70 Arıza Kodu : Anakart arızası 71 Arıza Kodu : Fan hızı çok düşük Fanı blokaj bakımından kontrol edin Gaz türü ve baca sistemi ayarını kontrol edin 73 Arıza Kodu : Dahili iletişim hatası Anakart arızalı olabilir 74 Arıza Kodu : Sistem basıncı çok düşük Sistem basıncını kontrol edin Sistem havasını kontrol edin Sistem basıncı nominal değeri ve aralığını kontrol edin 77 Arıza Kodu : Merkezi elektronik modülü HBMU veri belleği Merkezi elektronik modülü HBMU yu değiştirin 89 Arıza Kodu : Devir daim pompası kilitli Sirkülasyon pompasını kontrol edin gerekirse değiştirin Anakartı kontrol edin değiştirin veya tamir edin 91 Arıza Kodu : Elektronik modül DIO iletişim hatası 92 Arıza Kodu : Elektronik modül ADIO iletişim hatası 95 Arıza Kodu : Open Therm uzaktan kumandası bağlı değil Open therm uzaktan kumada bağlantısını kontrol edin. Open therm istenmiyorsa devreye alma yardımcılarındaki C.7 yi 14 dışındaki bir değere ayarlayın. 100 Arıza Kodu : PlusBus gerilim hatası merkezi elektronik modül HBMU üzerindeki PlusBus gerilim beslemesinin sorunsuz olup olmadığını kontrol edin. Bağlı bütün PlusBus bileşenlerini çıkarın ve arka arkaya yeniden bağlayın. HBMU ya 1 den fazla vitotrol 200-E in bağlı olup olmadığını kontrol edin. PlusBus hattında kısa devre olup olmadığını kontrol edin. 102 Arıza Kodu : İletişim modülünde hata. internet bağlantısı yok Merkezi elektronik modül ile iletişim modülü arasındaki kabloları ve konnektör bağlantılarını kontrol edin. 103 Arıza Kodu : Kumanda ünitesinde dahili iletişim hatası Merkezi elektronik modül ile HMI kumanda ünitesi arasındaki kabloları ve konnektör bağlantılarını kontrol edin. 104 Arıza Kodu : Harici arıza mesajı girişi etkin Bağlı harici cihazı kontrol edin 142 Arıza Kodu : CAN-BUS ta iletişim kısıtlaması - Fan ünitesinin işlevini kontrol edin, bunu yapmak için fan ünitesinin adımını kontrol edin. ( güç açıkkken referans çalışması ) Buna rağmen hata varsa CAN-BUS konnektör bağlantılarını ve kablolarını kontrol edin. Diğer CAN-BUS katılımcılarını kontrol edin. Hata tekrarlarsa fan ünitesini değiştirin. 160 Arıza Kodu : CAN-BUS iletişim hatası 161 Arıza Kodu : Merkezi elektronik modülü HBMU veri belleği erişim hatası 163 Arıza Kodu : Merkezi elektronik modülü HBMU veri belleği erişimi kontrol toplamı hatası 182 Arıza Kodu : Çıkış sıcaklık sesöründe kısa devre ( varsa ) Çıkış sıcaklık sensörünü ( konnektör x7, kablo 3 ve 4 ) kontrol edin. Merkezi elektronik modülü HBMU daki sensör girişini ölçün. Nominal değer çıkarılmış sensörde 3.3V- 183 Arıza Kodu : Çıkış sıcaklık sesöründe temassızlık ( varsa ) 184 Arıza Kodu : Gidiş sıcaklık sesörü / emniyet termostatında kısa devre Gidiş sıcaklık sensörünü / emniyet termostatını kontrol edin. Sensör kablosunu kontrol edin Gerekirse arızalı bileşeni değiştirin. 185 Arıza Kodu : Gidiş sıcaklık sesörü / emniyet termostatında temassızlık Gidiş sıcaklık sensörünü / emniyet termostatını kontrol edin. Sensör kablosunu kontrol edin Gerekirse arızalı bileşeni değiştirin. 299 Arıza Kodu : Gerçek saat hatası Saat ve tarihi kontrol edin gerekirse düzeltin 345 Arıza Kodu : Limit termostat atmış Sistemin su basıncını ve havasını kontrol edin Pompayı kontrol edin 3 yollu vanayı kontrol edin Anakartı kontrol edin 346 Arıza Kodu : İyonizasyon hatası Kombiye gaz geliyormu kontrol edin İyonizasyon elektrotunu kontrol edin Yoğuşma suyu tahliyesini kontrol edin Baca gazı tepkimesini kontrol edin 347 Arıza Kodu : Baca gazı geri tepmesi Baca gazı sistemine bakım yapın 348 Arıza Kodu : Gaz modülasyon vanası - Ortak bir baca sistemine birden fazla cihaz bağlanırsa, devreye alma asistanında birden fazla cihaz bağlantısının ayarlanıp ayarlanmadığını kontrol edin 349 Arıza Kodu : Fan ünitesinde hava kütlesi akımı doğru algılanmıyor Besleme ünitesindeki tozlanmayı kontrol edin Alev gövdesinde kirlenme olup olmadığını kontrol edin Arıza tekrarlarsa fan ünitesini değiştirin 350 - 351 Arıza Kodu : İyonizasyon akımı geçerli aralıkta değil Merkezi elektronik modülü HBMU yu değiştirin 352 Arıza Kodu : CO sınır değeri aşılmış Tüm baca gazı hattında şu kontrolleri yapın, Sızdırmazlık Su kesesi nedeniyle oluşan baca gazı yığılması ( Baca borusu eğiminin çok düşük olduğunda ) 353 Arıza Kodu : Yetersiz gaz beslemesi, dönüşümlü brülör gücü Gaz beslemesini kontrol edin Kombine gaz regülatörünün girişindeki süzgeçte kirlilik kontrolü yapın 354 Arıza Kodu : Gaz modülasyon valfi toleransı geçerli aralıkta değil Gaz fan ünitesini değiştirin 355 Arıza Kodu : Analog sinyal referans kontrolü: Brülör çalışmaya başladığında alev sinyali görüntüleniyor. Merkezi elektronik modülü HBMU'yu değiştirin. Bk.bölüm „Merkezi elektronik modülü HBMU'yu değiştirme“. 359 Arıza Kodu : Ateşleme kıvılcımı yok Ateşleme elektrodunun izolasyonunda hasar olup olmadığını kontrol edin. Ateşleme aşamasında ateşleme modülünde 230 V~ olup olmadığını kontrol edin. Yoksa merkezi elektronik modülü HBMU'yu değiştirin. Ateşleme modülü girişinde 230 V~ varsa ve buna rağmen hata mevcutsa ateşleme modülünü değiştirin. Ateşleme modülünün ve ateşleme elektrodunun bağlantı kablolarını kontrol edin. 361 Arıza Kodu : Brülör devreye girerken alev sinyali yok veya çok az İyonizasyon elektrodunu ve bağlantı kablosunu kontrol edin. Geçmeli bağlantılardaki kontakların gevşek olup olmadığını kontrol edin. Elektrotlardaki birikintiler, yanma havasından yabancı madde geldiğini gösterir. Kurulum odasında ve baca gazı sisteminde birikintilerin nedenini kontrol edin. Ör.deterjan, temizlik maddeleri, vücut bakım maddeleri, üfleme havası yolundaki birikintiler (baca) 364 Arıza Kodu : Dahili hata Merkezi elektronik modülü HBMU'yu değiştirin. 365 Arıza Kodu : Röle kontağı gaz vanasının geri bildirimi mantıksız Röle kontağı kaynaklı, Merkezi elektronik modülü HBMU'yu değiştirin. 366 - 367 Arıza Kodu : Gaz vanasına giden akım beslemesi kapanmıyor Merkezi elektronik modülü HBMU'yu değiştirin. 369 Arıza Kodu : Alev oluştuktan hemen sonra kayboluyor Gaz beslemesini (gaz basıncı ve gaz akış sensörü) kontrol edin. Baca gazı/üfleme havası sisteminde baca gazı geri tepmesini kontrol edin. İyonizasyon elektrodunu kontrol edin : Alev gövdesine olan mesafe, Elektrotta kirlenme 370 Arıza Kodu : Gaz vanası veya modülasyon vanası kapanmıyor 371 Arıza Kodu : Fan hızı çok düşük Fanı kontrol edin Fanın bağlantı kablolarını kontrol edin Fandaki gerilim beslemesini kontrol edin 372 Arıza Kodu : Kalibrasyon esnasında alevin yeniden sönmesi Sistemde yoğuşma suyu birikimi kontrolü yapın. Kombine gaz regülatörü girişinde ve giriş tarafındaki süzgeçte görsel olarak kirlenme kontrolü yapın. İyonizasyon elektrodunu ve bağlantı kablosunu kon trol edin. Geçmeli bağlantılardaki kontakların gevşek olup olmadığını kontrol edin. Baca gazı sistemini kontrol edin. Gerekirse baca gazı geri tepmesi arızasını giderin. Uyarı Su hasarlarını önlemek için, brülörü sökmeden önce fan ünitesini sökün. Elektrotlardaki birikintiler, yanma havasından yabancı madde geldiğini gösterir. Kurulum odasında ve baca gazı sisteminde birikintile rin nedenini kontrol edin. Ör. Deterjan, temizlik madde leri, vücut bakım maddeleri, üfleme havası yolundaki birikintiler (baca). Alev gövdesi ve iyonizasyon elek trodu değiştirilirse fan ünitesine ek olarak gaz hava kanalını ve Venturi uzantılarını temizleyin. 373 Arıza Kodu : Kalibrasyon esnasında yeterli miktarda ısı alımı yok Limit termostat kapandı. Isı tüketiminin yeterli olmasını sağlayın. Sirkülasyon pompasında hasar, kireçlenme ve tıkanma kontrolü yapın. 3 yollu değiştirme vanasının işlevini kontrol edin. Sis temin havasını alın. Debi sensörünü işlev bakımından kontrol edin. 374 Arıza Kodu : İyonizasyon akımı kalibrasyonu için hazırlık: Ön kalib rasyon için stabilizasyon koşullarına ulaşılmadı. İyonizasyon elektrodunu ve bağlantı kablosunu kon trol edin. Geçmeli bağlantılardaki kontakların gevşek olup olmadığını kontrol edin. Baca gazı sistemini kontrol edin. Gerekirse baca gazı geri tepmesi arızasını giderin. Sistemde yoğuşma suyu birikimi kontrolü yapın. Kombine gaz regülatörü girişinde ve giriş tarafındaki süzgeçte görsel olarak kirlenme kontrolü yapın. Uyarı : Su hasarlarını önlemek için, brülörü sökmeden önce fan ünitesini sökün. Elektrotlardaki birikintiler, yanma havasından yabancı madde geldiğini gösterir. Kurulum odasında ve baca gazı sisteminde birikintilerin nedenini kontrol edin, ör. deterjan, temizlik maddeleri, vücut bakım maddeleri, üfleme havası yolunda birikintiler (baca). Alev gövdesi ve iyonizasyon elektrodu değiştirilirse fan ünitesine ek olarak gaz hava kanalını ve Venturi uzantılarını temizleyin. 375 Arıza Kodu : İzolasyon akımı kalibrasyonunun yapılması: Kalibrasyon yapılmadı. Minimum değere veya Minimum seviyeye ya da sonlandırma kriterine ulaşılmadı. İyonizasyon elektrodunu ve bağlantı kablosunu kontrol edin. Geçmeli bağlantılardaki kontakların gevşek olup olmadığını kontrol edin. Baca gazı sistemini kontrol edin. Gerekirse baca gazı geri tepmesi arızasını giderin. Sistemde yoğuşma suyu birikimi kontrolü yapın. Kombine gaz regülatörü girişinde ve giriş tarafındaki süzgeçte görsel olarak kirlenme kontrolü yapın. Uyarı : Su hasarlarını önlemek için, brülörü sökmeden önce fan ünitesini sökün. Elektrotlardaki birikintiler, yanma havasından yabancı madde geldiğini gösterir. Kurulum odasında ve baca gazı sisteminde birikintilerin nedenini kontrol edin, ör. deterjan, temizlik maddeleri, vücut bakım maddeleri, üfleme havası/baca yolunda birikintiler. Alev gövdesi ve iyonizasyon elektrodu değiştirilirse fan ünitesine ek olarak gaz hava kanalını ve Venturi uzantılarını temizleyin. 376 Arıza Kodu : İzolasyon akımının önceki değerle farkı makul değil. İyonizasyon elektrodunu ve bağlantı kablosunu kon trol edin. Geçmeli bağlantılardaki kontakların gevşek olup olmadığını kontrol edin. Baca gazı sistemini kontrol edin. Gerekirse baca gazı geri tepmesi arızasını giderin. Sistemde yoğuşma suyu birikimi kontrolü yapın. Kombine gaz regülatörü girişinde ve giriş tarafındaki süzgeçte görsel olarak kirlenme kontrolü yapın. Uyarı : Su hasarlarını önlemek için, brülörü sökmeden önce fan ünitesini sökün. Elektrotlardaki birikintiler, yanma havasından yabancı madde geldiğini gösterir. Kurulum odasında ve baca gazı sisteminde birikintilerin nedenini kontrol edin, ör. deterjan, temizlik maddeleri, vücut bakım maddeleri, üfleme havası/baca yolunda birikintiler. Alev gövdesi ve iyonizasyon elektrodu değiştirilirse fan ünitesine ek olarak gaz hava kanalını ve Venturi uzantılarını temizleyin. 377 Arıza Kodu : İşlem sonrası iyonizasyon akımı kalibrasyonu: Yeniden kalibrasyon için stabilizasyon koşullarına ulaşılmadı Gaz türü ayarını kontrol edin. Tekrar meydana gelirse merkezi elektronik modülü HBMU'yu değiştirin. Bk. bölüm „Merkezi elektronik modülü HBMU'yu değiş tirme“. 378 Arıza Kodu : Dengeleme veya işletim aşamasında alevin sönmesi Gaz beslemesini (gaz basıncı ve gaz akış sensörü) kontrol edin. Baca gazı geri tepmesini kontrol edin. İyonizasyon elektrotlarında ve alev gövdesinde kirlenme olup olmadığını kontrol edin. 379 Arıza Kodu : Alev sinyali yok veya çok az İyonizasyon elektrodunun bağlantı hattında hasar olup olmadığını ve hattın doğru oturup oturmadığını kontrol edin. İyonizasyon elektrodunu kontrol edin. Gerekirse değiştirin. 380 Arıza Kodu : Alev oluştuktan hemen sonra kayboluyor (emniyet süresi içinde) Gaz beslemesini (gaz basıncı ve gaz akış sensörü) kontrol edin. Baca gazı/üfleme havası sisteminde baca gazı geri tepmesini kontrol edin. İyonizasyon elektrodunu, alev gövdesini kontrol edin: Alev gövdesine olan mesafe, Elektrotta kirlenme 381 Arıza Kodu : İşletim aşamasında alevin sönmesi Gaz beslemesini (gaz basıncı ve gaz akış sensörü) kontrol edin. Baca gazı/üfleme havası sisteminde baca gazı geri tepmesini kontrol edin. İyonizasyon elektrodunu, alev gövdesini kontrol edin: Alev gövdesine olan mesafe, Elektrotta kirlenme 382 Arıza Kodu : Hata sayacı sınır değeri aştı Cihazın kilidini açın. Hata geçmişi yardımıyla hata analizi yapın. 383 - 384 Arıza Kodu : Gaz hattında olası kirlenme Gaz hattında kirlenme olup olmadığını kontrol edin. Gaz bağlantı basıncını kontrol edin. Gerekirse gaz fanını değiştirin. 385 Arıza Kodu : İyonizasyon akımı sinyal 1'de kısa devre Merkezi elektronik modülü HBMU arızalı IO elektrodunda topraklama hatası olup olmadığını kontrol edin. Hata devam ederse merkezi elektronik modülü HBMU'yu değiştirin. 386 Arıza Kodu : Merkezi elektronik modülü HBMU arızalı 387 Arıza Kodu : İyonizasyon akımı topraklama hatası, merkezi elektro nik modülü HBMU arızalı İyonizasyon elektrodunu ve bağlantı kablosunu kontrol edin. Hata devam ederse merkezi elektronik modülü HBMU'yu değiştirin. 388 Arıza Kodu : Merkezi elektronik modülü HBMU arızalı 393 Arıza Kodu : Baca gazı sıcaklık sensörü 2'de kısa devre Baca gazı sıcaklık sensörü 2'yi ve sensöre giden bağ lantıları kontrol edin. 394 Arıza Kodu : Baca gazı sıcaklık sensörü 2'de kesinti Baca gazı sıcaklık sensörü 2'yi ve sensöre giden bağ lantıları kontrol edin. Gerekirse sensörü değiştirin. 399 Arıza Kodu : IO elektrodu topraklama hatası, merkezi elektronik modülü HBMU arızalı IO elektrodunda topraklama hatası olup olmadığını kontrol edin. Hata devam ederse merkezi elektronik modülü HBMU'yu değiştirin. 400 Arıza Kodu : Merkezi elektronik modülü HBMU arızalı 401 Arıza Kodu : IO elektrodu topraklama hatası, merkezi elektronik modülü HBMU arızalı IO elektrodunda topraklama hatası olup olmadığını kontrol edin. Hata devam ederse merkezi elektronik modülü HBMU'yu değiştirin. 402 Arıza Kodu : Merkezi elektronik modülü HBMU arızalı 403 Arıza Kodu : İyonizasyon elektrodu topraklama hatası, merkezi elektronik modülü HBMU arızalı IO elektrodunda topraklama hatası olup olmadığını kontrol edin. Hata devam ederse merkezi elektronik modülü HBMU'yu değiştirin. 404 Arıza Kodu : Merkezi elektronik modülü HBMU arızalı 405 Arıza Kodu : İyonizasyon elektrodu topraklama hatası, merkezi elektronik modülü HBMU arızalı IO elektrodunda topraklama hatası olup olmadığını kontrol edin. Hata devam ederse merkezi elektronik modülü HBMU'yu değiştirin. 406 - 408 - 410 Arıza Kodu : Merkezi elektronik modülü HBMU arızalı 416 Arıza Kodu : Baca gazı sıcaklık sensörünün konumu doğru değil Baca gazı sıcaklık sensörünü doğru monte edin. Hata giderildikten sonra şebekeyi sıfırlayın. 417 - 418 Arıza Kodu : Merkezi elektronik modülü HBMU arızalı 425 Arıza Kodu : Zaman senkranizasyonu hatalı Saati ayarlayın 446 Arıza Kodu : Isı üreticisinin gidiş sıcaklığı sensörü / emniyet termostatında sapma Gidiş sıcaklığı sensörünü/emniyet termostatını kontrol edin. Konnektör bağlantısını ve sensör kablosunu kontrol edin. 447 - 448 Arıza Kodu : İyonizasyon gerilimi / iyanizasyon akımı sinyalinde sapma Merkezi elektronik modülü HBMU'yu değiştirin. 449 - 450 - 451 - 452 Arıza Kodu : Zamansal program çalışması denetiminde hata Cihazın kilidini açın. Tekrar meydana gelirse merkezi elektronik modülü HBMU'yu değiştirin 453 Arıza Kodu : Senkronizasyon hatası dizisi Cihazın kilidini açın. Tekrar meydana gelirse merkezi elektronik modülü HBMU'yu değiştirin 454 Arıza Kodu : Merkezi elektronik modülü HBMU'da yanlış parametre seti Cihazın kilidini açın. Tekrar meydana gelirse merkezi elektronik modülü HBMU'da doğru parametreleri girin 455 - 456 Arıza Kodu : Program çalışması denetiminde hata Cihazın kilidini açın. Tekrar meydana gelirse merkezi elektronik modülü HBMU'yu değiştirin 457 Arıza Kodu : Fan zor çalışıyor ya da bloke edilmiş Cihazın kilidini açın. Fanın kolay çalışıp çalışmadığını kontrol edin. Yoğun kirlenme varsa ya da sürtünme sesleri çıkıyorsa fan ünitesini değiştirin. 458 Arıza Kodu : Açma Sırası Hatalı Merkezi elektronik modülü HPMU ve operatör bölümü HMI arasındaki bağlantıları kontrol edin. Cihazın kilidini açın. 461 Arıza Kodu : Baca Gazı Klapesi Hatası Baca gazı klapesini kontrol edin. 462 Arıza Kodu : Harici gaz emniyet valfinden gelen geri besleme girişi, brülör başlama sayısının iptaline neden olur. Emniyet ventilini ve bağlantıyı kontrol edin. Baca gazı sistemini kir ve baca gazı sirkülasyonu bakı mından kontrol edin. baca gazı sistemini temizle yin. Brülörün kilidini açın. Uyarı : Elektrotlardaki birikintiler, yanma havasından yabancı madde geldiğini gösterir. Kurulum odasında ve baca gazı sisteminde birikintilerin nedenini kontrol edin. Ör. deterjan, temizlik maddeleri, vücut bakım maddeleri, üfleme havası yolundaki birikintiler (baca). Alev gövdesi ve iyonizasyon elektrodu değiştirilirse fan ünitesine ek olarak gaz hava kanalını ve Venturi uzan tılarını temizleyin. Cihazın kilidini açın. 464 Arıza Kodu : Kalibrasyon sırasında iyonizasyon akımı çok düşük. Önceki değerle aradaki fark makul değil. İyonizasyon elektrodunu ve bağlantı kablosunu kontrol edin. Geçmeli bağlantılardaki kontakların gevşek olup olmadığını kontrol edin. Üfleme havasında yoğun miktarda toz olup olmadı ğını kontrol edin (ör. inşaat çalışmaları nedeniyle). Baca gazı sistemini kontrol edin. Gerekirse baca gazı geri tepmesi arızasını giderin. Sistemde yoğuşma suyu birikimi kontrolü yapın. 467 Arıza Kodu : Kalibrasyon sırasında gaz beslemesi yetersiz. Kirli veya yetersiz şekilde boyutlandırılmış gaz hattı. Gaz statik basıncını ve gaz akış basıncını kontrol edin. Uygulayıcıya ait gaz hattının ve gaz akış sensörünün doğru boyutlarda olup olmadığını kontrol edin. Kombine gaz regülatörü girişinde ve giriş tarafındaki süzgeçte görsel olarak kirlenme kontrolü yapın. Cihazın kilidini açın. Uyarı : Gaz hattının sert lehimlenmesi gibi nedenlerle oluşan kirlenmeler, kombine gaz regülatörünün giriş tarafın daki süzgecin önünü kapatabilir. 468 Arıza Kodu : Kalibrasyon esnasında iyonizasyon akımı çok yüksek İyonizasyon elektrodunun alev gövdesine olan mesafesini kontrol edin. Üfleme havasında yoğun miktarda toz olup olmadığını kontrol edin (ör. inşaat çalışmaları nedeniyle). Cihazın kilidini açın. Uyarı : Elektrotlardaki birikintiler, üfleme havasından yabancı madde geldiğini gösterir. Kurulum odasında ve baca gazı sisteminde birikintilerin nedenini kontrol edin. Ör. deterjan, temizlik maddeleri, vücut bakım maddeleri, üfleme havası yolundaki birikintiler (baca). Alev gövdesi ve iyonizasyon elektrodu değiştirilirse fan ünitesine ek olarak gaz hava kanalını ve Venturi uzan tılarını temizleyin."
+}

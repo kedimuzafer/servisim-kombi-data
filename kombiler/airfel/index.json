@@ -1,0 +1,96 @@
+{
+  "marka": "AIRFEL",
+  "slug": "airfel",
+  "modeller": [
+    {
+      "model": "Compy",
+      "slug": "compy",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "Dialog",
+      "slug": "dialog",
+      "ariza_kodu_sayisi": 6
+    },
+    {
+      "model": "Digifix Duo",
+      "slug": "digifix-duo",
+      "ariza_kodu_sayisi": 7
+    },
+    {
+      "model": "Digifel Duo",
+      "slug": "digifel-duo",
+      "ariza_kodu_sayisi": 7
+    },
+    {
+      "model": "Digifel Premix",
+      "slug": "digifel-premix",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "Ecofel",
+      "slug": "ecofel",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "Family Cond",
+      "slug": "family-cond",
+      "ariza_kodu_sayisi": 32
+    },
+    {
+      "model": "İntegrity",
+      "slug": "integrity",
+      "ariza_kodu_sayisi": 11
+    },
+    {
+      "model": "İntegrity Plus",
+      "slug": "integrity-plus",
+      "ariza_kodu_sayisi": 11
+    },
+    {
+      "model": "Logic",
+      "slug": "logic",
+      "ariza_kodu_sayisi": 6
+    },
+    {
+      "model": "Mx2",
+      "slug": "mx2",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "Mx2 Yoğuşmalı",
+      "slug": "mx2-yogusmali",
+      "ariza_kodu_sayisi": 14
+    },
+    {
+      "model": "Minimax",
+      "slug": "minimax",
+      "ariza_kodu_sayisi": 6
+    },
+    {
+      "model": "Maestro Smart Duvar Tipi Kazan",
+      "slug": "maestro-smart-duvar-tipi-kazan",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "Maestro Optimum Duvar Tipi Kazan",
+      "slug": "maestro-optimum-duvar-tipi-kazan",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "Maestro Power Premix",
+      "slug": "maestro-power-premix",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "Digifel Condense",
+      "slug": "digifel-condense",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "Mira Green",
+      "slug": "mira-green",
+      "ariza_kodu_sayisi": 0
+    }
+  ]
+}

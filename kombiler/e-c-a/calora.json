@@ -1,0 +1,8 @@
+{
+  "marka": "E.C.A.",
+  "model": "Calora",
+  "slug": "calora",
+  "ariza_kodu_sayisi": 0,
+  "ariza_kodlari": [],
+  "ham_icerik": "Tüm Ledler Hızlı Yanıp Sönüyor ise Anakart ile iletişim kesildi. L2 Yanıyor, L1, L3 ve L4 Yanmıyor ise Brülörde alev oluşmuyor. L1 Hızlı Yanıp Sönüyor, L2 Yanıyor, L3 ve L4 Yanmıyor ise Kalorifer Sensör Sorunu. L3 Hızlı Yanıp Sönüyor, L2 Yanıyor, L1 ve L4 Yanmıyor ise Sıcak Su Sensör Sorunu. L2 Hızlı Yanıp Sönüyor, L1, L3 ve L4 Yanmıyor ise Aşırı Isınma Hatası L4 Hızlı Yanıp Sönüyor, L2 Yanıyor, L1 ve L3 Yanmıyor ise Baca Arızası. L3 ve L4 Hızlı Yanıp Sönüyor, L2 Yanıyor, L1 Yanmıyor ise Su basıncı Düşük L2 Hızlı Yanıp Sönüyor, L1, L3 ve L4 Yanıyor ise Harici arıza.Genellikle elektronik kartta sorun olabilmektedir."
+}

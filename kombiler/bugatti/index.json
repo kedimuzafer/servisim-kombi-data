@@ -1,0 +1,11 @@
+{
+  "marka": "BUGATTİ",
+  "slug": "bugatti",
+  "modeller": [
+    {
+      "model": "Varme Cond",
+      "slug": "varme-cond",
+      "ariza_kodu_sayisi": 0
+    }
+  ]
+}

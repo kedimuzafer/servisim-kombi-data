@@ -1,0 +1,8 @@
+{
+  "marka": "AIRFEL",
+  "model": "Maestro Smart Duvar Tipi Kazan",
+  "slug": "maestro-smart-duvar-tipi-kazan",
+  "ariza_kodu_sayisi": 0,
+  "ariza_kodlari": [],
+  "ham_icerik": "10-64 Hata Kodu : Gaz valfi devresi hatası 11-64 Hata Kodu : Alev oluşmaması 11-67 Hata Kodu : Alev kaybı 13-64 Hata Kodu : Fan hızı hatası 16-64 Hata Kodu : Yüksek baca gazı sıcaklığı 1J-64 Hata Kodu : Limit termostat hatası 80-01 Hata Kodu : Dönüş sıcaklık sensörü hatası 81-01 Hata Kodu : Gidiş sıcaklık sensörü hatası 81-65 Hata Kodu : Solar sensör hatası 8A-46 Hata Kodu : Donmaya karşı koruma E1-64 Hata Kodu : Yanlış alev sinyali E1-69 Hata Kodu : CRC parametre hatası E1-71 Hata Kodu : EK kilitlenme hatası E1-73 Hata Kodu : Dahili kart hatası H9-01 Hata Kodu : Dış hava sensörü hatası HC-01 Hata Kodu : Kullanım sıcak suyu hatası HJ-08 Hata Kodu : Yüksek sistem basıncı HJ-09 Hata Kodu : Düşük sistem basıncı HJ-10 Hata Kodu : Su basıncı sensörü hatası J6-01 Hata Kodu : Yüksek gidiş suyu sıcaklığı J6-21 Hata Kodu : Dönüş sıcaklığı gidiş sıcak- lığından yüksek JJ-64 Hata Kodu : Baca gazı sıcaklık sensörü hatası U4-67 Hata Kodu : Reset denetimi"
+}

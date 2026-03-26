@@ -1,0 +1,65 @@
+{
+  "marka": "FERROLI",
+  "model": "New Elite",
+  "slug": "new-elite",
+  "ariza_kodu_sayisi": 14,
+  "ariza_kodlari": [
+    {
+      "kod": "F01",
+      "aciklama": "Alev yok F03"
+    },
+    {
+      "kod": "F03",
+      "aciklama": "Aşırı"
+    },
+    {
+      "kod": "F08",
+      "aciklama": "Alev çıkış devresi sorunu F09"
+    },
+    {
+      "kod": "F22",
+      "aciklama": "Mikroprozesör sorunu F23"
+    },
+    {
+      "kod": "F23",
+      "aciklama": "Su basıncı hatası F25"
+    },
+    {
+      "kod": "F25",
+      "aciklama": "Yazılım problemi F26"
+    },
+    {
+      "kod": "F26",
+      "aciklama": "Alev"
+    },
+    {
+      "kod": "F31",
+      "aciklama": "Gidiş sensör sorunu F32/F33"
+    },
+    {
+      "kod": "F33",
+      "aciklama": "Sıcak su sensör sorunu F34"
+    },
+    {
+      "kod": "F34",
+      "aciklama": "Voltaj"
+    },
+    {
+      "kod": "F35",
+      "aciklama": "Şebeke frekansı arızalı F36"
+    },
+    {
+      "kod": "F36",
+      "aciklama": "Anakart sorunu F37"
+    },
+    {
+      "kod": "F37",
+      "aciklama": "Düşük"
+    },
+    {
+      "kod": "F40",
+      "aciklama": "Yüksek"
+    }
+  ],
+  "ham_icerik": "F01 Arıza Kodu : Alev yok F03 Arıza Kodu : Aşırı Isınma F04 / F05 / F06 Arıza Kodu : Fan Hatası F08 Arıza Kodu : Alev çıkış devresi sorunu F09 Arıza Kodu : Gaz Valfi Arızası F10 / F22 Arıza Kodu : Mikroprozesör sorunu F23 Arıza Kodu : Su basıncı hatası F25 Arıza Kodu : Yazılım problemi F26 Arıza Kodu : Alev Yokluğu F30/F31 Arıza Kodu : Gidiş sensör sorunu F32/F33 Arıza Kodu : Sıcak su sensör sorunu F34 Arıza Kodu : Voltaj Hatası F35 Arıza Kodu : Şebeke frekansı arızalı F36 Arıza Kodu : Anakart sorunu F37 Arıza Kodu : Düşük Su Basıncı F39 Arıza Kodu : Dış Sonda Sorunu F40 Arıza Kodu : Yüksek Su Basıncı"
+}

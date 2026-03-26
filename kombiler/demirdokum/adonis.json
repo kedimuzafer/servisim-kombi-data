@@ -1,0 +1,8 @@
+{
+  "marka": "DEMİRDÖKÜM",
+  "model": "Adonis",
+  "slug": "adonis",
+  "ariza_kodu_sayisi": 0,
+  "ariza_kodlari": [],
+  "ham_icerik": "F01 Hata Kodu : Aşırı Isınma F02 Hata Kodu : Sıcak su NTC Hatası F03 Hata Kodu : Tesisat gidiş suyu sensör arızası. F04 Hata Kodu : Ateşleme ve iyonizasyon hatası F05 Hata Kodu : Baca Emniyeti Devrede F06 Hata Kodu : Tesisat dönüş suyu sensör arızası. F07 Hata Kodu : Kombi gaz valfi arızası F08 Hata Kodu : Kalorifer gidiş sensöründe aşırı ısınma hatası. F10 Hata Kodu : Tesisat su basınç problemi. F11 Hata Kodu : Sirkülasyon problemi. F12 Hata Kodu : Şebeke voltajı düşük F13 Hata Kodu : Tesisat devresi sensörlerinde sıcaklık farkı."
+}

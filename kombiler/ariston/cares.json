@@ -1,0 +1,21 @@
+{
+  "marka": "ARISTON",
+  "model": "Cares",
+  "slug": "cares",
+  "ariza_kodu_sayisi": 3,
+  "ariza_kodlari": [
+    {
+      "kod": "101",
+      "aciklama": "Aşırı ısınma sorunudur"
+    },
+    {
+      "kod": "108",
+      "aciklama": "Sirkülasyon"
+    },
+    {
+      "kod": "307",
+      "aciklama": "Kart"
+    }
+  ],
+  "ham_icerik": "Ariston Cares 101 Arıza Kodu : Aşırı ısınma sorunudur. Ariston Cares 103 104 105 106 107 108 Arıza Kodu : Sirkülasyon Sorunu Ariston Cares 305 306 307 Arıza Kodu : Kart Hatası Ariston Cares 501 Arızası : Alev Yok"
+}

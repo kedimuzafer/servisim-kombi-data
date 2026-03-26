@@ -1,0 +1,37 @@
+{
+  "marka": "ALTUS",
+  "model": "HK 20",
+  "slug": "hk-20",
+  "ariza_kodu_sayisi": 7,
+  "ariza_kodlari": [
+    {
+      "kod": "A01",
+      "aciklama": "Başarısız"
+    },
+    {
+      "kod": "A02",
+      "aciklama": "Aşırı"
+    },
+    {
+      "kod": "A03",
+      "aciklama": "Baca"
+    },
+    {
+      "kod": "A05",
+      "aciklama": "Kalorifer"
+    },
+    {
+      "kod": "A06",
+      "aciklama": "Sıcak"
+    },
+    {
+      "kod": "E10",
+      "aciklama": "Düşük"
+    },
+    {
+      "kod": "E26",
+      "aciklama": "Aşırı"
+    }
+  ],
+  "ham_icerik": "Altus A01 Arıza Kodu : Başarısız Ateşleme Problemi Altus A02 Arıza Kodu : Aşırı Isınma Sorunu Altus A03 Arıza Kodu : Baca Sensör Sorunu Altus A05 Arıza Kodu : Kalorifer Sensörü Arızası Altus A06 Arıza Kodu : Sıcak Su Sensör Arızası Altus E10 Arıza Kodu : Düşük Basınç Uyarısı Altus E26 Arıza Kodu : Aşırı Isınma Problemi"
+}

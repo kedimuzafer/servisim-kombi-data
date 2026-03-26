@@ -1,0 +1,33 @@
+{
+  "marka": "ALARKO",
+  "model": "Harmony-D",
+  "slug": "harmony-d",
+  "ariza_kodu_sayisi": 6,
+  "ariza_kodlari": [
+    {
+      "kod": "F0",
+      "aciklama": "Düşük"
+    },
+    {
+      "kod": "F1",
+      "aciklama": "Aşırı"
+    },
+    {
+      "kod": "F2",
+      "aciklama": "Sıcak"
+    },
+    {
+      "kod": "F3",
+      "aciklama": "Kalorifer"
+    },
+    {
+      "kod": "F4",
+      "aciklama": "Alev"
+    },
+    {
+      "kod": "F5",
+      "aciklama": "Baca"
+    }
+  ],
+  "ham_icerik": "Harmony-D F0 Arıza Kodu : Düşük Su BasıncıKombi kalorifer tesisatındaki suyunun azaldığını ve yeterli su sirkülasyonunun olmadığını belirten arıza durumudur. Harmony-D F1 Arıza Kodu : Aşırı IsınmaKombi ekranında F1 Arıza kodu ile beraber, reset yazısı ve anahtar sembolü de belirir. Kombi eşanjöründeki su sıcaklığı maksimum değerleri geçtiği için limit termostat devreye girerek kombiyi bloke etmiş durumdadır. Bu sorunda önce \"R\" işaretli reset düğmesine basarak kombiye reset atın, ardından kalorifer peteklerinin ve tesisata ait vanaların açık olması gerekmektedir, kontrol ediniz. Vanalar açık ya da açtınız, kombiyi resetlediğiniz halde sonuç aynı ise; ana eşanjörde sorun olabilir, pompada sorun olabilir, üç yollu vana arızalı olabilir, kalorifer filtresi tıkalı ya da tesisatta tıkanma söz konusu olabilir. Harmony-D F2 Arıza Kodu : Sıcak Su NTC ArızasıF2 Arıza kodu Ekranda anahtar sembolü ile birlikte belirir. Bu durumda kombi sıcak su vermeyecektir. Sıcak su sensöründe sorun olabilmektedir. Ayrıca sensörün bağlı olduğu kablolarda ya da borularda da sorun olabilmektedir. Harmony-D F3 Arıza Kodu : Kalorifer NTC ArızasıÇözüm Arıza kodu ekranda anahtar sembolü ile birlikte görünür. Bu arıza durumunda kalorifer sensöründe sorun olabilmektedir. Tabi sensörün bağlı olduğu borunun nemlenmesi, bağlantılarda sorun olması halinde de bu problemle karşılaşılabilir. Harmony-D F4 Arıza Kodu : Alev YokF4 arıza kodu Kombinin ateşleme yapamadığını belirtir. Ekranda bu arıza kodu ile beraber reset yazısı da belirmektedir. Böyle bir sorunla karşılaştığınız zaman ilk yapmanız gereken uygulama gaz giriş vanalarına bakmak olsun. Vanalar yani gaz vanaları her zaman açık şekilde kalmalıdır. Vanaları kapalı görürseniz (boru ile aynı hizada değilse) açık konuma getirmeniz (boru ile aynı hizaya getirmeniz) gerekmektedir. Gaz girişlerinin açık olduğundan eminseniz eğer R konumlu düğmeye basarak cihaza reset atabilirsiniz. Resetleme işleminden sonra sorun düzelebilir. Olur da arıza durumu devam ederse eğer bu durumda; gaz grubu, anakart ya da elektrotlarda problem olabilir. Tespit ve çözüm için mutlaka servisi aramalısınız.Ekranda F4 arızası ile birlikte anahtar sembolüde belirir ise bu ateşleme sorunu değilde sahte alev sorunudur. Yani gaz vanasının kapalı olmasına karşın brülörde alevin algılandığını belirtir. Böyle bir sorunda \"R\" işaretli reset düğmeye basarak kombiyi resetlemelisiniz. Harmony-D F5 Arıza Kodu : Baca Sistem HatasıHarmony-D model kombiler hermetik olduğu için bu sorunda; baca borusunun yerinden çıkması, baca fanının arızalı olması, hava prosestatında sorun olması ya da anakart arızası gibi durumlar söz konusu olabilir."
+}

@@ -1,0 +1,49 @@
+{
+  "marka": "DEMİRDÖKÜM",
+  "model": "Nitron",
+  "slug": "nitron",
+  "ariza_kodu_sayisi": 10,
+  "ariza_kodlari": [
+    {
+      "kod": "F1",
+      "aciklama": "Aşırı"
+    },
+    {
+      "kod": "F2",
+      "aciklama": "Kullanım"
+    },
+    {
+      "kod": "F3",
+      "aciklama": "Kalorifer"
+    },
+    {
+      "kod": "F4",
+      "aciklama": "Ateşleme"
+    },
+    {
+      "kod": "F5",
+      "aciklama": "Baca"
+    },
+    {
+      "kod": "F7",
+      "aciklama": "Hava"
+    },
+    {
+      "kod": "F9",
+      "aciklama": "Hava"
+    },
+    {
+      "kod": "F10",
+      "aciklama": "Kalorifer"
+    },
+    {
+      "kod": "F11",
+      "aciklama": "Sirkülasyon"
+    },
+    {
+      "kod": "F12",
+      "aciklama": "Düşük"
+    }
+  ],
+  "ham_icerik": "F1 Arıza Kodu : Aşırı Isınma Uyarısı F2 Arıza Kodu : Kullanım Suyu Ntc hatası F3 Arıza Kodu : Kalorifer Suyu Ntc hatası F4 Arıza Kodu : Ateşleme Sorunu. F5 Arıza Kodu : Baca Atık Gaz Sistem Sorunu F6 Arıza Kodu : Dış Hava Sensör Arızası F7 Arıza Kodu : Hava Akış Sensörü Bağlantı Sorunu F8 Arıza Kodu : Fan Arızası F9 Arıza Kodu : Hava Akış Anahtarı Kısa Devre Sorunu Demektir. F10 Arıza Kodu : Kalorifer Tesisatı Su Basını Düşük yada Yüksek F11 Arıza Kodu : Sirkülasyon Problemi F12 Arıza Kodu : Düşük Voltaj Problemi"
+}

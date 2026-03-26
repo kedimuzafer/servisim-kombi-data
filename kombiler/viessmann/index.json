@@ -1,0 +1,31 @@
+{
+  "marka": "VIESSMANN",
+  "slug": "viessmann",
+  "modeller": [
+    {
+      "model": "Vitodens 50",
+      "slug": "vitodens-50",
+      "ariza_kodu_sayisi": 14
+    },
+    {
+      "model": "Vitopend100",
+      "slug": "vitopend100",
+      "ariza_kodu_sayisi": 12
+    },
+    {
+      "model": "Vitodens 100",
+      "slug": "vitodens-100",
+      "ariza_kodu_sayisi": 18
+    },
+    {
+      "model": "Connect - Trend",
+      "slug": "connect-trend",
+      "ariza_kodu_sayisi": 96
+    },
+    {
+      "model": "Vitodens 200 - 300",
+      "slug": "vitodens-200-300",
+      "ariza_kodu_sayisi": 0
+    }
+  ]
+}

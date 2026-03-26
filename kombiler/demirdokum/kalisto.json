@@ -1,0 +1,33 @@
+{
+  "marka": "DEMİRDÖKÜM",
+  "model": "Kalisto",
+  "slug": "kalisto",
+  "ariza_kodu_sayisi": 6,
+  "ariza_kodlari": [
+    {
+      "kod": "F1",
+      "aciklama": "Aşırı Isınma Sorunu Tesisat vanaları ve petek vanaları Limit termostat Eşanjörde tıkanma Sirkülasyon"
+    },
+    {
+      "kod": "F2",
+      "aciklama": "Kullanım Suyu NTC Arızası Ntc sensör Kaplolarda kopukluk Kalisto Kombi F3 Arızası : Kalorifer NTC Ar"
+    },
+    {
+      "kod": "F4",
+      "aciklama": "Ateşleme Sorunu Gaz yokluğu Anakart Gaz valfi 3 yollu Prosestat Kalisto Kombi F5 Arızası : Baca Sens"
+    },
+    {
+      "kod": "F6",
+      "aciklama": "Dış Hava Sensör Arızası Kalisto Kombi F7 Arızası : Su Basıncı Sorunu Düşük su basıncı Basınç Sondası"
+    },
+    {
+      "kod": "OC",
+      "aciklama": "Arıza kodu değil bilgilendirme kodudur"
+    },
+    {
+      "kod": "CC",
+      "aciklama": "Arıza kodu değil bilgilendirme kodudur"
+    }
+  ],
+  "ham_icerik": "Demirdöküm Kalisto kombiler led göstergeli ve digital ekranlı olarak iki çeşittir. Ayrıca bacalı ve hermetik modelleri vardır. Kalisto Kombi F1 Arızası : Aşırı Isınma Sorunu Tesisat vanaları ve petek vanaları Limit termostat Eşanjörde tıkanma Sirkülasyon pompası Anakart 3 yollu Kalisto Kombi F2 Arızası : Kullanım Suyu NTC Arızası Ntc sensör Kaplolarda kopukluk Kalisto Kombi F3 Arızası : Kalorifer NTC Arızası Ntc sensör Kaplolarda kopukluk Kalisto Kombi F4 Arızası : Ateşleme Sorunu Gaz yokluğu Anakart Gaz valfi 3 yollu Prosestat Kalisto Kombi F5 Arızası : Baca Sensör Arızası Fan Prosestat Ankart Kalisto Kombi F6 Arızası : Dış Hava Sensör Arızası Kalisto Kombi F7 Arızası : Su Basıncı Sorunu Düşük su basıncı Basınç Sondası Kablolarda kopukluk Kalisto Kombi OC Arızası : Arıza kodu değil bilgilendirme kodudur. Dış hava sensörünün devreye girdiğini gösterir. Kalisto Kombi CC Arızası : Arıza kodu değil bilgilendirme kodudur. Dış hava sensörünün devrede olmadığını gösterir. Kombi enerjisi kesilip yeniden verildiğinde bu kod ekranda belirir. Bir süre sonra silinecektir. Kalisto Led Göstergeli Kombi Arıza ve Çözümleri Kalisto Kombi 30 Ledi Yanıp Sönüyor : Kalorifer NTC Arızası Ntc sensör Kaplolarda kopukluk Kalisto Kombi 40 Ledi Yanıp Sönüyor : Sıcak Su NTC Arızası Ntc sensör Kaplolarda kopukluk Kalisto Kombi 50 Ledi Yanıp Sönüyor : Düşük Su Basıncı Düşük su basıncı Basınç Sondası Kablolarda kopukluk Kalisto Kombi 60 Ledi Yanıp Sönüyor : Atık Gaz Problemi Fan Prosestat Ankart Kalisto Kombi 70 Ledi Yanıp Sönüyor : Aşırı Isınma Sorunu Tesisat vanaları ve petek vanaları Limit termostat Eşanjörde tıkanma Sirkülasyon pompası Anakart 3 yollu Kalisto Kombi 80 Ledi Yanıp Sönüyor : Ateşleme Sorunu Gaz yokluğu Anakart Gaz valfi 3 yollu Prosestat"
+}

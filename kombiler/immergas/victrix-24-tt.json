@@ -1,0 +1,8 @@
+{
+  "marka": "IMMERGAS",
+  "model": "VICTRIX 24 TT",
+  "slug": "victrix-24-tt",
+  "ariza_kodu_sayisi": 0,
+  "ariza_kodlari": [],
+  "ham_icerik": "E01 Ateşleme eksikliği engeli E02 Emniyet termostatı arızası (aşırı ısınmadan ötürü) E03 Baca (atık gaz) termos- tat arızası E04 Bağlantıların dayanık- lılık engeli E05 Gidiş Suyu Sensöründe arıza E06 Sıcak kullanım suyu sensör arızası E08 Maksimum reset sayısı E10 Tesisat basıncı yetersiz E15 Konfigurasyon hatası E16 Fan arızası E20 Parazit alev engelleme E24 Tuş takımı anormalliği E29 Atık gaz sensörü arızası E31 CAR ile iletişim kaybıV2 E36 IMG Bus bağlantısı koptu E37 Alçak güç kaynağı gerilimi E38 Alev sinyali kaybı E43 Sürekli Alev Sinyali Kaybı Nedeniyle Arıza E44 Gaz Valfinin Mak- simum Açık Kalma Süresinin Aşılması Arızası E46 Düşük sıcaklık ter- mostatı müdahalesi (opsiyonel) E47 Düşük brülör gücü E51 CAR Wireless ile ileti- şim kaybı E59 Elektrik enerjisi ağ frekans bloğu E62 Kalibrasyon isteğini ta- mamlar E72 Hızlı kalibrasyon isteği E73 Yüksek akış sonda ofset algılandı ve emanet sondası dır. E74 Gidiş sensörü hatası E77 Yakıt kontrolünde ano- mali E78 Yakıt kontrolünde ano- mali E79 Yakıt kontrolünde ano- mali E80 Elektronik kartı arıza- sından engelleme E84 Yanma anomali -devam eden güç azaltma E87 Gaz vanası denetim bloğu E88 Gaz vanası denetim bloğu E89 Kararsız yakıt sinyali E90 Yakıt dışarı sınırı sinyali E91 Hatalı ateşleme kiliti E92 Fan hızı ayarını limitler E93 Yakıt dışarı sınırı sinyali E94 Yakıtta anormallik E95 Süreksizlik yakıt sinyali E96 Engellenen bacalar E98 Blok n ° maksimum hata software E99 Genel arıza/blokaj"
+}

@@ -1,0 +1,8 @@
+{
+  "marka": "BOSCH",
+  "model": "Condens 2000",
+  "slug": "condens-2000",
+  "ariza_kodu_sayisi": 0,
+  "ariza_kodlari": [],
+  "ham_icerik": "A7 Hata Kodu : Sıcak su NTC hatası. A8 Hata Kodu : BUS iletişim kesintisi sorunu. b1 Hata Kodu : Kod anahtarı algılanmıyor. b2 Hata Kodu : Dahili hata. b3 Hata Kodu : Yoğuşma Sensör Hatası C6 Hata Kodu : Fan çalışmıyor. CC Hata Kodu : Dış hava sensör arızası. D3 Hata Kodu : Harici sıcaklık limitörü devrede veya 8-9 köprüleri eksik. D5 Hata Kodu : Harici exdern sıcaklık sensör sorunu. E2 Hata Kodu : Gidiş suyu sıcaklık sensör problemi. E9 Hata Kodu : STB sorunu. EA Hata Kodu : Ateşleme sistemi sorunu. F0/F1 Hata Kodu : Dahili problem. F7 Hata Kodu : Kombi kapalı olduğu halde alev devam ediyor. FA Hata Kodu : Gaz kesik olmasına karşın alev devam ediyor. FD Hata Kodu : Reset kilitlenme sorunu. H6 Hata Kodu : Kullanım kılvuzunda yok - Anakart fan rölesi değişince düzelmiş ( Yalçın Usta - İstanbul )"
+}

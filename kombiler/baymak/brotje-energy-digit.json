@@ -1,0 +1,61 @@
+{
+  "marka": "BAYMAK",
+  "model": "Brötje Energy Digit",
+  "slug": "brotje-energy-digit",
+  "ariza_kodu_sayisi": 13,
+  "ariza_kodlari": [
+    {
+      "kod": "E01",
+      "aciklama": "Başarısız"
+    },
+    {
+      "kod": "E02",
+      "aciklama": "Aşırı"
+    },
+    {
+      "kod": "E03",
+      "aciklama": "Atık"
+    },
+    {
+      "kod": "E05",
+      "aciklama": "Kalorifer"
+    },
+    {
+      "kod": "E06",
+      "aciklama": "Sıcak su ntc sorunu"
+    },
+    {
+      "kod": "E08",
+      "aciklama": "Elektronik kart arızası"
+    },
+    {
+      "kod": "E10",
+      "aciklama": "Tesisat su basıncı düşük"
+    },
+    {
+      "kod": "E12",
+      "aciklama": "Elektronik"
+    },
+    {
+      "kod": "E13",
+      "aciklama": "Elektronik"
+    },
+    {
+      "kod": "E21",
+      "aciklama": "Elektronik"
+    },
+    {
+      "kod": "E26",
+      "aciklama": "Pompa blokaj sorunu"
+    },
+    {
+      "kod": "E35",
+      "aciklama": "Alev oluşum sorunu"
+    },
+    {
+      "kod": "E96",
+      "aciklama": "Düşük voltaj arızası"
+    }
+  ],
+  "ham_icerik": "Baymak Brötje Energy Digit E01 Arıza Kodu : Başarısız Ateşleme Baymak Brötje Energy Digit E02 Arıza Kodu : Aşırı Isınma Baymak Brötje Energy Digit E03 Arıza Kodu : Atık Gaz Sorunu. Baymak Brötje Energy Digit E05 Arıza Kodu : Kalorifer Sensör Sorunu Baymak Brötje Energy Digit E06 Arıza Kodu : Sıcak su ntc sorunu. Baymak Brötje Energy Digit E08 Arıza Kodu : Elektronik kart arızası Baymak Brötje Energy Digit E09 Arıza Kodu: Gaz Valfi Arızası Baymak Brötje Energy Digit E10 Arıza Kodu : Tesisat su basıncı düşük. Baymak Brötje Energy Digit E12 Arıza Kodu: Elektronik Kart Arızası Baymak Brötje Energy Digit E13 Arıza Kodu: Elektronik Kart Kilitlenme Baymak Brötje Energy Digit E21 Arıza Kodu: Elektronik Kart Arızası Baymak Brötje Energy Digit E25 - E26 Arıza Kodu : Pompa blokaj sorunu. Baymak Brötje Energy Digit E35 Arıza Kodu : Alev oluşum sorunu. Baymak Brötje Energy Digit E96 Arıza Kodu : Düşük voltaj arızası."
+}

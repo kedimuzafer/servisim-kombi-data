@@ -1,0 +1,8 @@
+{
+  "marka": "IMMERGAS",
+  "model": "Eolo Mini",
+  "slug": "eolo-mini",
+  "ariza_kodu_sayisi": 0,
+  "ariza_kodlari": [],
+  "ham_icerik": "E01 Hata Kodu : Brülörde yanma olmuyor. E02 Hata Kodu : Aşırı ısı limit termostat problemi. E03 Hata Kodu : Baca fanı arızası (hava akış problemi). E04 Hata Kodu : Anakartta genel arıza ( sizlerden gelen ) Anakart arızalı olabilir Gaz valfi arızalı olabilir E05 Hata Kodu : Anakart gönderme arızası. E06 Hata Kodu : Kullanım suyu sensör arızası. E08 Hata Kodu : Maksimum reset sorunu. E10 Hata Kodu : Düşük su basınç hatası. E11 Hata Kodu : Baca prosestat arızası. E15 Hata Kodu : Konfigurasyon arızası. E20 Hata Kodu : Parazit alev sorunu. E24 Hata Kodu : Tuş takımı arızası. E27 Hata Kodu : Yetersiz devir daim arızası. E31 Hata Kodu : Kumanda paneli ile iletişim sorunu. E37 Hata Kodu : Düşük voltaj problemi. E38 Hata Kodu : Alev sinyali kaybı yaşanıyor. E43 Hata Kodu : Alev sinyali kaybını engelleme durumu."
+}

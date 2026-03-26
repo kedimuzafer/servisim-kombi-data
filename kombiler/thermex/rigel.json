@@ -1,0 +1,97 @@
+{
+  "marka": "THERMEX",
+  "model": "Rigel",
+  "slug": "rigel",
+  "ariza_kodu_sayisi": 22,
+  "ariza_kodlari": [
+    {
+      "kod": "A",
+      "aciklama": "Dış hava sıcaklığı sensörü arızalı 2.A"
+    },
+    {
+      "kod": "A",
+      "aciklama": "Kalorifer dönüş sensör arızası 3.A"
+    },
+    {
+      "kod": "A",
+      "aciklama": "Yüksek su basıncı 4.A"
+    },
+    {
+      "kod": "A",
+      "aciklama": "Dahili parametreler karıştı 5.A"
+    },
+    {
+      "kod": "A",
+      "aciklama": "Düşük su akışı"
+    },
+    {
+      "kod": "A",
+      "aciklama": "Cihaz voltajı hatalı 7.A"
+    },
+    {
+      "kod": "A",
+      "aciklama": "Çok düşük su akış oranı. ΔT ="
+    },
+    {
+      "kod": "A",
+      "aciklama": "Sensör hatası"
+    },
+    {
+      "kod": "A",
+      "aciklama": "Fan düşük devir 10.A"
+    },
+    {
+      "kod": "A",
+      "aciklama": "Fan yüksek devir. 11.A"
+    },
+    {
+      "kod": "A",
+      "aciklama": "Ana eşanjörde aşırı sıcaklık. 12.A"
+    },
+    {
+      "kod": "A",
+      "aciklama": "Su basıncı düşük 13.A"
+    },
+    {
+      "kod": "A",
+      "aciklama": "Su basınç sensörü arızalı 14.A"
+    },
+    {
+      "kod": "A",
+      "aciklama": "Ana eşanjör donmuş 16.A"
+    },
+    {
+      "kod": "A",
+      "aciklama": "Sıcak su sensörü arızalı (kullanım suyu) 17.A"
+    },
+    {
+      "kod": "A",
+      "aciklama": "MI sensörü arızası (kalorifer suyu ) 1.L"
+    },
+    {
+      "kod": "L",
+      "aciklama": "Elektronik kart"
+    },
+    {
+      "kod": "L",
+      "aciklama": "Alevin kaybolması veya ateşleme arızası 4.L"
+    },
+    {
+      "kod": "L",
+      "aciklama": "Ateşleme başlangıcında alev sinyali algılandı 5.L"
+    },
+    {
+      "kod": "L",
+      "aciklama": "Sahte alev arızası 6.L"
+    },
+    {
+      "kod": "L",
+      "aciklama": "Baca termostatı 7.L"
+    },
+    {
+      "kod": "L",
+      "aciklama": "Ateşleme hatası"
+    }
+  ],
+  "ham_icerik": "1.A Arıza Kodu : Dış hava sıcaklığı sensörü arızalı 2.A Arıza Kodu : Kalorifer dönüş sensör arızası 3.A Arıza Kodu : Yüksek su basıncı 4.A Arıza Kodu : Dahili parametreler karıştı 5.A Arıza Kodu : Düşük su akışı. Eğer kesintisiz en az 15 dakika ΔT = CH (Merkezi Isıtma) sensörü – RET (Dönüş) sensörü&gt; 26°C ise görülür. ΔT &lt;25°C olduğunda kaybolur. 6.A Arıza Kodu : Cihaz voltajı hatalı 7.A Arıza Kodu : Çok düşük su akış oranı. ΔT = CH (Merkezi ısıtma) sensörü– RET (dönüş) sensörü&gt; 35°C ise algılanır. ΔT&lt;25° olduğunda kaybolur. 8.A Arıza Kodu : Sensör hatası Anlamı sensör bağlantılarının yanlış olduğu veya arızalı olduğudur. 9.A Arıza Kodu : Fan düşük devir 10.A Arıza Kodu : Fan yüksek devir. 11.A Arıza Kodu : Ana eşanjörde aşırı sıcaklık. 12.A Arıza Kodu : Su basıncı düşük 13.A Arıza Kodu : Su basınç sensörü arızalı 14.A Arıza Kodu : Ana eşanjör donmuş 16.A Arıza Kodu : Sıcak su sensörü arızalı (kullanım suyu) 17.A Arıza Kodu : MI sensörü arızası (kalorifer suyu ) 1.L Arıza Kodu : Elektronik kart Eeprom arızası 2.L Arıza Kodu : STB Emniyet termostatı 3.L Arıza Kodu : Alevin kaybolması veya ateşleme arızası 4.L Arıza Kodu : Ateşleme başlangıcında alev sinyali algılandı 5.L Arıza Kodu : Sahte alev arızası 6.L Arıza Kodu : Baca termostatı 7.L Arıza Kodu : Ateşleme hatası"
+}

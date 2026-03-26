@@ -1,0 +1,11 @@
+{
+  "marka": "HEXEL",
+  "slug": "hexel",
+  "modeller": [
+    {
+      "model": "Lina",
+      "slug": "lina",
+      "ariza_kodu_sayisi": 0
+    }
+  ]
+}

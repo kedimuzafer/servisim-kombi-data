@@ -1,0 +1,26 @@
+{
+  "marka": "MAKTEK",
+  "slug": "maktek",
+  "modeller": [
+    {
+      "model": "Condense",
+      "slug": "condense",
+      "ariza_kodu_sayisi": 13
+    },
+    {
+      "model": "Ruby",
+      "slug": "ruby",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "Epsilon",
+      "slug": "epsilon",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "SHK20 SMART LCD",
+      "slug": "shk20-smart-lcd",
+      "ariza_kodu_sayisi": 0
+    }
+  ]
+}

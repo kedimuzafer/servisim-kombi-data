@@ -1,0 +1,33 @@
+{
+  "marka": "BAYMAK",
+  "model": "Luna 5",
+  "slug": "luna-5",
+  "ariza_kodu_sayisi": 6,
+  "ariza_kodlari": [
+    {
+      "kod": "E01",
+      "aciklama": "Ateşleme hatası Baymak Luna 5 E02-F02 Arızası : Sahte alev sorunu Baymak Luna 5 E03 Arızası : Aşırı"
+    },
+    {
+      "kod": "F23",
+      "aciklama": "Atık gaz sistem arızası Baymak Luna 5 E07 Arızası : Baca termostat arızası Baymak Luna 5 E08-E12-E21"
+    },
+    {
+      "kod": "F25",
+      "aciklama": "Anakart arızası Baymak Luna 5 F13 Arızası : Kombide reset kilitlemesidir"
+    },
+    {
+      "kod": "F22",
+      "aciklama": "Düşük voltaj hatası Baymak Luna 5 f31 Arızası : Kalorifer sensörü arızası Baymak Luna 5 F32 Arızası"
+    },
+    {
+      "kod": "F33",
+      "aciklama": "Sıcak su sensörü arızası Baymak Luna 5 F37 Arızası : Düşük Su Basıncı Baymak Luna 5 F40-F47 Arızası"
+    },
+    {
+      "kod": "F59",
+      "aciklama": "Gaz modülasyon arızası"
+    }
+  ],
+  "ham_icerik": "Baymak Luna 5 E01 Arızası : Ateşleme hatası Baymak Luna 5 E02-F02 Arızası : Sahte alev sorunu Baymak Luna 5 E03 Arızası : Aşırı ısınma problemi Baymak Luna 5 E04-E05-E06-F23 Arızası : Atık gaz sistem arızası Baymak Luna 5 E07 Arızası : Baca termostat arızası Baymak Luna 5 E08-E12-E21-F25 Arızası : Anakart arızası Baymak Luna 5 F13 Arızası : Kombide reset kilitlemesidir. Baymak Luna 5 F22 Arızası : Düşük voltaj hatası Baymak Luna 5 f31 Arızası : Kalorifer sensörü arızası Baymak Luna 5 F32 Arızası : Dış hava sensör arızası Baymak Luna 5 F33 Arızası : Sıcak su sensörü arızası Baymak Luna 5 F37 Arızası : Düşük Su Basıncı Baymak Luna 5 F40-F47 Arızası : Su basınç anahtar arızası Baymak Luna 5 F59 Arızası : Gaz modülasyon arızası"
+}

@@ -1,0 +1,76 @@
+{
+  "marka": "ARISTON",
+  "slug": "ariston",
+  "modeller": [
+    {
+      "model": "Alteas One Net",
+      "slug": "alteas-one-net",
+      "ariza_kodu_sayisi": 4
+    },
+    {
+      "model": "Cares",
+      "slug": "cares",
+      "ariza_kodu_sayisi": 3
+    },
+    {
+      "model": "Cares Premium",
+      "slug": "cares-premium",
+      "ariza_kodu_sayisi": 3
+    },
+    {
+      "model": "Cares X",
+      "slug": "cares-x",
+      "ariza_kodu_sayisi": 5
+    },
+    {
+      "model": "Clas",
+      "slug": "clas",
+      "ariza_kodu_sayisi": 5
+    },
+    {
+      "model": "Clas Evo",
+      "slug": "clas-evo",
+      "ariza_kodu_sayisi": 5
+    },
+    {
+      "model": "Egis",
+      "slug": "egis",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "Egis Plus",
+      "slug": "egis-plus",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "Genus",
+      "slug": "genus",
+      "ariza_kodu_sayisi": 5
+    },
+    {
+      "model": "Genus One",
+      "slug": "genus-one",
+      "ariza_kodu_sayisi": 12
+    },
+    {
+      "model": "Genus Premium Evo",
+      "slug": "genus-premium-evo",
+      "ariza_kodu_sayisi": 5
+    },
+    {
+      "model": "Matis",
+      "slug": "matis",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "Microgenus",
+      "slug": "microgenus",
+      "ariza_kodu_sayisi": 11
+    },
+    {
+      "model": "Uno",
+      "slug": "uno",
+      "ariza_kodu_sayisi": 0
+    }
+  ]
+}

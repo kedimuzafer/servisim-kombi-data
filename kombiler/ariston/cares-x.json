@@ -1,0 +1,29 @@
+{
+  "marka": "ARISTON",
+  "model": "Cares X",
+  "slug": "cares-x",
+  "ariza_kodu_sayisi": 5,
+  "ariza_kodlari": [
+    {
+      "kod": "101",
+      "aciklama": "Aşırı ısınma sorunudur"
+    },
+    {
+      "kod": "108",
+      "aciklama": "Sirkülasyon"
+    },
+    {
+      "kod": "110",
+      "aciklama": "Gidiş"
+    },
+    {
+      "kod": "112",
+      "aciklama": "Dönüş"
+    },
+    {
+      "kod": "307",
+      "aciklama": "Kart"
+    }
+  ],
+  "ham_icerik": "Ariston Cares X 101 Arıza Kodu : Aşırı ısınma sorunudur. Ariston Cares X 103 104 105 106 107 108 Arıza Kodu : Sirkülasyon Sorunu Ariston Cares X 110 Arıza Kodu : Gidiş NTC Hatası Ariston Cares X 112 Arıza Kodu : Dönüş NTC Hatası Ariston Cares X 305 306 307 Arıza Kodu : Kart Hatası Ariston Cares X 501 Arızası : Alev Yok"
+}

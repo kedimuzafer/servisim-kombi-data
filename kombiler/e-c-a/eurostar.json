@@ -1,0 +1,8 @@
+{
+  "marka": "E.C.A.",
+  "model": "Eurostar",
+  "slug": "eurostar",
+  "ariza_kodu_sayisi": 0,
+  "ariza_kodlari": [],
+  "ham_icerik": "A3 Hata Kodu : Bacalı model Baca Sensör Arızası A4 Hata Kodu : Bacalı model Baca Sensör Uyarısı A7 Hata Kodu : Kullanım Suyu NTC Sensör Sorunu E9 Hata Kodu : Aşırı Isınma Uyarısı AC Hata Kodu : Dış Hava Sensör Hatası C1 Hata Kodu : Hava Prosestat Hatası. Kontak açık C4 Hata Kodu : Hava Prosestat Hatası. Kontak açılmadı. C6 Hata Kodu : Hava Prosestat Hatası. Kontak kapatmadı. CC Hata Kodu : Dış hava sıcaklık sensöründe (NTC) kesinti EA Hata Kodu : Ateşleme Sorunu E0 Hata Kodu : Anakart Arızası F7 – FA Hata Kodu : Yanlış iyonizasyon sinyali sorunu"
+}

@@ -1,0 +1,8 @@
+{
+  "marka": "BOSCH",
+  "model": "Eurosmile",
+  "slug": "eurosmile",
+  "ariza_kodu_sayisi": 0,
+  "ariza_kodlari": [],
+  "ham_icerik": "Bosch Eurosmile Reset ve 45°C ışığı yanıyor : Aşırı sıcaklık uyarısı. Bosch Eurosmile Reset ve 60°C ışığı yanıyor : Alev Yok Bosch Eurosmile Reset ve 75°C ışığı yanıyor : Yanlış Alev Sorunu. Bosch Eurosmile Reset ve 90°C ışığı yanıyor : Düşük Voltaj Bosch Eurosmile Reset + 90°C + 45°C ışığı yanıyor : Hava Basınç Şalteri Hatası Bosch Eurosmile Reset + 90°C + 60°C ışığı yanıyor : Kalorifer NTC Sorunu Bosch Eurosmile Reset + 90°C + 75°C ışığı yanıyor : Sıcak Su NTC Hatası Bosch Eurosmile Sadece 90°C ışığı yanıyor : Sıcak Suda Aşırı Isınma"
+}

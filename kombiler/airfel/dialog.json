@@ -1,0 +1,33 @@
+{
+  "marka": "AIRFEL",
+  "model": "Dialog",
+  "slug": "dialog",
+  "ariza_kodu_sayisi": 6,
+  "ariza_kodlari": [
+    {
+      "kod": "E1",
+      "aciklama": "Alev kesintisi sorunu"
+    },
+    {
+      "kod": "E2",
+      "aciklama": "Aşırı sıcaklık sorunu"
+    },
+    {
+      "kod": "E3",
+      "aciklama": "Atık gaz sorunu"
+    },
+    {
+      "kod": "E4",
+      "aciklama": "Düşük su basıncı"
+    },
+    {
+      "kod": "E6",
+      "aciklama": "Kullanım suyu sensör sorunu"
+    },
+    {
+      "kod": "E7",
+      "aciklama": "Kalorifer sensör sorunu"
+    }
+  ],
+  "ham_icerik": "Airfel Dialog E1 Arıza Kodu : Alev kesintisi sorunu. Airfel Dialog E2 Arıza Kodu : Aşırı sıcaklık sorunu. Airfel Dialog E3 Arıza Kodu : Atık gaz sorunu. Airfel Dialog E4 Arıza Kodu : Düşük su basıncı Airfel Dialog E6 Arıza Kodu : Kullanım suyu sensör sorunu. Airfel Dialog E7 Arıza Kodu : Kalorifer sensör sorunu."
+}

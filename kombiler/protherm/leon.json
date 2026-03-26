@@ -1,0 +1,8 @@
+{
+  "marka": "PROTHERM",
+  "model": "Leon",
+  "slug": "leon",
+  "ariza_kodu_sayisi": 0,
+  "ariza_kodlari": [],
+  "ham_icerik": "F0 Hata Kodu : Düşük tesisat su basınç sorunu. F1 Hata Kodu : Aşırı ısınma sorunu. F2 Hata Kodu : Sıcak su sensör sorunu. F3 Hata Kodu : Kalorifer sensör sorunu. F4 Hata Kodu : Ateşleme arızası. F5 Hata Kodu : Hava akış prosestat arızası. F6 Hata Kodu : Dış hava sensör arızası. OC Hata Kodu : Kombiye dış hava sensörü takıldıysa eğer. Dış hava sensörünün devreye girdiğini belirtmektedir. Bir süre sonra ekrandan silinir. Bu bir arıza durumu değildir. CC Hata Kodu : Kombiye dış hava sensörü takıldıysa eğer. Dış hava sensörünün devreye girmediğini belirtmektedir. Bu bir hata kodu değildir. Cihazın enerjisi kesildiğinde ve tekrardan enerji geldiğinde ekranda kısa süreliğine belirir."
+}

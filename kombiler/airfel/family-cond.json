@@ -1,0 +1,137 @@
+{
+  "marka": "AIRFEL",
+  "model": "Family Cond",
+  "slug": "family-cond",
+  "ariza_kodu_sayisi": 32,
+  "ariza_kodlari": [
+    {
+      "kod": "10",
+      "aciklama": "Alev"
+    },
+    {
+      "kod": "11",
+      "aciklama": "Artık"
+    },
+    {
+      "kod": "12",
+      "aciklama": "Gelişmede yeniden teşebbüs"
+    },
+    {
+      "kod": "13",
+      "aciklama": "Minimum gaz giriş basıncı"
+    },
+    {
+      "kod": "14",
+      "aciklama": "Minimum gaz giriş basıncı"
+    },
+    {
+      "kod": "15",
+      "aciklama": "Sebepsiz"
+    },
+    {
+      "kod": "20",
+      "aciklama": "Aşırı"
+    },
+    {
+      "kod": "21",
+      "aciklama": "Duman"
+    },
+    {
+      "kod": "22",
+      "aciklama": "Duman sensöründe maksimum sıcaklık"
+    },
+    {
+      "kod": "24",
+      "aciklama": "Giriş sensöründe maksimum sıcaklık"
+    },
+    {
+      "kod": "25",
+      "aciklama": "Giriş sensöründe maksimum sıcaklık"
+    },
+    {
+      "kod": "26",
+      "aciklama": "Dönüş sensöründe maksimum sıcaklık"
+    },
+    {
+      "kod": "27",
+      "aciklama": "Dönüş sensöründe maksimum sıcaklık"
+    },
+    {
+      "kod": "28",
+      "aciklama": "Giriş ve çıkış sondası difransiyali arızası"
+    },
+    {
+      "kod": "29",
+      "aciklama": "Baca sondası açık"
+    },
+    {
+      "kod": "38",
+      "aciklama": "Hava basınç anahtarı sorunu"
+    },
+    {
+      "kod": "33",
+      "aciklama": "Fan devri düşük"
+    },
+    {
+      "kod": "35",
+      "aciklama": "Fan devir sorunu"
+    },
+    {
+      "kod": "40",
+      "aciklama": "Sistem su basıncı düşük"
+    },
+    {
+      "kod": "41",
+      "aciklama": "Yetersiz sistem basıncı"
+    },
+    {
+      "kod": "42",
+      "aciklama": "Su basınç anahtarı arızası"
+    },
+    {
+      "kod": "59",
+      "aciklama": "Elektronik pano sorunu"
+    },
+    {
+      "kod": "60",
+      "aciklama": "Sıcak su sensör arızası"
+    },
+    {
+      "kod": "72",
+      "aciklama": "Kısa devre/açık sonda sorunu"
+    },
+    {
+      "kod": "71",
+      "aciklama": "Maksimum giriş sonda sıcaklığı"
+    },
+    {
+      "kod": "77",
+      "aciklama": "Düşük sıcaklık termostatı"
+    },
+    {
+      "kod": "79",
+      "aciklama": "Giriş-çıkış difransiyali sorunu"
+    },
+    {
+      "kod": "83",
+      "aciklama": "Arıza"
+    },
+    {
+      "kod": "93",
+      "aciklama": "Arıza"
+    },
+    {
+      "kod": "95",
+      "aciklama": "Arıza"
+    },
+    {
+      "kod": "J0",
+      "aciklama": "Kart elektrik bağlantısı yanlış"
+    },
+    {
+      "kod": "J1",
+      "aciklama": "Kablolu uzaktan kumanda bağlantısı"
+    }
+  ],
+  "ham_icerik": "Airfel Family Cond 10 Arıza Kodu : Alev Yok Airfel Family Cond 11 Arıza Kodu : Artık Alev Sorunu. Airfel Family Cond 12 Arıza Kodu : Gelişmede yeniden teşebbüs. Airfel Family Cond 13 Arıza Kodu : Minimum gaz giriş basıncı. Airfel Family Cond 14 Arıza Kodu : Minimum gaz giriş basıncı. Airfel Family Cond 15 Arıza Kodu : Sebepsiz STAND-BY da alev durumu. Airfel Family Cond 20 Arıza Kodu : Aşırı Isınma Airfel Family Cond 21 Arıza Kodu : Duman Sensörü Kısa Devre Airfel Family Cond 22 Arıza Kodu : Duman sensöründe maksimum sıcaklık. Airfel Family Cond 24 Arıza Kodu : Giriş sensöründe maksimum sıcaklık. Airfel Family Cond 25 Arıza Kodu : Giriş sensöründe maksimum sıcaklık. Airfel Family Cond 26 Arıza Kodu : Dönüş sensöründe maksimum sıcaklık. Airfel Family Cond 27 Arıza Kodu : Dönüş sensöründe maksimum sıcaklık. Airfel Family Cond 28 Arıza Kodu : Giriş ve çıkış sondası difransiyali arızası. Airfel Family Cond 29 Arıza Kodu : Baca sondası açık. Airfel Family Cond 30 31 36 38 Arıza Kodu : Hava basınç anahtarı sorunu. Airfel Family Cond 33 Arıza Kodu : Fan devri düşük. Airfel Family Cond 34 35 Arıza Kodu : Fan devir sorunu. Airfel Family Cond 40 Arıza Kodu : Sistem su basıncı düşük Airfel Family Cond 41 Arıza Kodu : Yetersiz sistem basıncı. Airfel Family Cond 42 Arıza Kodu : Su basınç anahtarı arızası. Airfel Family Cond 50 59 Arıza Kodu : Elektronik pano sorunu. Airfel Family Cond 60 Arıza Kodu : Sıcak su sensör arızası. Airfel Family Cond 70 72 Arıza Kodu : Kısa devre/açık sonda sorunu. Airfel Family Cond 71 Arıza Kodu : Maksimum giriş sonda sıcaklığı. Airfel Family Cond 77 Arıza Kodu : Düşük sıcaklık termostatı. Airfel Family Cond 78 79 Arıza Kodu : Giriş-çıkış difransiyali sorunu. Airfel Family Cond 80 81 82 83 Arıza Kodu : Arıza Kodu Sistem anormalliği. Airfel Family Cond 92 93 Arıza Kodu : Arıza Kodu Yoğuşma suyu sensör sorunu. Airfel Family Cond 94 95 Arıza Kodu : Arıza Kodu Yoğuşma suyu sensörü açık devre sorunu. Airfel Family Cond J0 Arıza Kodu : Kart elektrik bağlantısı yanlış. Airfel Family Cond J1 Arıza Kodu : Kablolu uzaktan kumanda bağlantısı."
+}

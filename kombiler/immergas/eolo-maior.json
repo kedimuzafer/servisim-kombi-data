@@ -1,0 +1,13 @@
+{
+  "marka": "IMMERGAS",
+  "model": "Eolo Maior",
+  "slug": "eolo-maior",
+  "ariza_kodu_sayisi": 1,
+  "ariza_kodlari": [
+    {
+      "kod": "C",
+      "aciklama": "Ateşleme Hatası anakart, gaz valfi, ateşleme iyon çubukları, prosestat, baca borusu hatalı montajı İ"
+    }
+  ],
+  "ham_icerik": "İmmergas Kombi 30°C Arızası : Ateşleme Hatası anakart, gaz valfi, ateşleme iyon çubukları, prosestat, baca borusu hatalı montajı İmmergas Kombi 40°C Arızası : Hava Akış Sorunu anakart, fan, prosestat İmmergas Kombi 50°C Arızası : Düşük Su Basıncı su basınç sondası İmmergas Kombi 60°C Arızası : Sirkülasyon Hatası pompa, filtre, ntc, eşanjör kireçlenmesi İmmergas Kombi 70°C Arızası : Kalorifer NTC Hatası İmmergas Kombi 80°C Arızası : Kullanım Suyu NTC Hatası İmmergas Kombi 90°C Arızası : Aşırı Isınma Sorunu pompa, filtre, ntc, eşanjör kireçlenmesi"
+}

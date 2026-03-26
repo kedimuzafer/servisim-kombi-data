@@ -1,0 +1,33 @@
+{
+  "marka": "AIRFEL",
+  "model": "Logic",
+  "slug": "logic",
+  "ariza_kodu_sayisi": 6,
+  "ariza_kodlari": [
+    {
+      "kod": "F1",
+      "aciklama": "Düşük su basıncı"
+    },
+    {
+      "kod": "E1",
+      "aciklama": "Alev kesintisi sorunu"
+    },
+    {
+      "kod": "E2",
+      "aciklama": "Aşırı sıcaklık sorunu"
+    },
+    {
+      "kod": "E3",
+      "aciklama": "Atık gaz sorunu"
+    },
+    {
+      "kod": "E6",
+      "aciklama": "Kullanım suyu sensör sorunu"
+    },
+    {
+      "kod": "E7",
+      "aciklama": "Kalorifer sensör sorunu"
+    }
+  ],
+  "ham_icerik": "Airfel Logic F1 Arıza Kodu : Düşük su basıncı Panelin sağında yer alan bar göstergesine bakacak olursanız eğer basıncın 1 barın altını gösterir. Kombi tesisatındaki suyun yetersiz olduğunu belirten bu arıza durumunda kombiye su basmak ve basıncı yükseltmek gerekir. Kombinin sağ altında yer alan doldurma musluğunu sola çevirerek bar göstergesini takip etmeli ve basıncı 1,5 bara kadar yükseltmelisiniz. İşlem sonrası sorun düzelir. İşlem sonrasında arıza durumunda düzelme olmuyor ise su basınç sondası arızalanmış olabilir. Servis çağırmanızı tavsiye ederiz. Airfel Logic E1 Arıza Kodu : Alev kesintisi sorunu. Bu arıza durumunda E1 hata koduyla birlikte LED lamba kırmızı renkte yanar. Bu arıza durumunda öncelikle dairenizde gaz olduğundan emin olmak için ocağınızı yakınız. Gaz var ise kombi gaz giriş vanasının açık olduğundan emin olmak için kontrol ediniz. Dairenizde gaz var ve kombi gaz giriş vanası açık ise kombinizi “off” konumuna getirin birkaç saniye sonra bir önceki konumu (yaz veya kış konumu) neyse o konuma geri alın. Bu işlemi de arka arkaya birkaç kez tekrar edin. Yine de sorunda bir düzelme durumu olmazsa eğer servis yardımı almanız gerekir. Bu gibi sorunlarda; gaz armatörü, elektronik kart, iyon veya ateşleme elektrodunda problem olabilir. Arızanın net teşhisi ve çözümü için servis çağırmanızı tavsiye ederiz. Airfel Logic E2 Arıza Kodu : Aşırı sıcaklık sorunu. Kalorifer tesisatındaki suyun sıcaklığının maksimum değeri geçtiğini belirtir. Bu durumda LED lamba kırmızı renkte yanar. Kombiyi önce birkaç kez kapatıp açın. Basınç değerine bakın, basınç 1 bardan düşükse, kombiye 1,5 bara kadar su basın. Kombi altındaki tesisat vanalarının ve kalorifer peteklerinin vanalarının açık olduğundan emin olun. Uygulamalardan sonra yine de sorunda düzelme olmuyorsa; tesisatta ya da filtrelerde tıkanma olabilir, ana eşanjörde kireçlenme olabilir, pompada sorun olabilir, üç yollu vana arızalı olabilir. Arızanın net teşhisi ve çözümü için servis yardımı almanızı öneririz. Airfel Logic E3 Arıza Kodu : Atık gaz sorunu. Baca sisteminde tıkanma olabilir ya da baca çekişinde problem olabilir. LED ekran kırmızı renkte yanar. Bu gibi durumlarda cihaz bacalıysa baca çekişi kontrol edilmelidir. Baca tıkalıysa temizlenmeli, çekmiyorsa çekiş kuvvetlendirilmeli, baca sensörü kontrol edilerek sorun görülürse değiştirilmelidir. Cihaz hermetikse eğer; fan, anakart, prosestat gibi parçalar ile baca kontrol edilmeli, sorun neyse onarımı yapılmalıdır. Airfel Logic E6 Arıza Kodu : Kullanım suyu sensör sorunu. Sıcak su ntc si olarak da adlandırabileceğimiz sensörde, sensör bağlantılarında ya da borularında problem olabilir. Servis çağırmanızı tavsiye ederiz. Airfel Logic E7 Arıza Kodu : Kalorifer sensör sorunu. Isıtma ntc sinde yani sensörde, sensör bağlantıları ya da borularında sorun olabileceğini belirten uyarı kodudur. Servis çağırmanızı tavsiye ederiz."
+}

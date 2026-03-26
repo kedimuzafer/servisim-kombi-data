@@ -1,0 +1,26 @@
+{
+  "marka": "COPA",
+  "slug": "copa",
+  "modeller": [
+    {
+      "model": "Adonis",
+      "slug": "adonis",
+      "ariza_kodu_sayisi": 11
+    },
+    {
+      "model": "AKIS",
+      "slug": "akis",
+      "ariza_kodu_sayisi": 11
+    },
+    {
+      "model": "Cx 24 Fi",
+      "slug": "cx-24-fi",
+      "ariza_kodu_sayisi": 7
+    },
+    {
+      "model": "Eomix",
+      "slug": "eomix",
+      "ariza_kodu_sayisi": 0
+    }
+  ]
+}

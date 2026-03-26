@@ -1,0 +1,8 @@
+{
+  "marka": "FONDİTAL",
+  "model": "Formentera Yoğuşmalı",
+  "slug": "formentera-yogusmali",
+  "ariza_kodu_sayisi": 0,
+  "ariza_kodlari": [],
+  "ham_icerik": "E01 Hata Kodu : Ateşleme Arızası E02 Hata Kodu : Aşırı Isınma / Sirkülasyon Hatası E03 Hata Kodu : Baca Sistem Arızası E04 Hata Kodu : Düşük Su Basıncı E05 Hata Kodu : NTC Arızası. Gidiş dönüş arası dengesizlik E06 Hata Kodu : Sıcak Su sensörü çalışmıyor E07 Hata Kodu : Atık Gaz Sensörü Arızalı E08 Hata Kodu : Otomatik Dolum Hatası E09 Hata Kodu : Basınç Çok Yüksek E15 Hata Kodu : Dönüş Sensör Hatası E23 Hata Kodu : Dış Hava Sensör Arızası E24 Hata Kodu : Solar kolektör sensörü SCS’de arıza (kombi kartına bağlı) E27 Hata Kodu : Solar valf sensörü SVS’de arıza (ek solar kartına takılı) E28 Hata Kodu : Solar tank ısıtıcı sensörü SBS’de arıza (kombi kartına takılı) E31 Hata Kodu : Kombi, Uzaktan Kontrolle iletişim kuramıyor E35 Hata Kodu : Aşırı Isınma E41 Hata Kodu : Ana kartla ek kartlar arasında iletişim yok E42 Hata Kodu : Hidrolik konfigürasyona izin verilmiyor E46 Hata Kodu : Basınç Dönüştürücü Arızası E49 Hata Kodu : İletişim Hatası E51 / E52 / E53 Hata Kodu : Anakart Arızası E73 Hata Kodu : Kart Uyumsuzluğu E76 Hata Kodu : Gaz Valfi Arızası E88 Hata Kodu : Eşanjör Verimi Düşük E89 Hata Kodu : Baca Gazı Sıcaklığı Okunamıyor E90 / E91 Hata Kodu : Baca Gazı Sıcaklığı Yüksek E99 Hata Kodu : Sıfırlanamayan Arıza"
+}

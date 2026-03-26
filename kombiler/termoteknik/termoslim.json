@@ -1,0 +1,13 @@
+{
+  "marka": "TERMOTEKNİK",
+  "model": "Termoslim",
+  "slug": "termoslim",
+  "ariza_kodu_sayisi": 1,
+  "ariza_kodlari": [
+    {
+      "kod": "E2",
+      "aciklama": "Ateşleme"
+    }
+  ],
+  "ham_icerik": "E2 Arıza Kodu: Ateşleme Hatası E5 Arıza Kodu: Fan Prosestat Hatası"
+}

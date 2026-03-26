@@ -1,0 +1,33 @@
+{
+  "marka": "ARÇELİK",
+  "model": "DGK 20 EK LCD",
+  "slug": "dgk-20-ek-lcd",
+  "ariza_kodu_sayisi": 6,
+  "ariza_kodlari": [
+    {
+      "kod": "A02",
+      "aciklama": "Limit"
+    },
+    {
+      "kod": "A03",
+      "aciklama": "Hava"
+    },
+    {
+      "kod": "A06",
+      "aciklama": "Kullanım"
+    },
+    {
+      "kod": "A07",
+      "aciklama": "Isıtma"
+    },
+    {
+      "kod": "A011",
+      "aciklama": "Parazitli"
+    },
+    {
+      "kod": "ADJ",
+      "aciklama": "Elektrik"
+    }
+  ],
+  "ham_icerik": "A01 Arıza Kodu : ACF Elektrik Arızası A02 Arıza Kodu : Limit Termostat Alarmı A03 Arıza Kodu : Hava Basınç Anahtarı Alarmı A04 Arıza Kodu : Su Basınç Anahtarı Alarmı A06 Arıza Kodu : Kullanım Suyu Sensör Arızası A07 Arıza Kodu : Isıtma Sensörü Arızası A011 Arıza Kodu : Parazitli Yanma ADJ Arıza Kodu : Elektrik Kalibrasyonu Min Max Isınma 88 C Işıklı İkaz Arıza Kodu : Geçici Ateşleme Baekleme P Arıza Kodu : Ön Isıtma Fonksiyonu Aktif P Işıklı İkaz Arıza Kodu : Ön Isıtma İhtiyacı"
+}

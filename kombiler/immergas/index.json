@@ -1,0 +1,46 @@
+{
+  "marka": "IMMERGAS",
+  "slug": "immergas",
+  "modeller": [
+    {
+      "model": "Alpha Eco",
+      "slug": "alpha-eco",
+      "ariza_kodu_sayisi": 7
+    },
+    {
+      "model": "Eolo Star - Eolo Mythos",
+      "slug": "eolo-star-eolo-mythos",
+      "ariza_kodu_sayisi": 12
+    },
+    {
+      "model": "Eolo Mini",
+      "slug": "eolo-mini",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "Nike Star",
+      "slug": "nike-star",
+      "ariza_kodu_sayisi": 10
+    },
+    {
+      "model": "Eolo Maior",
+      "slug": "eolo-maior",
+      "ariza_kodu_sayisi": 1
+    },
+    {
+      "model": "Victrix",
+      "slug": "victrix",
+      "ariza_kodu_sayisi": 1
+    },
+    {
+      "model": "Victrix Tera",
+      "slug": "victrix-tera",
+      "ariza_kodu_sayisi": 1
+    },
+    {
+      "model": "VICTRIX 24 TT",
+      "slug": "victrix-24-tt",
+      "ariza_kodu_sayisi": 0
+    }
+  ]
+}

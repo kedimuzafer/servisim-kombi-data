@@ -1,0 +1,141 @@
+{
+  "marka": "Şofbenler",
+  "slug": "sofbenler",
+  "modeller": [
+    {
+      "model": "Airfel",
+      "slug": "airfel",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "Armoni",
+      "slug": "armoni",
+      "ariza_kodu_sayisi": 2
+    },
+    {
+      "model": "Arçelik 7900",
+      "slug": "arcelik-7900",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "Arçelik 8000",
+      "slug": "arcelik-8000",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "Arçelik 8100",
+      "slug": "arcelik-8100",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "Ariston Next Sft 14",
+      "slug": "ariston-next-sft-14",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "Baymak BH11 / BH13",
+      "slug": "baymak-bh11-bh13",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "Beko B 250",
+      "slug": "beko-b-250",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "Beko 350 HS",
+      "slug": "beko-350-hs",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "Berussa H16",
+      "slug": "berussa-h16",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "Berussa 12 BHS",
+      "slug": "berussa-12-bhs",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "Copa",
+      "slug": "copa",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "Daxom",
+      "slug": "daxom",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "Demirdöküm",
+      "slug": "demirdokum",
+      "ariza_kodu_sayisi": 2
+    },
+    {
+      "model": "Daxom Yoğuşmalı",
+      "slug": "daxom-yogusmali",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "ECA 22 HS 11",
+      "slug": "eca-22-hs-11",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "ECA Phoenix",
+      "slug": "eca-phoenix",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "Eca HGW 11",
+      "slug": "eca-hgw-11",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "Dias",
+      "slug": "dias",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "Gold Therm",
+      "slug": "gold-therm",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "Protherm",
+      "slug": "protherm",
+      "ariza_kodu_sayisi": 4
+    },
+    {
+      "model": "Sunfire Micro",
+      "slug": "sunfire-micro",
+      "ariza_kodu_sayisi": 3
+    },
+    {
+      "model": "Süsler",
+      "slug": "susler",
+      "ariza_kodu_sayisi": 2
+    },
+    {
+      "model": "Termodinamik",
+      "slug": "termodinamik",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "Opex",
+      "slug": "opex",
+      "ariza_kodu_sayisi": 6
+    },
+    {
+      "model": "Vaillant",
+      "slug": "vaillant",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "Warmhaus AQUWA",
+      "slug": "warmhaus-aquwa",
+      "ariza_kodu_sayisi": 0
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "marka": "ARISTON",
+  "model": "Genus",
+  "slug": "genus",
+  "ariza_kodu_sayisi": 5,
+  "ariza_kodlari": [
+    {
+      "kod": "101",
+      "aciklama": "Aşırı"
+    },
+    {
+      "kod": "501",
+      "aciklama": "Ateşleme"
+    },
+    {
+      "kod": "107",
+      "aciklama": "Yetersiz"
+    },
+    {
+      "kod": "P1",
+      "aciklama": "Atık"
+    },
+    {
+      "kod": "307",
+      "aciklama": "Elektronik"
+    }
+  ],
+  "ham_icerik": "Ariston Genus 101 Arıza Kodu : Aşırı Isınma Sorunu Ariston Genus 501 Arıza Kodu : Ateşleme Sorunu Ariston Genus 103/104/105/106/107 Arıza Kodu : Yetersiz Su Dolaşımı. Ariston Genus 601 - 6P1 Arıza Kodu : Atık Gaz Tahliye Sorunu Ariston Genus 305/306/307 Arıza Kodu : Elektronik Kart Sorunu"
+}

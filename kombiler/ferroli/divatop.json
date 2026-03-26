@@ -1,0 +1,8 @@
+{
+  "marka": "FERROLI",
+  "model": "DIVAtop",
+  "slug": "divatop",
+  "ariza_kodu_sayisi": 0,
+  "ariza_kodlari": [],
+  "ham_icerik": "A01 Hata Kodu : Ateşleme Hatası A02 Hata Kodu : Yanlış Alev A03 Hata Kodu : Aşırı Isınma A05 Hata Kodu : Hava Prosestat Sorunu A06 Hata Kodu : Alev Oluşmuyor F07 Hata Kodu : Kablo tesisat bağlantı problemi F10 Hata Kodu : Kalorifer Sensör Sorunu F11 Hata Kodu : Sıcak Su NTC Hatası F12 Hata Kodu : Kazan bölmesi sensör sorunu F14 Hata Kodu : Kalorifer Sensör Sorunu A15 Hata Kodu : Hava Akış Koruma F34 Hata Kodu : Düşük Voltaj F35 Hata Kodu : Şebeke Frekansı Anormal F37 Hata Kodu : Düşük Su Basıncı F39 Hata Kodu : Harici Sensör Hatası F40 Hata Kodu : Yüksek Su Basıncı A41 Hata Kodu : Sensör Konumlandırma Hatası F42 Hata Kodu : Isıtma Sensöründe Hata F43 Hata Kodu : Eşanjör Koruma Devrede F47 Hata Kodu : Basınç Sensör Hatası F50 Hata Kodu : Modureg arızası"
+}

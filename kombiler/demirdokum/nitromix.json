@@ -1,0 +1,73 @@
+{
+  "marka": "DEMİRDÖKÜM",
+  "model": "Nitromix",
+  "slug": "nitromix",
+  "ariza_kodu_sayisi": 16,
+  "ariza_kodlari": [
+    {
+      "kod": "F10",
+      "aciklama": "Gidiş"
+    },
+    {
+      "kod": "F11",
+      "aciklama": "Dönüş"
+    },
+    {
+      "kod": "F20",
+      "aciklama": "Aşırı"
+    },
+    {
+      "kod": "F22",
+      "aciklama": "Tesisat"
+    },
+    {
+      "kod": "F23",
+      "aciklama": "Maksimum"
+    },
+    {
+      "kod": "F24",
+      "aciklama": "Anakart"
+    },
+    {
+      "kod": "F27",
+      "aciklama": "Alev"
+    },
+    {
+      "kod": "F29",
+      "aciklama": "İyonizasyon"
+    },
+    {
+      "kod": "F32",
+      "aciklama": "Hatalı"
+    },
+    {
+      "kod": "F49",
+      "aciklama": "Voltaj"
+    },
+    {
+      "kod": "F68",
+      "aciklama": "Alev"
+    },
+    {
+      "kod": "F70",
+      "aciklama": "Kartlar"
+    },
+    {
+      "kod": "F74",
+      "aciklama": "Basınç"
+    },
+    {
+      "kod": "F76",
+      "aciklama": "Termal"
+    },
+    {
+      "kod": "F83",
+      "aciklama": "Brülör"
+    },
+    {
+      "kod": "F86",
+      "aciklama": "Yerden"
+    }
+  ],
+  "ham_icerik": "F00/F10 Arıza Kodu : Gidiş Suyu Sensör Hatası F01/F11 Arıza Kodu : Dönüş Suyu Sensör Hatası F20 Arıza Kodu : Aşırı Isınma Hatası F22 Arıza Kodu : Tesisat Su Basınç Hatası F23 Arıza Kodu : Maksimum Sıcaklık Farkı Hatası F24 Arıza Kodu : Anakart İşlemci Hatası ( Sizlerden gelen bilgi ) F26 Arıza Kodu : Gaz Valfi Hatası F27 Arıza Kodu : Alev Oluşmuyor Hatası F28 Arıza Kodu : Gaz Besleme (Gaz Yokluğu) Sorunu F29 Arıza Kodu : İyonizasyon Hatası F32 Arıza Kodu : Hatalı Hava Akışı Sorunu F49 Arıza Kodu : Voltaj Hatası F61 - F62 - F63 - F64 - F65 - F67 Arıza Kodu : Ana Kart Hatası F68 Arıza Kodu : Alev Sinyali Dalgalanması F70 Arıza Kodu : Kartlar Arasında Uyumsuzluk Hatası F71 Arıza Kodu : Su Akış Sensör Hatası F72 - F84 - F85 Arıza Kodu Kalıcı Maksimum Sıcaklık Farkı Hatası F73/F74 Arıza Kodu : Basınç Sensör Hatası F76 Arıza Kodu : Termal Sigorta Hatası F77 Arıza Kodu : Gaz Valfi Motor Hatası F83 Arıza Kodu : Brülör Devreye Girdiği Halde Sıcaklık Yükselmiyor F86 Arıza Kodu : Yerden Isıtma Kontak Hatası Err Arıza Kodu Kullanıcı Ara Yüz Hatası"
+}

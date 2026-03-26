@@ -1,0 +1,21 @@
+{
+  "marka": "ARISTON",
+  "model": "Cares Premium",
+  "slug": "cares-premium",
+  "ariza_kodu_sayisi": 3,
+  "ariza_kodlari": [
+    {
+      "kod": "101",
+      "aciklama": "Aşırı ısınma sorunudur. 103 / 104 / 105 / 106 / 107 / 108"
+    },
+    {
+      "kod": "108",
+      "aciklama": "Yetersiz dolaşım sorunudur. 305 / 306 / 307"
+    },
+    {
+      "kod": "307",
+      "aciklama": "P.C.B. hatası demektir. 501"
+    }
+  ],
+  "ham_icerik": "101 Arıza Kodu : Aşırı ısınma sorunudur. 103 / 104 / 105 / 106 / 107 / 108 Arıza Kodu : Yetersiz dolaşım sorunudur. 305 / 306 / 307 Arıza Kodu : P.C.B. hatası demektir. 501 Arızası Ateşleme Sorunu 3p9 Hata Kodu : bakım uyarısı Kaldırmak için menü tuşu ok işareti tuşu ile aynı anda basılacak ekrana 3 lu kod geliyor oraya servis kodu 234 yapıp ok diyoruz 851 kodunu bulup orda 1 yazanı 0 yaptığımızda bakım uyarısı kalkıyor ( SİZLERDEN GELEN )"
+}

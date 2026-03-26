@@ -1,0 +1,37 @@
+{
+  "marka": "FERROLI",
+  "model": "Domicompact",
+  "slug": "domicompact",
+  "ariza_kodu_sayisi": 7,
+  "ariza_kodlari": [
+    {
+      "kod": "F1",
+      "aciklama": "Ateşleme"
+    },
+    {
+      "kod": "F2",
+      "aciklama": "Yanlış"
+    },
+    {
+      "kod": "F3",
+      "aciklama": "Aşırı"
+    },
+    {
+      "kod": "F5",
+      "aciklama": "Prosestat"
+    },
+    {
+      "kod": "F7",
+      "aciklama": "Kalorifer"
+    },
+    {
+      "kod": "F9",
+      "aciklama": "Sıcak"
+    },
+    {
+      "kod": "F37",
+      "aciklama": "Düşük"
+    }
+  ],
+  "ham_icerik": "F1 Arıza Kodu : Ateşleme Hatası F2 Arıza Kodu : Yanlış Alev F3 Arıza Kodu : Aşırı Isınma F5 Arıza Kodu : Prosestat Hatası F7 Arıza Kodu : Kalorifer Sensör Hatası F9 Arıza Kodu : Sıcak Su Sensör Hatası F37 Arıza Kodu : Düşük Su Basıncı"
+}

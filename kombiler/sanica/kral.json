@@ -1,0 +1,73 @@
+{
+  "marka": "SANİCA",
+  "model": "Kral",
+  "slug": "kral",
+  "ariza_kodu_sayisi": 16,
+  "ariza_kodlari": [
+    {
+      "kod": "E01",
+      "aciklama": "Alev"
+    },
+    {
+      "kod": "E02",
+      "aciklama": "Baca"
+    },
+    {
+      "kod": "E03",
+      "aciklama": "Kalorifer"
+    },
+    {
+      "kod": "E04",
+      "aciklama": "Kullanım"
+    },
+    {
+      "kod": "E06",
+      "aciklama": "Baca"
+    },
+    {
+      "kod": "E08",
+      "aciklama": "Düşük"
+    },
+    {
+      "kod": "E09",
+      "aciklama": "Aşırı"
+    },
+    {
+      "kod": "E10",
+      "aciklama": "Yüksek"
+    },
+    {
+      "kod": "E13",
+      "aciklama": "İşlemci"
+    },
+    {
+      "kod": "E24",
+      "aciklama": "Kalorifer"
+    },
+    {
+      "kod": "E25",
+      "aciklama": "Donma"
+    },
+    {
+      "kod": "E41",
+      "aciklama": "Süpriz"
+    },
+    {
+      "kod": "E42",
+      "aciklama": "Alev"
+    },
+    {
+      "kod": "E43",
+      "aciklama": "Sifon"
+    },
+    {
+      "kod": "E45",
+      "aciklama": "Baca"
+    },
+    {
+      "kod": "E46",
+      "aciklama": "Pompa"
+    }
+  ],
+  "ham_icerik": "E01 Arıza Kodu : Alev Yok E02 Arıza Kodu : Baca Gazı Sensör Uyarısı E03 Arıza Kodu : Kalorifer Sensörü Arızası E04 Arıza Kodu : Kullanım Suyu Sensörü Arızası E05 Arıza Kodu : Fan Hatası E06 Arıza Kodu : Baca Gazı Aşırı Sıcaklık Uyarısı E08 Arıza Kodu : Düşük Su Basıncı E09 Arıza Kodu : Aşırı Isınma E10 Arıza Kodu : Yüksek Su Basıncı Uyarısı E13 Arıza Kodu : İşlemci Eeprom Hatası E24 Arıza Kodu : Kalorifer Dönüş Sensörü Arızası E25 Arıza Kodu : Donma Uyarısı E30 Arıza Kodu : Fan Enkoder Uyarısı E40 Arıza Kodu : Fan Enkoder Sinyali – Frekans Mertebe Uyarısı E41 Arıza Kodu : Süpriz Alev Uyarısı E42 Arıza Kodu : Alev Algılama Devresi Uyarısı E43 Arıza Kodu : Sifon Dolu Uyarısı E44 Arıza Kodu : Gaz Valfi Geri Besleme Uyarısı E45 Arıza Kodu : Baca Gazı Aşırı Isınma Uyarısı E46 Arıza Kodu : Pompa Geri Besleme Uyarısı"
+}

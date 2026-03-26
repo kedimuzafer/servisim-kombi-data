@@ -1,0 +1,17 @@
+{
+  "marka": "TERMODİNAMİK",
+  "model": "Taurus",
+  "slug": "taurus",
+  "ariza_kodu_sayisi": 2,
+  "ariza_kodlari": [
+    {
+      "kod": "E1",
+      "aciklama": "Ateşleme Hatası E2 Arızası : Aşırı Isınma Hatası E3 Arızası : Fan veya Prosestat Hatası E4 Arızası :"
+    },
+    {
+      "kod": "E6",
+      "aciklama": "Sıcak Su Sensör Hatası E7 Arızası : Kalorifer Sensör Hatası E9 Arızası : Don Koruması Aktif E10 Arız"
+    }
+  ],
+  "ham_icerik": "E1 Arızası : Ateşleme Hatası E2 Arızası : Aşırı Isınma Hatası E3 Arızası : Fan veya Prosestat Hatası E4 Arızası : DüşükSu Basıncı E6 Arızası : Sıcak Su Sensör Hatası E7 Arızası : Kalorifer Sensör Hatası E9 Arızası : Don Koruması Aktif E10 Arızası : Eşanjör Bakım Zamanı"
+}

@@ -1,0 +1,8 @@
+{
+  "marka": "THERMEX",
+  "model": "Sirius",
+  "slug": "sirius",
+  "ariza_kodu_sayisi": 0,
+  "ariza_kodlari": [],
+  "ham_icerik": "E01 : Başarısız Ateşleme E02 : Hatalı Alev Oluşumu E03 : Aşırı Isınma Hatası E05 : Fan Geri Besleme Hatası E09 : Gaz Valfi Geri Besleme Hatası E12 : EEPROM (Yazılım) Arızası E15 : Sensör Sıcaklık Değişim Hatası E16 : Dönüş Sıcaklık Sensör Kilitlenme Hatası E17 : Çıkış Sıcaklık Sensör Kilitlenme Hatası E18 : NTC Sensör Test Hatası E21 : Elektronik Kart Arızası E33 : Dönüş Sıcaklık Sensörü Arızası.E35 : Çıkış Sıcaklık Sensörü Arızası F13 : Reset Kilitlenmesi F34 : Düşük Besleme GerilimiF37 : Düşük Su Basıncı F39 : Dış Hava Sensör Arızası F40 : Yüksek Su BasıncıF41 : Otomatik Doldurma Devrede F42 : Otomotik Doldurma Tamamlanamadı F43 : Otomatik Doldurma Sonrası Düşük Su Basıncı F47 : Su Basınç Anahtarı Bağlı Değil F50 : Sıcak Su Boyler Sensörü Arızası F51 : PT1000 Sensör Arızası Cihazı F52 : Kullanım Suyu Sensör ArızasıF53 : Ana Eşanjör Isı Sigortası Arızası F81 : Sensör Test Arızası"
+}

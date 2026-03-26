@@ -1,0 +1,16 @@
+{
+  "marka": "THERMEX",
+  "slug": "thermex",
+  "modeller": [
+    {
+      "model": "Rigel",
+      "slug": "rigel",
+      "ariza_kodu_sayisi": 22
+    },
+    {
+      "model": "Sirius",
+      "slug": "sirius",
+      "ariza_kodu_sayisi": 0
+    }
+  ]
+}

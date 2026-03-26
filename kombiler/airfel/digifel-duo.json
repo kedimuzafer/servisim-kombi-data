@@ -1,0 +1,37 @@
+{
+  "marka": "AIRFEL",
+  "model": "Digifel Duo",
+  "slug": "digifel-duo",
+  "ariza_kodu_sayisi": 7,
+  "ariza_kodlari": [
+    {
+      "kod": "LP",
+      "aciklama": "Düşük"
+    },
+    {
+      "kod": "AF",
+      "aciklama": "Baca"
+    },
+    {
+      "kod": "HB",
+      "aciklama": "Kalorifer"
+    },
+    {
+      "kod": "DB",
+      "aciklama": "Sıcak"
+    },
+    {
+      "kod": "BC",
+      "aciklama": "Brülörde"
+    },
+    {
+      "kod": "A5",
+      "aciklama": "Prosestat"
+    },
+    {
+      "kod": "FR",
+      "aciklama": "Donma"
+    }
+  ],
+  "ham_icerik": "Digifel Duo LP Arıza Kodu : Düşük Su Basıncı Sorunu Digifel Duo HL / Ht Arıza Kodu : Aşırı Isınma Digifel Duo AF Arıza Kodu : Baca Prosestatı Devrede Digifel Duo HB Arıza Kodu : Kalorifer Sensörü Arızası Digifel Duo DB Arıza Kodu : Sıcak Su Sensörü Arızası Digifel Duo BC Arıza Kodu : Brülörde Kontrol Sorunu Ya Da Ateşleme Görülmedi. Digifel Duo C1 Arıza Kodu : Gaz Valfi Modülasyon Arızası Digifel Duo A5 Arıza Kodu : Prosestat Kapalı / Kararsızlık Var. Digifel Duo FR Arıza Kodu : Donma Tehlikesi"
+}

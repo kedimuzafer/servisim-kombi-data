@@ -1,0 +1,29 @@
+{
+  "marka": "LAMBERT",
+  "model": "Lambert Attivo",
+  "slug": "lambert-attivo",
+  "ariza_kodu_sayisi": 5,
+  "ariza_kodlari": [
+    {
+      "kod": "E01",
+      "aciklama": "Ateşleme Hatası Lambert Attivo E02 / F02 Arızası : Hatalı Alev Lambert Attivo E03 Arızası : Aşırı Is"
+    },
+    {
+      "kod": "F23",
+      "aciklama": "Prosestat Hatası Lambert Attivo E08 Arızası : Anakart veya İyonizasyon Hatası Lambert Attivo E09 Arı"
+    },
+    {
+      "kod": "F25",
+      "aciklama": "Elektronik Kart Hatası Lambert Attivo F13 Arızası : Reset Kilitlenmesi Lambert Attivo F22 Arızası :"
+    },
+    {
+      "kod": "F31",
+      "aciklama": "Kalorifer Sensör Hatası Lambert Attivo F32 Arızası : Dış Hava Sensör Hatası Lambert Attivo F33 Arıza"
+    },
+    {
+      "kod": "F37",
+      "aciklama": "Düşük Su Basıncı Lambert Attivo F59 Arızası : Gaz Grubu Hatası Lambert Attivo E82 Arızası : Baca Hat"
+    }
+  ],
+  "ham_icerik": "Lambert Attivo E01 Arızası : Ateşleme Hatası Lambert Attivo E02 / F02 Arızası : Hatalı Alev Lambert Attivo E03 Arızası : Aşırı Isınma Sorunu Lambert Attivo E04/E05/E06/F23 Arızası : Prosestat Hatası Lambert Attivo E08 Arızası : Anakart veya İyonizasyon Hatası Lambert Attivo E09 Arızası : Gaz Valfi Arızası Lambert Attivo E12/E21/F25 Arızası : Elektronik Kart Hatası Lambert Attivo F13 Arızası : Reset Kilitlenmesi Lambert Attivo F22 Arızası : Düşük Voltaj Problemi Lambert Attivo F31 Arızası : Kalorifer Sensör Hatası Lambert Attivo F32 Arızası : Dış Hava Sensör Hatası Lambert Attivo F33 Arızası : Sıcak Su Sensör Hatası Lambert Attivo F37 Arızası : Düşük Su Basıncı Lambert Attivo F59 Arızası : Gaz Grubu Hatası Lambert Attivo E82 Arızası : Baca Hatası"
+}

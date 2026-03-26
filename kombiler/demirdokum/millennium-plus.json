@@ -1,0 +1,73 @@
+{
+  "marka": "DEMİRDÖKÜM",
+  "model": "Millennium Plus",
+  "slug": "millennium-plus",
+  "ariza_kodu_sayisi": 16,
+  "ariza_kodlari": [
+    {
+      "kod": "F4",
+      "aciklama": "Ateşleme"
+    },
+    {
+      "kod": "F2",
+      "aciklama": "Baca"
+    },
+    {
+      "kod": "F3",
+      "aciklama": "Baca"
+    },
+    {
+      "kod": "F5",
+      "aciklama": "Aşırı"
+    },
+    {
+      "kod": "F6",
+      "aciklama": "Sıcak"
+    },
+    {
+      "kod": "F9",
+      "aciklama": "Kalorifer"
+    },
+    {
+      "kod": "F11",
+      "aciklama": "Elektronik"
+    },
+    {
+      "kod": "F12",
+      "aciklama": "Ekran"
+    },
+    {
+      "kod": "F14",
+      "aciklama": "Aşırı"
+    },
+    {
+      "kod": "F15",
+      "aciklama": "3 yollu vana motoru"
+    },
+    {
+      "kod": "F16",
+      "aciklama": "İyonizasyon"
+    },
+    {
+      "kod": "F17",
+      "aciklama": "Voltaj"
+    },
+    {
+      "kod": "F19",
+      "aciklama": "Kullanım suyu"
+    },
+    {
+      "kod": "F20",
+      "aciklama": "Kart"
+    },
+    {
+      "kod": "F21",
+      "aciklama": "Su basıncı hatası F22"
+    },
+    {
+      "kod": "F22",
+      "aciklama": "Su basıncı"
+    }
+  ],
+  "ham_icerik": "F1 – F4 Arıza Kodu : Ateşleme Hatası F2 Arıza Kodu : Baca Hava Akış Problemi F3 Arıza Kodu : Baca Prosestad Arızası F5 Arıza Kodu : Aşırı Isınma Sorunu F6 Arıza Kodu : Sıcak Su Sensör Arızası F9 Arıza Kodu : Kalorifer Sensör Hatası F11 Arıza Kodu : Elektronik Kart Sorunu F12 Arıza Kodu : Ekran Kartı Sorunu F13 Arıza Kodu : Ana Kart Sorunu F14 Arıza Kodu : Aşırı Isınma Sorunu F15 Arıza Kodu : 3 yollu vana motoru Arızası F16 Arıza Kodu : İyonizasyon Hatası F17 Arıza Kodu : Voltaj Hatası F19 Arıza Kodu : Kullanım suyu Ntc Hatası F20 Arıza Kodu : Kart Arızası F21 Arıza Kodu : Su basıncı hatası F22 Arıza Kodu : Su basıncı Hatası"
+}

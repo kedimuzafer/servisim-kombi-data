@@ -1,0 +1,8 @@
+{
+  "marka": "TEKNİK BİLGİLER",
+  "model": "NİTRON Kombi Parametreleri",
+  "slug": "nitron-kombi-parametreleri",
+  "ariza_kodu_sayisi": 0,
+  "ariza_kodlari": [],
+  "ham_icerik": "Demirdöküm Nitron kombilerde servis parametreleri menüsüne giriş işlemi genellikle teknik müdahale gerektiren bir süreçtir ve cihazın modeline göre küçük farklılıklar gösterebilir. Standart Nitron modellerinde bu menüye erişim için izlenen genel adımlar şöyledir: Stand-By Konumu: Kombiyi kapatma (Off/Stand-by) düğmesine basarak bekleme moduna alın. Tuş Kombinasyonu: Genellikle panel üzerindeki \"Mode\" (veya bazı versiyonlarda Anahtar simgeli Reset) tuşu ile beraber sıcaklık ayar tuşlarına (+ / -) aynı anda yaklaşık 5-10 saniye boyunca basılı tutulur. Şifre Ekranı: Ekranda \"PP\" veya \"00\" gibi bir ifade yanıp sönmeye başladığında servis giriş kodunu (genellikle \"96\") girmek gerekir. Onay: Kod girildikten sonra \"Mode\" tuşuna basılarak parametreler listesine (P1, P2, P3...) geçiş yapılır. Önemli Uyarılar ve Bilgiler Servis Müdahalesi: DemirDöküm resmi kılavuzları, ısıtma gücü ve pompa ayarı gibi parametre değişimlerinin sadece Yetkili Servisler tarafından yapılması gerektiğini belirtmektedir. Risk: Yanlış parametre girişi kombinin çalışma verimini bozabilir, emniyet sistemlerini devre dışı bırakabilir veya anakarta zarar verebilir. Resetleme: Basit hatalar için parametre menüsüne girmek yerine, paneldeki \"15\" numaralı (Reset/Power) düğmeye basarak cihazı sıfırlamayı deneyebilirsiniz"
+}

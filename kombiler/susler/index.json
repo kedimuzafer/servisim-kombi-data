@@ -1,0 +1,11 @@
+{
+  "marka": "SÜSLER",
+  "slug": "susler",
+  "modeller": [
+    {
+      "model": "Dorlion",
+      "slug": "dorlion",
+      "ariza_kodu_sayisi": 6
+    }
+  ]
+}

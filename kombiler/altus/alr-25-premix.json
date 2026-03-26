@@ -1,0 +1,21 @@
+{
+  "marka": "ALTUS",
+  "model": "ALR 25 Premix",
+  "slug": "alr-25-premix",
+  "ariza_kodu_sayisi": 3,
+  "ariza_kodlari": [
+    {
+      "kod": "A01",
+      "aciklama": "Ateşleme Hatası A02 Arızası : Aşırı Isınma Sorunu A03 Arızası : Fan Hatası A04 Arızası : Düşük Su Ba"
+    },
+    {
+      "kod": "A06",
+      "aciklama": "Sıcak Su Sensör Hatası A07 Arızası : Kalorifer Gidiş Sensör Hatası A08 Arızası : Kalorifer Dönüş Sen"
+    },
+    {
+      "kod": "A09",
+      "aciklama": "Baca Aşırı Isınma Hatası A11 Arızası : Yanlış Alev A77 Arızası : Düşük Sıcaklık Termostat Hatası"
+    }
+  ],
+  "ham_icerik": "A01 Arızası : Ateşleme Hatası A02 Arızası : Aşırı Isınma Sorunu A03 Arızası : Fan Hatası A04 Arızası : Düşük Su Basıncı A06 Arızası : Sıcak Su Sensör Hatası A07 Arızası : Kalorifer Gidiş Sensör Hatası A08 Arızası : Kalorifer Dönüş Sensör Hatası A09 Arızası : Baca Aşırı Isınma Hatası A11 Arızası : Yanlış Alev A77 Arızası : Düşük Sıcaklık Termostat Hatası"
+}

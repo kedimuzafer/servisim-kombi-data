@@ -1,0 +1,106 @@
+{
+  "marka": "E.C.A.",
+  "slug": "e-c-a",
+  "modeller": [
+    {
+      "model": "Citius Premix",
+      "slug": "citius-premix",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "Calora",
+      "slug": "calora",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "Calora ( Digital )",
+      "slug": "calora-digital",
+      "ariza_kodu_sayisi": 5
+    },
+    {
+      "model": "Calora Premix",
+      "slug": "calora-premix",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "Confeo",
+      "slug": "confeo",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "Confeo Plus",
+      "slug": "confeo-plus",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "Confeo Premix",
+      "slug": "confeo-premix",
+      "ariza_kodu_sayisi": 23
+    },
+    {
+      "model": "Confeo Premix P",
+      "slug": "confeo-premix-p",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "EMAS POWER",
+      "slug": "emas-power",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "Eurostar",
+      "slug": "eurostar",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "Fortius",
+      "slug": "fortius",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "Fortius Plus",
+      "slug": "fortius-plus",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "Kronos (Plustech)",
+      "slug": "kronos-plustech",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "Novastar",
+      "slug": "novastar",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "Proteus",
+      "slug": "proteus",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "Proteus Plus",
+      "slug": "proteus-plus",
+      "ariza_kodu_sayisi": 7
+    },
+    {
+      "model": "Proteus Plus Blue",
+      "slug": "proteus-plus-blue",
+      "ariza_kodu_sayisi": 7
+    },
+    {
+      "model": "Proteus Premix",
+      "slug": "proteus-premix",
+      "ariza_kodu_sayisi": 25
+    },
+    {
+      "model": "Scot",
+      "slug": "scot",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "White plus - Emas Effecta",
+      "slug": "white-plus-emas-effecta",
+      "ariza_kodu_sayisi": 0
+    }
+  ]
+}

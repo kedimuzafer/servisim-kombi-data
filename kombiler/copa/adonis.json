@@ -1,0 +1,53 @@
+{
+  "marka": "COPA",
+  "model": "Adonis",
+  "slug": "adonis",
+  "ariza_kodu_sayisi": 11,
+  "ariza_kodlari": [
+    {
+      "kod": "E01",
+      "aciklama": "Başarısız"
+    },
+    {
+      "kod": "E02",
+      "aciklama": "Aşırı"
+    },
+    {
+      "kod": "E03",
+      "aciklama": "Baca"
+    },
+    {
+      "kod": "E04",
+      "aciklama": "Kombi bacasında tıkanma yada yerinden çıkmış olabilir kontrol edin ve temizleyin. E05"
+    },
+    {
+      "kod": "E05",
+      "aciklama": "Kalorifer"
+    },
+    {
+      "kod": "E06",
+      "aciklama": "Sıcak su"
+    },
+    {
+      "kod": "E10",
+      "aciklama": "Kombi su basıncı düşük E25 / E26"
+    },
+    {
+      "kod": "E26",
+      "aciklama": "Aşırı ısınma E35"
+    },
+    {
+      "kod": "E35",
+      "aciklama": "Alev oluşum hatası E80"
+    },
+    {
+      "kod": "E80",
+      "aciklama": "Kombinizin ana kartı bozulmuş olabilir. E97"
+    },
+    {
+      "kod": "E97",
+      "aciklama": "Düşük voltaj hatası E98, E99"
+    }
+  ],
+  "ham_icerik": "E01 Arıza kodu : Başarısız Ateşleme E02 Arıza Kodu : Aşırı Isınma E03 Arıza Kodu : Baca Sistem Sorunu E04 Arıza Kodu : Kombi bacasında tıkanma yada yerinden çıkmış olabilir kontrol edin ve temizleyin. E05 Arıza Kodu : Kalorifer NTC hatası E06 Arıza Kodu : Sıcak su NTC hatası E10 Arıza Kodu : Kombi su basıncı düşük E25 / E26 Arıza Kodu : Aşırı ısınma E35 Arıza Kodu : Alev oluşum hatası E80 Arıza Kodu : Kombinizin ana kartı bozulmuş olabilir. E97 Arıza Kodu : Düşük voltaj hatası E98, E99 Arıza Kodları : Kombinizin ana kartında arıza olabilir."
+}

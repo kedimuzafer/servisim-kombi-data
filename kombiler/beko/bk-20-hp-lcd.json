@@ -1,0 +1,29 @@
+{
+  "marka": "BEKO",
+  "model": "BK 20 HP LCD",
+  "slug": "bk-20-hp-lcd",
+  "ariza_kodu_sayisi": 5,
+  "ariza_kodlari": [
+    {
+      "kod": "E01",
+      "aciklama": "Başarısız Ateşleme E02-F02 Arızası : Yanlış Alev E03 Arızası : Aşırı Isınma E04-E05-E06-F23 Arızası"
+    },
+    {
+      "kod": "E82",
+      "aciklama": "İyonizasyon Sorunu E09 Arızası : Gaz valfi Hatası E12-E21-F25 Arızası : Ana Kart Arızası F13 Arızası"
+    },
+    {
+      "kod": "F22",
+      "aciklama": "Düşük Voltaj Sorunu"
+    },
+    {
+      "kod": "F31",
+      "aciklama": "Kalorifer Sensör Sorunu F32 Arızası : Dış Hava Sensör Sorunu F33 Arızası : Sıcak Su Sensör Sorunu F3"
+    },
+    {
+      "kod": "F59",
+      "aciklama": "Gaz Valfi Sorunu"
+    }
+  ],
+  "ham_icerik": "Aşağıda verdiğimiz bilgiler Beko BK 20 HP LCD – Beko BK 20 HPT LCD – Beko BK 26 HP LCD model Beko kombiler için geçerlidir. E01 Arızası : Başarısız Ateşleme E02-F02 Arızası : Yanlış Alev E03 Arızası : Aşırı Isınma E04-E05-E06-F23 Arızası : Hava Prosestat Sorunu E08-E82 Arızası : İyonizasyon Sorunu E09 Arızası : Gaz valfi Hatası E12-E21-F25 Arızası : Ana Kart Arızası F13 Arızası : Aşırı Reset Hatası F22 Arızası : Düşük Voltaj Sorunu. F31 Arızası : Kalorifer Sensör Sorunu F32 Arızası : Dış Hava Sensör Sorunu F33 Arızası : Sıcak Su Sensör Sorunu F37 Arızası : Düşük Su Basıncı F59 Arızası : Gaz Valfi Sorunu"
+}

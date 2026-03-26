@@ -1,0 +1,45 @@
+{
+  "marka": "BUDERUS",
+  "model": "GB 072",
+  "slug": "gb-072",
+  "ariza_kodu_sayisi": 9,
+  "ariza_kodlari": [
+    {
+      "kod": "C",
+      "aciklama": "Fan sorunu"
+    },
+    {
+      "kod": "L",
+      "aciklama": "Tesisat basıncı düşük"
+    },
+    {
+      "kod": "Y",
+      "aciklama": "Gidiş suyu sensör problemi"
+    },
+    {
+      "kod": "A",
+      "aciklama": "Ateşleme sorunu"
+    },
+    {
+      "kod": "P",
+      "aciklama": "KIM algılanmadı"
+    },
+    {
+      "kod": "CC",
+      "aciklama": "Dış hava sensörü sorunu"
+    },
+    {
+      "kod": "CL",
+      "aciklama": "Kullanım suyu ntc sensör problemi"
+    },
+    {
+      "kod": "EL",
+      "aciklama": "KIM ya da Logamatic BC20 sorunu"
+    },
+    {
+      "kod": "EP",
+      "aciklama": "Reset kilitlenmesi"
+    }
+  ],
+  "ham_icerik": "3C Arızası: Fan sorunu. 4L Arızası: Tesisat basıncı düşük. 4Y Arızası: Gidiş suyu sensör problemi. 5L Arızası: BUS işetişim kesinti durumu. 6A Arızası: Ateşleme sorunu. 6C Arızası: Gaz kesintisi sonrası alev algılanıyor. 9P Arızası: KIM algılanmadı. CC Arızası: Dış hava sensörü sorunu. CL Arızası: Kullanım suyu ntc sensör problemi. EL Arızası: KIM ya da Logamatic BC20 sorunu. EP Arızası: Reset kilitlenmesi."
+}

@@ -1,0 +1,21 @@
+{
+  "marka": "DİZAYN",
+  "model": "Ditroomix",
+  "slug": "ditroomix",
+  "ariza_kodu_sayisi": 3,
+  "ariza_kodlari": [
+    {
+      "kod": "E1",
+      "aciklama": "Ateşleme Hatası Ditromix E2 Arızası : Sirkülasyon Problemi Ditroomix E3 Arızası : Atık Gaz Sorunu Di"
+    },
+    {
+      "kod": "E4",
+      "aciklama": "Düşük Su Basıncı Ditroomix E5 Arızası : Gaz Valfi Arızası Ditroomix E6 Arızası : Sıcak Su Sensör Hat"
+    },
+    {
+      "kod": "E7",
+      "aciklama": "Kalorifer Sensör Hatası Ditroomix E8 Arızası : Aşırı Isınma Sorunu Ditroomix EP Arızası : Ana kontro"
+    }
+  ],
+  "ham_icerik": "Ditroomix E1 Arızası : Ateşleme Hatası Ditromix E2 Arızası : Sirkülasyon Problemi Ditroomix E3 Arızası : Atık Gaz Sorunu Ditroomix E4 Arızası : Düşük Su Basıncı Ditroomix E5 Arızası : Gaz Valfi Arızası Ditroomix E6 Arızası : Sıcak Su Sensör Hatası Ditroomix E7 Arızası : Kalorifer Sensör Hatası Ditroomix E8 Arızası : Aşırı Isınma Sorunu Ditroomix EP Arızası : Ana kontrolörün iç ayar şalterinde sorun var"
+}

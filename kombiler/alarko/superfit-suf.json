@@ -1,0 +1,41 @@
+{
+  "marka": "ALARKO",
+  "model": "SuperFit SUF",
+  "slug": "superfit-suf",
+  "ariza_kodu_sayisi": 8,
+  "ariza_kodlari": [
+    {
+      "kod": "E01",
+      "aciklama": "Ateşleme"
+    },
+    {
+      "kod": "E02",
+      "aciklama": "Aşırı"
+    },
+    {
+      "kod": "E03",
+      "aciklama": "Baca emniyet termostatı arızalı E04"
+    },
+    {
+      "kod": "E05",
+      "aciklama": "Isıtma"
+    },
+    {
+      "kod": "E06",
+      "aciklama": "Kullanım"
+    },
+    {
+      "kod": "E22",
+      "aciklama": "Elektronik"
+    },
+    {
+      "kod": "E99",
+      "aciklama": "Güvenlik"
+    },
+    {
+      "kod": "E16",
+      "aciklama": "Fan Sorunu E22 Arıza Kodu : Elektronik Kart Mikro İşlemci Arızası E31 Arı Kodu : Uzaktan Kumanda Sor"
+    }
+  ],
+  "ham_icerik": "E01 Arıza Kodu : Ateşleme Yok veya Sahte Alev E02 Arıza Kodu : Aşırı Isınma Uyarısı E03 Arıza Kodu : Baca emniyet termostatı arızalı E04 Arıza Kodu : Su Basıncı Düşük E05 Arıza Kodu : Isıtma NTC Hatası E06 Arıza Kodu : Kullanım Suyu NTC Hatası E16 Arızası : Fan Sorunu E22 Arıza Kodu : Elektronik Kart Mikro İşlemci Arızası E31 Arı Kodu : Uzaktan Kumanda Sorunu E98 Arıza Kodu : Ana Besleme Sorunu E99 Arıza Kodu : Güvenlik Sorunu - - - Arıza Kodu : Ana Güç Kaynağı Sorunu"
+}

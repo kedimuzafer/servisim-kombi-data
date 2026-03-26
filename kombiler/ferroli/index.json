@@ -1,0 +1,61 @@
+{
+  "marka": "FERROLI",
+  "slug": "ferroli",
+  "modeller": [
+    {
+      "model": "Econcept",
+      "slug": "econcept",
+      "ariza_kodu_sayisi": 18
+    },
+    {
+      "model": "DIVAtop",
+      "slug": "divatop",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "DIVAtech",
+      "slug": "divatech",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "Domicondens",
+      "slug": "domicondens",
+      "ariza_kodu_sayisi": 5
+    },
+    {
+      "model": "Domicompact",
+      "slug": "domicompact",
+      "ariza_kodu_sayisi": 7
+    },
+    {
+      "model": "New Elite",
+      "slug": "new-elite",
+      "ariza_kodu_sayisi": 14
+    },
+    {
+      "model": "Fereasy",
+      "slug": "fereasy",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "Domiproject",
+      "slug": "domiproject",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "BlueHeliX Tech",
+      "slug": "bluehelix-tech",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "Bluehelix trio",
+      "slug": "bluehelix-trio",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "Energy tok duvar tipi kazan",
+      "slug": "energy-tok-duvar-tipi-kazan",
+      "ariza_kodu_sayisi": 0
+    }
+  ]
+}

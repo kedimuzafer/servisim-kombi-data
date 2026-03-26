@@ -1,0 +1,8 @@
+{
+  "marka": "E.C.A.",
+  "model": "Confeo Premix P",
+  "slug": "confeo-premix-p",
+  "ariza_kodu_sayisi": 0,
+  "ariza_kodlari": [],
+  "ham_icerik": "E01 Ateşleme HatasıE02 Yanlış Alev SinyaliE03 Aşırı Sıcaklık UyarısıE15 Sıcaklık Sensörleri Ölçüm Sapma HatasıE16 Gidiş Suyu Sıcaklık Sensör HatasıE17 Dönüş Suyu Sıcaklık Sensör HatasıE18 Sıcaklık Sensör HatasıE33 Dönüş suyu sıcaklık sensör hatasıE35 Gidiş suyu sıcaklık sensör hatasıE38 Son su dolumundan 1 hafta sonra düşük su basıncı hatasıE44 Gaz valfi açılma hatasıE64 Donanım hatası 1E65 Donanım hatası 2E80 Swap test hatasıE82 Alev kaybı hatası (Art arda 12den fazla alev kaybı)E83 Baca gazı yüksek sıcaklık uyarısı (son bir ayda iki kez F07 hatası )E98 Donanım hatası 3E99 Donanım hatası 4F05 Fan geri bildirim hatasıF07 Aşırı Baca Gazı Sıcaklık HatasıF10 Yetersiz su sirkülasyon hatasıF13 Fazla resetleme hatasıF34 Düşük Besleme gerilimiF36 Şebeke frekansı hatasıF37 Düşük Su basıncı HatasıF39 Dış Hava Sensör HatasıF40 Yüksek Su Basıncı HatasıF41 Su dolumu (oto) çalıştırılıyorF42 Su dolumu (oto) tamamlanmadıF43 Otomatik su dolumundan sonra düşük su basıncı hatasıF47 Su Basınç Sensörü HatasıF49 Modülasyonlu oda termostatı iletişim hatasıF50 Boyler Sensör HatasıF51 PT1000 solar sensör hatasıF52 Kullanım suyu sıcaklık sensörü hatasıF53 Baca gazı sıcaklık sensörü hatasıF81 Sıcaklık sensörü sapma testi beklemesiF201 Anakart-arayüz kartı iletişim hatası KESTİRİMCİ BAKIM UYARILARI 1 Alev kaybı riski 2 Su Tahliye Riski 3 Düşük su basıncı riski"
+}

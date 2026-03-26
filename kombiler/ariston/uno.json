@@ -1,0 +1,8 @@
+{
+  "marka": "ARISTON",
+  "model": "Uno",
+  "slug": "uno",
+  "ariza_kodu_sayisi": 0,
+  "ariza_kodlari": [],
+  "ham_icerik": "Alev üzerinde x işareti olan kırmızı led yanıyorsa : Ateşleme Hatası Alev üzerine x led (kırmızı) ve baca ledi (sarı) yanıyorsa : Düşük Su Basıncı Baca simgesi olan sarı led yanıyorsa : Baca sistemi hatası."
+}

@@ -1,0 +1,45 @@
+{
+  "marka": "BUDERUS",
+  "model": "Logamax Plus GB012",
+  "slug": "logamax-plus-gb012",
+  "ariza_kodu_sayisi": 9,
+  "ariza_kodlari": [
+    {
+      "kod": "C",
+      "aciklama": "Hava"
+    },
+    {
+      "kod": "C",
+      "aciklama": "Aşırı"
+    },
+    {
+      "kod": "L",
+      "aciklama": "Kalorifer"
+    },
+    {
+      "kod": "Y",
+      "aciklama": "Kalorifer"
+    },
+    {
+      "kod": "A",
+      "aciklama": "Ateşleme"
+    },
+    {
+      "kod": "B3",
+      "aciklama": "Yoğuşma"
+    },
+    {
+      "kod": "CL",
+      "aciklama": "Kullanım"
+    },
+    {
+      "kod": "EP",
+      "aciklama": "Uzun"
+    },
+    {
+      "kod": "H6",
+      "aciklama": "Atık gaz hatası"
+    }
+  ],
+  "ham_icerik": "3C Arıza Kodu : Hava Akış Arızası 4C Arıza Kodu : Aşırı Isınama 4L Arıza Kodu : Kalorifer Devresi Düşük Su Basıncı 4Y Arıza Kodu : Kalorifer Gidiş Suyu Sensör Arızası 5L Arıza Kodu : BUS İletişim Sorunu 6A Arıza Kodu : Ateşleme Yok. Alev Oluşumunda Sorun 6C Arıza Kodu : Gaz Kesildiği Halde Alev Algılanıyor B3 Arıza Kodu : Yoğuşma Eşanjöründe Su Seviyesi Arızası C7 Arıza Kodu : Fan Arızası CL Arıza Kodu : Kullanım Suyu Sensör Arızası EP Arıza Kodu : Uzun Süre Resetleme Yapılmış EC Arıza Kodu : Dış Hava Sensör Arızası H6 Arıza Kodu : Atık gaz hatası Baca Borusu tıkanmış olabilir Prosestat arızalı olabilir"
+}

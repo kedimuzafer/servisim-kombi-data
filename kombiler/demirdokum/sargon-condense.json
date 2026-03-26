@@ -1,0 +1,8 @@
+{
+  "marka": "DEMİRDÖKÜM",
+  "model": "Sargon Condense",
+  "slug": "sargon-condense",
+  "ariza_kodu_sayisi": 0,
+  "ariza_kodlari": [],
+  "ham_icerik": "F0 ARIZA KODU : Kombi Su Basıncı düşük F1 ARIZA KODU : Aşırı Isınma Hatası F2 ARIZA KODU : Sıcak Su Ntc Hatası F3 ARIZA KODU : Kalorifer Ntc Hatası F4 ARIZA KODU : Ateşleme Hatası F5 ARIZA KODU : Baca Hava Akış Problemi F5 ARIZA KODU : Dış Have Sensör Problemi OC ARIZA KODU : Dış Hava Sensörü Devrede CC ARIZA KODU : Dış Hava Sensörü Devre Dışı"
+}

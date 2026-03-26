@@ -1,0 +1,8 @@
+{
+  "marka": "BAYMAK",
+  "model": "Falke Condense",
+  "slug": "falke-condense",
+  "ariza_kodu_sayisi": 0,
+  "ariza_kodlari": [],
+  "ham_icerik": "Falke Condense E01 Hatası : Ateşleme Sorunu Falke Condense E02 Hatası : Yanlış Alev Falke Condense E03 Hatası : Aşırı Isınma Falke Condense E05 Hatası : Baca Sistem Sorunu Falke Condense E08 Hatası : Ateşleme Hatası Falke Condense E09 Hatası : Gaz Valfi Arızası Falke Condense E12 Hatası : Yazılım Hatası Falke Condense E15 Hatası : Sensör Hatası Falke Condense E16 Hatası : Dönüş Sıcaklık Sensör Hatası Falke Condense E17 Hatası : Gidiş Sıcaklık Sensör Hatası Falke Condense E18 Hatası : Ntc Sensör Hatası Falke Condense E21 Hatası : Anakart Hatası Falke Condense E33 Hatası : Dönüş Sıcaklık Sensör Hatası Falke Condense E35 Hatası : Gidiş Sıcaklık Sensör Hatası Falke Condense F13 Hatası : Aşırı Resetleme Falke Condense F34 Hatası : Düşük Voltaj Falke Condense F37 Hatası : Düşük Su Basınç Uyarısı Falke Condense F40 Hatası : Yüksek Su Basınç Uyarısı Falke Condense F41 Hatası : Otomatik Su Doldurma Devrede Falke Condense F42 Hatası : Otomatik Su Doldurma Gerçekleşmiyor Falke Condense F43 Hatası : Otomatik Su Doldurma Sonrası düşük su basınç sorunu. Falke Condense F47 Hatası : Su basınç anahtarının bağlı olmadığını belirtir. Falke Condense F50 Hatası : Sıcak su boylerinde sorun olduğunu anlatır. Falke Condense F51 Hatası : PT1000 sensör problemidir. Falke Condense F52 Hatası : Kullanım suyu sensöründe sorun olduğunu belirtir. Falke Condense F53 Hatası : Termal sigortanın kapalı olduğunu belirtir. Falke Condense F81 Hatası : Sensör drift test arızasıdır."
+}

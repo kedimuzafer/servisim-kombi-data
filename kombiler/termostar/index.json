@@ -1,0 +1,11 @@
+{
+  "marka": "TERMOSTAR",
+  "slug": "termostar",
+  "modeller": [
+    {
+      "model": "TERMOSTAR",
+      "slug": "termostar",
+      "ariza_kodu_sayisi": 0
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "marka": "COPA",
+  "model": "Cx 24 Fi",
+  "slug": "cx-24-fi",
+  "ariza_kodu_sayisi": 7,
+  "ariza_kodlari": [
+    {
+      "kod": "E01",
+      "aciklama": "Başarısız ateşleme sorunudur"
+    },
+    {
+      "kod": "E02",
+      "aciklama": "Emniyet termostatı aşırı ısınma problemidir"
+    },
+    {
+      "kod": "E03",
+      "aciklama": "Hava basınç anahtarı anahtarı sorunudur"
+    },
+    {
+      "kod": "E05",
+      "aciklama": "Kalorifer gidiş suyu sensör arızası"
+    },
+    {
+      "kod": "E06",
+      "aciklama": "Sıcak su sensöründeki sorunu belirtir"
+    },
+    {
+      "kod": "E10",
+      "aciklama": "Düşük tesisat su basıncı arızasıdır"
+    },
+    {
+      "kod": "E26",
+      "aciklama": "Aşırı ısınma – maksimum sıcaklık uyarısıdır"
+    }
+  ],
+  "ham_icerik": "A01/E01 Arızası: Başarısız ateşleme sorunudur. E02 Arızası: Emniyet termostatı aşırı ısınma problemidir. E03 Arızası: Hava basınç anahtarı anahtarı sorunudur. E05 Arızası: Kalorifer gidiş suyu sensör arızası. E06 Arızası: Sıcak su sensöründeki sorunu belirtir. E10 Arızası: Düşük tesisat su basıncı arızasıdır. E26 Arızası: Aşırı ısınma – maksimum sıcaklık uyarısıdır."
+}

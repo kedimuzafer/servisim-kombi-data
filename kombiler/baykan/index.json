@@ -1,0 +1,31 @@
+{
+  "marka": "BAYKAN",
+  "slug": "baykan",
+  "modeller": [
+    {
+      "model": "Ay",
+      "slug": "ay",
+      "ariza_kodu_sayisi": 4
+    },
+    {
+      "model": "Güneş",
+      "slug": "gunes",
+      "ariza_kodu_sayisi": 4
+    },
+    {
+      "model": "Güneş Premix",
+      "slug": "gunes-premix",
+      "ariza_kodu_sayisi": 4
+    },
+    {
+      "model": "Yıldız",
+      "slug": "yildiz",
+      "ariza_kodu_sayisi": 1
+    },
+    {
+      "model": "Mars",
+      "slug": "mars",
+      "ariza_kodu_sayisi": 5
+    }
+  ]
+}

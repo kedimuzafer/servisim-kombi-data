@@ -1,0 +1,8 @@
+{
+  "marka": "AIRFEL",
+  "model": "Digifel Condense",
+  "slug": "digifel-condense",
+  "ariza_kodu_sayisi": 0,
+  "ariza_kodlari": [],
+  "ham_icerik": "LP Arızası Tesisat basıncı düşük. HL Arızası Limit termostat devreye girmiş. eşanjör, pompa, sensör, kart, üç yollu vana gibi parçaları kontrol etmek gerekir. AF Arızası Hava akış problemi. Kombi baca sisteminde, fan, prosestat veya elektronik kartında bir sorun olabilir. Hb Arızası CH Dönüş NTC sensör sorunu. db Arızası Kullanım suyu NTC sensör sorunu. bC Arızası Ateşleme sorunu. kart, iyon-ateşleme elektrodu veya gaz valfi arızası olabilir. C1 Arızası Gaz valfi modülasyon sorunu. A5 Arızası Hava akışında kararsızlık. Fan arızası olabilir, elektronik kartta veya baca sisteminde sorun olabilir. Fr Arızası Donma durumu. HP Arızası Yüksek basınç sorunu. Ht Arızası CH gidiş NTC sensörde aşırı ısınma. FL Arızası Baca gazı NTC sensöründe aşırı ısınma durumu. CL Arızası Reküperatör yoğuşma suyu sorunu.oğuşma sifonunu ve yoğuşma suyu hortumunu kontrol etmek gerekir. Hortumda kırılma, çatlama ezilme gibi durumlar varsa müdahale edilmelidir. FE Arızası Fan encoder sinyali sorunu. rb Arızası CH Dönüş NTC sorunu. Fb Arızası Baca gazı NTC prob sorunu. b2 Arızası İyonizasyon bileşen sorunu.iyon elektrodu, gaz valfi, kart, fan, prosestat gibi birçok parçada sorun olabilir. b4 Arızası Beklenmeyen iyonizasyon sorunu.iyon elektrodu, gaz valfi, anakart gibi parçalarda sorun olabilir. b3/b5/b6 Arızası Gaz valfi geri besleme sorunu.Gaz valfi veya kart arızası olabilir. LE Arızası Düşük voltaj sorunu. Fh Arızası Yüksek baca gazı sıcaklık uyarısı."
+}

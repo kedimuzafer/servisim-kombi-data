@@ -1,0 +1,8 @@
+{
+  "marka": "Şofbenler",
+  "model": "Arçelik 8000",
+  "slug": "arcelik-8000",
+  "ariza_kodu_sayisi": 0,
+  "ariza_kodlari": [],
+  "ham_icerik": "A01 Hatası : Ateşleme arızası A03 Hatası : Aşırı ısınma arızası E03 Hatası : Baca hava prosestat hatası E06 Hatası : Çıkış suyu sensör arızası E26 Hatası : Kullanım Suyu Aşırı Isınıyor E35 Hatası : Alev Oluşum Arızası"
+}

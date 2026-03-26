@@ -1,0 +1,21 @@
+{
+  "marka": "SANİCA",
+  "slug": "sanica",
+  "modeller": [
+    {
+      "model": "Kral",
+      "slug": "kral",
+      "ariza_kodu_sayisi": 16
+    },
+    {
+      "model": "Java",
+      "slug": "java",
+      "ariza_kodu_sayisi": 16
+    },
+    {
+      "model": "Energy Gold",
+      "slug": "energy-gold",
+      "ariza_kodu_sayisi": 19
+    }
+  ]
+}

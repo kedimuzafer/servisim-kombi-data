@@ -1,0 +1,26 @@
+{
+  "marka": "DİZAYN",
+  "slug": "dizayn",
+  "modeller": [
+    {
+      "model": "Kombimix",
+      "slug": "kombimix",
+      "ariza_kodu_sayisi": 21
+    },
+    {
+      "model": "Ditroomix",
+      "slug": "ditroomix",
+      "ariza_kodu_sayisi": 3
+    },
+    {
+      "model": "Doru",
+      "slug": "doru",
+      "ariza_kodu_sayisi": 16
+    },
+    {
+      "model": "KombiTech",
+      "slug": "kombitech",
+      "ariza_kodu_sayisi": 32
+    }
+  ]
+}

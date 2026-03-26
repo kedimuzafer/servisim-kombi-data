@@ -1,0 +1,81 @@
+{
+  "marka": "FERROLI",
+  "model": "Econcept",
+  "slug": "econcept",
+  "ariza_kodu_sayisi": 18,
+  "ariza_kodlari": [
+    {
+      "kod": "F1",
+      "aciklama": "Alev"
+    },
+    {
+      "kod": "F3",
+      "aciklama": "Aşırı"
+    },
+    {
+      "kod": "F8",
+      "aciklama": "Alev çıkış devresi sorunu F9"
+    },
+    {
+      "kod": "F9",
+      "aciklama": "Elektronik kart ile gaz vanası arasında bağlantı yok F10/F22"
+    },
+    {
+      "kod": "F22",
+      "aciklama": "Mikroprozesör sorunu F23"
+    },
+    {
+      "kod": "F23",
+      "aciklama": "4 dakika içerisinde su basıncı girilen değere ulaşmıyor F25"
+    },
+    {
+      "kod": "F25",
+      "aciklama": "Yazılım problemi F26"
+    },
+    {
+      "kod": "F26",
+      "aciklama": "Yanma sırasında 4 dk da 5 defa alev eksikliği yaşanıyor F30/F31"
+    },
+    {
+      "kod": "F31",
+      "aciklama": "Gidiş sensörü sorunu F32/F33"
+    },
+    {
+      "kod": "F33",
+      "aciklama": "Sıcak su sensörü sorunu F34"
+    },
+    {
+      "kod": "F34",
+      "aciklama": "Şebeke voltajı 190 V altında ya da 250 V üzerinde F35"
+    },
+    {
+      "kod": "F35",
+      "aciklama": "Şebeke frekansı arızalı F36"
+    },
+    {
+      "kod": "F36",
+      "aciklama": "Anakart sorunu F37"
+    },
+    {
+      "kod": "F37",
+      "aciklama": "Düşük"
+    },
+    {
+      "kod": "F40",
+      "aciklama": "Yüksek"
+    },
+    {
+      "kod": "F41",
+      "aciklama": "Basınç"
+    },
+    {
+      "kod": "F44",
+      "aciklama": "Kalorifer dönüş suyu sensörü sorunu F45/F46"
+    },
+    {
+      "kod": "F46",
+      "aciklama": "Duman sensörü arızası"
+    }
+  ],
+  "ham_icerik": "F1 Arıza Kodu : Alev Yok F3 Arıza Kodu : Aşırı Isınma Sorunu F5 Arıza Kodu : Fan Hatası F8 Arıza Kodu : Alev çıkış devresi sorunu F9 Arıza Kodu : Elektronik kart ile gaz vanası arasında bağlantı yok F10/F22 Arıza Kodu : Mikroprozesör sorunu F23 Arıza Kodu : 4 dakika içerisinde su basıncı girilen değere ulaşmıyor F25 Arıza Kodu : Yazılım problemi F26 Arıza Kodu : Yanma sırasında 4 dk da 5 defa alev eksikliği yaşanıyor F30/F31 Arıza Kodu : Gidiş sensörü sorunu F32/F33 Arıza Kodu : Sıcak su sensörü sorunu F34 Arıza Kodu : Şebeke voltajı 190 V altında ya da 250 V üzerinde F35 Arıza Kodu : Şebeke frekansı arızalı F36 Arıza Kodu : Anakart sorunu F37 Arıza Kodu : Düşük Su Basıncı F39 Arıza Kodu : Dış Sonda Sorunu F40 Arıza Kodu : Yüksek Su Basıncı F41 Arıza Kodu : Basınç Sondası Sorunu F43/F44 Arıza Kodu : Kalorifer dönüş suyu sensörü sorunu F45/F46 Arıza Kodu : Duman sensörü arızası"
+}

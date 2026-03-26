@@ -1,0 +1,37 @@
+{
+  "marka": "BAYMAK",
+  "model": "Eco 5",
+  "slug": "eco-5",
+  "ariza_kodu_sayisi": 7,
+  "ariza_kodlari": [
+    {
+      "kod": "A01",
+      "aciklama": "Ateşleme"
+    },
+    {
+      "kod": "A03",
+      "aciklama": "Emniyet"
+    },
+    {
+      "kod": "E03",
+      "aciklama": "Hava"
+    },
+    {
+      "kod": "E05",
+      "aciklama": "Kalorifer"
+    },
+    {
+      "kod": "E06",
+      "aciklama": "Sıcak"
+    },
+    {
+      "kod": "E10",
+      "aciklama": "Düşük"
+    },
+    {
+      "kod": "E26",
+      "aciklama": "Aşırı"
+    }
+  ],
+  "ham_icerik": "A01 Arıza Kodu : Ateşleme Hatası A03 Arıza Kodu : Emniyet Termostat Sorunu E03 Arıza Kodu : Hava Basınç Prosestat Sorunu E05 Arıza Kodu : Kalorifer Çıkış Suyu Sensör Arızası E06 Arıza Kodu : Sıcak Su Sensör Arızası E10 Arıza Kodu : Düşük Su Basıncı E26 Arıza Kodu : Aşırı Isınma Problemi"
+}

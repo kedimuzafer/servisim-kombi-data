@@ -1,0 +1,29 @@
+{
+  "marka": "FERROLI",
+  "model": "Domicondens",
+  "slug": "domicondens",
+  "ariza_kodu_sayisi": 5,
+  "ariza_kodlari": [
+    {
+      "kod": "A01",
+      "aciklama": "Ateşleme Yok A02 Arızası : Yanlış Alev A03 Arızası : Aşırı Isınma F05 Arızası : Prosestat sorunu A06"
+    },
+    {
+      "kod": "F10",
+      "aciklama": "Çıkış sensörü 1 sorunu"
+    },
+    {
+      "kod": "F11",
+      "aciklama": "Sıcak Su Sensör Hatası F14 Arızası : Çıkış sensörü 2 sorunu F34 Arızası : Düşük Voltaj F35 Arızası :"
+    },
+    {
+      "kod": "F37",
+      "aciklama": "Düşük Su Basıncı A41 Arızası : Sensör Hatası F42 Arızası : Isıtma sensöründe anormallik F43 Arızası"
+    },
+    {
+      "kod": "F50",
+      "aciklama": "Modureg sorunu"
+    }
+  ],
+  "ham_icerik": "A01 Arızası : Ateşleme Yok A02 Arızası : Yanlış Alev A03 Arızası : Aşırı Isınma F05 Arızası : Prosestat sorunu A06 Arızası : Yetersiz Alev F10 Arızası : Çıkış sensörü 1 sorunu. F11 Arızası : Sıcak Su Sensör Hatası F14 Arızası : Çıkış sensörü 2 sorunu F34 Arızası : Düşük Voltaj F35 Arızası : Şebeke Frekans Hatası F37 Arızası : Düşük Su Basıncı A41 Arızası : Sensör Hatası F42 Arızası : Isıtma sensöründe anormallik F43 Arızası : Eşanjör koruması devrede F50 Arızası : Modureg sorunu"
+}

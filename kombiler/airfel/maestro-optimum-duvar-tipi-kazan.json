@@ -1,0 +1,8 @@
+{
+  "marka": "AIRFEL",
+  "model": "Maestro Optimum Duvar Tipi Kazan",
+  "slug": "maestro-optimum-duvar-tipi-kazan",
+  "ariza_kodu_sayisi": 0,
+  "ariza_kodlari": [],
+  "ham_icerik": "10-65 Hatası : Gaz valfi akımı hatası 11-64 Hatası : Alev oluşmaması 13-64 Hatası : Fan hızı hatası 16-64 Hatası : Yüksek baca gazı sıcaklığı 1J-64 Hatası : Merkezi ısıtma suyu yüksek sıcaklık hatası 80-01 Hatası : Dönüş suyu sıcaklık sensörü hatası 81-01 Hatası : Gidiş suyu sıcaklık sensörü hatası 8H-67 Hatası : Gidiş suyu sıcaklık sensörü takılma hatası 8H-68 Hatası : Dönüş suyu sıcaklık sensörü takılma hatası E1-64 Hatası : Yanlış alev sinyali E1-74 Hatası : ADC hatası H9-01 Hatası : Dış hava sensörü hatası 8A-46 Hatası : Donma koruması HJ-09 Hatası : Düşük sistem basıncı J6-01 Hatası : Yüksek gidiş suyu sıcaklığı J6-20 Hatası : Yüksek dönüş suyu sıcaklığı J6-64 Hatası : Drift test beklemesi J6-65 Hatası : Başarısız drift testi J6-66 Hatası : Başarısız sensör çatlak testi JJ-64 Hatası : Baca gazı sıcaklık sensörü hatası E1-65 Hatası : Iyonizasyon komponentleri hatası U4-67 Hatası : Reset denetimi U5-01 Hatası : Modülasyonlu termostat iletişim kaybı"
+}

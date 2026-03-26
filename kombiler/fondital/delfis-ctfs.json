@@ -1,0 +1,8 @@
+{
+  "marka": "FONDİTAL",
+  "model": "Delfis CTFS",
+  "slug": "delfis-ctfs",
+  "ariza_kodu_sayisi": 0,
+  "ariza_kodlari": [],
+  "ham_icerik": "E01 Hata Kodu : Ateşleme Arızası E02 Hata Kodu : Aşırı Isınma / Sirkülasyon Hatası E03 Hata Kodu : Baca Sistem Arızası E04 Hata Kodu : Düşük Su Basıncı E05 Hata Kodu : NTC Arızası E06 Hata Kodu : DHW sensörü çalışmıyor E23 Hata Kodu : Dış Hava Sensör Arızası E24 Hata Kodu : Solar kolektör sensörü SCS’de arıza (kombi kartına bağlı) E27 Hata Kodu : Solar valf sensörü SVS’de arıza (ek solar kartına takılı) E28 Hata Kodu : Solar tank ısıtıcı sensörü SBS’de arıza (kombi kartına takılı) E31 Hata Kodu : Kombi, Uzaktan Kontrolle iletişim kuramıyor E35 Hata Kodu : Aşırı Isınma E40 Hata Kodu : Fan Arızası E41 Hata Kodu : Ana kartla ek kartlar arasında iletişim yok E42 Hata Kodu : Hidrolik konfigürasyona izin verilmiyor E51 / E52 / E53 Hata Kodu : Anakart Arızası E72 Hata Kodu : Atık Gaz Sistem Arızası E76 Hata Kodu : Gaz Valfi Arızası E99 Hata Kodu : Sıfırlanamayan Arıza"
+}

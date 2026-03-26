@@ -1,0 +1,8 @@
+{
+  "marka": "FERROLI",
+  "model": "Bluehelix trio",
+  "slug": "bluehelix-trio",
+  "ariza_kodu_sayisi": 0,
+  "ariza_kodlari": [],
+  "ham_icerik": "A01 Arıza Kodu Brülör ateşleme yapmIyor A02 Arıza Kodu Brülör kapalI ıken alev var sınyalı A03 Arıza Kodu AşIrI-sIcaklIk korumasInIn devreye gırmesı A04 Arıza Kodu Duman tahlıye emnıyetının devreye gırmesı A05 Arıza Kodu Fan korumasInIn devreye gırmesı A06 Arıza Kodu Ateşleme aşamasIndan sonra alev yetersızlığı (4 dakıkada 6 defa) F07 Arıza Kodu Duman sIcaklIğI yüksek F10 Arıza Kodu ÇIkIş sensörü 1 arızası F11 Arıza Kodu Gırış sensörü arızası F12 Arıza Kodu SIhhı su devresı sensöründe arıza F13 Arıza Kodu Duman sensörü arızası F14 Arıza Kodu ÇIkIş sensörü 2 arızası F15 Arıza Kodu Fan arızası F34 Arıza Kodu Besleme gerılımı 170V’dan az F35 Arıza Kodu Şebeke frekansI anormal F37 Arıza Kodu Sıstem su basIncI doğru değil F39 Arıza Kodu Harıcı sensör arızası A41 Arıza Kodu Sensörlerın konumlandIrIlmasI A42 Arıza Kodu IsItma sensöründe anormallık F43 Arıza Kodu Eşanjör korumasInIn devreye gırmesı F52 Arıza Kodu IsItma sensöründe anormallık A61 Arıza Kodu Santral arızası A62 Arıza Kodu Gaz valfI ıle santral arasInda ıletışım yok A63 Arıza Kodu Santral arızası F64 Arıza Kodu Santral arızası A65 Arıza Kodu Santral arızası F66 Arıza Kodu Santral arızası A23 Arıza Kodu Kart parametrelerı arızası A24 Arıza Kodu Kart parametrelerı arızası F20 Arıza Kodu Kart parametrelerı arızası F21 Arıza Kodu Kart parametrelerı arızası A26 Arıza Kodu Kart parametrelerı arızası F40 Arıza Kodu Kart parametrelerı arızası F47 Arıza Kodu Kart parametrelerı arızası"
+}

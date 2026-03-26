@@ -1,0 +1,157 @@
+{
+  "marka": "DEMİRDÖKÜM",
+  "model": "Ademix",
+  "slug": "ademix",
+  "ariza_kodu_sayisi": 37,
+  "ariza_kodlari": [
+    {
+      "kod": "F.00",
+      "aciklama": "Gidiş sensörü kopuk (NTC)"
+    },
+    {
+      "kod": "F.01",
+      "aciklama": "Dönüş sensörü kopuk (NTC)"
+    },
+    {
+      "kod": "F.10",
+      "aciklama": "Gidiş sıcaklık sensörü kısa devre"
+    },
+    {
+      "kod": "F.11",
+      "aciklama": "Dönüş sıcaklık sensörü kısa devre"
+    },
+    {
+      "kod": "F.13",
+      "aciklama": "Boyler sıcaklık sensörü kısa devre"
+    },
+    {
+      "kod": "F.20",
+      "aciklama": "Emniyet kapatması:"
+    },
+    {
+      "kod": "F.22",
+      "aciklama": "Sistem basıncı çok düşük"
+    },
+    {
+      "kod": "F.23",
+      "aciklama": "Emniyet kapatması:"
+    },
+    {
+      "kod": "F.24",
+      "aciklama": "Emniyet kapatması:"
+    },
+    {
+      "kod": "F.25",
+      "aciklama": "Emniyet kapatması:"
+    },
+    {
+      "kod": "F.27",
+      "aciklama": "Emniyet kapatması:"
+    },
+    {
+      "kod": "F.28",
+      "aciklama": "Başarısız ateşleme"
+    },
+    {
+      "kod": "F.29",
+      "aciklama": "Cihazın çalışması esnasında arızaya geçmesi (cihazın çalışması esnasında alev sönmesi)"
+    },
+    {
+      "kod": "F.32",
+      "aciklama": "Fan arızası"
+    },
+    {
+      "kod": "F.46",
+      "aciklama": "aqua sensör kısa devre aqua sensör arızalı aqua sensörü değiştirin"
+    },
+    {
+      "kod": "F.49",
+      "aciklama": "eBUS arızası eBUS bağlantısında kısa devre"
+    },
+    {
+      "kod": "F.61",
+      "aciklama": "Gaz armatürü ventillerinin kumanda hatası"
+    },
+    {
+      "kod": "F.63",
+      "aciklama": "EEPROM (mikro işlemci) arızası"
+    },
+    {
+      "kod": "F.64",
+      "aciklama": "Elektronik / sensör arızası"
+    },
+    {
+      "kod": "F.65",
+      "aciklama": "Elektronik kart ısınma arızası"
+    },
+    {
+      "kod": "F.67",
+      "aciklama": "Elektronik / alev algılama arızası"
+    },
+    {
+      "kod": "F.68",
+      "aciklama": "Kararsız alev sinyali arızası"
+    },
+    {
+      "kod": "F.70",
+      "aciklama": "Cihaz tipi numarası (DSN) geçersiz arızası"
+    },
+    {
+      "kod": "F.71",
+      "aciklama": "Gidiş sıcaklık sensörü arızası"
+    },
+    {
+      "kod": "F.72",
+      "aciklama": "Dönüş sıcaklık sensörü arızası"
+    },
+    {
+      "kod": "F.73",
+      "aciklama": "Su basınç sensörü arızası (su basınç sensörü sinyali çok düşük)"
+    },
+    {
+      "kod": "F.74",
+      "aciklama": "Su basınç sensörü arızası (su basınç sensörü sinyali çok yüksek)"
+    },
+    {
+      "kod": "F.75",
+      "aciklama": "Pompa / yetersiz su arızası"
+    },
+    {
+      "kod": "F.76",
+      "aciklama": "Termik sigorta kapatma arızası"
+    },
+    {
+      "kod": "F.77",
+      "aciklama": "Atık gaz klapesi / yoğuşma suyu pompası arızası"
+    },
+    {
+      "kod": "F.78",
+      "aciklama": "Harici reglerdeki sıcak su çıkış sensörü kopuk"
+    },
+    {
+      "kod": "F.83",
+      "aciklama": "NTC sıcaklık dalgalanması arızası"
+    },
+    {
+      "kod": "F.85",
+      "aciklama": "Gidiş ve dönüş sıcaklık sensörleri yanlış takılmış (ters)"
+    },
+    {
+      "kod": "F.86",
+      "aciklama": "Harici emniyet kapatması"
+    },
+    {
+      "kod": "F.87",
+      "aciklama": "Ateşleme arızası"
+    },
+    {
+      "kod": "F.88",
+      "aciklama": "Gaz armatürü arızası"
+    },
+    {
+      "kod": "F.89",
+      "aciklama": "Pompa arızası"
+    }
+  ],
+  "ham_icerik": "F.00 Arıza Kodu : Gidiş sensörü kopuk (NTC) Gidiş sıcaklık sensörü soketi takılı değil / gevşek Gidiş sıcaklığı sensörünün soketini ve soket bağlantısını kontrol edin. Gidiş sıcaklık sensörü arızalı Gidiş sıcaklık sensörünü değiştirin. Kablo demeti gevşek / takılı değil Kablo demetinin soketini ve soket bağlantısını kontrol edin. Kablo demetinden gövdeye şase kontağı Kablo demetini kontrol edin. F.01 Arıza Kodu : Dönüş sensörü kopuk (NTC) Dönüş sıcaklığı sensörünün soketini ve soket bağlantısını kontrol edin. Dönüş sıcaklık sensörü soketi takılı değil / gevşek Dönüş sıcaklık sensörü arızalı Kablo demetinin soketini ve soket bağlantısını kontrol edin. Kablo demeti soketi gevşek / takılı değil Kablo demetini kontrol edin. Kablo demetinden gövdeye şase kontağı Kablo demetini kontrol edin. F.10 Arıza Kodu : Gidiş sıcaklık sensörü kısa devre Gidiş sıcaklık sensörü arızalı Gidiş sıcaklık sensörünü değiştirin. Kablo demetinde kısa devre Kablo demetini kontrol edin. Gidiş sıcaklık sensörü kablosu kopuk Gidiş sıcaklık sensörü kablosunu kontrol edin. F.11 Arıza Kodu : Dönüş sıcaklık sensörü kısa devre Dönüş sıcaklık sensörü arızalı Dönüş sıcaklık sensörünü değiştirin. Kablo demetinde kısa devre Kablo demetini kontrol edin. Dönüş sıcaklık sensörü kablosu kopuk Dönüş sıcaklık sensörü kablosunu kontrol edin. F.13 Arıza Kodu : Boyler sıcaklık sensörü kısa devre Boyler sıcaklık sensörü arızalı Boyler sıcaklık sensörünü değiştirin. Kablo demetinde kısa devre Kablo demetini kontrol edin. Bağlantı kablosunda kısa devre Bağlantı kablosunu kontrol edin ve gerekirse değiştirin. F.20 Arıza Kodu : Emniyet kapatması: Limit termostat (STB) atık Gidiş sıcaklık sensörü arızalı Gidiş sıcaklık sensörünü değiştirin. Dönüş sıcaklık sensörü arızalı Dönüş sıcaklık sensörünü değiştirin Topraklama bağlantısı hatalı Topraklama bağlantısını kontrol edin. Ateşleme kablosu , ateşleme soketi veya ateşleme elektrotları üzerinden kaçak akım Ateşleme kablosunu, ateşleme soketini ve ateşleme elektrodunu kontrol edin. F.22 Arıza Kodu : Sistem basıncı çok düşük Cihazda su yetersiz / su yok. Isıtma tesisatını doldurun. Su basınç sensörü arızalı Su basınç sensörünü değiştirin. Kablo demetinden gövdeye şase kontağı Kablo demetini kontrol edin. Pompa kablosu / su basınç sensörü gevşek / bağlı değil / arızalı Pompa / su basınç sensörü kablosunu kontrol edin. F.23 Arıza Kodu : Emniyet kapatması: Sıcaklık farkı çok büyük Pompa sıkışmış Pompanın doğru çalıştığını kontrol edin. Cihazda hava var Isıtma tesisatının havasını alın Pompa gücü yetersiz Pompanın doğru çalıştığını kontrol edin. Gidiş ve dönüş sıcaklık sensörü bağlantısı ters Gidiş ve dönüş sıcaklık sensörü bağlantısını kontrol edin. F.24 Arıza Kodu : Emniyet kapatması: Sıcaklık artışı çok hızlı Pompa sıkışmış Pompanın doğru çalıştığını kontrol edin. Pompa gücü yetersiz Pompanın doğru çalıştığını kontrol edin. Cihazda hava var Isıtma tesisatının havasını alın Sistem basıncı çok düşük Sistem basıncını kontrol edin. Çek valf takılı kalmış Çek valfin düzgün çalıştığını kontrol edin. Çek valf yanlış takılmış Çek valfin akış yönünü kontrol edin. F.25 Arıza Kodu : Emniyet kapatması: Atık gaz sıcaklığı çok yüksek Elektronik kartta nem var Elektronik kart arızalı Soket ve soket bağlantısını kontrol edin. F.27 Arıza Kodu : Emniyet kapatması: Sahte alev algılaması Elektronik kartta nem var Elektronik kartın doğru çalıştığını kontrol edin. Elektronik kart arızalı Elektronik kartı değiştirin. Gaz armatürü sızdırıyor Gaz armatürünün doğru çalıştığını kontrol edin. F.28 Arıza Kodu : Başarısız ateşleme Gaz vanası kapalı Gaz vanasını açın. Gaz sayacı arızalı Gaz sayacını değiştirin. Gaz basınç şalteri devreyi kesti Gaz giriş basıncını kontrol edin. Gaz hattında hava var Gaz hava oranını kontrol edin. Gaz giriş basıncı çok düşük Gaz giriş basıncını kontrol edin. Termik emniyet elemanları devreyi kesmiş Termik emniyet elemanlarını kontrol edin. Yoğuşma suyu tahliye borusu tıkalı Yoğuşma suyu tahliye borusunu kontrol edin. Gaz armatürü yanlış yedek parça ile değiştirilmiş Yedek parça gaz armatürünü kontrol edin. Yanlış gaz ayarları Gaz armatürü üzerinden gaz ayarlarını kontrol edin. Gaz armatürü arızalı Gaz armatürünü kontrol edin Kablo demeti soketi gevşek / takılı değil Kablo demetinin soketini ve soket bağlantısını kontrol edin. Kablo demetinden gövdeye şase kontağı Kablo demetini kontrol edin. Ateşleme sistemi arızalı Ateşleme sistemini değiştirin. Topraklama arızası Cihazın topraklamasını kontrol edin. Elektronik kart arızalı Elektronik kartı kontrol edin. F.29 Arıza Kodu : Cihazın çalışması esnasında arızaya geçmesi (cihazın çalışması esnasında alev sönmesi) Gaz girişi zaman zaman kesiliyor Gaz beslemesini kontrol edin. Atık gaz resirkülasyonu Atık gaz sistemini kontrol edin. Topraklama arızası Cihazın topraklamasını kontrol edin. Başarısız ateşleme Ateşleme trafosunun doğru çalıştığını kontrol edin. Yoğuşma suyu tahliye borusu tıkalı Yoğuşma suyu tahliye borusunu kontrol edin. F.32 Arıza Kodu : Fan arızası Fan soketi takılı değil veya gevşek Fan soketini ve soket bağlantısını kontrol edin. Kablo demeti soketi gevşek / takılı değil Kablo demetinin soketini ve soket bağlantısını kontrol edin. Kablo demetinde kısa devre Kablo demetini kontrol edin. Fan engellendi Fanın doğru çalıştığını kontrol edin. Hall sensör arızalı Hall sensörünü değiştirin. Elektronik kart arızalı Elektronik kartı kontrol edin. F.33 Arıza Kodu Yanma havası/atık gaz sistemindeki basınç kaybı çok yüksek Ters rüzgar oluşumu, Fan arızalı, Elektronik kart arızalı, Sıcaklık sensörü arızalı, korozyon oluşmuş veya doğru bağlanmamış, CO2 oranı çok düşük (CO2 oranındaki artışın yeterli olmaması halinde, parametre d.85 10 olarak ayarlayın), Devrede bir karıştırıcılı devre pompasının bulunması. Bu ürün sistemdeki bir karıştırıcılı devre pompası ile uyumlu değildir. F.46 Arıza Kodu : aqua sensör kısa devre aqua sensör arızalı aqua sensörü değiştirin. Kablo demetinde kısa devre Kablo demetini kontrol edin. F.49 Arıza Kodu : eBUS arızası eBUS bağlantısında kısa devre Bağlantıları kontrol edin. eBUS’da aşırı yüklenme eBUS bağlantısının doğru çalıştığını kontrol edin. Farklı eBUS kutup bağlantısı Bağlantıları kontrol edin. F.61 Arıza Kodu : Gaz armatürü ventillerinin kumanda hatası Gaz armatürü kablo demetinde kısa devre Gaz armatürü kablo demetini kontrol edin. Gaz armatürü arızalı Gaz armatürünü değiştirin. Elektronik kart arızalı Elektronik kartı değiştirin. F.62 Arıza Kodu Gaz vanasının kapatılması sırasında hata gecikmesi Gaz armatürü sızdırıyor. Gaz armatürü arızalı Ateşleme elektrodu arızalı Elektronik kart arızalı F.63 Arıza Kodu : EEPROM (mikro işlemci) arızası Elektronik kart arızalı Elektronik kartı değiştirin. F.64 Arıza Kodu : Elektronik / sensör arızası Gidiş sıcaklık sensörü kısa devre Gidiş sıcaklık sensörünün doğru çalıştığını kontrol edin. Dönüş sıcaklık sensörü kısa devre Dönüş sıcaklık sensörünün doğru çalıştığını kontrol edin. Elektronik kart arızalı Elektronik kartı değiştirin. F.65 Arıza Kodu : Elektronik kart ısınma arızası Elektronik aşırı ısınmış Elektronik üzerindeki dış ısıl etkileri kontrol edin. Elektronik kart arızalı Elektronik kartı değiştirin. F.67 Arıza Kodu : Elektronik / alev algılama arızası Kesintili alev sinyali Alev sinyalini kontrol edin. Elektronik kart arızalı Elektronik kartı değiştirin. Atık gaz sisteminde arıza Atık gaz sistemini kontrol edin. F.68 Arıza Kodu : Kararsız alev sinyali arızası Gaz hattında hava var Gaz hava oranını kontrol edin. Gaz giriş basıncı çok düşük Gaz giriş basıncını kontrol edin. Yanlış hava oranı Atık gazda CO 2 oranını kontrol edin. Atık gaz resirkülasyonu Resirkülasyon olup olmadığını kontrol edin. Yoğuşma suyu tahliye borusu tıkalı Yoğuşma suyu tahliye borusunu kontrol edin. F.70 Arıza Kodu : Cihaz tipi numarası (DSN) geçersiz arızası Cihaz tipi numarası (DSN) ayarlanmamış / yanlış ayarlanmış Cihaz tipi numarasını (DSN) doğru F.71 Arıza Kodu : Gidiş sıcaklık sensörü arızası Gidiş sıcaklık sensörü sabit bir değer bildiriyor Gidiş sıcaklık sensörünün konumunu kontrol edin. Gidiş sıcaklık sensörü yanlış konumda Gidiş sıcaklık sensörünün konumunu kontrol edin. F.72 Arıza Kodu : Dönüş sıcaklık sensörü arızası Gidiş sıcaklık sensörü arızalı Gidiş sıcaklık sensörünü değiştirin. Dönüş sıcaklık sensörü arızalı Dönüş sıcaklık sensörünü değiştirin. F.73 Arıza Kodu : Su basınç sensörü arızası (su basınç sensörü sinyali çok düşük) Kablo demetinde kısa devre Kablo demetini kontrol edin. Kablo demetinden gövdeye şase kontağı Kablo demetini kontrol edin. Su basınç sensörü arızalı Su basınç sensörünü değiştirin. F.74 Arıza Kodu : Su basınç sensörü arızası (su basınç sensörü sinyali çok yüksek) Kablo demetinde kısa devre Kablo demetini kontrol edin. Kablo demetinden gövdeye şase kontağı Kablo demetini kontrol edin. Su basınç sensörü arızalı Su basınç sensörünü değiştirin. F.75 Arıza Kodu : Pompa / yetersiz su arızası Su basınç sensörü arızalı Su basınç sensörünü değiştirin. Dahili sirkülasyon pompası arızalı Dahili sirkülasyon pompasını değiştirin. Sistem basıncı çok düşük Sistem basıncını kontrol edin. Cihazda su yetersiz / su yok. Isıtma tesisatını doldurun. Cihazda hava var Isıtma tesisatının havasını alın F.76 Arıza Kodu : Termik sigorta kapatma arızası Termik sigorta arızalı Isı eşanjöründe kaçak olup olmadığını kontrol edin. Isı eşanjöründe kaçak yoksa, termik sigortayı kısa devre yapın . Bu durumda cihaz çalışıyorsa, termik sigortayı değiştirin. F.77 Arıza Kodu : Atık gaz klapesi / yoğuşma suyu pompası arızası Atık gaz klapesinden geri bildirim yok veya geri bildirim yanlış Atık gaz klapesinin doğru çalıştığını kontrol edin. Atık gaz klapesi arızalı Atık gaz klapesini değiştirin. Yoğuşma suyu pompası arızalı Yoğuşma suyu pompasını değiştirin. F.78 Arıza Kodu : Harici reglerdeki sıcak su çıkış sensörü kopuk NTC sensörü arızalı NTC sensörünü değiştirin. F.83 Arıza Kodu : NTC sıcaklık dalgalanması arızası Sistem basıncı çok düşük Sistem basıncını kontrol edin. Gidiş sıcaklık sensörü temas etmiyor Gidiş sensörünün boru üzerine doğru temas edip etmediğini kontrol edin. Dönüş sıcaklık sensörü temas etmiyor Dönüş sensörünün boru üzerine doğru temas edip etmediğini kontrol edin. Cihazda su yetersiz / su yok. Isıtma tesisatını doldurun. F.84 Arıza Kodu : NTC Sıcaklık farkının makul olmaması arızası Gidiş sıcaklık sensörü yanlış takılmış Gidiş sıcaklık sensörünün doğru takılıp takılmadığını kontrol edin. Dönüş sıcaklık sensörü yanlış takılmış Dönüş sıcaklık sensörünün doğru takılıp takılmadığını kontrol edin. Gidiş ve dönüş sıcaklık sensörlerinin yeri ters Gidiş ve dönüş sıcaklık sensörlerinin doğru takılıp takılmadığını kontrol edin. F.85 Arıza Kodu : Gidiş ve dönüş sıcaklık sensörleri yanlış takılmış (ters) Gidiş / dönüş sıcaklık sensörleri aynı boruya / yanlış boruya monte edilmiş Gidiş ve dönüş sıcaklık sensörlerinin doğru boruya monte edildiğini kontrol edin. F.86 Arıza Kodu : Harici emniyet kapatması Limit termostat ayarları yanlış Limit termostat ayarlarını kontrol edin. Gidiş sıcaklık sensörü uygun olmayan değerler bildiriliyor Gidiş sıcaklık sensörünü kontrol edin. 3 yollu vana takılı kalmış 3 yollu vanayı kontrol edin. Yoğuşma suyu pompası arızalı Yoğuşma suyu pompasını değiştirin. F.87 Arıza Kodu : Ateşleme arızası Ateşleme sistemi bağlı değil Ateşleme sisteminin bağlantısını kontrol edin. Ateşleme sistemi yanlış bağlanmış Ateşleme sisteminin bağlantısını kontrol edin. Kablo demetinde kısa devre Kablo demetini kontrol edin. F.88 Arıza Kodu : Gaz armatürü arızası Gaz armatürü bağlı değil Gaz armatürü bağlantısını kontrol edin. Gaz armatürü yanlış bağlanmış Gaz armatürü bağlantısını kontrol edin. Kablo demetinde kısa devre Kablo demetini kontrol edin. F.89 Arıza Kodu : Pompa arızası Pompa bağlı değil Pompa bağlantısını kontrol edin. Pompa yanlış bağlanmış Pompa bağlantısını kontrol edin. Yanlış pompa bağlanmış Bağlı olan pompanın cihaz için önerilen pompa olup olmadığını kontrol edin. Kablo demetinde kısa devre Kablo demetini kontrol edin. F.97 Arıza Kodu Ana devre kartı otomatik testi başarısız oldu Elektronik kart arızalı"
+}

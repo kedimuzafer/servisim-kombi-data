@@ -1,0 +1,26 @@
+{
+  "marka": "TERMODİNAMİK",
+  "slug": "termodinamik",
+  "modeller": [
+    {
+      "model": "Taurus",
+      "slug": "taurus",
+      "ariza_kodu_sayisi": 2
+    },
+    {
+      "model": "TermoEco",
+      "slug": "termoeco",
+      "ariza_kodu_sayisi": 2
+    },
+    {
+      "model": "Bluetech",
+      "slug": "bluetech",
+      "ariza_kodu_sayisi": 4
+    },
+    {
+      "model": "Termoalu",
+      "slug": "termoalu",
+      "ariza_kodu_sayisi": 0
+    }
+  ]
+}

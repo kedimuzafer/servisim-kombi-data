@@ -1,0 +1,61 @@
+{
+  "marka": "BAYMAK",
+  "model": "Novadens",
+  "slug": "novadens",
+  "ariza_kodu_sayisi": 13,
+  "ariza_kodlari": [
+    {
+      "kod": "E01",
+      "aciklama": "Ateşleme"
+    },
+    {
+      "kod": "E02",
+      "aciklama": "Hatalı"
+    },
+    {
+      "kod": "E03",
+      "aciklama": "Aşırı"
+    },
+    {
+      "kod": "E08",
+      "aciklama": "Ateşleme devresinde sorun olduğunu belirtir. E09"
+    },
+    {
+      "kod": "E12",
+      "aciklama": "EEPROM (Yazılım) sorunudur. E21"
+    },
+    {
+      "kod": "E21",
+      "aciklama": "Elektronik"
+    },
+    {
+      "kod": "F13",
+      "aciklama": "Reset"
+    },
+    {
+      "kod": "F34",
+      "aciklama": "Düşük voltaj sorunudur. F35"
+    },
+    {
+      "kod": "F35",
+      "aciklama": "Kalorifer"
+    },
+    {
+      "kod": "F37",
+      "aciklama": "Düşük"
+    },
+    {
+      "kod": "F50",
+      "aciklama": "Sıcak"
+    },
+    {
+      "kod": "F51",
+      "aciklama": "PT1000 sensör sorunu (boyler sensör) F51"
+    },
+    {
+      "kod": "F51",
+      "aciklama": "Kullanım"
+    }
+  ],
+  "ham_icerik": "E01 Arıza Kodu : Ateşleme Yok E02 Arıza Kodu : Hatalı Alev E03 Arıza Kodu : Aşırı Isınma E05 Arıza Kodu : Fan Prosestat Hatası E08 Arıza Kodu : Ateşleme devresinde sorun olduğunu belirtir. E09 Arıza Kodu : Gaz Valfi Sorunu E12 Arıza Kodu : EEPROM (Yazılım) sorunudur. E21 Arıza Kodu : Elektronik Kart Hatası F13 Arıza Kodu : Reset Kilitlenmesi F34 Arıza Kodu : Düşük voltaj sorunudur. F35 Arıza Kodu : Kalorifer Sensör Sorunu F37 Arıza Kodu : Düşük Su Basıncı F39 Arıza Kodu : Dış Hava Sensör Sorunu F50 Arıza Kodu : Sıcak Su Boyler Sensör Sorunu F51 Arıza Kodu : PT1000 sensör sorunu (boyler sensör) F51 Arıza Kodu : Kullanım Suyu NTC Sorunu"
+}

@@ -1,0 +1,65 @@
+{
+  "marka": "AIRFEL",
+  "model": "Mx2 Yoğuşmalı",
+  "slug": "mx2-yogusmali",
+  "ariza_kodu_sayisi": 14,
+  "ariza_kodlari": [
+    {
+      "kod": "A01",
+      "aciklama": "Aşırı"
+    },
+    {
+      "kod": "A03",
+      "aciklama": "Güvenlik kapatması,alev oluşum zaman aşımı"
+    },
+    {
+      "kod": "A37",
+      "aciklama": "Ana kart hatası"
+    },
+    {
+      "kod": "A39",
+      "aciklama": "Ana kart hatası"
+    },
+    {
+      "kod": "A40",
+      "aciklama": "Ana kart hatası"
+    },
+    {
+      "kod": "A41",
+      "aciklama": "Atık"
+    },
+    {
+      "kod": "E04",
+      "aciklama": "Alev oluşmadı tekrar ateşleme deniyor"
+    },
+    {
+      "kod": "E07",
+      "aciklama": "Düşük"
+    },
+    {
+      "kod": "E08",
+      "aciklama": "Kalorifer devresi sirkülasyonunda hata var"
+    },
+    {
+      "kod": "E09",
+      "aciklama": "Kullanım suyu sensörü hatalı"
+    },
+    {
+      "kod": "E10",
+      "aciklama": "Kullanım suyu sensöründe kısa devre"
+    },
+    {
+      "kod": "E11",
+      "aciklama": "Kalorifer gidiş suyu sensörü hatalı"
+    },
+    {
+      "kod": "E12",
+      "aciklama": "Kalorifer gidiş suyu sensörü hatalı"
+    },
+    {
+      "kod": "E20",
+      "aciklama": "İyonizasyon oluşmadı gaz valfi kapandı"
+    }
+  ],
+  "ham_icerik": "Airfel mx2 A01 Arıza Kodu : Aşırı Isınma Airfel mx2 A03 Arıza Kodu : Güvenlik kapatması,alev oluşum zaman aşımı Airfel mx2 A37 Arıza Kodu : Ana kart hatası Airfel mx2 A39 Arıza Kodu : Ana kart hatası Airfel mx2 A40 Arıza Kodu : Ana kart hatası Airfel mx2 A41 Arıza Kodu : Atık Gaz Hatası Airfel mx2 E04 Arıza Kodu : Alev oluşmadı tekrar ateşleme deniyor Airfel mx2 E05 Arıza Kodu : Don Koruması Airfel mx2 E06 Arıza Kodu : Don Koruması Airfel mx2 E07 Arıza Kodu : Düşük Su Basıncı Airfel mx2 E08 Arıza Kodu : Kalorifer devresi sirkülasyonunda hata var Airfel mx2 E09 Arıza Kodu : Kullanım suyu sensörü hatalı Airfel mx2 E10 Arıza Kodu : Kullanım suyu sensöründe kısa devre Airfel mx2 E11 Arıza Kodu : Kalorifer gidiş suyu sensörü hatalı Airfel mx2 E12 Arıza Kodu : Kalorifer gidiş suyu sensörü hatalı Airfel mx2 E20 Arıza Kodu : İyonizasyon oluşmadı gaz valfi kapandı"
+}

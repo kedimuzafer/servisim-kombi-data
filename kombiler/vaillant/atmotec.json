@@ -1,0 +1,117 @@
+{
+  "marka": "VAILLANT",
+  "model": "atmoTEC",
+  "slug": "atmotec",
+  "ariza_kodu_sayisi": 27,
+  "ariza_kodlari": [
+    {
+      "kod": "F71",
+      "aciklama": "Kombinin peteklere gönderdiği suyun sıcaklığını ölçme görevinde olan sensöründe arıza olduğunu belirten hata kodudur"
+    },
+    {
+      "kod": "F1",
+      "aciklama": "Kombinin peteklerden gelen dönüş suyunu ölçme görevinde olan sensöründe sorun, bağlantılarında hata yada kablosunda kopma olduğunu belirten arıza kodudur. F5"
+    },
+    {
+      "kod": "F5",
+      "aciklama": "Özellikle bacalı kombi modellerinde"
+    },
+    {
+      "kod": "F6",
+      "aciklama": "Atık gaz baca sensörü bağlantısında kopma, sensörde arıza veya elektrik bağlantısı doğru olmadığında bu durum yaşanır. F10"
+    },
+    {
+      "kod": "F10",
+      "aciklama": "Kombinin"
+    },
+    {
+      "kod": "F11",
+      "aciklama": "Kombi"
+    },
+    {
+      "kod": "F13",
+      "aciklama": "Kombide F13"
+    },
+    {
+      "kod": "F15",
+      "aciklama": "Bacalı"
+    },
+    {
+      "kod": "F20",
+      "aciklama": "Kombinin"
+    },
+    {
+      "kod": "F24",
+      "aciklama": "Kombide"
+    },
+    {
+      "kod": "F25",
+      "aciklama": "Kombide"
+    },
+    {
+      "kod": "F26",
+      "aciklama": "Kombiye"
+    },
+    {
+      "kod": "F28",
+      "aciklama": "Kombide"
+    },
+    {
+      "kod": "F29",
+      "aciklama": "Kombi"
+    },
+    {
+      "kod": "F33",
+      "aciklama": "Hava"
+    },
+    {
+      "kod": "F36",
+      "aciklama": "Kombide"
+    },
+    {
+      "kod": "F49",
+      "aciklama": "Voltaj"
+    },
+    {
+      "kod": "F61",
+      "aciklama": "Kombide F61"
+    },
+    {
+      "kod": "F63",
+      "aciklama": "İşlemci"
+    },
+    {
+      "kod": "F64",
+      "aciklama": "Kombinin"
+    },
+    {
+      "kod": "F65",
+      "aciklama": "Kombide"
+    },
+    {
+      "kod": "F67",
+      "aciklama": "İyonizasyon"
+    },
+    {
+      "kod": "F70",
+      "aciklama": "Kombinin"
+    },
+    {
+      "kod": "F72",
+      "aciklama": "Kombinin"
+    },
+    {
+      "kod": "F73",
+      "aciklama": "Kombi basınç sensörü arızalı olduğunda bu uyarı kodunu verir"
+    },
+    {
+      "kod": "F75",
+      "aciklama": "Basınç"
+    },
+    {
+      "kod": "F77",
+      "aciklama": "Yoğuşma"
+    }
+  ],
+  "ham_icerik": "F0 – F71 Arıza Kodu : Kombinin peteklere gönderdiği suyun sıcaklığını ölçme görevinde olan sensöründe arıza olduğunu belirten hata kodudur. Bu durumda sensörde sorun var, bağlantılarında problem var yada kablosu kopuk olabilir. F1 Arıza Kodu : Kombinin peteklerden gelen dönüş suyunu ölçme görevinde olan sensöründe sorun, bağlantılarında hata yada kablosunda kopma olduğunu belirten arıza kodudur. F5 Arıza Kodu : Özellikle bacalı kombi modellerinde Atık gaz sisteminin içinde bulunan gazın doğru şekilde dışarıya atılmasının kontrolünü yapan sensörde sorun olduğunu yada bağlantısında aksamalar olduğunu belirten uyarı kodudur. F6 Arıza Kodu : Atık gaz baca sensörü bağlantısında kopma, sensörde arıza veya elektrik bağlantısı doğru olmadığında bu durum yaşanır. F10 Arıza Kodu : Kombinin Petek Tesisatına Aktardığı Suyu Ölçme Görevinde Olan Sensöründe Sorun Olduğunu Veya Kablolarının Kısa Devre Yaptığını Bildiren Hata Kodudur. F11 Arıza Kodu : Kombi Ekranında Bu Uyarı Kodu Belirdi İse Kalorifer Tesisatına Gönderdiği Dönüş Suyunu Ölçme Görevinde Olan Sensöründe Arıza Vardır Ya Da Kablolarında Kısa Devre Oluşmuştur. F13 Arıza Kodu : Kombide F13 Arıza Kodu Ntc Sensöründe Sorun, Kablolarında Aksama Ve Elektronik Bağlantısında Sorun Olduğunu Belirtir. F15 Arıza Kodu : Bacalı Tip Kombilerde Atık Gaz Sisteminin İçinde Bulunan Atık Gazın Dış Ortama Gönderilip Gönderilmediğinin Kontrolünü Yapan Aynı Zamanda Bunu Ana Karta Bildiren Ptc Sinde Sorun Ya Da Kısa Devre Meydana Geldiğinde Bu Uyarı Kodu Belirir. F16 Arıza Kodu : Hem Atmotec Hem De Turbotec Modellerinin Baca Tip Kombilerinde Hava Sisteminde Yer Alan Temiz Havanın Kombi İçine Doğru Ulaşıp Ulaşmadığını Kontrol Eden Ptc Sinde Kısa Devre Olduğunda Ya Da Sensör Arıza Yaptığında Bu Uyarı Kodu Belirmektedir. F20 Arıza Kodu : Kombinin Gidiş Sensörü Termik Bağlantısında Sorun Ya Da Hata Olduğunu Bildiren Hata Kodudur. F22/F23/F24 Arıza Kodu : Kombide Beliren Bu Üç Hata Kodunun Açıklaması Da Aynıdır. Yani Cihazda Su Kalmadığını Basıncın Sıfırlandığını Göstermektedir. F25 Arıza Kodu : Kombide Limit Termostatında Sorun Olduğunu Bildiren Hata Kodudur. F26 Arıza Kodu : Kombiye Elektrik Akımının Doğru Orantıda Gelmediğini Bildiren Hata Kodudur. F27 Arıza Kodu : Gaz Valfinin Kapalı Durumda Olduğu Fakat İyonizasyon Alev Algılama Sinyalini Gönderdiğinde Atmotec Kombi Ekranında Bu Hata Kodu Belirir. Gaz Ventilinde Kaçak Söz Konusu Olabilir Ya Da İyonizasyon Elektrotunda Problem Olabilir. F28 Arıza Kodu : Kombide Ateşleme Başarısızlığı Olduğunda Bu Uyarı Kodu Belirmektedir. Bu Durumda Cihazı Resetleyiniz. Resetleme İşleminden Sonra Sorun Düzelmezse Cihaza Gaz Girişi Olmuyor Olabilir Ya Da Gaz Valfinde Sorun Olabilir. F29 Arıza Kodu : Kombi Çalışır Vaziyette İken Alev Söndüğünde Ve Cihaz Arızaya Geçtiğinde Bu Uyarı Kodu Ekranda Belirmektedir. Bu Durumda Kombi Çalışır Durumdan Çıkar Ve Verim Alınmamasını Sağlar. Kombiye Gelen Gaz Girişinde Sorun Varsa Ya Da Gaz Yetersiz Kalıyor İse Bu Sorun Yaşanır. F33 Arıza Kodu : Hava Prosestatı Kontakları Kapalı Değil De Açık Kaldığı Zaman Atmotec Kombide Bu Sorun Yaşanır. Bunun Sebebi Hava Prosestatının Görevini Gerçekleştirmemesi Yani Çalışmaması Ya Da Baca Kısmı Halkalarının Montajının Doğru Olmamasıdır. F36 Arıza Kodu : Kombide Bu Uyarı Kodu Belirdiğinde Yanma Sonrası Meydana Gelen Atık Gaz Çıkış İşlemini Algılamıyor Yani Görevini Yerine Getirmiyor Demektir. Yanma Havası Yeterli Değilse Ya Da Baca Tıkalı İse Bu Sorun Yaşanır. F49 Arıza Kodu : Voltaj Düşüklüğü Sebebi İle Oluşan Bir Sorundur. Gerilime Bağlı Kısa Devre Ortaya Çıkmıştır. Bu Durumda İlk Önce Voltaj Ölçümü Yaptırmalısınız. Voltajlar Düşük İse Regülatör Kullanmalısınız. Voltajlar Normal Değerde İse Anakart Arızalı Olabilir. F61 Arıza Kodu : Kombide F61 Hata Kodu Gaz Valfi Hatası Olarak Bilinir. Gaz Valfinde, Elektronik Kartta Ya Da Kablo Grubunda Sorun Var Diyebiliriz. F62 Arıza Kodu : Gaz Valfinde Oluşan Aksam Sebebi İle Ana Kartın Etkilendiği Ve Arıza Yaptığı Anlamına Gelen Hata Kodudur. F63 Arıza Kodu : İşlemci Arızası Sebebi İle Elektronik Kartta Sorun Olduğunu Belirten Hata Kodudur. F64 Arıza Kodu : Kombinin Tesisatındaki Suyun Hem Dönüş Hem De Gidişini Ölçerek Doğru Olup Olmadığını Kontrol Eden Sensörünün Kısa Devre Yapması Ya Da Elektronik Kartta Arıza Olması Sebebi İle Kombi Ekranında Beliren Hata Kodudur. F65 Arıza Kodu : Kombide Elektronik Kartta Gereğinden Fazla Isınma Meydana Geldiğinde Cihaz Arızaya Geçmekte Ve Bu Uyarı Kodu Belirmektedir. F67 Arıza Kodu : İyonizasyon Geriliminin Olması Ve Bu Yüzden De Voltajları Etkileyerek Elektronik Kartın Arıza Göstermesini Anlatan Hata Kodudur. Elektronik Kartın Arıza Yapması Durumunda Cihaz Çalışmaz. F70 Arıza Kodu : Kombinin Elektronik Kartı İle Ekran Kartı Uyuşmadığında Ekranda Bu Uyarı Kodu Yer Almaktadır. Kombiye Müdahale Edilip Ekran Kartı Veya Elektronik Kart Değişimi Yapıldı İse Ve Bu İşlemden Sonra Bu Uyarı Kodu Ekranda Belirdi İse Servis Ayarlarının Yapılması Gerekmektedir. Cihaza Müdahale Edilip Elektronik Kart Ya Da Ekran Kart Değişimi Yapılmadı İse Yine De Kombi Ekranında Bu Uyarı Kodu Var İse Elektronik Kart Arızalanmış Demektir. F72 Arıza Kodu : Kombinin Kalorifer Tesisatındaki Suyun Hem Gidiş Hem De Dönüşünü Ölçerek Doğru Olup Olmadığının Kontrolü Yapan Sensöründe Arıza Meydana Gelmiş Demektir Ve Parçanın Değişimi Gerekmektedir. F73 Arıza Kodu : Kombi basınç sensörü arızalı olduğunda bu uyarı kodunu verir. Basınç sensörü arızalıdır Yada kabloları kısa devre yapmıştır. F75 Arıza Kodu : Basınç Sensörü Meydana Gelen Farkı Algılamıyor İse Kombi Ekranında Bu Uyarı Kodu Belirmektedir. Bu Durumda Basınç Sensörü Ya Da Pompa Arızalı Olabilir. F77 Arıza Kodu : Yoğuşma Suyu Pompa Sorunu Yaşandığında Atmotec Kombide F77 Uyarısı Bulunmaktadır. Bu Durumda Yoğuşma Suyu Pompası Arızalı Diyebiliriz Ya Da Kablosunda Sorun Var Diyebiliriz."
+}

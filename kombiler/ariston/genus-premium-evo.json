@@ -1,0 +1,29 @@
+{
+  "marka": "ARISTON",
+  "model": "Genus Premium Evo",
+  "slug": "genus-premium-evo",
+  "ariza_kodu_sayisi": 5,
+  "ariza_kodlari": [
+    {
+      "kod": "101",
+      "aciklama": "Aşırı"
+    },
+    {
+      "kod": "107",
+      "aciklama": "Yetersiz"
+    },
+    {
+      "kod": "307",
+      "aciklama": "Elektronik"
+    },
+    {
+      "kod": "501",
+      "aciklama": "Ateşleme"
+    },
+    {
+      "kod": "601",
+      "aciklama": "Atık"
+    }
+  ],
+  "ham_icerik": "101 Arıza Kodu : Aşırı Isınma Sorunu 103/104/105/106/107 Arıza Kodu : Yetersiz Su Dolaşımı. 305/306/307 Arıza Kodu : Elektronik Kart Sorunu 501 Arıza Kodu : Ateşleme Sorunu 601 Arıza Kodu : Atık Gaz Tahliye Sorunu Sp3 Hata Kodu : Ateşleme Sorunu Yoğuşma sifon tıkanması baca bağlantı problemi gaz valfi arızası gaz basınç düşüklüğü anakart iyonizasyon sorunu ( Ankara teknik Talha Usta ) 3p9 Hata Kodu : bakım uyarısı Kaldırmak için menü tuşu ok işareti tuşu ile aynı anda basılacak ekrana 3 lu kod geliyor oraya servis kodu 234 yapıp ok diyoruz 851 kodunu bulup orda 1 yazanı 0 yaptığımızda bakım uyarısı kalkıyor ( SİZLERDEN GELEN )"
+}

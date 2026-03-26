@@ -1,0 +1,17 @@
+{
+  "marka": "Şofbenler",
+  "model": "Demirdöküm",
+  "slug": "demirdokum",
+  "ariza_kodu_sayisi": 2,
+  "ariza_kodlari": [
+    {
+      "kod": "F1",
+      "aciklama": "Aşırı Isınma Sorunu Demirdöküm Şofben F2 Arızası : NTC Arızası Demirdöküm Şofben F4 Arızası : Ateşle"
+    },
+    {
+      "kod": "F7",
+      "aciklama": "Gaz Valfi Geri Besleme Hatası Demirdöküm Şofben F8 Arızası : sensör termostat kablolarının gövdeye t"
+    }
+  ],
+  "ham_icerik": "Demirdöküm Şofben F1 Arızası : Aşırı Isınma Sorunu Demirdöküm Şofben F2 Arızası : NTC Arızası Demirdöküm Şofben F4 Arızası : Ateşleme Problemi Demirdöküm Şofben F7 Arızası : Gaz Valfi Geri Besleme Hatası Demirdöküm Şofben F8 Arızası : sensör termostat kablolarının gövdeye temas etmesinden dolayı şase uyarısı ( sizlerden gelen bildirim ) Demirdöküm Şofben F5 / F9 Arızası veriyor : Hava Akış Problemi Fan kirli olabilir, hatalı bilezik takılmış olabilir Fan arızalı olabilir Prosestat arızalı olabilir Anakart kaynaklı olabilir"
+}

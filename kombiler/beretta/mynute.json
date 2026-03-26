@@ -1,0 +1,33 @@
+{
+  "marka": "BERETTA",
+  "model": "Mynute",
+  "slug": "mynute",
+  "ariza_kodu_sayisi": 6,
+  "ariza_kodlari": [
+    {
+      "kod": "A01",
+      "aciklama": "Alev"
+    },
+    {
+      "kod": "A02",
+      "aciklama": "Aşırı"
+    },
+    {
+      "kod": "A03",
+      "aciklama": "Baca"
+    },
+    {
+      "kod": "A04",
+      "aciklama": "Düşük"
+    },
+    {
+      "kod": "A06",
+      "aciklama": "Sıcak"
+    },
+    {
+      "kod": "A07",
+      "aciklama": "Kalorifer"
+    }
+  ],
+  "ham_icerik": "Beretta Mynute A01 Arıza Kodu: Alev Yok Beretta Mynute A02 Arıza Kodu: Aşırı Isınma Beretta Mynute A03 Arıza Kodu: Baca Sistem Hatası Beretta Mynute A04 Arıza Kodu: Düşük Su Basıncı Beretta Mynute A06 Arıza kodu: Sıcak Su NTC Hatası Beretta Mynute A07 Arıza Kodu: Kalorifer NTC Hatası"
+}

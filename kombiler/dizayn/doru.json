@@ -1,0 +1,73 @@
+{
+  "marka": "DİZAYN",
+  "model": "Doru",
+  "slug": "doru",
+  "ariza_kodu_sayisi": 16,
+  "ariza_kodlari": [
+    {
+      "kod": "E01",
+      "aciklama": "Alev algılama kitlemeli hatasıE02"
+    },
+    {
+      "kod": "E02",
+      "aciklama": "Aşırı ısınma emniyet termostatı kilitlemeli hatasıE03"
+    },
+    {
+      "kod": "E03",
+      "aciklama": "Baca gazı aşırı ısınma kilitlemeli hatasıE04"
+    },
+    {
+      "kod": "E04",
+      "aciklama": "Düşük /"
+    },
+    {
+      "kod": "E05",
+      "aciklama": "Merkezi ısıtma gidiş suyu sıcaklık sensörü hatasıE06"
+    },
+    {
+      "kod": "E06",
+      "aciklama": "Kullaım suyu sıcaklık sensörü hatasıE15"
+    },
+    {
+      "kod": "E15",
+      "aciklama": "Merkezi ısıtma dönüş suyu sıcaklık sensörü hatasıE16"
+    },
+    {
+      "kod": "E16",
+      "aciklama": "Fen enkoder sinyali gelmiyor kilitlemeli hatasıE25"
+    },
+    {
+      "kod": "E25",
+      "aciklama": "Donma hatasıE26"
+    },
+    {
+      "kod": "E26",
+      "aciklama": "Merkezi ısıtma gidiş suyu aşırı ısınma hatasıE40"
+    },
+    {
+      "kod": "E40",
+      "aciklama": "Fan enkoder sinyali frekansı aralık dışı kilitlemeli hatasıE41"
+    },
+    {
+      "kod": "E41",
+      "aciklama": "Sahte alev algılama hatasıE42"
+    },
+    {
+      "kod": "E42",
+      "aciklama": "Alev algılama devresi malzeme hatasıE44"
+    },
+    {
+      "kod": "E44",
+      "aciklama": "Baca gazı"
+    },
+    {
+      "kod": "E45",
+      "aciklama": "Baca gazı aşırı ısınma hatasıE46"
+    },
+    {
+      "kod": "E46",
+      "aciklama": "Gaz valfi geri beslemesi hatası"
+    }
+  ],
+  "ham_icerik": "E01 Arıza Kodu : Alev algılama kitlemeli hatasıE02 Arıza Kodu : Aşırı ısınma emniyet termostatı kilitlemeli hatasıE03 Arıza Kodu : Baca gazı aşırı ısınma kilitlemeli hatasıE04 Arıza Kodu : Düşük / Yüksek su basıncı hatasıE05 Arıza Kodu : Merkezi ısıtma gidiş suyu sıcaklık sensörü hatasıE06 Arıza Kodu : Kullaım suyu sıcaklık sensörü hatasıE15 Arıza Kodu : Merkezi ısıtma dönüş suyu sıcaklık sensörü hatasıE16 Arıza Kodu : Fen enkoder sinyali gelmiyor kilitlemeli hatasıE25 Arıza Kodu : Donma hatasıE26 Arıza Kodu : Merkezi ısıtma gidiş suyu aşırı ısınma hatasıE40 Arıza Kodu : Fan enkoder sinyali frekansı aralık dışı kilitlemeli hatasıE41 Arıza Kodu : Sahte alev algılama hatasıE42 Arıza Kodu : Alev algılama devresi malzeme hatasıE44 Arıza Kodu : Baca gazı NTC sensör arızasıE45 Arıza Kodu : Baca gazı aşırı ısınma hatasıE46 Arıza Kodu : Gaz valfi geri beslemesi hatası"
+}

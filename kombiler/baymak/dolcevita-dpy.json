@@ -1,0 +1,8 @@
+{
+  "marka": "BAYMAK",
+  "model": "Dolcevita DPY",
+  "slug": "dolcevita-dpy",
+  "ariza_kodu_sayisi": 0,
+  "ariza_kodlari": [],
+  "ham_icerik": "DolceVita DPY E01 Arıza Kodu Başarısız ateşleme DolceVita DPY E02 Arıza Kodu Hatalı alev oluşumu DolceVita DPY E03 Arıza Kodu Aşırı ısınma hatası DolceVita DPY E05 Arıza Kodu Fan geri besleme hatası DolceVita DPY E08 Arıza Kodu Ateşleme devresi hatası DolceVita DPY E09 Arıza Kodu Gaz valfi geri besleme hatası DolceVita DPY E12 Arıza Kodu EEPROM arızası DolceVita DPY E15 Arıza Kodu Sensör sıcaklık değişim hatası DolceVita DPY E16 Arıza Kodu Dönüş sıcaklık sensörü kilitlenme hatası DolceVita DPY E17 Arıza Kodu Çıkış sıcaklık sensör kilitlenme hatası DolceVita DPY E18 Arıza Kodu NTC sensör test hatası DolceVita DPY E21 Arıza Kodu Elektronik kart arızası DolceVita DPY E33 Arıza Kodu Dönüş sıcaklık sensörü arızası DolceVita DPY E35 Arıza Kodu Çıkış sıcaklık sensörü arızası DolceVita DPY F13 Arıza Kodu Reset kilitlenmesi DolceVita DPY F34 Arıza Kodu Düşük besleme gerilimi DolceVita DPY F37 Arıza Kodu Düşük su basıncı DolceVita DPY F39 Arıza Kodu Dış hava sensörü arızası DolceVita DPY F40 Arıza Kodu Yüksek su basıncı DolceVita DPY F41 Arıza Kodu Otomatik doldurma devrede DolceVita DPY F42 Arıza Kodu Otomatik doldurma tamamlanamadı DolceVita DPY F43 Arıza Kodu Otomatik doldurma sonrası düşük su basıncı DolceVita DPY F47 Arıza Kodu Su basınç anahtarı bağlı değil DolceVita DPY F50 Arıza Kodu Sıcak su boyler sensör arızası DolceVita DPY F51 Arıza Kodu PT1000 sensör arızası DolceVita DPY F52 Arıza Kodu Kullanım suyu sensör arızası DolceVita DPY F53 Arıza Kodu Ana eşanjör ısı sigortası arızası DolceVita DPY F81 Arıza Kodu Sensör test arızası"
+}

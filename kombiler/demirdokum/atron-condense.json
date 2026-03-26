@@ -1,0 +1,8 @@
+{
+  "marka": "DEMİRDÖKÜM",
+  "model": "Atron Condense",
+  "slug": "atron-condense",
+  "ariza_kodu_sayisi": 0,
+  "ariza_kodlari": [],
+  "ham_icerik": "F01 Arızası Aşırı ısınma problemi. F02 Arızası Sıcak su NTC sensör arızası. F03 Arızası Gidiş devresi NTC sensör arızası. F04 Arızası Gaz yokluğu-ateşleme arızası. F05 Arızası Prosestat sorunu. Fan arızalı vea aşırı kirli olabilir. Bilezik uygun takılmamış olabilir Prosestat arızalı olabilir Anakart arızalı olabilir F06 Arızası Dönüş devresi NTC sensör arızası. F07 Arızası Gaz vanası sorunu. F08 Arızası Dönüş devresi sensörü aşırı ısınmış. F09 Arızası Prosestat sorunu. Prosestat kabloları kısda devre olabilir Prosestat bozuk olabilir F10 Arızası Tesisat basıncı ideal değerde değil. F11 Arızası Isıtma konumunda sıcak su sıcaklığı genliği çok yüksek. F12 Arızası Şebeke gerilimi çok düşük. F13 Arızası NTC sensörler bağlı değil veya doğru bağlanmamış. F14 Arızası Ateşleme bloke oluyor. Baca sisteminde sorun olabilir Yoğuşma tıkalı olabilir İyon Elektrodu kirli veya hasarlı olabilir Gaz valfi arızalı olabilir Anakart Arızalı olabilir F15 Arızası Alev devre dışı, ateşleme bloke oluyor."
+}

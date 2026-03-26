@@ -1,0 +1,61 @@
+{
+  "marka": "BAYMAK",
+  "model": "Luna 3 Avant",
+  "slug": "luna-3-avant",
+  "ariza_kodu_sayisi": 13,
+  "ariza_kodlari": [
+    {
+      "kod": "E01",
+      "aciklama": "Gaz beslemesi - kombi blokaj arızası. E02"
+    },
+    {
+      "kod": "E02",
+      "aciklama": "Emniyet termostat sensörü arızası. E03"
+    },
+    {
+      "kod": "E03",
+      "aciklama": "Baca sensörü arızası. E04"
+    },
+    {
+      "kod": "E04",
+      "aciklama": "Geçici alev kaybı güvenlik arızası. E05"
+    },
+    {
+      "kod": "E05",
+      "aciklama": "Isıtma devresi"
+    },
+    {
+      "kod": "E06",
+      "aciklama": "Kullanım suyu devresi"
+    },
+    {
+      "kod": "E10",
+      "aciklama": "Düşük su basıncı emniyet arızası. E25"
+    },
+    {
+      "kod": "E25",
+      "aciklama": "Maximum sıcaklık uyarısı. E35"
+    },
+    {
+      "kod": "E35",
+      "aciklama": "Alev oluşumu arızası. E80"
+    },
+    {
+      "kod": "E80",
+      "aciklama": "Devresel kontrol sistemi arızası. E97"
+    },
+    {
+      "kod": "E97",
+      "aciklama": "Voltaj"
+    },
+    {
+      "kod": "E98",
+      "aciklama": "Ana kart sorunu. E99"
+    },
+    {
+      "kod": "E99",
+      "aciklama": "Ana kart sorunu"
+    }
+  ],
+  "ham_icerik": "E01 Arıza Kodu: Gaz beslemesi - kombi blokaj arızası. E02 Arıza Kodu: Emniyet termostat sensörü arızası. E03 Arıza Kodu: Baca sensörü arızası. E04 Arıza Kodu: Geçici alev kaybı güvenlik arızası. E05 Arıza Kodu: Isıtma devresi NTC sensör arızası. E06 Arıza Kodu: Kullanım suyu devresi NTC sensör arızası. E10 Arıza Kodu: Düşük su basıncı emniyet arızası. E25 Arıza Kodu: Maximum sıcaklık uyarısı. E35 Arıza Kodu: Alev oluşumu arızası. E80 Arıza Kodu: Devresel kontrol sistemi arızası. E97 Arıza Kodu: Voltaj Hatası E98 Arıza Kodu: Ana kart sorunu. E99 Arıza Kodu: Ana kart sorunu."
+}

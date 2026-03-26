@@ -1,0 +1,33 @@
+{
+  "marka": "TERMOTEKNİK",
+  "model": "Thermoplus",
+  "slug": "thermoplus",
+  "ariza_kodu_sayisi": 6,
+  "ariza_kodlari": [
+    {
+      "kod": "A01",
+      "aciklama": "Ateşleme"
+    },
+    {
+      "kod": "A03",
+      "aciklama": "Aşırı ısınma hatası E03"
+    },
+    {
+      "kod": "E05",
+      "aciklama": "Kalorifer"
+    },
+    {
+      "kod": "E06",
+      "aciklama": "Sıcak"
+    },
+    {
+      "kod": "E10",
+      "aciklama": "Düşük"
+    },
+    {
+      "kod": "E26",
+      "aciklama": "Aşırı"
+    }
+  ],
+  "ham_icerik": "A01 Arıza Kodu: Ateşleme Hatası A03 Arıza Kodu: Aşırı ısınma hatası E03 Arıza Kodu: Fan Proestat Hatası E05 Arıza Kodu: Kalorifer NTC Hatası E06 Arıza Kodu: Sıcak Su NTC Hatası E10 Arıza Kodu: Düşük Su Basıncı E26 Arıza Kodu: Aşırı Isınma"
+}

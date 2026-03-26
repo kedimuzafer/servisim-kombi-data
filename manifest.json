@@ -1,0 +1,2093 @@
+{
+  "schema_version": 1,
+  "dataset": "servisim-kombi-hata-kodlari",
+  "version": "1.0.0",
+  "generated_at": "2026-03-26T20:40:11+00:00",
+  "distribution": {
+    "provider": "jsdelivr",
+    "owner": "kedimuzafer",
+    "repo": "servisim-kombi-data",
+    "ref": "main"
+  },
+  "stats": {
+    "brands": 46,
+    "error_codes": 1634,
+    "files": 409,
+    "top_level": {
+      "brand_logos": 48,
+      "brand_index_entries": 62
+    }
+  },
+  "entrypoints": {
+    "version": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/VERSION",
+      "size": 6,
+      "sha256": "59854984853104df5c353e2f681a15fc7924742f9a2e468c29af248dce45ce03"
+    },
+    "manifest": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/manifest.json"
+    },
+    "catalog": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/index.json",
+      "size": 6535,
+      "sha256": "710aa4d864b1276e441a28467702699c59db3928965a850f630ba5f2900882f0"
+    },
+    "search_index": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/search-index.json",
+      "size": 312703,
+      "sha256": "52d650050b5bd1261c49c912b5ccd4e2e73d2e09d36699352e0f0c0dd7de9212"
+    },
+    "brand_logos": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/markalar/index.json",
+      "size": 1802,
+      "sha256": "70e822d7de989b6006d57bc17b70ce98bfb4926c0e66afa1aa3336f11062ba28"
+    }
+  },
+  "files": {
+    "README.md": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/README.md",
+      "size": 1155,
+      "sha256": "40c9e852344afd4d4a2a0c60aa310699dc98890a68100baa0894771883444a4f"
+    },
+    "VERSION": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/VERSION",
+      "size": 6,
+      "sha256": "59854984853104df5c353e2f681a15fc7924742f9a2e468c29af248dce45ce03"
+    },
+    "index.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/index.json",
+      "size": 6535,
+      "sha256": "710aa4d864b1276e441a28467702699c59db3928965a850f630ba5f2900882f0"
+    },
+    "kombiler/airfel/compy.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/airfel/compy.json",
+      "size": 938,
+      "sha256": "a1771653cbbe0a2a9bac179d35f7d698169612f63c5d8ad33fb2267dde033f94"
+    },
+    "kombiler/airfel/dialog.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/airfel/dialog.json",
+      "size": 923,
+      "sha256": "1d0e4c8d275e52a98d9eec80006ede3cc3d1c5cd0ffaca585d388516534cf2a5"
+    },
+    "kombiler/airfel/digifel-condense.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/airfel/digifel-condense.json",
+      "size": 1728,
+      "sha256": "cd24fad36bf97aa7525145ebd4e6c10f082c1eb0ac6878ec51093080e01e4010"
+    },
+    "kombiler/airfel/digifel-duo.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/airfel/digifel-duo.json",
+      "size": 1105,
+      "sha256": "2ebe14737b9b1a85df443bc333f5db8c86770ffe1a2ac1d38192f43533aabc57"
+    },
+    "kombiler/airfel/digifel-premix.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/airfel/digifel-premix.json",
+      "size": 1746,
+      "sha256": "c6a93260c63fc602e3ffe538202faa0f3935713cef82dd329478f108dbbc6e1f"
+    },
+    "kombiler/airfel/digifix-duo.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/airfel/digifix-duo.json",
+      "size": 1095,
+      "sha256": "90f5d1e8b79a24a6ecca9b5ec14409d99cb8010094a1e521d45df9ab569d57a5"
+    },
+    "kombiler/airfel/ecofel.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/airfel/ecofel.json",
+      "size": 1557,
+      "sha256": "e1a561206613b3229de20e2b789f44cd9f2b913b4772c0127f5da155b1310025"
+    },
+    "kombiler/airfel/family-cond.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/airfel/family-cond.json",
+      "size": 4881,
+      "sha256": "88ea89d269096bb6b5094c6fb06b4e15beec5e79f518e5037fb9c76e281be55d"
+    },
+    "kombiler/airfel/index.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/airfel/index.json",
+      "size": 1940,
+      "sha256": "ffd1ef6d9c3aecb6ac464d96c9fbb93d68bc2d2c36f584146c16bfd159ca3933"
+    },
+    "kombiler/airfel/integrity-plus.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/airfel/integrity-plus.json",
+      "size": 1983,
+      "sha256": "557948c50d1bd855ad69f0d3d3c98b081dc6d71b4d4187dd7b789e5e6e09c57c"
+    },
+    "kombiler/airfel/integrity.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/airfel/integrity.json",
+      "size": 1352,
+      "sha256": "537e7c45fc6cb883dedb63e0ca0474c9d478a1336466a4702b438a093b6a29c2"
+    },
+    "kombiler/airfel/logic.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/airfel/logic.json",
+      "size": 3701,
+      "sha256": "8d7e51b782988f0faf2da52fa674f6c592c68497bb6da2b9bf7ea5410d0d951b"
+    },
+    "kombiler/airfel/maestro-optimum-duvar-tipi-kazan.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/airfel/maestro-optimum-duvar-tipi-kazan.json",
+      "size": 1269,
+      "sha256": "3459c5e937b1f6ff77e96b00d309c644cab4452a0c788fc36fe174bd2b074476"
+    },
+    "kombiler/airfel/maestro-power-premix.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/airfel/maestro-power-premix.json",
+      "size": 1918,
+      "sha256": "4963b48864e30525b6bf4c53cc53fa1b7173c905e602eb5151f7aa86be17c8a2"
+    },
+    "kombiler/airfel/maestro-smart-duvar-tipi-kazan.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/airfel/maestro-smart-duvar-tipi-kazan.json",
+      "size": 1219,
+      "sha256": "5f421db25f707645966e3d2a38d4173891804469a4d92e7806b319e370dd3101"
+    },
+    "kombiler/airfel/minimax.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/airfel/minimax.json",
+      "size": 931,
+      "sha256": "94b372da2b7d7c06d6aa90ddbf7b6422e196bc248845327c5e6909e4a1e44bb6"
+    },
+    "kombiler/airfel/mira-green.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/airfel/mira-green.json",
+      "size": 1023,
+      "sha256": "00f1e9ec13908aabd29d5b12779a277a556e565a497f394b46794c622ef531a7"
+    },
+    "kombiler/airfel/mx2-yogusmali.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/airfel/mx2-yogusmali.json",
+      "size": 2229,
+      "sha256": "497a3eff59ba64675dd23b3e2e695360cbe61be405882e9aecfe125c4960706d"
+    },
+    "kombiler/airfel/mx2.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/airfel/mx2.json",
+      "size": 934,
+      "sha256": "bb714be9e04571c0385e142878a0e734f56ca5bfbd09af58b710e95a54a805d2"
+    },
+    "kombiler/alarko/atag.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/alarko/atag.json",
+      "size": 1869,
+      "sha256": "1f6e49198d89346643514d03e4113981daf1509f380afa057bb0e63fd5737eea"
+    },
+    "kombiler/alarko/harmony-d.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/alarko/harmony-d.json",
+      "size": 3359,
+      "sha256": "a2a9a9725b163d84c1277eb984834edd2d29a6d590617ff53693968853522c7e"
+    },
+    "kombiler/alarko/index.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/alarko/index.json",
+      "size": 1563,
+      "sha256": "b996e5a6f8634d81738c6b11ae8958ee1f4bb6b97e7de567ca7dc85d4bd1995f"
+    },
+    "kombiler/alarko/minea.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/alarko/minea.json",
+      "size": 3329,
+      "sha256": "5a3cca861964530ce84da90dd970d1f606a6fa38abadb3ddfda5e3c8eac944c0"
+    },
+    "kombiler/alarko/seradens-premix.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/alarko/seradens-premix.json",
+      "size": 2493,
+      "sha256": "3c9f5cff62555d6870cb3e939bc3c581e7fa56e7325c0161470ffcccb208794b"
+    },
+    "kombiler/alarko/seradens-super-plus.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/alarko/seradens-super-plus.json",
+      "size": 2319,
+      "sha256": "7d2ee43463ed8e950fa0633dc67615c9b5d3dafcf7d1a3e1df06ca56505bf580"
+    },
+    "kombiler/alarko/seradens.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/alarko/seradens.json",
+      "size": 2133,
+      "sha256": "8c9c0f01f97305773cd0a6fff589f6e8f9504d63d81829d292c96da3825a7268"
+    },
+    "kombiler/alarko/serena-ekransiz.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/alarko/serena-ekransiz.json",
+      "size": 2553,
+      "sha256": "268014eca78cb422b3e2305fa1f17815b056a7a959c08e78a100cd672b3679d3"
+    },
+    "kombiler/alarko/serena.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/alarko/serena.json",
+      "size": 8449,
+      "sha256": "44bbbeeef959f0f7029993f7bb934234aa01d1bbefaee942e7d83f39e36ac4cb"
+    },
+    "kombiler/alarko/smart-fit.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/alarko/smart-fit.json",
+      "size": 1282,
+      "sha256": "4fedd00deb108667f664da4d92e63098b74b474efcd96755071d80806654c20d"
+    },
+    "kombiler/alarko/super-comfort.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/alarko/super-comfort.json",
+      "size": 1607,
+      "sha256": "4aedae0777191e3edc06146b9ab52d22218736d45bf80638d62658fbb5be938f"
+    },
+    "kombiler/alarko/superfit-suf.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/alarko/superfit-suf.json",
+      "size": 1288,
+      "sha256": "5457365764c61256edc97c4082214d4b3d8fdf950bf5ef7d774553ad24bcba93"
+    },
+    "kombiler/alarko/trendy-d.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/alarko/trendy-d.json",
+      "size": 977,
+      "sha256": "73469e1ce730191de181ab3a351eddb1fbdd531900963c3a684ae7ff908370ad"
+    },
+    "kombiler/alarko/trendy.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/alarko/trendy.json",
+      "size": 586,
+      "sha256": "bb21f0e246a6d2e052f352f1048417e68dac8454bd6384e6b67ff9bbd0ea9aa6"
+    },
+    "kombiler/alarko/wolf-fgb-yogusmali.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/alarko/wolf-fgb-yogusmali.json",
+      "size": 10447,
+      "sha256": "07445b389913333740a546f2f6c3f51aed09faa78319987ac5368041bf419508"
+    },
+    "kombiler/alarko/wolf.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/alarko/wolf.json",
+      "size": 458,
+      "sha256": "a315b0611426d2c8b7a453e229ab10c101ff2feffa0349c28a073f8c955f6518"
+    },
+    "kombiler/altus/al-24-kh-plus.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/altus/al-24-kh-plus.json",
+      "size": 636,
+      "sha256": "17e82d9dbf7ae309f85e68112c704cbddfb3704f513886cadbb1cfbae60de43b"
+    },
+    "kombiler/altus/alr-25-premix.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/altus/alr-25-premix.json",
+      "size": 1063,
+      "sha256": "171c814380ac7c8a3866c7c274ffe339954ced521dc73656923a6eafc17e83b8"
+    },
+    "kombiler/altus/hk-20.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/altus/hk-20.json",
+      "size": 920,
+      "sha256": "4713885659036d3590c94e349b55cfb2c7d58204aa07355b28247e375056d6fd"
+    },
+    "kombiler/altus/index.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/altus/index.json",
+      "size": 360,
+      "sha256": "e260e98a0acea856f388207f9db93f603286d4e95fccc3fcb08072ff78912964"
+    },
+    "kombiler/arcelik/arcelik-dgk-20-bl-hr-lcd.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/arcelik/arcelik-dgk-20-bl-hr-lcd.json",
+      "size": 681,
+      "sha256": "c29e9201305414400cb050c220a50f1a82da25236ce70808245225f3c063baa0"
+    },
+    "kombiler/arcelik/atria-armor.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/arcelik/atria-armor.json",
+      "size": 1248,
+      "sha256": "f5a95c112c1579841191e155dfb5905b4589e7bc82c50872aa1bfa6143c1506c"
+    },
+    "kombiler/arcelik/dgk-20-ek-lcd.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/arcelik/dgk-20-ek-lcd.json",
+      "size": 1049,
+      "sha256": "56a27f908dcceae6c1c7e82abbf0d0040d89be84f4dc291a18799cd6c19ff468"
+    },
+    "kombiler/arcelik/dgk-y-20-lcd-yogusmali.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/arcelik/dgk-y-20-lcd-yogusmali.json",
+      "size": 1616,
+      "sha256": "c62905d7d75fb009b8697b0e7c8a7e7f1a62f8d783e7477a691d1b74592b6925"
+    },
+    "kombiler/arcelik/dgk-y-24-hp.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/arcelik/dgk-y-24-hp.json",
+      "size": 1516,
+      "sha256": "291c95fec7e58a1ef135bb09820ae57be8b9f3ee2c2d4365979231c8c39f4703"
+    },
+    "kombiler/arcelik/dky-20-hp.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/arcelik/dky-20-hp.json",
+      "size": 1447,
+      "sha256": "31b03270d71a4fd43a5add14951f4ac0789302d2c4968b7c37cbbe254f59a1ac"
+    },
+    "kombiler/arcelik/endor.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/arcelik/endor.json",
+      "size": 1145,
+      "sha256": "e836f3d5f4cbd305cc665422690b4e4035a77649fba2413f06abf17930bb7c4f"
+    },
+    "kombiler/arcelik/index.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/arcelik/index.json",
+      "size": 915,
+      "sha256": "ff4c180b1ba727c6e990f6b94ea9ef3e3f3f9eff6ddf0d667e193681b6a85b37"
+    },
+    "kombiler/arcelik/massimus.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/arcelik/massimus.json",
+      "size": 992,
+      "sha256": "af43916138b39607f052ee12958e51b45e9f4ccf5fe2333fe94cb51099ca691a"
+    },
+    "kombiler/ariston/alteas-one-net.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/ariston/alteas-one-net.json",
+      "size": 683,
+      "sha256": "dd2c0b84be4a09fb600e275821f841850ac04133de7c904f7c97d304a6c99684"
+    },
+    "kombiler/ariston/cares-premium.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/ariston/cares-premium.json",
+      "size": 926,
+      "sha256": "79fee6961731f520cc0d742f72e8d43543abdfc98762dcb864897656a5ed75ac"
+    },
+    "kombiler/ariston/cares-x.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/ariston/cares-x.json",
+      "size": 805,
+      "sha256": "fbfd55059fd6c6926538b7c97088a3af2aadcc8a3adcb2674cd9df16162cfd59"
+    },
+    "kombiler/ariston/cares.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/ariston/cares.json",
+      "size": 563,
+      "sha256": "fa18cc625c96a1ea9c08cd789c59f15e2dfaf1916595fcbba2f5f1b0e893faee"
+    },
+    "kombiler/ariston/clas-evo.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/ariston/clas-evo.json",
+      "size": 766,
+      "sha256": "3c0199c40b4cd6b3367713d3391b065efa7162aad2da7d52573d97682ca93df3"
+    },
+    "kombiler/ariston/clas.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/ariston/clas.json",
+      "size": 734,
+      "sha256": "7cdcb54a25bb4d1fcddf9344f97d49d01c8f42483a23a1da50bba38e2f0857f1"
+    },
+    "kombiler/ariston/egis-plus.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/ariston/egis-plus.json",
+      "size": 410,
+      "sha256": "3760d028cf4a18bf8be785a30047db9def2b5f0635b7679f40dbbb9dd53047a1"
+    },
+    "kombiler/ariston/egis.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/ariston/egis.json",
+      "size": 1199,
+      "sha256": "acf56cc207fecacd60da51aedcdf72b501c99dd4974acae7258978c1b0c9ca01"
+    },
+    "kombiler/ariston/genus-one.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/ariston/genus-one.json",
+      "size": 1304,
+      "sha256": "6c04d6cdaf51d0c099a1791db1e372bc172dedabb549764697e6506d283e18cf"
+    },
+    "kombiler/ariston/genus-premium-evo.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/ariston/genus-premium-evo.json",
+      "size": 1155,
+      "sha256": "fa3839944e989f630cf69b66c50f19c98ecf49adef51853de571005f6fd7267e"
+    },
+    "kombiler/ariston/genus.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/ariston/genus.json",
+      "size": 746,
+      "sha256": "ea24aa67123b35c1045e9d569fda9b05167487e5264586e7408889eb981c93bf"
+    },
+    "kombiler/ariston/index.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/ariston/index.json",
+      "size": 1399,
+      "sha256": "85aa37d38146b2fe9ba4b848693b8f9f9ebb12583fc040d1a72e049a3549f269"
+    },
+    "kombiler/ariston/matis.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/ariston/matis.json",
+      "size": 1028,
+      "sha256": "363d98d5dc8710f3f3404b88facfd0a105091fe642fed5c381076d52826bf4db"
+    },
+    "kombiler/ariston/microgenus.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/ariston/microgenus.json",
+      "size": 1883,
+      "sha256": "2a035e3b8066ea6ece858158702a39029cabef389c6381fdb3fedaba235fc74c"
+    },
+    "kombiler/ariston/uno.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/ariston/uno.json",
+      "size": 356,
+      "sha256": "b72c0a155f50544ae25b20fa11d148480dd037efa477528ee832615bb527478b"
+    },
+    "kombiler/as-royal/as-royal.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/as-royal/as-royal.json",
+      "size": 892,
+      "sha256": "b598d0fc8b45847b68971fe555531838de31616c6866705775521227e80cd596"
+    },
+    "kombiler/as-royal/index.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/as-royal/index.json",
+      "size": 162,
+      "sha256": "6a38d3eadc51462d9c124aed985e7b9de50b909d5d98906826d70cd914dfc103"
+    },
+    "kombiler/auer/bc-hc.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/auer/bc-hc.json",
+      "size": 1282,
+      "sha256": "7a8777e7aa75cc84637573c357234048d1b9209c65e39ac9f8c5a9fbeb1e5a0e"
+    },
+    "kombiler/auer/index.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/auer/index.json",
+      "size": 244,
+      "sha256": "079ab0f3c3376652fa25e5c1235f3a358fe2b72525c5b72cbc950061ff1bb0a9"
+    },
+    "kombiler/auer/maximax.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/auer/maximax.json",
+      "size": 809,
+      "sha256": "66d784e846ce4f2977b4ca00a34259253994b6adb2a3466e1eb91d02007c3ddb"
+    },
+    "kombiler/baykan/ay.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/baykan/ay.json",
+      "size": 1109,
+      "sha256": "a9c04b092c2563bb45535d7629354f1b3a7487ef8aea6ba430588c2d2b18e867"
+    },
+    "kombiler/baykan/gunes-premix.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/baykan/gunes-premix.json",
+      "size": 1091,
+      "sha256": "b87da773319bb15b6526489176f6df8ea2274a5d0035a8837a18ecbe10f7c787"
+    },
+    "kombiler/baykan/gunes.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/baykan/gunes.json",
+      "size": 1187,
+      "sha256": "6f5132f776583e88838ff2274f9dd76dda45068fb14b586fb51bab6385265569"
+    },
+    "kombiler/baykan/index.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/baykan/index.json",
+      "size": 522,
+      "sha256": "b7a9c428e19f105c683e05c234a540fd9b03a44796fb2ee27c14ab26be811b05"
+    },
+    "kombiler/baykan/mars.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/baykan/mars.json",
+      "size": 1378,
+      "sha256": "bd52a2365e577242fac90c7aa026e2a57c2c294f4b29fd1361bbb2812a9fd226"
+    },
+    "kombiler/baykan/yildiz.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/baykan/yildiz.json",
+      "size": 792,
+      "sha256": "41c1bfa37072a462a3978e7efe6cefb1ed220cf40fe8fb5d6ccaaddb7d58e571"
+    },
+    "kombiler/baymak/baxi-main.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/baymak/baxi-main.json",
+      "size": 1351,
+      "sha256": "cd8673f5d0a05ae33f1e25655cb94b2d88d0537df85b1824e3893df903fe7f41"
+    },
+    "kombiler/baymak/baxi-nuvola-240.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/baymak/baxi-nuvola-240.json",
+      "size": 473,
+      "sha256": "0dc41121cf81137c02e8567a20f587fc6c95c5ab45e6748359f1b8a71a1af38f"
+    },
+    "kombiler/baymak/brotje-energy-digit.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/baymak/brotje-energy-digit.json",
+      "size": 2041,
+      "sha256": "bd8a5eeed7255fba90b84f551f74f6c629d0ea41ec8d23d041e8ec40d12b837f"
+    },
+    "kombiler/baymak/brotje-star-bridge.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/baymak/brotje-star-bridge.json",
+      "size": 1632,
+      "sha256": "f1214bf5c8119fdd65ed9cfcca4052e845fdbf45da3a514b8890263fccc042e7"
+    },
+    "kombiler/baymak/brotje-startec-premix.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/baymak/brotje-startec-premix.json",
+      "size": 16661,
+      "sha256": "bc171eb13643cf824787aa1620134c552896222624fefa091876fa8bd705b589"
+    },
+    "kombiler/baymak/dolcevita-dpy.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/baymak/dolcevita-dpy.json",
+      "size": 1843,
+      "sha256": "1ab67f8935bb3590cbc77cd672abf11e84938888eea1356a81dbd18cb7ca71d1"
+    },
+    "kombiler/baymak/dolcevita-felice-240.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/baymak/dolcevita-felice-240.json",
+      "size": 1858,
+      "sha256": "42621568cad8d00bd7c9c4465669f1d03fa8736788b719687f7dbd399eddb66f"
+    },
+    "kombiler/baymak/dolcevita-felice.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/baymak/dolcevita-felice.json",
+      "size": 1225,
+      "sha256": "770c729319ad55f85672e79e23d00fc874b1dd6bd702ab06db2370548419e2eb"
+    },
+    "kombiler/baymak/duo-tec.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/baymak/duo-tec.json",
+      "size": 1071,
+      "sha256": "7a4ab342c51b7ec5196d63767a28f4778c0bdb3b65664a5d607b27b9f2b85fab"
+    },
+    "kombiler/baymak/eco-3.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/baymak/eco-3.json",
+      "size": 1464,
+      "sha256": "e2e6238357245279648c81dc6b43c0914ab2d4f9da4df3f64e1e457a62ff2cfd"
+    },
+    "kombiler/baymak/eco-4.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/baymak/eco-4.json",
+      "size": 565,
+      "sha256": "b4b84ee78b7d5c501cb884346852d34918f0abf204cc33cea11269fdef10e5f0"
+    },
+    "kombiler/baymak/eco-5.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/baymak/eco-5.json",
+      "size": 880,
+      "sha256": "97bd013696cb6948e1b8836225ea5113aaa8187e306bbacf016f77e3523304ad"
+    },
+    "kombiler/baymak/eco-ct-yogusmali.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/baymak/eco-ct-yogusmali.json",
+      "size": 2786,
+      "sha256": "6339f7d00b86c29cd8d99ad43e48f7e8e6cb3d37e6fbde1686ff9b79cf9e905b"
+    },
+    "kombiler/baymak/eco.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/baymak/eco.json",
+      "size": 937,
+      "sha256": "1fa1018f0a0ce7dabdd289b2de7680928dfa18cc7246aa73db11c962cd6d7804"
+    },
+    "kombiler/baymak/energy-plus-240.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/baymak/energy-plus-240.json",
+      "size": 1322,
+      "sha256": "950fcebb480f2c74a7f6fc83aee8139dfc1f2ea16084800fa91da18352430fd9"
+    },
+    "kombiler/baymak/falke-condense.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/baymak/falke-condense.json",
+      "size": 1737,
+      "sha256": "cc2f62a803bf67c1aa3d137a47d7bfddd22c9433e7160bc047a30e1297a5bcfb"
+    },
+    "kombiler/baymak/falke-ht.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/baymak/falke-ht.json",
+      "size": 461,
+      "sha256": "7c4ff3877f582b86a70be20c79484cdbc8e6ab2095cba15bbbc093720f8c400d"
+    },
+    "kombiler/baymak/falke-master.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/baymak/falke-master.json",
+      "size": 606,
+      "sha256": "02ba15e173c9ab8074edd297700773c8d6ccb9bca12cdd9a60e59e6c5a64e312"
+    },
+    "kombiler/baymak/falke.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/baymak/falke.json",
+      "size": 490,
+      "sha256": "3cdd3a5d9cdfde3281b291644fe8a304346a12fe4555237c51ed5756eddaa9c3"
+    },
+    "kombiler/baymak/idee.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/baymak/idee.json",
+      "size": 1359,
+      "sha256": "709e2020f848be244b86b138d81182cdbf58e123ae7228dc334baaca55bceaf8"
+    },
+    "kombiler/baymak/index.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/baymak/index.json",
+      "size": 3027,
+      "sha256": "9f5d3deae5e03c19bba7b0a555fc1ea277889ff8d4fdb18fed21b892ed2d60b5"
+    },
+    "kombiler/baymak/lectus.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/baymak/lectus.json",
+      "size": 1683,
+      "sha256": "032b9d2869e3b4f345530e10d74e533ec841b2cf65227e837c01d311034e165d"
+    },
+    "kombiler/baymak/luna-240.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/baymak/luna-240.json",
+      "size": 1145,
+      "sha256": "f315e001029abc929abedff2a0409f4a761ebda40fd719eee2c79cca61e8dad3"
+    },
+    "kombiler/baymak/luna-3-avant.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/baymak/luna-3-avant.json",
+      "size": 1862,
+      "sha256": "c05a1930e8fe5931bb712984e8525f78a09bffcd7e33f17a04478334a6a8b46e"
+    },
+    "kombiler/baymak/luna-5.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/baymak/luna-5.json",
+      "size": 1804,
+      "sha256": "30e33fb3f2b528f83ea040aabebfed3d8a2607cf6ebc146fae1721f767af176f"
+    },
+    "kombiler/baymak/luna-avant.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/baymak/luna-avant.json",
+      "size": 1790,
+      "sha256": "47cfa374f1e422c6faded30a5c45d3bd6422bdb6d53fe9f431dd5a38db16ea88"
+    },
+    "kombiler/baymak/lunatec.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/baymak/lunatec.json",
+      "size": 10179,
+      "sha256": "7c8423d58c1bd206180b4a1be5c347198af720848d2e662d2a8b6d4b4baf2d18"
+    },
+    "kombiler/baymak/novadens-extra-yeni-model.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/baymak/novadens-extra-yeni-model.json",
+      "size": 2806,
+      "sha256": "df604afc61d6b0855ea099e2242f6a92dd2a9ed85f0d7d74ee24baea39d7de6b"
+    },
+    "kombiler/baymak/novadens.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/baymak/novadens.json",
+      "size": 1755,
+      "sha256": "0b422586f6f387a77ec0818e61925980a820b9bcf7d5c9486626df262e8e3480"
+    },
+    "kombiler/baymak/nuvola-comfort.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/baymak/nuvola-comfort.json",
+      "size": 4886,
+      "sha256": "28b887af75090cbce2fd162a28a3ec2971c9e6f1f913cb614ecfaf399c93e605"
+    },
+    "kombiler/beko/bk-20-24-28-y-prmx.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/beko/bk-20-24-28-y-prmx.json",
+      "size": 1187,
+      "sha256": "4fd83cce8d82c2718bdcc7f193b5dc41f5ec15079f9d2d9483a529c02cc61e62"
+    },
+    "kombiler/beko/bk-20-hl-ledli.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/beko/bk-20-hl-ledli.json",
+      "size": 824,
+      "sha256": "5c0c86c3d19c1139f24053d95024813a7d7448957dc779e2e05e4c1277f36bc4"
+    },
+    "kombiler/beko/bk-20-hp-lcd.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/beko/bk-20-hp-lcd.json",
+      "size": 1468,
+      "sha256": "20e1ce846bc726f67354b0b55b574c101ad4715a22278046c623148574372718"
+    },
+    "kombiler/beko/bk-20-hr-lcd.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/beko/bk-20-hr-lcd.json",
+      "size": 988,
+      "sha256": "9c83c2f52c1f1cef498d84da60859b9f6914da13391f47d737b6df8edcc44116"
+    },
+    "kombiler/beko/bk-yp-25-33-prmx.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/beko/bk-yp-25-33-prmx.json",
+      "size": 1207,
+      "sha256": "f415aee61525dea1e8a028266848a7d676786b5873e933ae1c4992457eeefb86"
+    },
+    "kombiler/beko/index.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/beko/index.json",
+      "size": 722,
+      "sha256": "effad272b6d53c088268145f6bf403eed0ef04406abfde7d5c6d913e2cc70f94"
+    },
+    "kombiler/beko/smart-logic-24-30-35.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/beko/smart-logic-24-30-35.json",
+      "size": 612,
+      "sha256": "e73a44b6a765022d80293fedf7549586218e92c20af1be347ffd23c9ad53de3e"
+    },
+    "kombiler/beretta/arte.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/beretta/arte.json",
+      "size": 364,
+      "sha256": "f46a0ba2db291f445cafffae83b6338563774466d0a776921296101924442d4e"
+    },
+    "kombiler/beretta/index.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/beretta/index.json",
+      "size": 351,
+      "sha256": "ffb53a0a106a96a9ebb8753955bf43ba52f41932237d0ad5c6ed2b5ef2f53951"
+    },
+    "kombiler/beretta/mynute.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/beretta/mynute.json",
+      "size": 802,
+      "sha256": "7ad7d9bf37d2528f090030efa46174f705c7664975d614e73a7cedd326a56c3e"
+    },
+    "kombiler/beretta/super-exlusive.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/beretta/super-exlusive.json",
+      "size": 869,
+      "sha256": "2f61a070b1a1ddcc5c20820de5d1018c392c95d094d2a8e79387862978a297bf"
+    },
+    "kombiler/bosch/cerastar.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/bosch/cerastar.json",
+      "size": 821,
+      "sha256": "dc759b2c011ac095791a8d1d125b3daea8ad1486b15e75419218f0e91b80545c"
+    },
+    "kombiler/bosch/class-6000-w.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/bosch/class-6000-w.json",
+      "size": 441,
+      "sha256": "962d7d758c48e7c6b14a043c7ba86e7a02d8cfee3f63fe9752b81d3411e63953"
+    },
+    "kombiler/bosch/classic-condense.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/bosch/classic-condense.json",
+      "size": 852,
+      "sha256": "79ca7753c2f866b0ebd902e1a436bb12b63a1363e32d23dd0a0131d945f84bc1"
+    },
+    "kombiler/bosch/classic-plus.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/bosch/classic-plus.json",
+      "size": 2364,
+      "sha256": "c3c0453cba052f8937fedd11557d74a16f8ed21dbe163807aded142b78d43468"
+    },
+    "kombiler/bosch/classic-silver.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/bosch/classic-silver.json",
+      "size": 669,
+      "sha256": "47d4c612bf2c2eb5a2c7329df4d0cb54e9e0f57124c0158878661a1fe961f179"
+    },
+    "kombiler/bosch/classic.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/bosch/classic.json",
+      "size": 852,
+      "sha256": "a52a6b80316a96c4f3da2ff9392a354e1439720295a0951f4f5ecf8d9760dceb"
+    },
+    "kombiler/bosch/condens-2000.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/bosch/condens-2000.json",
+      "size": 997,
+      "sha256": "e089ec4f3bdc8c76ae174196a12ceaedfe99a87fd498f52ec0dcbc2c31041e04"
+    },
+    "kombiler/bosch/condens-2200i-w.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/bosch/condens-2200i-w.json",
+      "size": 7064,
+      "sha256": "97a13163796487045e2d2dc83c5d193d3c0380fbba1696b2aece4435b6ef7a7e"
+    },
+    "kombiler/bosch/condens-2300i-w.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/bosch/condens-2300i-w.json",
+      "size": 16313,
+      "sha256": "88bc91065bb6869783e6ee5a6ce97f46ba928f54a91ce6913768e53a374f0983"
+    },
+    "kombiler/bosch/condens-2500-w.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/bosch/condens-2500-w.json",
+      "size": 6511,
+      "sha256": "101d7fa58c6a6353a0975397b9f5f6fd69310728ab6802cd3b7d9aa301c1fe16"
+    },
+    "kombiler/bosch/eurosmile.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/bosch/eurosmile.json",
+      "size": 761,
+      "sha256": "b573f38e1b66a27fb9090d3c154371b2162e8335a61db486a01b825e12a73fb3"
+    },
+    "kombiler/bosch/index.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/bosch/index.json",
+      "size": 1198,
+      "sha256": "f3c4c186cb1d07202cf309959a82dc3d72519bc32d56a40e2dde36d9afa47ce2"
+    },
+    "kombiler/buderus/fc.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/buderus/fc.json",
+      "size": 561,
+      "sha256": "2744702a349ebb8af2b7865b84d3fbd8e5ff6294c24aa377f57db0489e5197c4"
+    },
+    "kombiler/buderus/gb-0162.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/buderus/gb-0162.json",
+      "size": 2714,
+      "sha256": "5d9b577614dd4b49085db1803a26f659fbc2b88ae50dec0a1bee15a9319f843a"
+    },
+    "kombiler/buderus/gb-022.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/buderus/gb-022.json",
+      "size": 1547,
+      "sha256": "aaf14e2004435e7de74ef9de26bbd54501a737e9dbbe9a8fd29fd7dc8eb73402"
+    },
+    "kombiler/buderus/gb-072.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/buderus/gb-072.json",
+      "size": 1269,
+      "sha256": "21e8647c0863b127ce0d0d5249aa2a97e2b3d50423d0011816faa2548420e919"
+    },
+    "kombiler/buderus/gb-122i.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/buderus/gb-122i.json",
+      "size": 5521,
+      "sha256": "f6f1fd0c094b411bb69d67a5bda93753890f9bd6f05c39a0bedf9d8b51051f32"
+    },
+    "kombiler/buderus/heiztechnik.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/buderus/heiztechnik.json",
+      "size": 567,
+      "sha256": "663807046c1f4edac037483eba6b87cd4f7cdccf338cef85f24e8bcb224b6ebd"
+    },
+    "kombiler/buderus/index.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/buderus/index.json",
+      "size": 1142,
+      "sha256": "ccb941df9a2f8f6a4a59850798bfa1ba2c132ca1192be2a9fcd8760efbbf395b"
+    },
+    "kombiler/buderus/logamax-plus-gb012.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/buderus/logamax-plus-gb012.json",
+      "size": 1386,
+      "sha256": "db427cad0c0d4c5ff5d865e6b6369d49fcaa4a625406213f219567c0547e8227"
+    },
+    "kombiler/buderus/logamax-u042.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/buderus/logamax-u042.json",
+      "size": 526,
+      "sha256": "b8a16ab90e0a365caea1198d742f7eef2468f5af81f845aa2c650ca52212860c"
+    },
+    "kombiler/buderus/logomax-gb022i.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/buderus/logomax-gb022i.json",
+      "size": 6130,
+      "sha256": "312df48f938137d7d9b36378f94041c7ab0f5209ce48beae0cb98862fc9ab548"
+    },
+    "kombiler/buderus/logomax-gb062.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/buderus/logomax-gb062.json",
+      "size": 6545,
+      "sha256": "ef7694871eb15eeb6f14f8b75de7514ae5252a80dc2258d25d8fb8fd501db7e3"
+    },
+    "kombiler/buderus/logomax.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/buderus/logomax.json",
+      "size": 3433,
+      "sha256": "74d9b3889aa29ca530860372d1ab138a4756b110ca6a1c38afaaea8bcd57a4cc"
+    },
+    "kombiler/bugatti/index.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/bugatti/index.json",
+      "size": 165,
+      "sha256": "01500fbc40449b3cc6287e21aec2ab327050042499a2f3ef0f2205dba0c1f25f"
+    },
+    "kombiler/bugatti/varme-cond.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/bugatti/varme-cond.json",
+      "size": 3430,
+      "sha256": "c91b9104f8b51e874429c8d5ca86ac3f502246c87cd3980fd6fd551cad6402ec"
+    },
+    "kombiler/chaffoteaux/alixia.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/chaffoteaux/alixia.json",
+      "size": 433,
+      "sha256": "1d0fd62dd8b201a76df051e80b106b3695612ccb0c2e27bb5a02a5b7bfe6b246"
+    },
+    "kombiler/chaffoteaux/compy.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/chaffoteaux/compy.json",
+      "size": 933,
+      "sha256": "648436f95caa096fbb1b009ed9354ed85b94e7a0226309d79be6347670cf190c"
+    },
+    "kombiler/chaffoteaux/index.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/chaffoteaux/index.json",
+      "size": 443,
+      "sha256": "ef239546138213401b943bfbeeedf532f11325cb383f88bbe206345579794a70"
+    },
+    "kombiler/chaffoteaux/maury.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/chaffoteaux/maury.json",
+      "size": 2417,
+      "sha256": "3537d32a23b39a150a57648b3ee9b5021141910e3c6fad298928133faf8d3189"
+    },
+    "kombiler/chaffoteaux/talia-green.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/chaffoteaux/talia-green.json",
+      "size": 1462,
+      "sha256": "6fb9f8305eb453511fa7204cd57a01f99446f559f2cc53ea2889b6e168acc3b1"
+    },
+    "kombiler/copa/adonis.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/copa/adonis.json",
+      "size": 1616,
+      "sha256": "77a473b1c23ab11194308b83ed2a2be757d28982503d9e16410da3200e6fe6c8"
+    },
+    "kombiler/copa/akis.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/copa/akis.json",
+      "size": 1575,
+      "sha256": "5f494f9b4a1f87ea2b1ee5d6c22620801802c87123479ee9092b03b117f7418f"
+    },
+    "kombiler/copa/cx-24-fi.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/copa/cx-24-fi.json",
+      "size": 1239,
+      "sha256": "6fc09c578d45f86ba24ad96a9236896122b715c4e8df7c90a587f62340415865"
+    },
+    "kombiler/copa/eomix.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/copa/eomix.json",
+      "size": 991,
+      "sha256": "098f59e33dccee0f1328352603fb5a2e664676b2b443d3c98ecb96c25d54aa06"
+    },
+    "kombiler/copa/index.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/copa/index.json",
+      "size": 423,
+      "sha256": "372035c2f766afbc24063b8a1c0b7d0dc6ed907ce46c3011d7cede76a93867ba"
+    },
+    "kombiler/daikin-daylux/condense.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/daikin-daylux/condense.json",
+      "size": 2438,
+      "sha256": "aa010e9709aa54d037141ea41822d06e21a0aa31099754633570a40ca0db3934"
+    },
+    "kombiler/daikin-daylux/daylux-plus.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/daikin-daylux/daylux-plus.json",
+      "size": 1849,
+      "sha256": "f4a9e5405d19ecd04773e14cbfeb64d1cc3a6584c178410f56c6f68269e52717"
+    },
+    "kombiler/daikin-daylux/index.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/daikin-daylux/index.json",
+      "size": 367,
+      "sha256": "18cd4c460b3d24b3543f0780841bf0834f4a02196069f28f83881e4eddd1ebff"
+    },
+    "kombiler/daikin-daylux/premix.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/daikin-daylux/premix.json",
+      "size": 2078,
+      "sha256": "dc9fbe33c48255e8971bbdc7cfb32e9a8b03fa40b765c43a3d9c3ed5791b6a86"
+    },
+    "kombiler/de-dietrich/de-dietrich.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/de-dietrich/de-dietrich.json",
+      "size": 2235,
+      "sha256": "d3036d9b4154552546b30cd427b3546f3a5b779a22109c1588f82ecece0bce19"
+    },
+    "kombiler/de-dietrich/index.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/de-dietrich/index.json",
+      "size": 174,
+      "sha256": "4f2edad14e4fc0e16e12f3a0fb43fb92d1c4efaebdeec21703fbfde87d0d4dcc"
+    },
+    "kombiler/demirdokum/ademix.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/demirdokum/ademix.json",
+      "size": 17172,
+      "sha256": "61050f432e29a71612c8214d5fdc8d3662ed2ad9af3963866171fd255827b242"
+    },
+    "kombiler/demirdokum/aden.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/demirdokum/aden.json",
+      "size": 1095,
+      "sha256": "54ea4f07ca84736cb13330006d3191332f293495bc9df93722d0cc124e6c5700"
+    },
+    "kombiler/demirdokum/adonis.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/demirdokum/adonis.json",
+      "size": 717,
+      "sha256": "63d1252f1702c36d8c25196d36644fef026682b0114e3a50293a871a6828d2e6"
+    },
+    "kombiler/demirdokum/atromix.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/demirdokum/atromix.json",
+      "size": 5011,
+      "sha256": "f6261bda2fa3ee06a69a24ecc0eec6e31cd1661605f8c2db44680973f5f741cd"
+    },
+    "kombiler/demirdokum/atron-condense.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/demirdokum/atron-condense.json",
+      "size": 1271,
+      "sha256": "64311abf3a229761ee690aa687af47782754ee71537ecd9f13ae8bedcf86f7c6"
+    },
+    "kombiler/demirdokum/atron.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/demirdokum/atron.json",
+      "size": 2014,
+      "sha256": "1979ddb5e3cdd79f838317c3c7714198568111e214906619a3c493d66386f815"
+    },
+    "kombiler/demirdokum/index.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/demirdokum/index.json",
+      "size": 2283,
+      "sha256": "f19632587fe53ff1906fa65168c26cd021c92ae00691240c0c06e1ab4825e4cb"
+    },
+    "kombiler/demirdokum/isofast.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/demirdokum/isofast.json",
+      "size": 1791,
+      "sha256": "925b04ba56f16895b3321fa0e97eda5a82abe4bb35f16dd1d83a11fbf24935a8"
+    },
+    "kombiler/demirdokum/kalisto.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/demirdokum/kalisto.json",
+      "size": 2879,
+      "sha256": "cce953655f39681174d54109291cd62f5c1f92c4e55881f2258aba10776d5bb9"
+    },
+    "kombiler/demirdokum/millennium-plus.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/demirdokum/millennium-plus.json",
+      "size": 1859,
+      "sha256": "6d9d8bb58fd390731037bee5c2e809b86a043a4ea72be8d2f82275783d0c2018"
+    },
+    "kombiler/demirdokum/nanomix.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/demirdokum/nanomix.json",
+      "size": 731,
+      "sha256": "d884bdaa434bfc74c6daa3ab652245b7455944dd2e8b12321b7a3d8e593d8242"
+    },
+    "kombiler/demirdokum/nepto.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/demirdokum/nepto.json",
+      "size": 569,
+      "sha256": "96b7b86cdfd0445c8d783c1f7b4e54f1d3613cde19987f8e8f9326a20d9beb6a"
+    },
+    "kombiler/demirdokum/neva.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/demirdokum/neva.json",
+      "size": 7867,
+      "sha256": "effe6efd002eb3234b0fabb6a3dfcdbfb92ee1785ccdecc9ce7e4abc50aebdb0"
+    },
+    "kombiler/demirdokum/nitromix.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/demirdokum/nitromix.json",
+      "size": 2263,
+      "sha256": "f2d30a63b19feed687d50a2a83213b63ded92637a0e90a63500fa180e2bc59df"
+    },
+    "kombiler/demirdokum/nitron-condense.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/demirdokum/nitron-condense.json",
+      "size": 1888,
+      "sha256": "67050ef1e5f23075ed61d8dbe94b7efda9121d7e49a02051fa425b7deddd0af5"
+    },
+    "kombiler/demirdokum/nitron-plus.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/demirdokum/nitron-plus.json",
+      "size": 5474,
+      "sha256": "d5a70d3d0496b79d8f77e860d8353f7258b341f34a2c09b34e2ed0a3e9f23434"
+    },
+    "kombiler/demirdokum/nitron.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/demirdokum/nitron.json",
+      "size": 1321,
+      "sha256": "3599b51b422e43cf80992b370ee7bcb07e25cab1cb62a1d8a67b5c530f220f95"
+    },
+    "kombiler/demirdokum/sargon-condense.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/demirdokum/sargon-condense.json",
+      "size": 534,
+      "sha256": "167e4971080a7af09d176648c3cf1cc1308f489d208d57409a0b577cc216b515"
+    },
+    "kombiler/demirdokum/sargon-premix.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/demirdokum/sargon-premix.json",
+      "size": 794,
+      "sha256": "e6dd692da7710e3b29abb5bf63b66a131777326e27019cac7a0bb05ce4603eb2"
+    },
+    "kombiler/demirdokum/solaris.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/demirdokum/solaris.json",
+      "size": 417,
+      "sha256": "b18baa2887aec40067e450f57cbf06fe6479d9ffd7e127c2b30f3860cf70ff7f"
+    },
+    "kombiler/demirdokum/tayros.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/demirdokum/tayros.json",
+      "size": 524,
+      "sha256": "6ebb7067ee16f259b1694acc7b0792a113fc91c8d1c8c5cdd54177ef20470dc7"
+    },
+    "kombiler/demirdokum/themafast.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/demirdokum/themafast.json",
+      "size": 1107,
+      "sha256": "7615c0d96fbe0c0c4aed93a8691f0204bfc3cfaea89f42dbde1dac9ebd207d4d"
+    },
+    "kombiler/demirdokum/vinto.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/demirdokum/vinto.json",
+      "size": 1027,
+      "sha256": "f4c20666b0667484e24767a20474c3ce8ff141a2227db774bbc3922342eb3770"
+    },
+    "kombiler/demirdokum/vintomix.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/demirdokum/vintomix.json",
+      "size": 17176,
+      "sha256": "ddad6fb1e824cd89184870e31785357307b6a3f1918b9afc98520a4c6b950969"
+    },
+    "kombiler/dizayn/ditroomix.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/dizayn/ditroomix.json",
+      "size": 1079,
+      "sha256": "78db52232904b3125db871f93c678b9ada991eadc9fa4814f03af41072ea1223"
+    },
+    "kombiler/dizayn/doru.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/dizayn/doru.json",
+      "size": 2633,
+      "sha256": "3e96e644483b8aa55d0f9a98a532bd94303bfb3e3d7d45a50d6a32f624e97be1"
+    },
+    "kombiler/dizayn/index.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/dizayn/index.json",
+      "size": 443,
+      "sha256": "20cb808bcf621b2bc9271278d665a6fc9a16826bd69beb7f934dadd58b741907"
+    },
+    "kombiler/dizayn/kombimix.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/dizayn/kombimix.json",
+      "size": 2758,
+      "sha256": "d0727dc1401f73117e68bb5abc139af6cc38c2e21fb41eb04c9890e8fd15d181"
+    },
+    "kombiler/dizayn/kombitech.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/dizayn/kombitech.json",
+      "size": 4319,
+      "sha256": "f0df3be32f378cf1e9d82ccad2efa7dc9944f7ba087bc5fb9694ac65a04c0f80"
+    },
+    "kombiler/e-c-a/calora-digital.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/e-c-a/calora-digital.json",
+      "size": 1520,
+      "sha256": "2f6e359eae717720c20d025a90c4713d7f4ea79de693f7b59d569fcb58b30ebf"
+    },
+    "kombiler/e-c-a/calora-premix.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/e-c-a/calora-premix.json",
+      "size": 1573,
+      "sha256": "88befcccce097b32a55fd12f32ecf0dc6733f659e14b6e8dadb63cbda1c29730"
+    },
+    "kombiler/e-c-a/calora.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/e-c-a/calora.json",
+      "size": 823,
+      "sha256": "9f5be1d8eb03ef4ae154770992cda4005127658a709c72e346e348ea00707ca0"
+    },
+    "kombiler/e-c-a/citius-premix.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/e-c-a/citius-premix.json",
+      "size": 2051,
+      "sha256": "99d19368125b41aaf2d878f50aea19f289788d1b8e345422ce7cc88ae241923e"
+    },
+    "kombiler/e-c-a/confeo-plus.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/e-c-a/confeo-plus.json",
+      "size": 562,
+      "sha256": "bf65b0adf6f409bffb43ee572e312de58b1943df40d4733a9731694bdc9d8740"
+    },
+    "kombiler/e-c-a/confeo-premix-p.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/e-c-a/confeo-premix-p.json",
+      "size": 1666,
+      "sha256": "49b482a95e54301cb1b251f3c8e536f1341d437e63fabfb2b561909c2c017952"
+    },
+    "kombiler/e-c-a/confeo-premix.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/e-c-a/confeo-premix.json",
+      "size": 10818,
+      "sha256": "f3a7f6cf1327d2c821cccd34fd44ae632fba6009ddfe79ee9604a84c1928ffc8"
+    },
+    "kombiler/e-c-a/confeo.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/e-c-a/confeo.json",
+      "size": 2847,
+      "sha256": "f1b184c6a7c8f12d9330aa9c1973042f83c85e94db6ba3a28d1d8feeac8e5c96"
+    },
+    "kombiler/e-c-a/emas-power.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/e-c-a/emas-power.json",
+      "size": 428,
+      "sha256": "3f20e66b18e2bcf79663f9dc52adf7fab1554eade7b15626f43edc949a338488"
+    },
+    "kombiler/e-c-a/eurostar.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/e-c-a/eurostar.json",
+      "size": 730,
+      "sha256": "712f1c25442ad3e5918ebc5b6d0391771e420c325dc79bdb8973dc66a37521eb"
+    },
+    "kombiler/e-c-a/fortius-plus.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/e-c-a/fortius-plus.json",
+      "size": 1714,
+      "sha256": "e75b24c2e21941dd68c6b4e988899af88e4193c9fc5d8b1ddcb10ec8dd15444a"
+    },
+    "kombiler/e-c-a/fortius.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/e-c-a/fortius.json",
+      "size": 905,
+      "sha256": "ce1e76c4a093f58b45a67c79d768c1dc31489d754e815f405a1226f46bbbce77"
+    },
+    "kombiler/e-c-a/index.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/e-c-a/index.json",
+      "size": 2108,
+      "sha256": "e4821bbffd3fcd146fe8ac24bbe1327584b07cd8e0071d26cf3e2b1bb7509938"
+    },
+    "kombiler/e-c-a/kronos-plustech.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/e-c-a/kronos-plustech.json",
+      "size": 853,
+      "sha256": "090a1412f7a5a0d2ae76d3fcb3c16744a0722dd4f85f987d5623e36e0530f409"
+    },
+    "kombiler/e-c-a/novastar.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/e-c-a/novastar.json",
+      "size": 545,
+      "sha256": "d72fa61520c47f324d5b9384679e266b8164bc1d18f70cb3d8284e3b8bf7bff0"
+    },
+    "kombiler/e-c-a/proteus-plus-blue.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/e-c-a/proteus-plus-blue.json",
+      "size": 913,
+      "sha256": "58bdd4b1f07506fdcdb239891770c1a54c5541524c54dbe623d42e26646f6642"
+    },
+    "kombiler/e-c-a/proteus-plus.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/e-c-a/proteus-plus.json",
+      "size": 903,
+      "sha256": "051d2cbe56b7919d99110656d18ddc8c779961878f3153eecb1f11ddfe6a339d"
+    },
+    "kombiler/e-c-a/proteus-premix.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/e-c-a/proteus-premix.json",
+      "size": 3471,
+      "sha256": "c9326d699ac676e6de8e7fa368eb176b0289f0ba9c7118389ecdd770ed719c82"
+    },
+    "kombiler/e-c-a/proteus.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/e-c-a/proteus.json",
+      "size": 914,
+      "sha256": "7030b933caa85deb6341171bc0db0e7062079d9478196ac98828d02e216c851e"
+    },
+    "kombiler/e-c-a/scot.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/e-c-a/scot.json",
+      "size": 2008,
+      "sha256": "096d77a279a4dd83229277fa665f6b2ca5e2a24bb791d102f72d4e548cd4c919"
+    },
+    "kombiler/e-c-a/white-plus-emas-effecta.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/e-c-a/white-plus-emas-effecta.json",
+      "size": 1337,
+      "sha256": "3ba8fa80a9292b463ec0bfb7ef2ed2f0cbc0095cb66519bf3e5370522b272cec"
+    },
+    "kombiler/ecodense/index.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/ecodense/index.json",
+      "size": 313,
+      "sha256": "c0e676480f0c4d7a6300da36f89939492f1077653bfcf3366bf95b303f7cc524"
+    },
+    "kombiler/ecodense/wt-s-one-premiks.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/ecodense/wt-s-one-premiks.json",
+      "size": 2097,
+      "sha256": "e3ad84eef3394e62e0b4c27a73d68c739daeb5eed695c9c98667cd22fa616dfb"
+    },
+    "kombiler/ecodense/wt-s-serisi-duvar-tipi-kazan.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/ecodense/wt-s-serisi-duvar-tipi-kazan.json",
+      "size": 5741,
+      "sha256": "665e04ef7d819957eb92cda36403aa79ce6833a1ac24e12bdc491a105c3598a9"
+    },
+    "kombiler/etna/etna.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/etna/etna.json",
+      "size": 772,
+      "sha256": "85961d0558c3f2c472503db5cea0283e837a28aacca9da95f9a3c9dac13c122f"
+    },
+    "kombiler/etna/index.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/etna/index.json",
+      "size": 146,
+      "sha256": "bc3bd2c86621b40ccb7ca0787cf4a1a1515fbcef46f9e1784fd193e5225b466e"
+    },
+    "kombiler/ferroli/bluehelix-tech.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/ferroli/bluehelix-tech.json",
+      "size": 1759,
+      "sha256": "bf34fd4223d4527de32ad8637bbb00a2dc34367f88893d102cec4fc0dccab1b1"
+    },
+    "kombiler/ferroli/bluehelix-trio.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/ferroli/bluehelix-trio.json",
+      "size": 1759,
+      "sha256": "ca62286c07ee5886606860b6fb42990360336e27b3c317724690663e77bc53aa"
+    },
+    "kombiler/ferroli/divatech.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/ferroli/divatech.json",
+      "size": 863,
+      "sha256": "066c7cb8682f600f7483146f15af2c052799344978e440fdc4c91949086282dc"
+    },
+    "kombiler/ferroli/divatop.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/ferroli/divatop.json",
+      "size": 946,
+      "sha256": "04091bb70567239ec281781f4c780aa92926774ecf286c2a94f252765542b76d"
+    },
+    "kombiler/ferroli/domicompact.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/ferroli/domicompact.json",
+      "size": 835,
+      "sha256": "f22f34a9c335028dd286e114aed5c172b4b522f97622ecac296b16c0bc31ea1e"
+    },
+    "kombiler/ferroli/domicondens.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/ferroli/domicondens.json",
+      "size": 1357,
+      "sha256": "03846dce0808b1097c1fe5779f0e8990780047891e3cfaf247bab3d5fcb348d5"
+    },
+    "kombiler/ferroli/domiproject.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/ferroli/domiproject.json",
+      "size": 904,
+      "sha256": "910c69c6883cf2ce86b5e30efe6e2cef3eb0fe5a3e8c718e40776c7bee663faf"
+    },
+    "kombiler/ferroli/econcept.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/ferroli/econcept.json",
+      "size": 2632,
+      "sha256": "8211f262fcffe24003a0ac2457b45893fdd90fab75a89c772acb3678d0c3c270"
+    },
+    "kombiler/ferroli/energy-tok-duvar-tipi-kazan.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/ferroli/energy-tok-duvar-tipi-kazan.json",
+      "size": 1438,
+      "sha256": "705f8a282f2abfaa938846768fbb8d2f8d1fa8376e9f5e0626174ac1bbc24237"
+    },
+    "kombiler/ferroli/fereasy.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/ferroli/fereasy.json",
+      "size": 869,
+      "sha256": "bb7d17c901d950f385d2ee60c783f88498b13319dd8e71c38165f5cf324fc905"
+    },
+    "kombiler/ferroli/index.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/ferroli/index.json",
+      "size": 1190,
+      "sha256": "01facfa44b2f28c9c3df0a75dcb09de1e22105d3a949931511402d6a2099d7f2"
+    },
+    "kombiler/ferroli/new-elite.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/ferroli/new-elite.json",
+      "size": 1816,
+      "sha256": "8c2f28320faffc94da7c34103908b76589cba485179d259d34872a0f4fb37ac4"
+    },
+    "kombiler/fondital/delfis-ctfs.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/fondital/delfis-ctfs.json",
+      "size": 1098,
+      "sha256": "ef7330c7576bf83b7138fd679edb2ffc5dbba170304d8542f6f6efb1ff51fed6"
+    },
+    "kombiler/fondital/delfis-kc-yousmali.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/fondital/delfis-kc-yousmali.json",
+      "size": 1280,
+      "sha256": "ccdab21397a20551243881b467cd7a21016367234c1a17cbd22c95a58ac0a99c"
+    },
+    "kombiler/fondital/formentera-yogusmali.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/fondital/formentera-yogusmali.json",
+      "size": 1524,
+      "sha256": "6f09fba5574a49fafcf55f7ca522c097cd71aa8e60e78f25a449b38200d9b78e"
+    },
+    "kombiler/fondital/formentera.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/fondital/formentera.json",
+      "size": 1226,
+      "sha256": "88b316c7ddb75ecf2ef364210f511e8eae41accff15beb45c0b2ab83d77ee7be"
+    },
+    "kombiler/fondital/index.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/fondital/index.json",
+      "size": 600,
+      "sha256": "58ed12abf37f5e969b63fe2be0b7ce1c41b4bf4bbc9f3fe3382474e08e4b1498"
+    },
+    "kombiler/fondital/panarea.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/fondital/panarea.json",
+      "size": 701,
+      "sha256": "565bb3473905da8b2776453c4c8972fcd0135c0c387c345602a8a793106811d5"
+    },
+    "kombiler/hexel/index.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/hexel/index.json",
+      "size": 148,
+      "sha256": "7469e46f0462799168fcbdffde9968b819413edc72c0972a30b7fd9b4f73939d"
+    },
+    "kombiler/hexel/lina.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/hexel/lina.json",
+      "size": 979,
+      "sha256": "af328243a4d002b0fcde7de7d2bb8ecc709a30d7cda79539c8af423688cd61e1"
+    },
+    "kombiler/immergas/alpha-eco.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/immergas/alpha-eco.json",
+      "size": 1857,
+      "sha256": "bad28147f8fc95fd2a8aa7e0d5f5865ebe0674e05f205ee414ac1277c2e75e7d"
+    },
+    "kombiler/immergas/eolo-maior.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/immergas/eolo-maior.json",
+      "size": 916,
+      "sha256": "125c4d29c2710cc648cb5afe09c16fc05ce980365ecb0860f78c99c62dff44fb"
+    },
+    "kombiler/immergas/eolo-mini.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/immergas/eolo-mini.json",
+      "size": 1004,
+      "sha256": "3d5fe170a67eb0d68f8fd8ea7b4f29c18f32081dee868c608b94d2e652e52c5a"
+    },
+    "kombiler/immergas/eolo-star-eolo-mythos.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/immergas/eolo-star-eolo-mythos.json",
+      "size": 2553,
+      "sha256": "b187e311bdf4747d786af153a364d6c611345e815cf059eb89e3c7fe9c857877"
+    },
+    "kombiler/immergas/index.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/immergas/index.json",
+      "size": 883,
+      "sha256": "51006eb8247ee25208099ad0a2fca12a243da2610b198d9aa3a7fe20322f797c"
+    },
+    "kombiler/immergas/nike-star.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/immergas/nike-star.json",
+      "size": 1234,
+      "sha256": "090e75872d171588a43228fc18988eaa9b81f585b513c205620fa63cb5151257"
+    },
+    "kombiler/immergas/victrix-24-tt.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/immergas/victrix-24-tt.json",
+      "size": 1761,
+      "sha256": "347db4071d1051fa41526c3d141bc1868cc855f0f2f39fde26dfb0edd13993e5"
+    },
+    "kombiler/immergas/victrix-tera.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/immergas/victrix-tera.json",
+      "size": 1075,
+      "sha256": "0aed189e3763c6ff47cab92532e8ab83b26510f0fd2a45ea49fd58205ea1def7"
+    },
+    "kombiler/immergas/victrix.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/immergas/victrix.json",
+      "size": 1111,
+      "sha256": "3984ae1db12cb0958b2231fbc4b70a4d99db2df0f6c98326b958eabc1e0ead79"
+    },
+    "kombiler/kiturami/index.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/kiturami/index.json",
+      "size": 166,
+      "sha256": "6162a2ffe2356f2b8460ecf485a42e6a4eb125cf7c2de6a2accdd74f691343d1"
+    },
+    "kombiler/kiturami/kiturami.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/kiturami/kiturami.json",
+      "size": 598,
+      "sha256": "1d88354a2eeb63d14daff5b12e5e1b15e7302e582411c4d774361d7e088be084"
+    },
+    "kombiler/lambert/index.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/lambert/index.json",
+      "size": 389,
+      "sha256": "44ae8f97fd63a4eee2f09eead7e6a92d4c4776dc01ba96e9d7a7d1fa07c3aef4"
+    },
+    "kombiler/lambert/lambert-attivo.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/lambert/lambert-attivo.json",
+      "size": 1778,
+      "sha256": "f1ef71061a9a4449b62dc50a6417cc54a4948e6ae1b701aa2d5c3b7c06477328"
+    },
+    "kombiler/lambert/lambert-lpy-premix.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/lambert/lambert-lpy-premix.json",
+      "size": 3621,
+      "sha256": "f4841526e7b57becd9db72c205dab3bdb6e6f8db576cecd07881418e292bb293"
+    },
+    "kombiler/lambert/lambert-lx.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/lambert/lambert-lx.json",
+      "size": 1288,
+      "sha256": "f1f60ef2cb24f50de45ef2bc2839cc0906cbd40002d6a5e5625a8b68d4017698"
+    },
+    "kombiler/liebe/ecomix.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/liebe/ecomix.json",
+      "size": 1259,
+      "sha256": "5bc53ed9ab5b6419f23f16cef78d8acfb1819eb7b2de6057038eee718a46126a"
+    },
+    "kombiler/liebe/index.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/liebe/index.json",
+      "size": 153,
+      "sha256": "a456767e82f888b23defd604231156f201ca7c95d726723b0f8f092313142b6b"
+    },
+    "kombiler/maktek/condense.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/maktek/condense.json",
+      "size": 1728,
+      "sha256": "3bab43bcfa48f86e8eec0b74147818b1f6cea54b6a5c2126260a9c5a52b6277d"
+    },
+    "kombiler/maktek/epsilon.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/maktek/epsilon.json",
+      "size": 258,
+      "sha256": "944613730d6db4ee6460ffcce5f1a6eca805342a1c7bae749ca0695fb90b2856"
+    },
+    "kombiler/maktek/index.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/maktek/index.json",
+      "size": 448,
+      "sha256": "220ee5aa7e8720e23c6608c392d8cae87c385a88e6b75bc5f32bc70805807385"
+    },
+    "kombiler/maktek/ruby.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/maktek/ruby.json",
+      "size": 275,
+      "sha256": "f2499523dbff34c297875f3cd5cb1e43d8d809390c661558caf89cca85b18d0c"
+    },
+    "kombiler/maktek/shk20-smart-lcd.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/maktek/shk20-smart-lcd.json",
+      "size": 376,
+      "sha256": "4c84bd93dff50bba1810842bb4d4cc25a40d95f1a42f15bb31d6028a781ef7fe"
+    },
+    "kombiler/protherm/gepard-condens.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/protherm/gepard-condens.json",
+      "size": 2254,
+      "sha256": "0e86aedf0fb560e57175d6302e082be16f665a847f4791fd7271735fedd26912"
+    },
+    "kombiler/protherm/index.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/protherm/index.json",
+      "size": 940,
+      "sha256": "857009ff1d2e83fd9cf95457ad3b56d0043f7e0f02ca7b7adc00c5e36ddecd31"
+    },
+    "kombiler/protherm/jaguar-condens.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/protherm/jaguar-condens.json",
+      "size": 584,
+      "sha256": "fdab1ff3c5d45c8c4bdeade5389889c6729c19efd58a340c8c5c09059e0e7154"
+    },
+    "kombiler/protherm/leon.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/protherm/leon.json",
+      "size": 878,
+      "sha256": "ea2a2c2b23f65b9c88e9bcceeab63699f4f7e7437c49ebe085fd9368b1fa8746"
+    },
+    "kombiler/protherm/leopar.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/protherm/leopar.json",
+      "size": 844,
+      "sha256": "61b12fc34f617f39d260f8cd286814e37cce3a94513a9ea893882c8fc38a06bf"
+    },
+    "kombiler/protherm/leopard.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/protherm/leopard.json",
+      "size": 1586,
+      "sha256": "36fd86b511bba0327322a856751a863e7dfba2f2ebf81757e0801c431b9b47e1"
+    },
+    "kombiler/protherm/lynx-condens.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/protherm/lynx-condens.json",
+      "size": 10384,
+      "sha256": "a645b0190713f54abaf4598ba0c0ee44e617512b8d362bf274c6da9135b93563"
+    },
+    "kombiler/protherm/lynx.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/protherm/lynx.json",
+      "size": 1814,
+      "sha256": "fe01d4f0b2960746d4f1350b5955fe799ea921ca737e8b307f2188328152a39c"
+    },
+    "kombiler/protherm/panther.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/protherm/panther.json",
+      "size": 458,
+      "sha256": "7c114f8096a698a78fad83acbeaa624f642d18fdc613853c98bd1d9e67d3dc68"
+    },
+    "kombiler/protherm/puma-condens.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/protherm/puma-condens.json",
+      "size": 17148,
+      "sha256": "d1d9a4122b220d5a66865b9419e0df917926fdd7eb0d9b89064621b1a727dfb4"
+    },
+    "kombiler/sanica/energy-gold.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/sanica/energy-gold.json",
+      "size": 2488,
+      "sha256": "9d43ed315c6499545eaca3f425cf724d6649dd199f626f45481066a0d67aca5f"
+    },
+    "kombiler/sanica/index.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/sanica/index.json",
+      "size": 342,
+      "sha256": "5bb5359c6189ab7e7222244082bbdd73fc476ea00220cd89d6c7f4f0cae2a68f"
+    },
+    "kombiler/sanica/java.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/sanica/java.json",
+      "size": 2012,
+      "sha256": "9a95bf1c28234302d2fa4184a5306586ff8d225b2a261d2e7659ca37ff0e356f"
+    },
+    "kombiler/sanica/kral.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/sanica/kral.json",
+      "size": 2012,
+      "sha256": "c374696347c7c9e3d82b8ed1afd7ec51b719fa4ac09a183650b53c20bcf0332d"
+    },
+    "kombiler/sofbenler/airfel.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/sofbenler/airfel.json",
+      "size": 333,
+      "sha256": "ee6ef8d24fff687ab7b9817675a4a89909b95b833384d423f2917c81546c6630"
+    },
+    "kombiler/sofbenler/arcelik-7900.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/sofbenler/arcelik-7900.json",
+      "size": 517,
+      "sha256": "4fab8757ef8899b4ca9473878b619030eab42cc5e4992640c756c91b77f8b639"
+    },
+    "kombiler/sofbenler/arcelik-8000.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/sofbenler/arcelik-8000.json",
+      "size": 400,
+      "sha256": "58887c34c59895c91a0e5577ba85a7bad4e22bad4a9fee4c97406440d80fea1a"
+    },
+    "kombiler/sofbenler/arcelik-8100.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/sofbenler/arcelik-8100.json",
+      "size": 500,
+      "sha256": "e5eb5e96957e331cd31ab9687d6fce09c68389b6cc6c31ab113c666e52eef905"
+    },
+    "kombiler/sofbenler/ariston-next-sft-14.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/sofbenler/ariston-next-sft-14.json",
+      "size": 690,
+      "sha256": "a91771843938e277ed2e29b36e6cc00ed52a3735ec4b13d597fe662ec46f5db8"
+    },
+    "kombiler/sofbenler/armoni.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/sofbenler/armoni.json",
+      "size": 789,
+      "sha256": "fdc732af1442ed3a1d47cbef48b2f9798170cad66fea9dfcfd3dd7c5803df561"
+    },
+    "kombiler/sofbenler/baymak-bh11-bh13.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/sofbenler/baymak-bh11-bh13.json",
+      "size": 846,
+      "sha256": "f4440a9bcf6732118765f00b5d971a50a277ffd13012b96ec98918d52e088a8e"
+    },
+    "kombiler/sofbenler/beko-350-hs.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/sofbenler/beko-350-hs.json",
+      "size": 565,
+      "sha256": "f5a9c60e2bc7f326859d10d9df3337a134ca66eb2547ecda426c12c10c21aa72"
+    },
+    "kombiler/sofbenler/beko-b-250.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/sofbenler/beko-b-250.json",
+      "size": 424,
+      "sha256": "9c4994623fee64ad2bad2f43c29f915d2c8f8429beb81f5eab02f258210c3967"
+    },
+    "kombiler/sofbenler/berussa-12-bhs.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/sofbenler/berussa-12-bhs.json",
+      "size": 545,
+      "sha256": "3ec6597546b341d29a8aab543353fb3fdf9561713949aa47266ebe19f42f7200"
+    },
+    "kombiler/sofbenler/berussa-h16.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/sofbenler/berussa-h16.json",
+      "size": 400,
+      "sha256": "d96d58438d81ff2dc9add15686acd74d93b25138f4ab23bd35a141e42b87ebc9"
+    },
+    "kombiler/sofbenler/copa.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/sofbenler/copa.json",
+      "size": 430,
+      "sha256": "8ff656dde0665e2df82900edf35577bb5e79d2bee5953cc5dd18b6ae6faafc3c"
+    },
+    "kombiler/sofbenler/daxom-yogusmali.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/sofbenler/daxom-yogusmali.json",
+      "size": 1022,
+      "sha256": "3c874cde120e0be9e04fdaf130f27b073b1e3d963a43911d4feeba812d43c1c2"
+    },
+    "kombiler/sofbenler/daxom.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/sofbenler/daxom.json",
+      "size": 333,
+      "sha256": "68eee45cefb9c18dfa757c5ee6f2fd9e8cb68911e812a68e1d0e745e9f7bdb1f"
+    },
+    "kombiler/sofbenler/demirdokum.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/sofbenler/demirdokum.json",
+      "size": 1067,
+      "sha256": "c4a1d3bf0a20f2b6a40c7bc28d5f4ca2b68875ccba3a17f0adeefb4a3a9f9dfe"
+    },
+    "kombiler/sofbenler/dias.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/sofbenler/dias.json",
+      "size": 526,
+      "sha256": "00f97a44590ce542ca964963876d87155c89e2bf588ddbdb7b82b861655d73b1"
+    },
+    "kombiler/sofbenler/eca-22-hs-11.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/sofbenler/eca-22-hs-11.json",
+      "size": 2583,
+      "sha256": "7d9f2b8b9f3ae5160dc5b1bd4850570b1bf66b1dcd2261c774417450d99baa49"
+    },
+    "kombiler/sofbenler/eca-hgw-11.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/sofbenler/eca-hgw-11.json",
+      "size": 306,
+      "sha256": "ed11e2809042e1427868889e9cd587b954d9d782b1cea3a036e698fb50104793"
+    },
+    "kombiler/sofbenler/eca-phoenix.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/sofbenler/eca-phoenix.json",
+      "size": 1341,
+      "sha256": "3d88f4450f9da060dad98753848f4c726a27dd74224d65df83a74dc750cafc9d"
+    },
+    "kombiler/sofbenler/gold-therm.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/sofbenler/gold-therm.json",
+      "size": 545,
+      "sha256": "44d9ecf02ea6713b0b2cae46deb9ed21842015672073b284f4035fcbb7a61161"
+    },
+    "kombiler/sofbenler/index.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/sofbenler/index.json",
+      "size": 2764,
+      "sha256": "7500176683cd32e6a15133b0de905fbbb5bef0a005c65016e978156f0502374b"
+    },
+    "kombiler/sofbenler/opex.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/sofbenler/opex.json",
+      "size": 776,
+      "sha256": "fb89dadd9a9e19a16d2c3d477e50a80b7b033085cc1eeb7caf30f789fb02700b"
+    },
+    "kombiler/sofbenler/protherm.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/sofbenler/protherm.json",
+      "size": 1315,
+      "sha256": "b017367392fa729a90565a148a5ad0bc2456d26683c2c94aed726d65e66d51f4"
+    },
+    "kombiler/sofbenler/sunfire-micro.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/sofbenler/sunfire-micro.json",
+      "size": 930,
+      "sha256": "71d3130d70b12c3e0dd875ad104c8f81c7ab7fc593c72b014710a5a0b6098a25"
+    },
+    "kombiler/sofbenler/susler.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/sofbenler/susler.json",
+      "size": 690,
+      "sha256": "5e84cd0eae7d66102a6326ce9214447cc31a1e265b046ab46a6c3b43fb4b0c0c"
+    },
+    "kombiler/sofbenler/termodinamik.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/sofbenler/termodinamik.json",
+      "size": 528,
+      "sha256": "957624d1f1d4e31c36708ad4404f805c81d8cbb06f98c5098646dd411ffc405d"
+    },
+    "kombiler/sofbenler/vaillant.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/sofbenler/vaillant.json",
+      "size": 567,
+      "sha256": "bbdeaedd21ba68f5aed153564627646e4b4a552f06f27d22cd4796f5d6211623"
+    },
+    "kombiler/sofbenler/warmhaus-aquwa.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/sofbenler/warmhaus-aquwa.json",
+      "size": 1153,
+      "sha256": "417146f2c628dffdbf3f150a91dc39e9d0cc7786e285aabe1c826eb17fe57e2a"
+    },
+    "kombiler/susler/dorlion.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/susler/dorlion.json",
+      "size": 870,
+      "sha256": "ca7b24a24a228ca0a030fa76442c37271d039e7bbf41f1a0db862daa6ec07e1d"
+    },
+    "kombiler/susler/index.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/susler/index.json",
+      "size": 157,
+      "sha256": "36dfa6892df23ed872e9371b0ff8edb2faa49d16722022f9b538192683d42cdc"
+    },
+    "kombiler/termodinamik/bluetech.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/termodinamik/bluetech.json",
+      "size": 1435,
+      "sha256": "d7dea6bc3bca82a733c5f5805fce81c88f2db835a5e6b48bb5defa1d40025f44"
+    },
+    "kombiler/termodinamik/index.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/termodinamik/index.json",
+      "size": 453,
+      "sha256": "e3ad6c804ce44a1e418bd40f3c45860df41c3b0aacf8c9f4947ac985fb0e6d7d"
+    },
+    "kombiler/termodinamik/taurus.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/termodinamik/taurus.json",
+      "size": 782,
+      "sha256": "91b1d77a55cc88c44999e69890fc22ab74325daf56d2f4a4d4c69b6a691dfc79"
+    },
+    "kombiler/termodinamik/termoalu.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/termodinamik/termoalu.json",
+      "size": 1391,
+      "sha256": "eba37cabf3ed13831a68199e556bc467f32abfbde302939fb83ceff8175d3c0e"
+    },
+    "kombiler/termodinamik/termoeco.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/termodinamik/termoeco.json",
+      "size": 786,
+      "sha256": "b2fd32e06c83737761b2ec4822a1956e30b2550604093690978bebe735677742"
+    },
+    "kombiler/termostar/index.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/termostar/index.json",
+      "size": 166,
+      "sha256": "0134cae7d02f9a5b4751fbe77d56649b6d3b1a339ffea48f427eea04340d423f"
+    },
+    "kombiler/termostar/termostar.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/termostar/termostar.json",
+      "size": 798,
+      "sha256": "945652a61416135867e3081563a9be14cc750d68d8a8bbb455a13b002ffeade4"
+    },
+    "kombiler/termoteknik/index.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/termoteknik/index.json",
+      "size": 458,
+      "sha256": "a802582caf9d1fa4ab4febfd0ec37f4c24bbbc5fb27baaa19e1aa1419e9685e9"
+    },
+    "kombiler/termoteknik/logic.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/termoteknik/logic.json",
+      "size": 1584,
+      "sha256": "5ac5fdf174c30fc0ba4217fb79b5e4690273b86b683856a6a5790200d63d2993"
+    },
+    "kombiler/termoteknik/termoslim.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/termoteknik/termoslim.json",
+      "size": 280,
+      "sha256": "ca76c7fa2dc7a427cfd27ea302fbe9925c97b5b0623f1aeb6368b628759b2490"
+    },
+    "kombiler/termoteknik/termostel.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/termoteknik/termostel.json",
+      "size": 1610,
+      "sha256": "9c1a17e5b0ef7f57758b4662bf4f96e402a38d2c935b18d8e8d16c84ecb3df7d"
+    },
+    "kombiler/termoteknik/thermoplus.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/termoteknik/thermoplus.json",
+      "size": 808,
+      "sha256": "aa28972ccafc0adf63363bfabab09f0bad01aab7b30ca2bddf8370781e61b0fe"
+    },
+    "kombiler/thermex/index.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/thermex/index.json",
+      "size": 246,
+      "sha256": "2468658d126d652bced0d489ec57fb5f73d3ffa4249c197e90fac876c82640b6"
+    },
+    "kombiler/thermex/rigel.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/thermex/rigel.json",
+      "size": 3432,
+      "sha256": "ce9a8100ff63d9ac22dd0ec1b0936e68aae3115f6a428c21d8b5ae2b8d78b1e7"
+    },
+    "kombiler/thermex/sirius.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/thermex/sirius.json",
+      "size": 1139,
+      "sha256": "84d9d4f54eb95413cf143b05cd5e37782215f55027a560699591a03c83aed458"
+    },
+    "kombiler/unical/eve.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/unical/eve.json",
+      "size": 338,
+      "sha256": "8b064f3946ce5b403e0338cecf84e63a2ff669175d18333f10ecb21c6eac7127"
+    },
+    "kombiler/unical/idea.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/unical/idea.json",
+      "size": 448,
+      "sha256": "ea0266c82644ecc8a4dc2fce8cfec67860e31a033f3818d3ce33dfe8366924cf"
+    },
+    "kombiler/unical/index.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/unical/index.json",
+      "size": 322,
+      "sha256": "42a021517397e5782d13f2a3fef2df63d8787d6c5aa583ce59382d5b6800f8ee"
+    },
+    "kombiler/unical/xeta.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/unical/xeta.json",
+      "size": 448,
+      "sha256": "6bc1686849bef8437584d1cfc1ece5d85523a36dc639d45d61c4029208640449"
+    },
+    "kombiler/vaillant/atmotec.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/vaillant/atmotec.json",
+      "size": 8647,
+      "sha256": "f6d6802b99189587b9567721b8008461b3fee4652ee69e778d82d38d69586b7b"
+    },
+    "kombiler/vaillant/ecofit-start.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/vaillant/ecofit-start.json",
+      "size": 3027,
+      "sha256": "386be8125618820fcec9c2175b7769e94e132bfd8b80280df6947d05c510756b"
+    },
+    "kombiler/vaillant/ecotec-intro.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/vaillant/ecotec-intro.json",
+      "size": 9059,
+      "sha256": "de24d1af985c5f57400036f13180c0682586cd6cefc3bb36f4eb39a465705c78"
+    },
+    "kombiler/vaillant/ecotec-pro.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/vaillant/ecotec-pro.json",
+      "size": 5289,
+      "sha256": "e871a73ca3748b1cbb2e82ed630aaba9d4efce6473cb1f2cf2970d541558eb44"
+    },
+    "kombiler/vaillant/ecotec.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/vaillant/ecotec.json",
+      "size": 7764,
+      "sha256": "9fd80e3e20fa0c0da60f26d08c0ecd649cf8c10f1bcc8939a7046dceb22418e2"
+    },
+    "kombiler/vaillant/index.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/vaillant/index.json",
+      "size": 1044,
+      "sha256": "b5f27f7df7198882c23aa92a8d3fb8bb65d59c51d4781299e56d557a1240ae2e"
+    },
+    "kombiler/vaillant/turbotec-plus-pro.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/vaillant/turbotec-plus-pro.json",
+      "size": 10744,
+      "sha256": "5dccf05d02319fbdb20f81266d789b51b380b9eeb2def7db6ce36cb3c7e62c57"
+    },
+    "kombiler/vaillant/turbotec.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/vaillant/turbotec.json",
+      "size": 8649,
+      "sha256": "2d28de88a81ef0d91444c7fdbc4c1265ac1839c91868da4062acb8179e19d76f"
+    },
+    "kombiler/vaillant/vck.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/vaillant/vck.json",
+      "size": 3310,
+      "sha256": "835aab00716e7877e6259cf47c3770ff6e32c126f602a459300b011e18010eee"
+    },
+    "kombiler/vaillant/vuw-plus.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/vaillant/vuw-plus.json",
+      "size": 2702,
+      "sha256": "94c63f461fdf6a569706816bad1721e83bf4068b3cb28d062c3f685abc6403b1"
+    },
+    "kombiler/vaillant/vuw-pro.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/vaillant/vuw-pro.json",
+      "size": 3388,
+      "sha256": "5ceac5c87775b219e1b2ea733070bf4a14df8dc40d7ff186a166fe0cc60979c4"
+    },
+    "kombiler/vessen/condense.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/vessen/condense.json",
+      "size": 1788,
+      "sha256": "9bcc314dcdf0951577fa8a00adffabd5a22d13141fa92e0d9b976b3e0530987e"
+    },
+    "kombiler/vessen/index.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/vessen/index.json",
+      "size": 242,
+      "sha256": "a652fbe32f28290cd5e04e57c55f1b45af9594ac4a438caf18372359d1de98ee"
+    },
+    "kombiler/vessen/vx.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/vessen/vx.json",
+      "size": 1079,
+      "sha256": "94261747db580a2fc0aa0a89e83d7bd515bbc13e5356f355adfa85e778b4598b"
+    },
+    "kombiler/vestel/confy.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/vestel/confy.json",
+      "size": 4817,
+      "sha256": "8ba91a9b623ecc5d8a6260576e3c139d5b3a6214e98a963a83cf6c99335083f5"
+    },
+    "kombiler/vestel/index.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/vestel/index.json",
+      "size": 152,
+      "sha256": "8291738b1284ed26b765b145906ac42a22a021cab50915bde05f53803c27be0a"
+    },
+    "kombiler/viessmann/connect-trend.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/viessmann/connect-trend.json",
+      "size": 31817,
+      "sha256": "65e9ce98e01f4ceba518e2d2ce37ce3ec7056fa38f8b27985b340c09f94bf298"
+    },
+    "kombiler/viessmann/index.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/viessmann/index.json",
+      "size": 598,
+      "sha256": "98b6315a7ce8e90f27089a5a32b143d0d4a93123cb1db5a2dce5f0889465d596"
+    },
+    "kombiler/viessmann/vitodens-100.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/viessmann/vitodens-100.json",
+      "size": 2919,
+      "sha256": "7128a5db4b2bce0d4611f6a85a5c98f06dc62ef3319c9799209918e4dc9aee7c"
+    },
+    "kombiler/viessmann/vitodens-200-300.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/viessmann/vitodens-200-300.json",
+      "size": 12418,
+      "sha256": "873077eb7ec27e9eb5caa0a1cd21cdea9f5e4c3e1c172e5febac355916562707"
+    },
+    "kombiler/viessmann/vitodens-50.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/viessmann/vitodens-50.json",
+      "size": 4182,
+      "sha256": "425ceda66ab88ea7470b54f8b902764b7dd43022fecf4006c90cd57793e1c93a"
+    },
+    "kombiler/viessmann/vitopend100.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/viessmann/vitopend100.json",
+      "size": 6618,
+      "sha256": "24c640037f6cd6d630eaf75abada87ec1905952ef49afc8eaefc3814a9570066"
+    },
+    "kombiler/warmhaus/enerwa-plus.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/warmhaus/enerwa-plus.json",
+      "size": 7789,
+      "sha256": "06636fd92bfc98431bb75d783fa063a69cd88a5a3245d14af69799431a16c13f"
+    },
+    "kombiler/warmhaus/enerwa.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/warmhaus/enerwa.json",
+      "size": 3461,
+      "sha256": "1d3b74a5d46c24cbcdc1461e391d570f2a0f598fd814c383b084361439f2c976"
+    },
+    "kombiler/warmhaus/ewa.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/warmhaus/ewa.json",
+      "size": 5508,
+      "sha256": "607491ba8f98a3c47ea55eb618cf01e85679c61bce61fc9471230e1dda9b793a"
+    },
+    "kombiler/warmhaus/index.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/warmhaus/index.json",
+      "size": 896,
+      "sha256": "7ba5e6b1613844fa59a810b54ed58b4fa68ff1705b24308dee13c114701d07ea"
+    },
+    "kombiler/warmhaus/lawa-plus.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/warmhaus/lawa-plus.json",
+      "size": 2991,
+      "sha256": "f8d7b339256a0beb4e0c2989b04a6e951edca968eaae02f3ba68434715675c0f"
+    },
+    "kombiler/warmhaus/lawa.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/warmhaus/lawa.json",
+      "size": 3245,
+      "sha256": "ff688a590dfcdb57e4e3132015e2b4ab8119cf7d899732e277745afa63308462"
+    },
+    "kombiler/warmhaus/minerwa.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/warmhaus/minerwa.json",
+      "size": 8751,
+      "sha256": "e7496b2de4f7df312f083766d2e15afb496475d4a1f48d7edaa6936df7afc6d4"
+    },
+    "kombiler/warmhaus/priwa-plus.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/warmhaus/priwa-plus.json",
+      "size": 3361,
+      "sha256": "11a43c7d885bb6349186902553032cd08e1eff19506bbc2a5dcc190d2980c6eb"
+    },
+    "kombiler/warmhaus/priwa.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/warmhaus/priwa.json",
+      "size": 3351,
+      "sha256": "58413b95b0de880e8a3282ab12a6c00824d6a22875d264ed43ad9482fdbb9ef5"
+    },
+    "kombiler/warmhaus/wiva.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/kombiler/warmhaus/wiva.json",
+      "size": 10337,
+      "sha256": "6a901e404e668996874513c562e699a1e121a7f571c477d90b085f4dda2b6d7c"
+    },
+    "markalar/airfel.png": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/markalar/airfel.png",
+      "size": 6447,
+      "sha256": "596ef938d3c613f63b70469c4f44d1a6e1078c78101cc7db0c3a521aa8c8efc1"
+    },
+    "markalar/alarko.png": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/markalar/alarko.png",
+      "size": 14759,
+      "sha256": "7d2a6cd9857d4262f7af5a92e6cef7875a08f7e5d773db67bfa3b0e827c45297"
+    },
+    "markalar/altus.png": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/markalar/altus.png",
+      "size": 5964,
+      "sha256": "9a2eff7b6ced1a2d55f9bb97875e86354c402041c300c39b1d7fc539ef5a2762"
+    },
+    "markalar/arcelik.png": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/markalar/arcelik.png",
+      "size": 6443,
+      "sha256": "3df0c6cf508176db940b8a4b1b9f69ad53ac4dcb225660c502ffa0ad53194444"
+    },
+    "markalar/ariston.png": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/markalar/ariston.png",
+      "size": 3977,
+      "sha256": "2c7ca083612c7062525865415f9db6cd3628072c90c8f4d1dcd842effa26cfa9"
+    },
+    "markalar/as-royal.png": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/markalar/as-royal.png",
+      "size": 7291,
+      "sha256": "73449792f6d9d2a4349493a610ac005bcf37ff2173deea65e3d113bd2fe6d47d"
+    },
+    "markalar/auer.png": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/markalar/auer.png",
+      "size": 21997,
+      "sha256": "36052f525e30c9d91b5531afff0707996b823b950162e77d95aede730c211355"
+    },
+    "markalar/baykan.png": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/markalar/baykan.png",
+      "size": 18731,
+      "sha256": "3dfa889162d76007f4342c0f24c1b4c1b658602dd934c9d3d0ddba946fc5ad21"
+    },
+    "markalar/baymak.png": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/markalar/baymak.png",
+      "size": 26684,
+      "sha256": "5b1a749fc4a39986204da05541628538fdf32599cc4da897078e5797ef2e6c8a"
+    },
+    "markalar/beko.png": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/markalar/beko.png",
+      "size": 20041,
+      "sha256": "1486d84dc79a6080571323b3fd13c668dcdd246e552dfbe8d4c290ec4c9f32c1"
+    },
+    "markalar/beretta.png": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/markalar/beretta.png",
+      "size": 7826,
+      "sha256": "2816d9a3a74433ed9c82156f86de197e41e3a6eb4cf842dbb48a6b9a4cb284c3"
+    },
+    "markalar/berussa.png": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/markalar/berussa.png",
+      "size": 6984,
+      "sha256": "5e6d50dca58ee219bef84ddba1112b4b72a1913bc72ab930eb2efd883238564f"
+    },
+    "markalar/blyss.png": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/markalar/blyss.png",
+      "size": 46480,
+      "sha256": "5eb82f0e78f1ed5e5cb7fc5a029725b3837f25fe93db21a5a89e403fe61d18ad"
+    },
+    "markalar/bosch.png": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/markalar/bosch.png",
+      "size": 9079,
+      "sha256": "2d4c327fcb3a005c393034324ceb740dd985d5316a25ef52a9ea5eb6ec5e9536"
+    },
+    "markalar/buderus.png": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/markalar/buderus.png",
+      "size": 33883,
+      "sha256": "47aa7e41ecb67be399df76a449ba0bbf66ac5fca4ceace47459d0a6ba6ff7a4e"
+    },
+    "markalar/bugatti.png": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/markalar/bugatti.png",
+      "size": 10535,
+      "sha256": "e01dfc8079d9afbae0c49cf663795c7a0f598a8d984208dee18cc58f82664938"
+    },
+    "markalar/chaffoteaux.png": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/markalar/chaffoteaux.png",
+      "size": 8827,
+      "sha256": "cd4ddac5b225447278c00b0fbb1ba2a03535203471d4b24b7e0c18daebd1bb32"
+    },
+    "markalar/copa.png": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/markalar/copa.png",
+      "size": 18933,
+      "sha256": "5e9017f4d45364f45b1b9d75094acb1c11e4264fdebbe46f1d8d95de1d2909cb"
+    },
+    "markalar/daikin-daylux.png": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/markalar/daikin-daylux.png",
+      "size": 12320,
+      "sha256": "57caf0dee1bd3174bbf2f9ea8679c7d62a9c5fd980a3220517802f2eaa3716c6"
+    },
+    "markalar/daxom.png": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/markalar/daxom.png",
+      "size": 12851,
+      "sha256": "5fe41240a143fe6bd6dfca0d500f060449e77955e4f4cdd6364f2a1938fc655a"
+    },
+    "markalar/de-dietrich.png": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/markalar/de-dietrich.png",
+      "size": 11556,
+      "sha256": "09a5885ab9b9ae4259c45b29fde7267a1f2923e565caf35701a7198e95f02da8"
+    },
+    "markalar/demirdokum.png": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/markalar/demirdokum.png",
+      "size": 6320,
+      "sha256": "2e108614d8f5dad4ae0f116c16d762cb0f988a81e0cd71e8d2c63f38bc3b4b46"
+    },
+    "markalar/dizayn.png": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/markalar/dizayn.png",
+      "size": 24619,
+      "sha256": "88aa5c09c72b58401af49855fb35002ec7b94d75ac1c4cf66f821992dc2d9cd9"
+    },
+    "markalar/e-c-a.png": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/markalar/e-c-a.png",
+      "size": 5052,
+      "sha256": "147de270a4dcd1bb1b62afed6398bcc9ad01fe598dd9e16ce986be5633a0c968"
+    },
+    "markalar/ecodense.png": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/markalar/ecodense.png",
+      "size": 3544,
+      "sha256": "f6ac5a85ebf8dfe67de57c2239909a86d6ade79860544bec813986dbb291ecc8"
+    },
+    "markalar/emko.png": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/markalar/emko.png",
+      "size": 24098,
+      "sha256": "e216623c998d0b6c10ce6ae68a3307478edcb8bfd4ed4a72292ab0eb6ac955a2"
+    },
+    "markalar/etna.png": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/markalar/etna.png",
+      "size": 11600,
+      "sha256": "dabcd6fd324b973e71ba5f8574409f0b46f28a959fd50ae878bf5bacf0616a73"
+    },
+    "markalar/ferroli.png": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/markalar/ferroli.png",
+      "size": 20025,
+      "sha256": "d4659597f7cfcae12f55c46176f815f56133a06ab1b446d83607d125c14f9e96"
+    },
+    "markalar/fondital.png": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/markalar/fondital.png",
+      "size": 11695,
+      "sha256": "8ea54c5821c16058886e0bf6da2b931651630c82e41c15aaeb1061247e68bdae"
+    },
+    "markalar/hexel.png": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/markalar/hexel.png",
+      "size": 25621,
+      "sha256": "f32c0086b442a591491a65c682146fa3432f838aad2efdd53a61f5bd969b9245"
+    },
+    "markalar/immergas.png": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/markalar/immergas.png",
+      "size": 8788,
+      "sha256": "d6e553e4e29b4d20edc070bed859af34c77d8729640a76a6baea4aef97819373"
+    },
+    "markalar/index.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/markalar/index.json",
+      "size": 1802,
+      "sha256": "70e822d7de989b6006d57bc17b70ce98bfb4926c0e66afa1aa3336f11062ba28"
+    },
+    "markalar/kiturami.png": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/markalar/kiturami.png",
+      "size": 17989,
+      "sha256": "f019d372a9f5d70311888a2fbb4663d53f87f304be2c69e48e81019897021509"
+    },
+    "markalar/lambert.png": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/markalar/lambert.png",
+      "size": 16215,
+      "sha256": "9113f876fe1e56569cd7070fdc777e26cd78b202b8dbcff083f5e0edcbc35972"
+    },
+    "markalar/liebe.png": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/markalar/liebe.png",
+      "size": 10243,
+      "sha256": "b2377bdb409eddc287950f4a51b7d260c262341541725fb60b1fa26513964a47"
+    },
+    "markalar/maktek.png": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/markalar/maktek.png",
+      "size": 6968,
+      "sha256": "df601687fcc9868157553b9e099a15566b8bea3cdc5ebcd5296538cd42218557"
+    },
+    "markalar/protherm.png": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/markalar/protherm.png",
+      "size": 14287,
+      "sha256": "dab6eaa9af03c20714a9842def1ed2a693efbac1f9e66cb79d2d2f3ec8005047"
+    },
+    "markalar/sanica.png": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/markalar/sanica.png",
+      "size": 5502,
+      "sha256": "00103041bc235c8ada0e8f715df0fd04d39ecd8711ffd7578f20ba260418208b"
+    },
+    "markalar/susler.png": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/markalar/susler.png",
+      "size": 13653,
+      "sha256": "ed9be9d127ac11a6f26c47de093914c4f7cfeb34e0d1c56b6b7735e6059497f6"
+    },
+    "markalar/termodinamik.png": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/markalar/termodinamik.png",
+      "size": 20798,
+      "sha256": "3be3315b83f3f7a90a0e4a9c6d94e3b277a54c1f6ef233d6d4917e1b2066b8f9"
+    },
+    "markalar/termostar.png": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/markalar/termostar.png",
+      "size": 13258,
+      "sha256": "b5a6bb801bea3063812ea9591ded347844be1b8393f37a45c858a437589b3ee1"
+    },
+    "markalar/termoteknik.png": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/markalar/termoteknik.png",
+      "size": 13657,
+      "sha256": "eff3e44d900d1fd4766aa873818309692e13ae2355aa977e33ee25e537864075"
+    },
+    "markalar/thermex.png": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/markalar/thermex.png",
+      "size": 15979,
+      "sha256": "23b7bb5dd23e16914659069ccf6ecb0961aa8a5e894c7de51cad56cecbc4a9d7"
+    },
+    "markalar/unical.png": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/markalar/unical.png",
+      "size": 21036,
+      "sha256": "4b437c46e61c114adb1307f5ca69ffe96775dba3f97ef0f99cf64c45fc2bf9a4"
+    },
+    "markalar/vaillant.png": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/markalar/vaillant.png",
+      "size": 7601,
+      "sha256": "da50fdb2e28ad471283b0d12c027deddf5a64eb34492f03028b947df2eb20422"
+    },
+    "markalar/vessen.png": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/markalar/vessen.png",
+      "size": 8080,
+      "sha256": "075ef0e96e19b8cd3f9810cd2fdd7718533070630afd489619cc9487c4ad5796"
+    },
+    "markalar/vestel.png": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/markalar/vestel.png",
+      "size": 21759,
+      "sha256": "55ff8ad29d8aaa19b97065a5ae7503393350da8c7df55bfa514497d543dcc553"
+    },
+    "markalar/viessmann.png": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/markalar/viessmann.png",
+      "size": 10763,
+      "sha256": "47a9574ca8ea64f66f29e336c14b39d31441f6ae1edd7fbc31a0d79595bfc3be"
+    },
+    "markalar/warmhaus.png": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/markalar/warmhaus.png",
+      "size": 9918,
+      "sha256": "cc2bc085e315a2e8b9fd12ef7b1fdfc172f75b71c4ce0c4556c5b20d3190a75e"
+    },
+    "search-index.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/search-index.json",
+      "size": 312703,
+      "sha256": "52d650050b5bd1261c49c912b5ccd4e2e73d2e09d36699352e0f0c0dd7de9212"
+    },
+    "teknik-bilgiler/teknik-bilgiler/baymak-brotje-star-bridge-parametre-ayarlari.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/teknik-bilgiler/teknik-bilgiler/baymak-brotje-star-bridge-parametre-ayarlari.json",
+      "size": 269,
+      "sha256": "8e4db6cdeb67cc920f3129a227aeb4bf576c859289fe116a25eca1198070a03a"
+    },
+    "teknik-bilgiler/teknik-bilgiler/demirdokum-atron-oda-termostati-parametre.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/teknik-bilgiler/teknik-bilgiler/demirdokum-atron-oda-termostati-parametre.json",
+      "size": 1672,
+      "sha256": "5f1929365b7261d33c47f7064d94934d55b3a580ba86a6d0a1c0d2b9827627d7"
+    },
+    "teknik-bilgiler/teknik-bilgiler/demirdokum-neva-termostat-parametre-ayari.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/teknik-bilgiler/teknik-bilgiler/demirdokum-neva-termostat-parametre-ayari.json",
+      "size": 2202,
+      "sha256": "ff6e3ecb02d10d369eb3abc0477741a0ce46d968e4c512e175cb1d36d99fcdc9"
+    },
+    "teknik-bilgiler/teknik-bilgiler/index.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/teknik-bilgiler/teknik-bilgiler/index.json",
+      "size": 978,
+      "sha256": "fe62d1f6a689bd3a537716f670b89bd1d031afcb30777a75be14b080895ef40d"
+    },
+    "teknik-bilgiler/teknik-bilgiler/kombi-gaz-basinc-degerleri.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/teknik-bilgiler/teknik-bilgiler/kombi-gaz-basinc-degerleri.json",
+      "size": 1689,
+      "sha256": "5c31c7b4cc9d54c173289ab7cce746f7612a0ca3d01689f129ee2b70de772958"
+    },
+    "teknik-bilgiler/teknik-bilgiler/nitron-kombi-parametreleri.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/teknik-bilgiler/teknik-bilgiler/nitron-kombi-parametreleri.json",
+      "size": 1588,
+      "sha256": "d8f1d141419746d97b04dd92028b6b6810eeed8fe3be872c131a09a243d319f1"
+    },
+    "teknik-bilgiler/teknik-bilgiler/warmhause-ewa-parametreler.json": {
+      "url": "https://cdn.jsdelivr.net/gh/kedimuzafer/servisim-kombi-data@main/teknik-bilgiler/teknik-bilgiler/warmhause-ewa-parametreler.json",
+      "size": 251,
+      "sha256": "2ae566f6b54ec32c0e33d4a2bd621dc8ebb3736c9c9e6e3812acb0fdf78de42a"
+    }
+  }
+}

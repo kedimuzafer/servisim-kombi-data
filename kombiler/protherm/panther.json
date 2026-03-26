@@ -1,0 +1,8 @@
+{
+  "marka": "PROTHERM",
+  "model": "Panther",
+  "slug": "panther",
+  "ariza_kodu_sayisi": 0,
+  "ariza_kodlari": [],
+  "ham_icerik": "F0 Hata Kodu : Düşük su basınç problemi F1 Hata Kodu : Ateşleme arızası. F2 Hata Kodu : Kalorifer gidiş suyu sensör arızası. F3 Hata Kodu : Aşırı ısınma problemi. F4 Hata Kodu : Sıcak su sensör arızası. F5 Hata Kodu : Dış hava sensör arızası. F7 Hata Kodu : Kart Hatası yada Su Basınç Hatası"
+}

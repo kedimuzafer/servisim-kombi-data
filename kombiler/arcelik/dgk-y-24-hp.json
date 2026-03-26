@@ -1,0 +1,29 @@
+{
+  "marka": "ARÇELİK",
+  "model": "DGK Y 24 HP",
+  "slug": "dgk-y-24-hp",
+  "ariza_kodu_sayisi": 5,
+  "ariza_kodlari": [
+    {
+      "kod": "E01",
+      "aciklama": "Başarısız Ateşleme Arızası E02-F02 Arızası : Hatalı Alev Oluşumu E03 Arızası : Aşırı Isınma Arızası"
+    },
+    {
+      "kod": "F23",
+      "aciklama": "Baca Prosestat Arızası E08-E82 Arızası : İyonizasyon Arızası E09 Arızası : Gaz Valfi Arızası E12-E21"
+    },
+    {
+      "kod": "F25",
+      "aciklama": "Elektronik Kart Arızası F13 Arızası : Reset Kilitleme Arızası F22 Arızası : Düşük Voltaj Hatası F31"
+    },
+    {
+      "kod": "F32",
+      "aciklama": "Dış Hava Sensör Arızası F33 Arızası : Kullanım Suyu Sensör Arızası F37 Arızası : Düşük Su Basınç Pro"
+    },
+    {
+      "kod": "F59",
+      "aciklama": "Gaz Valfi Arızası"
+    }
+  ],
+  "ham_icerik": "E01 Arızası : Başarısız Ateşleme Arızası E02-F02 Arızası : Hatalı Alev Oluşumu E03 Arızası : Aşırı Isınma Arızası E04-E05-E06-F23 Arızası : Baca Prosestat Arızası E08-E82 Arızası : İyonizasyon Arızası E09 Arızası : Gaz Valfi Arızası E12-E21-F25 Arızası : Elektronik Kart Arızası F13 Arızası : Reset Kilitleme Arızası F22 Arızası : Düşük Voltaj Hatası F31 Arızası : Merkezi Isıtma Sensör Sorunu. F32 Arızası : Dış Hava Sensör Arızası F33 Arızası : Kullanım Suyu Sensör Arızası F37 Arızası : Düşük Su Basınç Problemi. F59 Arızası : Gaz Valfi Arızası"
+}

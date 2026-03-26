@@ -1,0 +1,29 @@
+{
+  "marka": "ARÇELİK",
+  "model": "DGK Y 20 LCD Yoğuşmalı",
+  "slug": "dgk-y-20-lcd-yogusmali",
+  "ariza_kodu_sayisi": 5,
+  "ariza_kodlari": [
+    {
+      "kod": "A01",
+      "aciklama": "Başarısız Ateşleme Problemi A02 Arızası : Hatalı Alev Oluşumu A03 Arızası : Aşırı Isınma Arızası A06"
+    },
+    {
+      "kod": "A15",
+      "aciklama": "Baca Prosestat Arızası Tekrarı F05 Arızası : Baca Prosestat Arızası F10 Arızası : Kalorifer Gidiş Se"
+    },
+    {
+      "kod": "F11",
+      "aciklama": "Kullanım Suyu Sensör Hatası F14 Arızası : Kalorifer Gidiş Sensör 2 Hatası F34 Arızası : Düşük Voltaj"
+    },
+    {
+      "kod": "F35",
+      "aciklama": "Şebeke Frekansı Anormal F37 Arızası : Düşük Su Basınç Problemi"
+    },
+    {
+      "kod": "F42",
+      "aciklama": "Isıtma Sensöründe Anormallik F43 Arızası : Eşanjör Koruması Devrede F50 Arızası : Modureg Arızası"
+    }
+  ],
+  "ham_icerik": "A01 Arızası : Başarısız Ateşleme Problemi A02 Arızası : Hatalı Alev Oluşumu A03 Arızası : Aşırı Isınma Arızası A06 Arızası : Ateş Kopması A15 Arızası : Baca Prosestat Arızası Tekrarı F05 Arızası : Baca Prosestat Arızası F10 Arızası : Kalorifer Gidiş Sensör 1 Hatası F11 Arızası : Kullanım Suyu Sensör Hatası F14 Arızası : Kalorifer Gidiş Sensör 2 Hatası F34 Arızası : Düşük Voltaj Hatası F35 Arızası : Şebeke Frekansı Anormal F37 Arızası : Düşük Su Basınç Problemi. F42 Arızası : Isıtma Sensöründe Anormallik F43 Arızası : Eşanjör Koruması Devrede F50 Arızası : Modureg Arızası"
+}

@@ -1,0 +1,8 @@
+{
+  "marka": "Şofbenler",
+  "model": "Termodinamik",
+  "slug": "termodinamik",
+  "ariza_kodu_sayisi": 0,
+  "ariza_kodlari": [],
+  "ham_icerik": "Termodinamik Şofben E0 Hatası : NTC Sensör Arızası Termodinamik Şofben E1 Hatası : Ateşleme Arızası Termodinamik Şofben E2 Hatası : Alev Yok Termodinamik Şofben E3 Hatası : Aşırı Isınma Termodinamik Şofben E5 Hatası : Fan yada Prosestad Arızası Termodinamik Şofben E7 Hatası : Gaz valfi Arızası Termodinamik Şofben Eb Hatası : Yanıltıcı Artık Alev"
+}

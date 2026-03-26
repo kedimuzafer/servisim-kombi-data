@@ -1,0 +1,49 @@
+{
+  "marka": "BAYMAK",
+  "model": "Energy Plus 240",
+  "slug": "energy-plus-240",
+  "ariza_kodu_sayisi": 10,
+  "ariza_kodlari": [
+    {
+      "kod": "E01",
+      "aciklama": "Ateşleme"
+    },
+    {
+      "kod": "E02",
+      "aciklama": "Aşırı"
+    },
+    {
+      "kod": "E03",
+      "aciklama": "Atık gaz, fan hatası F05"
+    },
+    {
+      "kod": "F05",
+      "aciklama": "Kalorifer"
+    },
+    {
+      "kod": "F06",
+      "aciklama": "Kullanım suyu"
+    },
+    {
+      "kod": "E10",
+      "aciklama": "Düşük su basıncı E25"
+    },
+    {
+      "kod": "E25",
+      "aciklama": "Aşırı ısınma E35"
+    },
+    {
+      "kod": "E35",
+      "aciklama": "Ateşleme hatası E80"
+    },
+    {
+      "kod": "E80",
+      "aciklama": "Anakart arızalı olabilir E97"
+    },
+    {
+      "kod": "E97",
+      "aciklama": "Düşük voltaj E98, E99"
+    }
+  ],
+  "ham_icerik": "E01 Arıza kodu : Ateşleme Hatası E02 Arıza Kodu : Aşırı Isınma E03 Arıza Kodu : Atık gaz, fan hatası F05 Arıza Kodu : Kalorifer NTC hatası F06 Arıza Kodu : Kullanım suyu NTC hatası E10 Arıza Kodu : Düşük su basıncı E25 Arıza Kodu : Aşırı ısınma E35 Arıza Kodu : Ateşleme hatası E80 Arıza Kodu : Anakart arızalı olabilir E97 Arıza Kodu : Düşük voltaj E98, E99 Arıza Kodları : Anakart arızalı olabilir"
+}

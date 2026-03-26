@@ -1,0 +1,57 @@
+{
+  "marka": "BAYMAK",
+  "model": "Luna Avant",
+  "slug": "luna-avant",
+  "ariza_kodu_sayisi": 12,
+  "ariza_kodlari": [
+    {
+      "kod": "E01",
+      "aciklama": "Ateşleme"
+    },
+    {
+      "kod": "F02",
+      "aciklama": "Hatalı"
+    },
+    {
+      "kod": "E03",
+      "aciklama": "Aşırı"
+    },
+    {
+      "kod": "E06",
+      "aciklama": "Baca"
+    },
+    {
+      "kod": "E08",
+      "aciklama": "İyonizasyon"
+    },
+    {
+      "kod": "E21",
+      "aciklama": "Anakart"
+    },
+    {
+      "kod": "F13",
+      "aciklama": "Reset"
+    },
+    {
+      "kod": "F22",
+      "aciklama": "Düşük"
+    },
+    {
+      "kod": "F31",
+      "aciklama": "Kalorifer Sensör Sorunu"
+    },
+    {
+      "kod": "F32",
+      "aciklama": "Dış Hava Sensör Sorunu"
+    },
+    {
+      "kod": "F33",
+      "aciklama": "Sıcak Su Sensör Sorunu"
+    },
+    {
+      "kod": "F37",
+      "aciklama": "Düşük Su Basıncı F59 Arızası : Gaz Valfi Sorunu"
+    }
+  ],
+  "ham_icerik": "E01 Arıza kodu : Ateşleme Hatası E02 -F02 Arıza Kodu : Hatalı Alev Oluşumu E03 Arıza Kodu : Aşırı Isınma E04 / E05 / E06 Arıza Kodu : Baca Sistem Hatası E08 Arıza kodu : İyonizasyon Hatası E09 Arıza kodu : Gaz Valfi Geri Besleme Hatası E12 / E21 Arıza kodu : Anakart Hatası F13 Arıza kodu : Reset Kilitlenmesi F22 Arıza kodu : Düşük Voltaj Hatası F31 Arızası : Kalorifer Sensör Sorunu. F32 Arızası : Dış Hava Sensör Sorunu. F33 Arızası : Sıcak Su Sensör Sorunu. F37 Arızası : Düşük Su Basıncı F59 Arızası : Gaz Valfi Sorunu.Kombide F59 hata kodu gaz grubu, gaz armatürü olarak da bilinen gaz valfinde sorun olduğunu gösterir. İlk olarak kombiyi birkaç kez resetlemeyi deneyin. Resetleme sonrasında sonuç alamıyorsanız eğer mutlaka servis çağırınız."
+}

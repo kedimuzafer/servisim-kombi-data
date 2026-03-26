@@ -1,0 +1,93 @@
+{
+  "marka": "DİZAYN",
+  "model": "Kombimix",
+  "slug": "kombimix",
+  "ariza_kodu_sayisi": 21,
+  "ariza_kodlari": [
+    {
+      "kod": "E04",
+      "aciklama": "Sıcak"
+    },
+    {
+      "kod": "E05",
+      "aciklama": "Kalorifer"
+    },
+    {
+      "kod": "E06",
+      "aciklama": "Ateşleme"
+    },
+    {
+      "kod": "E07",
+      "aciklama": "Limit"
+    },
+    {
+      "kod": "E08",
+      "aciklama": "İyonizasyon"
+    },
+    {
+      "kod": "E09",
+      "aciklama": "Pompa"
+    },
+    {
+      "kod": "E10",
+      "aciklama": "Harici"
+    },
+    {
+      "kod": "E12",
+      "aciklama": "Harici depo kullanımında sıcak su sensör sorunu E13"
+    },
+    {
+      "kod": "E13",
+      "aciklama": "Baca"
+    },
+    {
+      "kod": "E14",
+      "aciklama": "Baca"
+    },
+    {
+      "kod": "E17",
+      "aciklama": "Tesisat devresinde iki sensör için yüksek ısı farkı rE28"
+    },
+    {
+      "kod": "E28",
+      "aciklama": "Fazla"
+    },
+    {
+      "kod": "E37",
+      "aciklama": "Düşük voltaj sorunu E40"
+    },
+    {
+      "kod": "E40",
+      "aciklama": "Elektrikte"
+    },
+    {
+      "kod": "41",
+      "aciklama": "6 deneme sonrası gaz yokluğu hatası E42"
+    },
+    {
+      "kod": "E42",
+      "aciklama": "Düğme veya tuş sorunu E43"
+    },
+    {
+      "kod": "E62",
+      "aciklama": "Kalibrasyon ihtiyacı rE72"
+    },
+    {
+      "kod": "E72",
+      "aciklama": "Ateşlemede"
+    },
+    {
+      "kod": "E74",
+      "aciklama": "İkinci"
+    },
+    {
+      "kod": "E88",
+      "aciklama": "Anakart"
+    },
+    {
+      "kod": "E99",
+      "aciklama": "Sistem"
+    }
+  ],
+  "ham_icerik": "E02 Arıza Kodu : Su Basıncı Düşük E04 Arıza Kodu : Sıcak Su Sensör Hatası E05 Arıza Kodu : Kalorifer Sensör Hatası rE06 Arıza Kodu : Ateşleme Hatası rE07 Arıza Kodu : Limit Termostat Sorunu rE08 Arıza Kodu : İyonizasyon Hatası E09 Arıza Kodu : Pompa Arızası E10 Arıza Kodu : Harici Sensör Sorunu E11 Arıza Koda : Gaz Valfi Modülasyon Sorunu E12 Arıza Kodu : Harici depo kullanımında sıcak su sensör sorunu E13 Arıza Kodu : Baca Aşırı Sıcaklık Uyarısı E14 Arıza Kodu : Baca Sıcaklık Sensör Arızası E17 Arıza Kodu : Tesisat devresinde iki sensör için yüksek ısı farkı rE28 Arıza Kodu : Fazla İşlem Tekrarı E37 Arıza Kodu : Düşük voltaj sorunu E40 Arıza Kodu : Elektrikte Frekans Sorunu Re41 Arıza Kodu : 6 deneme sonrası gaz yokluğu hatası E42 Arıza Kodu : Düğme veya tuş sorunu E43 Arıza Kodu : Dış Hava Sensör Sorunu Re44 Arıza Kodu : Gaz Valfi Arızası E62 Arıza Kodu : Kalibrasyon ihtiyacı rE72 Arıza Kodu : Ateşlemede Sıcaklık Arızası E74 Arıza Kodu : İkinci Tesisat Sensör Hatası rE88 Arıza Kodu : Anakart Sorunu rE99 Arıza Kodu : Sistem Sorunu."
+}

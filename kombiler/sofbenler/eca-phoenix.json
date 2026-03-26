@@ -1,0 +1,8 @@
+{
+  "marka": "Şofbenler",
+  "model": "ECA Phoenix",
+  "slug": "eca-phoenix",
+  "ariza_kodu_sayisi": 0,
+  "ariza_kodlari": [],
+  "ham_icerik": "AL01 Hata Kodu : Alev Kaybı Hatası AL02 Hata Kodu : Aşırı Isınma Hatası AL06 Hata Kodu : NTC Hatası AL07 Hata Kodu : DHW Solar Sensör Hatası AL11 Hata Kodu : Gaz Vanası Parazit Hatası AL12 Hata Kodu : Gaz Vanası Kablo Hatası AL28 Hata Kodu : Sürekli Reset Hatası AL37 Hata Kodu : Düşük Voltaj Hatası AL40 Hata Kodu : Frekans Ölçüm Hatası AL41 Hata Kodu : Ardışık 6 seferden fazla arıza için alev kaybı AL42 Hata Kodu : Buton Arızası AL43 Hata Kodu : Opentherm Bağlantı Hatası AL44 Hata Kodu : Gaz Vanası İçin Alev Tetikleme Zaman Aşımı Hatası AL62 Hata Kodu : Kalibrasyon İsteği Hatası AL70 Hata Kodu : DHW Solar Sensör Aşırı Isınma Hatası AL71 Hata Kodu : Yüksek Sıcaklık Uyarısı AL72 Hata Kodu : NTC Ölçüm Hatası AL80 Hata Kodu : Gaz Valfi Sürücü Hatası AL81 Hata Kodu : İlk Kalkışta Yanma Sorunu AL82 Hata Kodu : Sürekli Kötü Yanma Sorunu AL83 Hata Kodu : Geçici Hatalı Yanma Uyarısı AL84 Hata Kodu : Geçici Yanma Hatası AL86 Hata Kodu : Fan Sensörü Hatası AL98 Hata Kodu : Yazılım Hatası AL99 Hata Kodu : Tanımlanamayan Hata FE Hata Kodu : Donma Koruma Hatası FX Hata Kodu : Uzun Süreli Çalışma Hatası"
+}

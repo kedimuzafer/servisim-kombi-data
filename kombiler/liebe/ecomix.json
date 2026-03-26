@@ -1,0 +1,8 @@
+{
+  "marka": "LİEBE",
+  "model": "Ecomix",
+  "slug": "ecomix",
+  "ariza_kodu_sayisi": 0,
+  "ariza_kodlari": [],
+  "ham_icerik": "E02 : Düşük tesisat basıncı E04 : Kullanım suyu sensör arızası E05 : Tesisat sensör arızası E14 : Baca sıcaklık sensör arızası E13 : Baca aşırı sıcaklık arızası гE06 : Ateşleme problemi rE07 : Emniyet termostatı arızası rE08 : İyonizasyon arızası E09 : Pompa arızası E10 : Harici sensör arızası E11 : Gaz valf modulasyon arızası E12 : Harici depo kullanımında kullanım suyu sensör arızası E17 : Tesisat devresinde iki sensör için aşırı fark rE28 : Fazla işlem tekrarı E37 : Çok düşük voltaj E40 : Elektrikte frekans arızası Re41 : Ateşlemenin 6 defa devreye girmemesi (gaz yok) E42 : Düğme yada tuş arızası E43 : Dış hava sensör arızası Re44 : Gaz valfi arızası Re E62 : Kalibrasyon ihtiyacı rE72 : Ateşlemede sıcaklık arızası E74 : Tesisattaki ikinci sensörün arızası rE88 : Elektronik kart arızası rE99 : Sistem arızası Ariza esnasında reset işareti olursa, reset düğmesine basarak çalıştırınız. rE işareti yanmaya devam ederse, kilitlenme olabilir. Bu durumda yaz-kış pozisyon düğmesine basarak kilitlenmeyi açabilirsiniz."
+}

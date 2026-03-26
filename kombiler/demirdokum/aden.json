@@ -1,0 +1,8 @@
+{
+  "marka": "DEMİRDÖKÜM",
+  "model": "Aden",
+  "slug": "aden",
+  "ariza_kodu_sayisi": 0,
+  "ariza_kodlari": [],
+  "ham_icerik": "1.Led (Yeşil) : Kombi Açık Olduğu Ve Kombide Elektrik Olduğunu Gösterir. 2.Led 30 °C : Tesisat Suyu Sensörü Arızası. 3.Led 40 °C :Kullanım Suyu Sensörü Arızası. 4.Led 50 °C : Dış Hava Sensörü Yada Fan Motoru Arızası Muhtemel. 5.Led 60 °C : Tesisat Suyu Basıncı Düşüktür.Kombinizin Altında Bulunan Doldurma Musluğunu Açarak Suyunu Tamamlayınız. 6.Led 70 °C : Prosestat Yada Baca Sensörü Arızası. Fanın kanatlarının temiz olduğundan veya bacanın çekişini emin olun Prosestatı veya baca sensörünü kontrol edin Anakartı kontrol edin 7.Led 80 °C : Aşırı Isı Sensörü Arızası. Tesisat ve radyatör vanalarının açık olduğundan emin olun Tesisat filtresinin temiz olduğundan emin olun Emniyet sensörünü resetleyin ve kontrol edin Pompayı kontrol edin Anakartı kontrol edin 8.Led 90 °C : Gaz Beslemesinde Yada İyonizasyonda Arıza Vardır. Tüm Işıklar yanıyor : Muhtemelen anakart arızası"
+}

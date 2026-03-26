@@ -1,0 +1,25 @@
+{
+  "marka": "TERMODİNAMİK",
+  "model": "Bluetech",
+  "slug": "bluetech",
+  "ariza_kodu_sayisi": 4,
+  "ariza_kodlari": [
+    {
+      "kod": "E0",
+      "aciklama": "Giriş suyu NTC hatası E1 Arızası : Düşük su basıncı E2 Arızası : Ateşleme veya alev kaybı hatası E3"
+    },
+    {
+      "kod": "E4",
+      "aciklama": "Kullanım suyu NTC hatası E6 Arızası : Atık gaz hatası E7 Arızası : Aşırı ısınma NORMAL EKRANLI MODEL"
+    },
+    {
+      "kod": "E1",
+      "aciklama": "Ateşleme Hatası E2 Arızası : Aşırı Isınma Hatası E3 Arızası : Fan veya Prosestat Hatası E4 Arızası :"
+    },
+    {
+      "kod": "E6",
+      "aciklama": "Sıcak Su Sensör Hatası E7 Arızası : Kalorifer Sensör Hatası E9 Arızası : Don Korması Aktif E10 Arıza"
+    }
+  ],
+  "ham_icerik": "GENİS EKRANLI MODEL E0 Arızası : Giriş suyu NTC hatası E1 Arızası : Düşük su basıncı E2 Arızası : Ateşleme veya alev kaybı hatası E3 Arızası : Kalorifer suyu NTC hatası E4 Arızası : Kullanım suyu NTC hatası E6 Arızası : Atık gaz hatası E7 Arızası : Aşırı ısınma NORMAL EKRANLI MODEL E1 Arızası : Ateşleme Hatası E2 Arızası : Aşırı Isınma Hatası E3 Arızası : Fan veya Prosestat Hatası E4 Arızası : DüşükSu Basıncı E6 Arızası : Sıcak Su Sensör Hatası E7 Arızası : Kalorifer Sensör Hatası E9 Arızası : Don Korması Aktif E10 Arızası : Eşanjör Bakım Zamanı"
+}

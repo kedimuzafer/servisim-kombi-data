@@ -1,0 +1,141 @@
+{
+  "marka": "VAILLANT",
+  "model": "ecoTEC PRO",
+  "slug": "ecotec-pro",
+  "ariza_kodu_sayisi": 33,
+  "ariza_kodlari": [
+    {
+      "kod": "F.00",
+      "aciklama": "Gidiş sensörü bağlantısı kopuk F.01"
+    },
+    {
+      "kod": "F.01",
+      "aciklama": "Dönüş sensörü bağlantısı kopuk F.10"
+    },
+    {
+      "kod": "F.10",
+      "aciklama": "Gidiş sensörü bağlantısı kısa devre F.11"
+    },
+    {
+      "kod": "F.11",
+      "aciklama": "Dönüş sensörü bağlantısı kısa devre F.20"
+    },
+    {
+      "kod": "F.20",
+      "aciklama": "Sıcaklık sınırlayıcı emniyet kapatması F.22"
+    },
+    {
+      "kod": "F.22",
+      "aciklama": "Yetersiz su emniyet kapatması F.23"
+    },
+    {
+      "kod": "F.23",
+      "aciklama": "Gdş/Dnş sıc.fark byk emniyet kapatması F.24"
+    },
+    {
+      "kod": "F.24",
+      "aciklama": "Sıcaklık artışı hızlı emniyet kapatması F.25"
+    },
+    {
+      "kod": "F.25",
+      "aciklama": "Atık gaz sıc. yüksek emniyet kapatması F.26"
+    },
+    {
+      "kod": "F.26",
+      "aciklama": "Gaz armatürü çalışmıyor F.27"
+    },
+    {
+      "kod": "F.27",
+      "aciklama": "Sahte alev algılaması emniyet kapatması F.28"
+    },
+    {
+      "kod": "F.28",
+      "aciklama": "Dev.giriş esnasında kapatma, ateşleme başarısız F.29"
+    },
+    {
+      "kod": "F.29",
+      "aciklama": "Çalışma esnasında kapatma, ateşleme başarısız F.32"
+    },
+    {
+      "kod": "F.32",
+      "aciklama": "Fan arızası F.49"
+    },
+    {
+      "kod": "F.49",
+      "aciklama": "e-bus arızası F.61"
+    },
+    {
+      "kod": "F.61",
+      "aciklama": "Gaz armatürü kumanda edilemiyor F.62"
+    },
+    {
+      "kod": "F.62",
+      "aciklama": "Gaz armatürü kapatma gecikmesi arızası F.63"
+    },
+    {
+      "kod": "F.63",
+      "aciklama": "EEPROM arızası F.64"
+    },
+    {
+      "kod": "F.64",
+      "aciklama": "Elektronik / sıcaklık sensörü arızası F.65"
+    },
+    {
+      "kod": "F.65",
+      "aciklama": "Elektronik sisteminde sıcaklık arızası F.67"
+    },
+    {
+      "kod": "F.67",
+      "aciklama": "Elektronik / alev arızası F.68"
+    },
+    {
+      "kod": "F.68",
+      "aciklama": "Alev algılama sinyali sabit değil arızası F.70"
+    },
+    {
+      "kod": "F.70",
+      "aciklama": "Geçersiz cihaz kodu (DSN) F.71"
+    },
+    {
+      "kod": "F.71",
+      "aciklama": "Gidiş suyu sıcaklık sensörü arızası F.72"
+    },
+    {
+      "kod": "F.72",
+      "aciklama": "Dönüş devresi sıcaklık sensörü arızası F.73"
+    },
+    {
+      "kod": "F.73",
+      "aciklama": "Su basıncı sensörü sinyali hatalı (çok düşük) F.74"
+    },
+    {
+      "kod": "F.74",
+      "aciklama": "Su basıncı sensörü sinyali hatalı (çok yüksek) F.75"
+    },
+    {
+      "kod": "F.75",
+      "aciklama": "Pompa arızası / su eksikliği F.77"
+    },
+    {
+      "kod": "F.77",
+      "aciklama": "Atık gaz klapesi / yoğuşma suyu pompası arızası F.78"
+    },
+    {
+      "kod": "F.78",
+      "aciklama": "Harici regler"
+    },
+    {
+      "kod": "F.83",
+      "aciklama": "NTC sıcaklık dalgalanması hatası F.84"
+    },
+    {
+      "kod": "F.84",
+      "aciklama": "NTC sıcaklık farkı tutarsız arızası F.85"
+    },
+    {
+      "kod": "F.85",
+      "aciklama": "NTC hatalı montaj arızası"
+    }
+  ],
+  "ham_icerik": "F.00 Arıza Kodu : Gidiş sensörü bağlantısı kopuk F.01 Arıza Kodu : Dönüş sensörü bağlantısı kopuk F.10 Arıza Kodu : Gidiş sensörü bağlantısı kısa devre F.11 Arıza Kodu : Dönüş sensörü bağlantısı kısa devre F.20 Arıza Kodu : Sıcaklık sınırlayıcı emniyet kapatması F.22 Arıza Kodu : Yetersiz su emniyet kapatması F.23 Arıza Kodu : Gdş/Dnş sıc.fark byk emniyet kapatması F.24 Arıza Kodu : Sıcaklık artışı hızlı emniyet kapatması F.25 Arıza Kodu : Atık gaz sıc. yüksek emniyet kapatması F.26 Arıza Kodu : Gaz armatürü çalışmıyor F.27 Arıza Kodu : Sahte alev algılaması emniyet kapatması F.28 Arıza Kodu : Dev.giriş esnasında kapatma, ateşleme başarısız F.29 Arıza Kodu : Çalışma esnasında kapatma, ateşleme başarısız F.32 Arıza Kodu : Fan arızası F.49 Arıza Kodu : e-bus arızası F.61 Arıza Kodu : Gaz armatürü kumanda edilemiyor F.62 Arıza Kodu : Gaz armatürü kapatma gecikmesi arızası F.63 Arıza Kodu : EEPROM arızası F.64 Arıza Kodu : Elektronik / sıcaklık sensörü arızası F.65 Arıza Kodu : Elektronik sisteminde sıcaklık arızası F.67 Arıza Kodu : Elektronik / alev arızası F.68 Arıza Kodu : Alev algılama sinyali sabit değil arızası F.70 Arıza Kodu : Geçersiz cihaz kodu (DSN) F.71 Arıza Kodu : Gidiş suyu sıcaklık sensörü arızası F.72 Arıza Kodu : Dönüş devresi sıcaklık sensörü arızası F.73 Arıza Kodu : Su basıncı sensörü sinyali hatalı (çok düşük) F.74 Arıza Kodu : Su basıncı sensörü sinyali hatalı (çok yüksek) F.75 Arıza Kodu : Pompa arızası / su eksikliği F.77 Arıza Kodu : Atık gaz klapesi / yoğuşma suyu pompası arızası F.78 Arıza Kodu : Harici regler KS çıkış sen.bağ.kopuk F.83 Arıza Kodu : NTC sıcaklık dalgalanması hatası F.84 Arıza Kodu : NTC sıcaklık farkı tutarsız arızası F.85 Arıza Kodu : NTC hatalı montaj arızası"
+}

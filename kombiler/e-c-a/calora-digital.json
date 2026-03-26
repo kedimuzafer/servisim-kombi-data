@@ -1,0 +1,29 @@
+{
+  "marka": "E.C.A.",
+  "model": "Calora ( Digital )",
+  "slug": "calora-digital",
+  "ariza_kodu_sayisi": 5,
+  "ariza_kodlari": [
+    {
+      "kod": "E1",
+      "aciklama": "Ateşleme arızası"
+    },
+    {
+      "kod": "E2",
+      "aciklama": "Hatalı Alev Oluşumu E3 Arızası : Aşırı sıcaklık kilitlenmesi sorunu E4 Arızası : Diferansiyel hava b"
+    },
+    {
+      "kod": "E5",
+      "aciklama": "Diferansiyel hava basınç anahtarı kapalı devre sorunu T1 Arızası : Aşırı Isınma Sorunu T3 Arızası :"
+    },
+    {
+      "kod": "T5",
+      "aciklama": "Sıcak Su Sensör Hatası T7 Arızası : Dış Hava Sensörü Arızası D1 Arızası : Alev Devresi Hatası C1 Arı"
+    },
+    {
+      "kod": "A1",
+      "aciklama": "Düşük Voltaj Hatası P1 Arızası : Düşük su basıncı arızası Y1 Arızası : Gaz Valfi Hatası"
+    }
+  ],
+  "ham_icerik": "E1 Arızası : Ateşleme arızası. E2 Arızası : Hatalı Alev Oluşumu E3 Arızası : Aşırı sıcaklık kilitlenmesi sorunu E4 Arızası : Diferansiyel hava basınç anahtarı kısa devre sorunu E5 Arızası : Diferansiyel hava basınç anahtarı kapalı devre sorunu T1 Arızası : Aşırı Isınma Sorunu T3 Arızası : Kalorifer sensörü arızası T5 Arızası : Sıcak Su Sensör Hatası T7 Arızası : Dış Hava Sensörü Arızası D1 Arızası : Alev Devresi Hatası C1 Arızası : Anakart ile iletişim sorunu A1 Arızası : Düşük Voltaj Hatası P1 Arızası : Düşük su basıncı arızası Y1 Arızası : Gaz Valfi Hatası"
+}

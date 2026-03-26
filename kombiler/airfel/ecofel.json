@@ -1,0 +1,8 @@
+{
+  "marka": "AIRFEL",
+  "model": "Ecofel",
+  "slug": "ecofel",
+  "ariza_kodu_sayisi": 0,
+  "ariza_kodlari": [],
+  "ham_icerik": "1. Yeşil led hızlı yanıp sönüyor, 2. kırmızı led yanıyor : Düşük Su Basıncı Sadece 2. kırmızı led yanıyor : Alev Yok 1.yeşil led ve 2.kırmızı led yanıyor : Emniyet termostadı kapaması. 2.kırmızı led ve 3.yeşil led yanıyor : Baca Sistemi Hatası 2.kırmızı led ve 3.yeşil led hızlı yanıp sönüyor : Kalorifer NTC arızası. 1.yeşil led ve 2.kırmızı led hızlı yanıp sönüyor : Sıcak su NTC arızası. 1.yeşil led ve 3.yeşil led hızlı yanıp sönüyor : Yanlış iyonizasyon sorunu. 3 led de yanıyor : Pompa blokajı 3.yeşil led hızlı yanıp sönüyor : Kalorifer sistemi talebi. 1.yeşil led hızlı yanıp sönüyor : Kullanım suyu talebi. 1.yeşil led yanıp sönüyor : Arıza değil 1.yeşil led ve 3.yeşil led yanıyor : Arıza değil 3.yeşil led yanıyor : Arıza değilNormal çalışma durumudur. Kombinin kış konumunda olup sıcak su musluğunun kapalı olduğunu yani sıcak suyun kullanılmadığını belirtir. 1.yeşil led yanıyor : Arıza değilNormal çalışma durumudur. Kombinin yaz konumunda yani sadece sıcak su konumunda olup musluğun açık vaziyette olduğunu ve sıcak su beklentisine yanıt alındığını belirtir. 3 led de yanmıyor : Arıza değilNormal çalışma durumudur. 3 ledin de yanmıyor olması kombinin yaz konumunda olup sıcak su talebinin olmadığını yani sıcak su musluğunun açık durumda olmadığını belirtir."
+}

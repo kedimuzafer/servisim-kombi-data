@@ -1,0 +1,16 @@
+{
+  "marka": "AUER",
+  "slug": "auer",
+  "modeller": [
+    {
+      "model": "Maximax",
+      "slug": "maximax",
+      "ariza_kodu_sayisi": 4
+    },
+    {
+      "model": "BC / HC",
+      "slug": "bc-hc",
+      "ariza_kodu_sayisi": 10
+    }
+  ]
+}

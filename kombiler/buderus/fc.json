@@ -1,0 +1,13 @@
+{
+  "marka": "BUDERUS",
+  "model": "FC",
+  "slug": "fc",
+  "ariza_kodu_sayisi": 1,
+  "ariza_kodlari": [
+    {
+      "kod": "E",
+      "aciklama": "Düşük Voltaj Hatası"
+    }
+  ],
+  "ham_icerik": "1 Arızası : Atık Gaz Sorunu 2 Arızası : Aşırı Isınma Sorunu 3 Arızası : Ateşleme Hatası 4 Arızası : Sirkülasyon Hatası 5 Arızası : Kullanım Suyu Aşırı Isınma 6 Arızası : İyonizasyon Hatası 7 Arızası : Hava Prosestat Hatası 8 Arızası : Anakart Sigorta Sorunu 9 Arızası : Anakart Hatası E Arızası : Düşük Voltaj Hatası"
+}

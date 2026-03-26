@@ -1,0 +1,8 @@
+{
+  "marka": "BAYMAK",
+  "model": "Falke",
+  "slug": "falke",
+  "ariza_kodu_sayisi": 0,
+  "ariza_kodlari": [],
+  "ham_icerik": "E01 Hata Kodu : Ateşleme Hatası E02 Hata Kodu : Aşırı ısı emniyet termostatı arızalı. E03 Hata Kodu : Baca Sistemi Arızası E05 Hata Kodu : Kalorifer NTC Sensör Hatası E06 Hata Kodu : Sıcak Kullanım suyu NTC arızası E10 - F37 Hata Kodu : Düşük Su Basıncı Hatası E25 Hata Kodu : Aşırı Isınma Problemi E35 Hata Kodu : Alev Yok Hatası"
+}

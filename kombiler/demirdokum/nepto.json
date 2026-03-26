@@ -1,0 +1,8 @@
+{
+  "marka": "DEMİRDÖKÜM",
+  "model": "Nepto",
+  "slug": "nepto",
+  "ariza_kodu_sayisi": 0,
+  "ariza_kodlari": [],
+  "ham_icerik": "F01 Aşırı ısınma hatası F02 Kullanım suyu NTC sensör hatası F03 Tesisat devresi gidiş NTC sensör hatası F04 İyonizasyon hatası F05 Prosestat / Baca arızası F06 Tesisat devresi dönüş NTC sensör hatası F07 Gaz valfi geri besleme hatası F08 Tesisat gidiş sıcaklığı 90 derece üzerinde F09 Prosestat kapalı hatası F10 Tesisat devresi su basınç hatası F11 Sirkülasyon hatası F12 Düşük voltaj hatası"
+}

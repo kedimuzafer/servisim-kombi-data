@@ -1,0 +1,21 @@
+{
+  "marka": "ALTUS",
+  "slug": "altus",
+  "modeller": [
+    {
+      "model": "AL 24 KH Plus",
+      "slug": "al-24-kh-plus",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "HK 20",
+      "slug": "hk-20",
+      "ariza_kodu_sayisi": 7
+    },
+    {
+      "model": "ALR 25 Premix",
+      "slug": "alr-25-premix",
+      "ariza_kodu_sayisi": 3
+    }
+  ]
+}

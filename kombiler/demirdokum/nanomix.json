@@ -1,0 +1,8 @@
+{
+  "marka": "DEMİRDÖKÜM",
+  "model": "Nanomix",
+  "slug": "nanomix",
+  "ariza_kodu_sayisi": 0,
+  "ariza_kodlari": [],
+  "ham_icerik": "Nanomix F0 Hata Kodu : Düşük su basıncı hatası Nanomix F1 Hata Kodu : Limit termostat hatası Nanomix F2 Hata Kodu : Kullanım suyu sensör arızası Nanomix F3 Hata Kodu :Tesisat gidiş ve dönüş suyu sıcaklık sensör problemi Nanomix F4 Hata Kodu : Ateşleme problemi Nanomix F5 Hata Kodu : Baca sıcaklık sensörü sorunu Nanomix F6 Hata Kodu : Dış ortam sensör sorunudur. Nanomix F8 Hata Kodu : Fan hızının limit dışında olduğu hata kodudur. Nanomix F9 Hata Kodu : Parametrenin yüklendiği hata kodudur. Nanomix FF Hata Kodu : Donanım/Topraklama/İşlemci sorunu"
+}

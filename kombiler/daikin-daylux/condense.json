@@ -1,0 +1,69 @@
+{
+  "marka": "DAIKIN - DAYLUX",
+  "model": "Condense",
+  "slug": "condense",
+  "ariza_kodu_sayisi": 15,
+  "ariza_kodlari": [
+    {
+      "kod": "LP",
+      "aciklama": "Düşük"
+    },
+    {
+      "kod": "HL",
+      "aciklama": "Aşırı"
+    },
+    {
+      "kod": "AF",
+      "aciklama": "Prosestat devrede değil"
+    },
+    {
+      "kod": "C",
+      "aciklama": "Ateşleme hatası veya brülör kontrol hatası G1 – 01"
+    },
+    {
+      "kod": "01",
+      "aciklama": "Gaz valfi modülasyon hatası A5"
+    },
+    {
+      "kod": "A5",
+      "aciklama": "Prosestat kontağı kapalı-kararsızlık hatası"
+    },
+    {
+      "kod": "HP",
+      "aciklama": "Yüksek su basıncı"
+    },
+    {
+      "kod": "FL",
+      "aciklama": "Baca gazı"
+    },
+    {
+      "kod": "CL",
+      "aciklama": "Reküperatör yoğuşma suyu hata tespiti"
+    },
+    {
+      "kod": "FE",
+      "aciklama": "Fan encoder sinyali hatası rb"
+    },
+    {
+      "kod": "2",
+      "aciklama": "İyonizasyon"
+    },
+    {
+      "kod": "4",
+      "aciklama": "Beklenmeyen"
+    },
+    {
+      "kod": "5",
+      "aciklama": "Gaz valfi geribesleme hatası 2 b6"
+    },
+    {
+      "kod": "6",
+      "aciklama": "Beklenmeyen gaz valfi geri besleme hatası"
+    },
+    {
+      "kod": "LE",
+      "aciklama": "Düşük voltaj hatası"
+    }
+  ],
+  "ham_icerik": "LP Arıza Kodu : Düşük Su Basıncı HL Arıza Kodu : Aşırı Isınma AF Arıza Kodu : Prosestat devrede değil Hb Arıza Kodu : CH dönüş NTC hatası db Arıza Kodu : Kullanım suyu NTC hatası bC Arıza Kodu : Ateşleme hatası veya brülör kontrol hatası G1 – 01 Arıza Kodu : Gaz valfi modülasyon hatası A5 Arıza Kodu : Prosestat kontağı kapalı-kararsızlık hatası Fr Arıza Kodu : Donma HP Arıza Kodu : Yüksek su basıncı Ht Arıza Kodu : CH gidiş NTC aşırı ısınma FL Arıza Kodu : Baca gazı NTC aşırı ısınma hatası CL Arıza Kodu : Reküperatör yoğuşma suyu hata tespiti FE Arıza Kodu : Fan encoder sinyali hatası rb Arıza Kodu : CH Dönüş NTC hatası Fb Arıza Kodu : Baca gazı NTC prob hatası b2 Arıza Kodu : İyonizasyon Bileşen Hatası b4 Arıza Kodu : Beklenmeyen İyonizasyon Hatası b3 Arıza Kodu : Gaz Valfi Geri besleme Hatası b5 Arıza Kodu : Gaz valfi geribesleme hatası 2 b6 Arıza Kodu : Beklenmeyen gaz valfi geri besleme hatası LE Arıza Kodu : Düşük voltaj hatası Fh Arıza Kodu : Yüksek baca gazı sıcaklığı uyarısı"
+}

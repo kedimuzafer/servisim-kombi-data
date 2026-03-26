@@ -1,0 +1,97 @@
+{
+  "marka": "VAILLANT",
+  "model": "EcoTEC",
+  "slug": "ecotec",
+  "ariza_kodu_sayisi": 22,
+  "ariza_kodlari": [
+    {
+      "kod": "F00",
+      "aciklama": "Kalorifer"
+    },
+    {
+      "kod": "F01",
+      "aciklama": "Kalorifer"
+    },
+    {
+      "kod": "F10",
+      "aciklama": "Kombinin peteklere yolladığı suyu ölçen bir"
+    },
+    {
+      "kod": "F13",
+      "aciklama": "Boyler sensörü kablo demetinin bağlantılarının kopuk olduğunu, kısa devre yaptığını ya da sensörde arıza meydana geldiğini gösteren koddur"
+    },
+    {
+      "kod": "F20",
+      "aciklama": "Vaillant ecotec kombide, atık gaz sıcaklığının olağan seviyenin üzerinde olduğunu belirten hata kodudur"
+    },
+    {
+      "kod": "F27",
+      "aciklama": "Ecotec kombide gaz armatürü kapalı fakat iyonlar alev algılıyor"
+    },
+    {
+      "kod": "F28",
+      "aciklama": "Ateşleme"
+    },
+    {
+      "kod": "F29",
+      "aciklama": "Kombi ateşleme yapıp devreye girdikten sonra alev kesiliyor ve kombi çalışır durumdan çıkıyor"
+    },
+    {
+      "kod": "F32",
+      "aciklama": "Kombilerde yanma olayı sonucu oluşan atık gazı dışarı atıp yanma için gerekli olan temiz havayı iç ortama alan fan motoru mevcuttur"
+    },
+    {
+      "kod": "F37",
+      "aciklama": "Kombinin ana parçalarından biri olan fan motorunun devir sayısında sapma yaşandığını belirten koddur"
+    },
+    {
+      "kod": "F43",
+      "aciklama": "Kombinin kablo demetinde kopukluk oluştuğunu veya kısa meydana geldiğini belirten hata kodudur"
+    },
+    {
+      "kod": "F49",
+      "aciklama": "Voltaj sorunu"
+    },
+    {
+      "kod": "F67",
+      "aciklama": "Bu arıza kodlarından herhangi bir tanesi göstergede belirdiği zaman ana kartın hasar gördüğünü anlayabiliriz"
+    },
+    {
+      "kod": "F71",
+      "aciklama": "Gidiş suyu sıcaklık"
+    },
+    {
+      "kod": "F73",
+      "aciklama": "Su basınç ntc sinyali (düşük durumda)"
+    },
+    {
+      "kod": "F74",
+      "aciklama": "Su basınç ntc sinyali (yüksek durumda)"
+    },
+    {
+      "kod": "F75",
+      "aciklama": "Pompa çalışırken basınç farkı algılanmıyor"
+    },
+    {
+      "kod": "F77",
+      "aciklama": "Yoğuşma suyu pompa sorunu"
+    },
+    {
+      "kod": "F78",
+      "aciklama": "Harici reglerde sıcak su çıkış ntc kesintisi"
+    },
+    {
+      "kod": "F83",
+      "aciklama": "Gidiş veya dönüş suyu sıcaklık ntc sinde sıcaklık değişimi"
+    },
+    {
+      "kod": "F84",
+      "aciklama": "Gidiş-dönüş suyu sıcaklık ntc si sıcaklık farkı tutarlı değil"
+    },
+    {
+      "kod": "F85",
+      "aciklama": "Gidiş veya dönüş suyu sıcaklık ntc si montajı yanlış"
+    }
+  ],
+  "ham_icerik": "EcoTEC F00 Arıza Kodu : Kalorifer Gidiş NTC Hatası EcoTEC F01 Arıza Kodu : Kalorifer Dönüş NTC Hatası EcoTEC F10 Arıza Kodu : Kombinin peteklere yolladığı suyu ölçen bir NTC sensör mevcuttur, ecotec kombi ekranında f10 arıza kodu veriyor ise bu sensörün de kısa devre olduğunu anlayabiliriz. EcoTEC F13 Arıza Kodu : Boyler sensörü kablo demetinin bağlantılarının kopuk olduğunu, kısa devre yaptığını ya da sensörde arıza meydana geldiğini gösteren koddur. EcoTEC F20 Arıza Kodu : Vaillant ecotec kombide, atık gaz sıcaklığının olağan seviyenin üzerinde olduğunu belirten hata kodudur. Dönüş yahut gidiş sensöründe, ateşleme soketinde veya ateşleme kablosunda sorun olabilir. EcoTEC F27 Arıza Kodu : Ecotec kombide gaz armatürü kapalı fakat iyonlar alev algılıyor. İyonizasyon elektrodunda arıza olabilir veya gaz ventilleri kaçırıyor olabilir. EcoTEC F28 Arıza Kodu : Ateşleme Hatası EcoTEC F29 Arıza Kodu : Kombi ateşleme yapıp devreye girdikten sonra alev kesiliyor ve kombi çalışır durumdan çıkıyor. Bu şekilde kombiden verim alınamaz. Kombiye gaz girişinde sorun yaşanıyor ya da gaz re sirkülasyonu sorunu oluşmuş olabilir. EcoTEC F32 Arıza Kodu : Kombilerde yanma olayı sonucu oluşan atık gazı dışarı atıp yanma için gerekli olan temiz havayı iç ortama alan fan motoru mevcuttur. Eğer kombide F32 arıza kodu mevcut ise fan motoru sıkışma yapmış, kablo demeti arızalanmış, elektronik kart veya Holl sensörde sorun yaşanabileceğini göstermektedir. EcoTEC F37 Arıza Kodu : Kombinin ana parçalarından biri olan fan motorunun devir sayısında sapma yaşandığını belirten koddur. Kombinin su seviyesi düşmüş olabilir. 1,5 bar da olması gerekir. Kontrol ediniz. Düşükse su seviyesini tamamlayınız. Eğer normal ise basınç sensöründe kısa devre, yahut sensör takılı olmayabilir. EcoTEC F42-F43 Arıza Kodu : Kombinin kablo demetinde kopukluk oluştuğunu veya kısa meydana geldiğini belirten hata kodudur. EcoTEC F49 Arıza Kodu : Voltaj sorunu. Voltajların düşük veya yüksek gelmesi sebebi ile bu sorun yaşanır. Bir süre kadar beklenmeli eğer düzelme olmuyorsa anakart arızalı olabilir EcoTEC F61 Arıza Kodu : Gaz Valfi Arızası Gaz armatörüne gitmekte olan kablo demetinde sorun olduğunda, gaz armatörü veya elektronik kart arızalı olduğunda bu sorun yaşanabilir. EcoTEC F62 Arıza Kodu : Gaz Valfi Arızası Kombi gaz valfi kapanması gerekirken kapanmıyor ise ya da kapatmada gecikme yaşanıyor ise ekranda bu arıza kodu belirir. Sorun gaz armatörü ya da elektronik kart ile alakalı olabilir. EcoTEC F60-F63-F64-F65-F67 Arıza Kodu : Bu arıza kodlarından herhangi bir tanesi göstergede belirdiği zaman ana kartın hasar gördüğünü anlayabiliriz. EcoTEC F71 Arıza Kodu : Gidiş suyu sıcaklık NTC arızası. Gidiş suyu sıcaklık NTC sensörü sabit bir değer bildirdiği zaman, sensör arızalı olduğu zaman, gidiş suyu borusu doğru dayanmadığı zaman bu sorun yaşanır. EcoTEC F73 Arıza Kodu : Su basınç ntc sinyali (düşük durumda) Su basınç sensöründe kısa devre durumu varsa, kesinti durumu ya da besleme hattında kısa devre durumu varsa bu sorun yaşanabilir. EcoTEC F74 Arıza Kodu : Su basınç ntc sinyali (yüksek durumda) Su basınç sensörüne giden kablo bağlantılarında kısa devre varsa veya su basınç sensöründe dahili bir sorun mevcut ise bu sorun yaşanabilir. EcoTEC F75 Arıza Kodu : Pompa çalışırken basınç farkı algılanmıyor. Böyle bir sorunla karşılaştığınız zaman önce kombinin su basıncına bakın. Basınç değeri 1 ila 2 bar arasında olmalıdır. Basınç düşükse eğer mutlaka kombiye su basma işlemi uygulayın. Su basma işleminden sonra arıza düzelmezse ya da su basıncı ideal konumda ise su basınç sensöründe ya da devir daim pompasında sorun olabilir. EcoTEC F77 Arıza Kodu : Yoğuşma suyu pompa sorunu. Kombi atık gaz klapesi geri bildirimi olmadığı zaman ya da yoğuşma suyu pompası arızalı olduğu zaman cihaz ekranında beliren arıza kodudur. EcoTEC F78 Arıza Kodu : Harici reglerde sıcak su çıkış ntc kesintisi. Sıcak su sensörünün köprülenmediğini belirten arıza kodudur. EcoTEC F83 Arıza Kodu : Gidiş veya dönüş suyu sıcaklık ntc sinde sıcaklık değişimi. Bu arıza durumunda ilk olarak, kombi su basıncını kontrol edin. Kombi su basınç değeri 1 ila 2 bar arasında olmalıdır. Basıncı düşük görürseniz mutlaka su basma işlemi uygulayın. Su basma işlemini yaptınız ama arıza devam etmekte ise ya da basınç ideal konumda ise; gidiş veya dönüş suyu sıcaklık ntc sinde çok küçük sıcaklık farkı kaydettiğini veya bir değişiklik kaydetmediğini belirten bir arıza durumudur. EcoTEC F84 Arıza Kodu : Gidiş-dönüş suyu sıcaklık ntc si sıcaklık farkı tutarlı değil. EcoTEC F85 Arıza Kodu : Gidiş veya dönüş suyu sıcaklık ntc si montajı yanlış."
+}

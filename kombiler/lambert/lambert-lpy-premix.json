@@ -1,0 +1,109 @@
+{
+  "marka": "LAMBERT",
+  "model": "Lambert LPY / Premix",
+  "slug": "lambert-lpy-premix",
+  "ariza_kodu_sayisi": 25,
+  "ariza_kodlari": [
+    {
+      "kod": "E01",
+      "aciklama": "Başarısız"
+    },
+    {
+      "kod": "E02",
+      "aciklama": "Yanlış"
+    },
+    {
+      "kod": "E03",
+      "aciklama": "Aşırı"
+    },
+    {
+      "kod": "E05",
+      "aciklama": "Atık"
+    },
+    {
+      "kod": "E08",
+      "aciklama": "Anakart veya"
+    },
+    {
+      "kod": "E15",
+      "aciklama": "Sensör sıcaklık değişim hatası E16"
+    },
+    {
+      "kod": "E16",
+      "aciklama": "Dönüş sıcaklık sensör kilitlenme hatası E17"
+    },
+    {
+      "kod": "E17",
+      "aciklama": "Çıkış sıcaklık sensör kilitlenme hatası E18"
+    },
+    {
+      "kod": "E33",
+      "aciklama": "Dönüş sıcaklık sensörü arızası E35"
+    },
+    {
+      "kod": "E35",
+      "aciklama": "Çıkış sıcaklık sensörü arızası F13"
+    },
+    {
+      "kod": "F13",
+      "aciklama": "Reset"
+    },
+    {
+      "kod": "F34",
+      "aciklama": "Düşük voltaj F37"
+    },
+    {
+      "kod": "F37",
+      "aciklama": "Düşük"
+    },
+    {
+      "kod": "F39",
+      "aciklama": "Dış hava sensör hatası F40"
+    },
+    {
+      "kod": "F40",
+      "aciklama": "Yüksek su basıncı F41"
+    },
+    {
+      "kod": "F41",
+      "aciklama": "Otomatik doldurma devrede F42"
+    },
+    {
+      "kod": "F42",
+      "aciklama": "Otomatik doldurma tamamlanamadı F43"
+    },
+    {
+      "kod": "F43",
+      "aciklama": "Otomatik doldurma sonrası düşük su basıncı F47"
+    },
+    {
+      "kod": "F47",
+      "aciklama": "Su basınç anahtarı bağlı değil F50"
+    },
+    {
+      "kod": "F50",
+      "aciklama": "Sıcak su boyler sensör arızası F51"
+    },
+    {
+      "kod": "F51",
+      "aciklama": "PT1000 sensör arızası F52"
+    },
+    {
+      "kod": "F52",
+      "aciklama": "Kullanım suyu sensör arızası F53"
+    },
+    {
+      "kod": "F53",
+      "aciklama": "Ana eşanjör ısı sigortası arızası F81"
+    },
+    {
+      "kod": "F81",
+      "aciklama": "Sensör test arızası"
+    },
+    {
+      "kod": "F25",
+      "aciklama": "Elektronik Kart Hatası E15 Arıza Kodu : Sensör sıcaklık değişim hatası E16 Arıza Kodu : Dönüş sıcakl"
+    }
+  ],
+  "ham_icerik": "E01 Arıza Kodu : Başarısız Ateşleme E02 Arıza Kodu : Yanlış Alev Hatası E03 Arıza Kodu : Aşırı Isınma Problemi E05 Arıza Kodu : Atık Gaz Sistemi Hatası E08 Arıza Kodu : Anakart veya İyonizasyon Hatası E09 Arıza Kodu : Gaz Valfi Arızası E12/E21/F25 Arızası : Elektronik Kart Hatası E15 Arıza Kodu : Sensör sıcaklık değişim hatası E16 Arıza Kodu : Dönüş sıcaklık sensör kilitlenme hatası E17 Arıza Kodu : Çıkış sıcaklık sensör kilitlenme hatası E18 Arıza Kodu : NTC Sensör test hatası E33 Arıza Kodu : Dönüş sıcaklık sensörü arızası E35 Arıza Kodu : Çıkış sıcaklık sensörü arızası F13 Arıza Kodu : Reset Kilitlenmesi F34 Arıza Kodu : Düşük voltaj F37 Arıza Kodu : Düşük Su Basıncı F39 Arıza Kodu : Dış hava sensör hatası F40 Arıza Kodu : Yüksek su basıncı F41 Arıza Kodu : Otomatik doldurma devrede F42 Arıza Kodu : Otomatik doldurma tamamlanamadı F43 Arıza Kodu : Otomatik doldurma sonrası düşük su basıncı F47 Arıza Kodu : Su basınç anahtarı bağlı değil F50 Arıza Kodu : Sıcak su boyler sensör arızası F51 Arıza Kodu : PT1000 sensör arızası F52 Arıza Kodu : Kullanım suyu sensör arızası F53 Arıza Kodu : Ana eşanjör ısı sigortası arızası F81 Arıza Kodu : Sensör test arızası"
+}
