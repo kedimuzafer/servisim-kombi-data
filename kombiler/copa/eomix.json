@@ -2,7 +2,77 @@
   "marka": "COPA",
   "model": "Eomix",
   "slug": "eomix",
-  "ariza_kodu_sayisi": 0,
-  "ariza_kodlari": [],
-  "ham_icerik": "Copa Eomix E01 Arıza Kodu İyonizasyon Arızası Copa Eomix E03 Arıza Kodu Tesisat Sensör Arızası Copa Eomix E04 Arıza Kodu Kullanım Suyu Sensörü Arızası Copa Eomix E06 Arıza Kodu Tesisat Devresinde Aşırı Sıcaklık Copa Eomix E08 Arıza Kodu Su Basınç Problemi Copa Eomix E09 Arıza Kodu Aşırı Isınma Termostat Arızası Copa Eomix E10 Arıza Kodu Yüksek Su Basıncı Arızası Copa Eomix E17 Arıza Kodu Baca Sensörü Arızası Copa Eomix E45 Arıza Kodu Baca Sensörü Arızası Copa Eomix E24 Arıza Kodu Tesisat Dönüş Sensörü Arızası Copa Eomix E25 Arıza Kodu Donma Güvenliği Copa Eomix E30 Arıza Kodu Fan Sinyal Arızası Copa Eomix E40 Arıza Kodu Anormal Fan Hızı Tespiti Copa Eomix E41 Arıza Kodu Brülör Yanma Hatası Copa Eomix E42 Arıza Kodu İyonizasyon Arızası Copa Eomix E44 Arıza Kodu Gaz Valfi Arızası"
+  "ariza_kodu_sayisi": 16,
+  "ariza_kodlari": [
+    {
+      "kod": "E01",
+      "aciklama": "İyonizasyon Arızası"
+    },
+    {
+      "kod": "E03",
+      "aciklama": "Tesisat Sensör Arızası"
+    },
+    {
+      "kod": "E04",
+      "aciklama": "Kullanım Suyu Sensörü Arızası"
+    },
+    {
+      "kod": "E06",
+      "aciklama": "Tesisat Devresinde Aşırı Sıcaklık"
+    },
+    {
+      "kod": "E08",
+      "aciklama": "Su Basınç Problemi"
+    },
+    {
+      "kod": "E09",
+      "aciklama": "Aşırı Isınma Termostat Arızası"
+    },
+    {
+      "kod": "E10",
+      "aciklama": "Yüksek Su Basıncı Arızası"
+    },
+    {
+      "kod": "E17",
+      "aciklama": "Baca Sensörü Arızası"
+    },
+    {
+      "kod": "E45",
+      "aciklama": "Baca Sensörü Arızası"
+    },
+    {
+      "kod": "E24",
+      "aciklama": "Tesisat Dönüş Sensörü Arızası"
+    },
+    {
+      "kod": "E25",
+      "aciklama": "Donma Güvenliği"
+    },
+    {
+      "kod": "E30",
+      "aciklama": "Fan Sinyal Arızası"
+    },
+    {
+      "kod": "E40",
+      "aciklama": "Anormal Fan Hızı Tespiti"
+    },
+    {
+      "kod": "E41",
+      "aciklama": "Brülör Yanma Hatası"
+    },
+    {
+      "kod": "E42",
+      "aciklama": "İyonizasyon Arızası"
+    },
+    {
+      "kod": "E44",
+      "aciklama": "Gaz Valfi Arızası"
+    }
+  ],
+  "ham_icerik": "Copa Eomix E01 Arıza Kodu İyonizasyon Arızası Copa Eomix E03 Arıza Kodu Tesisat Sensör Arızası Copa Eomix E04 Arıza Kodu Kullanım Suyu Sensörü Arızası Copa Eomix E06 Arıza Kodu Tesisat Devresinde Aşırı Sıcaklık Copa Eomix E08 Arıza Kodu Su Basınç Problemi Copa Eomix E09 Arıza Kodu Aşırı Isınma Termostat Arızası Copa Eomix E10 Arıza Kodu Yüksek Su Basıncı Arızası Copa Eomix E17 Arıza Kodu Baca Sensörü Arızası Copa Eomix E45 Arıza Kodu Baca Sensörü Arızası Copa Eomix E24 Arıza Kodu Tesisat Dönüş Sensörü Arızası Copa Eomix E25 Arıza Kodu Donma Güvenliği Copa Eomix E30 Arıza Kodu Fan Sinyal Arızası Copa Eomix E40 Arıza Kodu Anormal Fan Hızı Tespiti Copa Eomix E41 Arıza Kodu Brülör Yanma Hatası Copa Eomix E42 Arıza Kodu İyonizasyon Arızası Copa Eomix E44 Arıza Kodu Gaz Valfi Arızası",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:22Z"
+  }
 }

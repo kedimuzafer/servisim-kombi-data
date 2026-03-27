@@ -2,7 +2,297 @@
   "marka": "VIESSMANN",
   "model": "Vitodens 200 - 300",
   "slug": "vitodens-200-300",
-  "ariza_kodu_sayisi": 0,
-  "ariza_kodlari": [],
-  "ham_icerik": "Vitotronic kontrol ünitesine sahip 200 ve 300 serisi duvar tipi gaz kazanları için arıza kodları Sistem özellikleri Arıza nedeni Ölçü 10 Dış sıcaklık 0 °C'ymiş gibi ayarlanır Kısa devre, dış sıcaklık sensörü Dış sıcaklık sensörünü kontrol edin 18 Dış sıcaklık 0 °C'ymiş gibi ayarlanır Kurşun kopması, dış sıcaklık sensörü Dış sıcaklık sensörünü kontrol edin 19 Dış sıcaklık 0 °C'ymiş gibi ayarlanır RF dış sıcaklık sensörü iletişiminin kesilmesi (RF dış sıcaklık sensörü, KM-BUS ile kablosuz baz istasyonu, kablosuz baz istasyonu veya kablosuz tekrarlayıcı hatalı veya arızalı) Kablosuz bağlantıyı kontrol edin (RF dış sıcaklık sensörünü ve kablosuz tekrarlayıcıyı kazanın yakınına yerleştirin). KM-BUS ile kablosuz baz istasyonunu kontrol edin. Dış sıcaklık sensörünün ve kablosuz tekrarlayıcının oturumunu kapatın, ardından tekrar açın. RF dış sıcaklık sensörünü değiştirin. Kablosuz tekrarlayıcıyı değiştirin. Kablosuz baz istasyonunu değiştirin 20 Akış sıcaklık sensörü olmadan düzenler (düşük kayıplı başlık) Kısa devre, sistem akış sıcaklık sensörü Düşük kayıplı başlık sensörünü kontrol edin 28 Akış sıcaklık sensörü olmadan düzenler (düşük kayıplı başlık) Kurşun kopması, sistem akış sıcaklık sensörü Düşük kayıplı başlık sensörünü kontrol edin. Düşük kayıplı başlık sensörü bağlı değilse, kod 52:0'ı ayarlayın 30 Brülör kilitlendi Kısa devre, kazan suyu sıcaklık sensörü Kazan suyu sıcaklık sensörlerini kontrol edin 38 Brülör kilitlendi Kurşun kırılması, kazan suyu sıcaklık sensörü Kazan suyu sıcaklık sensörlerini kontrol edin 40 Mikser kapatılıyor Kısa devre, akış sıcaklık sensörü, ısıtma devresi 2 (karıştırıcı ile) Akış sıcaklık sensörünü kontrol edin 44 Mikser kapatılıyor Kısa devre, akış sıcaklık sensörü, ısıtma devresi 3 (karıştırıcı ile) Akış sıcaklık sensörünü kontrol edin 48 Mikser kapatılıyor Kısa devre, akış sıcaklık sensörü, ısıtma devresi 2 (karıştırıcı ile) Akış sıcaklık sensörünü kontrol edin 50 Kazan tarafından DHW ısıtması yok Kısa devre, silindir sıcaklık sensörü Silindir sıcaklık sensörünü kontrol edin 58 DHW ısıtması yok Kazan tarafından DHW ısıtması yok Silindir sıcaklık sensörünü kontrol edin 90 Normal çalışma Kısa devre, sıcaklık sensörü Güneş kontrol modülündeki sensörü kontrol edin 91 Normal çalışma Kısa devre, sıcaklık sensörü Güneş kontrol modülündeki sensörü kontrol edin 92 Güneş enerjili DHW ısıtması yok Kısa devre, kolektör sıcaklık sensörü Solar kontrol modülündeki sıcaklık sensörünü veya Vitosolik üzerindeki sensörü kontrol edin 93 Normal çalışma Kısa devre, kolektör dönüş sıcaklık sensörü Vitosolik üzerindeki S3 bağlantısındaki sıcaklık sensörünü kontrol edin 94 Güneş enerjili DHW ısıtması yok Kısa devre, silindir sıcaklık sensörü Güneş kontrol modülündeki sıcaklık sensörü 98 Normal çalışma Kurşun kırılması, sıcaklık sensörü Güneş kontrol modülündeki sensörü kontrol edin 99 Normal çalışma Kurşun kırılması, sıcaklık sensörü Güneş kontrol modülündeki sensörü kontrol edin 1A Brülör kilitlendi Akış sensörü 1, sol (fiş 163) arızalı Sensörü değiştirin 1b Brülör kilitlendi Akış sensörü 2, sağ (soket 163A) arızalı Sensörü değiştirin 1F Brülör kilitlendi Diferansiyel akış hızı çok büyük Isı eşanjörünü yıkayarak temizleyin 4C Mikser kapatılıyor Kurşun kopması, akış sıcaklık sensörü, ısıtma devresi 3 (mikser ile) Akış sıcaklık sensörünü kontrol edin 9A Güneş enerjili DHW ısıtması yok Kurşun kırılması, kolektör sıcaklık sensörü Solar kontrol modülündeki sıcaklık sensörünü veya Vitosolik üzerindeki sensörü kontrol edin 9b Normal çalışma Kurşun kopması, kolektör dönüş sıcaklık sensörü Vitosolik üzerindeki S3 bağlantısındaki sıcaklık sensörünü kontrol edin 9C Güneş enerjili DHW ısıtması yok Kurşun kırılması, silindir sıcaklık sensörü Solar kontrol modülündeki sıcaklık sensörünü veya Vitosolik üzerindeki sensörü kontrol edin 9E Normal çalışma Solar devrede akış yok veya akış hızı çok düşük veya sıcaklık sınırlayıcı yanıt verdi Solar devre pompasını ve solar devreyi kontrol edin. Arıza mesajını onaylayın 9F Normal çalışma Güneş kontrol modülü veya Vitosolik arızası Güneş kontrol modülünü veya Vitosolic'i değiştirin A3 Brülör kilitlendi Baca gazı sıcaklık sensörü yanlış yerleştirilmiş Baca gazı sıcaklık sensörünü doğru takın A4 Normal çalışma Maks. sistem basıncı aşıldı Sistem basıncını kontrol edin (maks. sistem basıncı 6 bar). Diyaframlı basınç genleşme kabının işlevini ve boyutunu kontrol edin. Isıtma sistemini havalandırın A7 Teslimat koşullarına göre normal çalışma Programlama ünitesi arızalı Programlama ünitesini değiştirin b0 Brülör kilitlendi Kısa devre, baca gazı sıcaklık sensörü Baca gazı sıcaklık sensörünü kontrol edin b1 Teslimat koşullarına göre normal çalışma İletişim hatası, programlama ünitesi Bağlantıları kontrol edin ve gerekirse programlama ünitesini değiştirin b5 Teslimat koşullarına göre normal çalışma Dahili arıza Kontrol ünitesini değiştirin b7 Brülör kilitlendi Arıza, kazan kodlama kartı Kazan kodlama kartını takın veya arızalıysa değiştirin b8 Brülör kilitlendi Kurşun kırılması, baca gazı sıcaklık sensörü Baca gazı sıcaklık sensörünü kontrol edin bA Karıştırıcı 20 °C akış sıcaklığına ayarlanır İletişim hatası, ısıtma devresi 2 için uzatma kiti (mikser ile) Uzatma kiti bağlantılarını ve kodunu kontrol edin bb Karıştırıcı 20 °C akış sıcaklığına ayarlanır İletişim hatası, ısıtma devresi 3 için uzatma kiti (mikser ile) Uzatma kiti bağlantılarını ve kodunu kontrol edin bC Uzaktan kumanda olmadan normal çalışma İletişim hatası, Vitotrol uzaktan kumanda, ısıtma devresi 1 (mikser olmadan) Bağlantıları, kabloyu ve \"Isıtma devresi\" grubundaki \"A0\" kodlama adresini ve uzaktan kumanda ünitesindeki DIP anahtarını kontrol edin. Kablosuz uzaktan kumandalarda: iletim yolu bağlantılarını kontrol edin; uzaktan kumandayı ve kablosuz tekrarlayıcıyı kazanın yakınına yerleştirin. Kablosuz baz istasyonuna KM-BUS bağlantısını kontrol edin. Kablosuz bileşenleri değiştirin bd Uzaktan kumanda olmadan normal çalışma İletişim hatası, Vitotrol uzaktan kumanda, ısıtma devresi 2 (mikser ile) Bağlantıları, kabloyu ve \"Isıtma devresi\" grubundaki \"A0\" kodlama adresini ve uzaktan kumanda ayarlarını kontrol edin. Kablosuz uzaktan kumandalarda: iletim yolu bağlantılarını kontrol edin; uzaktan kumandayı ve kablosuz tekrarlayıcıyı kazanın yakınına yerleştirin. Kablosuz baz istasyonuna KM-BUS bağlantısını kontrol edin. Kablosuz bileşenleri değiştirin bE Uzaktan kumanda olmadan normal çalışma İletişim hatası, Vitotrol uzaktan kumanda, ısıtma devresi 3 (mikser ile) Bağlantıları, kabloyu ve \"Isıtma devresi\" grubundaki \"A0\" kodlama adresini ve uzaktan kumanda ayarlarını kontrol edin. Kablosuz uzaktan kumandalarda: iletim yolu bağlantılarını kontrol edin; uzaktan kumandayı ve kablosuz tekrarlayıcıyı kazanın yakınına yerleştirin. Kablosuz baz istasyonuna KM-BUS bağlantısını kontrol edin. Kablosuz bileşenleri değiştirin bF Normal çalışma Yanlış LON iletişim modülü LON iletişim modülünü değiştirin C1 Normal çalışma İletişim hatası, EA1 uzantısı Bağlantıları kontrol edin C2 Normal çalışma İletişim hatası, solar kontrol modülü veya Vitosolic Güneş kontrol modülünü veya Vitosolik'i kontrol edin C3 Normal çalışma İletişim hatası, AM1 uzantısı Bağlantıları kontrol edin C4 Normal çalışma İletişim hatası, OpenTherm uzantısı OpenTherm uzantısını kontrol edin C5 Normal çalışma, maks. pompa hızı İletişim hatası, değişken hızlı pompa KM-BUS pompasını kontrol edin Cd Normal çalışma İletişim hatası, Vitocom 100 (KM-BUS) Bağlantıları, Vitocom 100'ü ve \"Genel\"/1 grubundaki \"95\" kodlama adresini kontrol edin CF Normal çalışma İletişim hatası, LON iletişim modülü LON iletişim modülünü değiştirin d6 Normal çalışma EA1 uzantısındaki DE1 girişi bir arıza bildirir Etkilenen cihazdaki arızanın giderilmesi d7 Normal çalışma EA1 uzantısındaki DE2 girişi bir arıza bildirir Etkilenen cihazdaki arızanın giderilmesi d8 Normal çalışma EA1 uzantısındaki DE3 girişi bir arıza bildirir Etkilenen cihazdaki arızanın giderilmesi dA Oda etkisi olmadan normal çalışma Kısa devre, oda sıcaklık sensörü, ısıtma devresi 1 (mikser olmadan) Oda sıcaklık sensörünü, ısıtma devresi 1'i kontrol edin db Oda etkisi olmadan normal çalışma Kısa devre, oda sıcaklık sensörü, ısıtma devresi 2 (mikser ile) Oda sıcaklık sensörünü, ısıtma devresi 2'yi kontrol edin dC Oda etkisi olmadan normal çalışma Kısa devre, oda sıcaklık sensörü, ısıtma devresi 3 (mikser ile) Oda sıcaklık sensörünü, ısıtma devresini 3 kontrol edin dd Oda etkisi olmadan normal çalışma Kurşun kopması, oda sıcaklığı sensörü, ısıtma devresi 1 (karıştırıcı olmadan) Oda sıcaklık sensörünü, ısıtma devresi 1'i ve uzaktan kumanda ayarlarını kontrol edin dE Oda etkisi olmadan normal çalışma Kurşun kopması, oda sıcaklığı sensörü, ısıtma devresi 2 (karıştırıcılı) Oda sıcaklık sensörünü, ısıtma devresi 2'yi ve uzaktan kumanda ayarlarını kontrol edin dF Oda etkisi olmadan normal çalışma Kurşun kopması, oda sıcaklığı sensörü, ısıtma devresi 3 (karıştırıcılı) Oda sıcaklık sensörünü, ısıtma devresini 3 ve uzaktan kumanda ayarlarını kontrol edin E0 Normal çalışma Harici LON abone hatası Bağlantıları ve LON abonelerini kontrol edin E3 Brülör arıza durumunda Kalibrasyon sırasında ısı transferi çok düşük. Sıcaklık sınırlayıcı kapandı Yeterli ısı transferi sağlayın. Sıfırlama düğmesine basın R E4 Brülör kilitlendi Arıza, 24 V besleme gerilimi Kontrol ünitesini değiştirin E5 Brülör kilitlendi Alev amplifikatörü arızası Kontrol ünitesini değiştirin Eb Brülör arıza durumunda Kalibrasyon sırasında tekrarlanan alev kaybı İyonizasyon elektrodu ile brülör gazlı bez grubu arasındaki boşluğu kontrol edin. Gaz tipinin tahsisini kontrol edin. Baca sistemini kontrol edin; gerekirse baca gazı resirkülasyonunu çıkarın. Sıfırlama düğmesine basın R EC Brülör arıza durumunda Kalibrasyon sırasında parametre hatası Sıfırlama düğmesine R basın veya kazan kodlama kartını değiştirin ve ardından sıfırlama düğmesine R basın Ed Brülör arıza durumunda Dahili arıza Kontrol ünitesini değiştirin F0 Brülör kilitlendi Dahili arıza Kontrol ünitesini değiştirin F1 Brülör arıza durumunda Baca gazı sıcaklığı sınırı aştı Isıtma sistemi dolum seviyesini kontrol edin. Sistemi havalandırın. Baca sistemi soğuduktan sonra sıfırlama düğmesine R basın F2 Brülör arıza durumunda Kazan suyu sıcaklık sensörü yanıt verdi Isıtma sistemi dolum seviyesini kontrol edin. Sirkülasyon pompasını kontrol edin. Sistemi havalandırın. Kazan suyu sıcaklık sensörünü ve bağlantı kablolarını kontrol edin. Sıfırlama düğmesine basın R F6 Brülör arıza durumunda Kazan suyu sıcaklık sensörlerinin sıcaklık değerleri birbirinden çok farklı Kazan suyu sıcaklık sensörlerini değiştirin F8 Brülör arıza durumunda Yakıt valfi geç kapanıyor Gaz solenoid valfini kontrol edin. Her iki kontrol yolunu da kontrol edin. Sıfırlama düğmesine basın R FF Brülör tıkalı veya arıza durumunda Dahili arıza veya sıfırlama düğmesi R bloke Cihazı yeniden başlatın. Cihaz yeniden başlatılmazsa kontrol ünitesini değiştirin"
+  "ariza_kodu_sayisi": 71,
+  "ariza_kodlari": [
+    {
+      "kod": "10",
+      "aciklama": "Dış sıcaklık 0 °C'ymiş gibi ayarlanır Kısa devre, dış sıcaklık sensörü Dış sıcaklık sensörünü kontrol edin"
+    },
+    {
+      "kod": "18",
+      "aciklama": "Dış sıcaklık 0 °C'ymiş gibi ayarlanır Kurşun kopması, dış sıcaklık sensörü Dış sıcaklık sensörünü kontrol edin"
+    },
+    {
+      "kod": "19",
+      "aciklama": "Dış sıcaklık 0 °C'ymiş gibi ayarlanır RF dış sıcaklık sensörü iletişiminin kesilmesi Kablosuz bağlantıyı kontrol edin. KM-BUS ile kablosuz baz istasyonunu kontrol edin. Dış sıcaklık sensörünün ve kablosuz tekrarlayıcının oturumunu kapatın, ardından tekrar açın. RF dış sıcaklık sensörünü değiştirin. Kablosuz tekrarlayıcıyı değiştirin. Kablosuz baz istasyonunu değiştirin"
+    },
+    {
+      "kod": "20",
+      "aciklama": "Akış sıcaklık sensörü olmadan düzenler (düşük kayıplı başlık) Kısa devre, sistem akış sıcaklık sensörü Düşük kayıplı başlık sensörünü kontrol edin"
+    },
+    {
+      "kod": "28",
+      "aciklama": "Akış sıcaklık sensörü olmadan düzenler (düşük kayıplı başlık) Kurşun kopması, sistem akış sıcaklık sensörü Düşük kayıplı başlık sensörünü kontrol edin. Düşük kayıplı başlık sensörü bağlı değilse, kod 52:0'ı ayarlayın"
+    },
+    {
+      "kod": "30",
+      "aciklama": "Brülör kilitlendi Kısa devre, kazan suyu sıcaklık sensörü Kazan suyu sıcaklık sensörlerini kontrol edin"
+    },
+    {
+      "kod": "38",
+      "aciklama": "Brülör kilitlendi Kurşun kırılması, kazan suyu sıcaklık sensörü Kazan suyu sıcaklık sensörlerini kontrol edin"
+    },
+    {
+      "kod": "40",
+      "aciklama": "Mikser kapatılıyor Kısa devre, akış sıcaklık sensörü, ısıtma devresi 2 (karıştırıcı ile) Akış sıcaklık sensörünü kontrol edin"
+    },
+    {
+      "kod": "44",
+      "aciklama": "Mikser kapatılıyor Kısa devre, akış sıcaklık sensörü, ısıtma devresi 3 (karıştırıcı ile) Akış sıcaklık sensörünü kontrol edin"
+    },
+    {
+      "kod": "48",
+      "aciklama": "Mikser kapatılıyor Kısa devre, akış sıcaklık sensörü, ısıtma devresi 2 (karıştırıcı ile) Akış sıcaklık sensörünü kontrol edin"
+    },
+    {
+      "kod": "50",
+      "aciklama": "Kazan tarafından DHW ısıtması yok Kısa devre, silindir sıcaklık sensörü Silindir sıcaklık sensörünü kontrol edin"
+    },
+    {
+      "kod": "58",
+      "aciklama": "DHW ısıtması yok Kazan tarafından DHW ısıtması yok Silindir sıcaklık sensörünü kontrol edin"
+    },
+    {
+      "kod": "90",
+      "aciklama": "Normal çalışma Kısa devre, sıcaklık sensörü Güneş kontrol modülündeki sensörü kontrol edin"
+    },
+    {
+      "kod": "91",
+      "aciklama": "Normal çalışma Kısa devre, sıcaklık sensörü Güneş kontrol modülündeki sensörü kontrol edin"
+    },
+    {
+      "kod": "92",
+      "aciklama": "Güneş enerjili DHW ısıtması yok Kısa devre, kolektör sıcaklık sensörü Solar kontrol modülündeki sıcaklık sensörünü veya Vitosolik üzerindeki sensörü kontrol edin"
+    },
+    {
+      "kod": "93",
+      "aciklama": "Normal çalışma Kısa devre, kolektör dönüş sıcaklık sensörü Vitosolik üzerindeki S3 bağlantısındaki sıcaklık sensörünü kontrol edin"
+    },
+    {
+      "kod": "94",
+      "aciklama": "Güneş enerjili DHW ısıtması yok Kısa devre, silindir sıcaklık sensörü Güneş kontrol modülündeki sıcaklık sensörü"
+    },
+    {
+      "kod": "98",
+      "aciklama": "Normal çalışma Kurşun kırılması, sıcaklık sensörü Güneş kontrol modülündeki sensörü kontrol edin"
+    },
+    {
+      "kod": "99",
+      "aciklama": "Normal çalışma Kurşun kırılması, sıcaklık sensörü Güneş kontrol modülündeki sensörü kontrol edin"
+    },
+    {
+      "kod": "1A",
+      "aciklama": "Brülör kilitlendi Akış sensörü 1, sol (fiş 163) arızalı Sensörü değiştirin"
+    },
+    {
+      "kod": "1b",
+      "aciklama": "Brülör kilitlendi Akış sensörü 2, sağ (soket 163A) arızalı Sensörü değiştirin"
+    },
+    {
+      "kod": "1F",
+      "aciklama": "Brülör kilitlendi Diferansiyel akış hızı çok büyük Isı eşanjörünü yıkayarak temizleyin"
+    },
+    {
+      "kod": "4C",
+      "aciklama": "Mikser kapatılıyor Kurşun kopması, akış sıcaklık sensörü, ısıtma devresi 3 (mikser ile) Akış sıcaklık sensörünü kontrol edin"
+    },
+    {
+      "kod": "9A",
+      "aciklama": "Güneş enerjili DHW ısıtması yok Kurşun kırılması, kolektör sıcaklık sensörü Solar kontrol modülündeki sıcaklık sensörünü veya Vitosolik üzerindeki sensörü kontrol edin"
+    },
+    {
+      "kod": "9b",
+      "aciklama": "Normal çalışma Kurşun kopması, kolektör dönüş sıcaklık sensörü Vitosolik üzerindeki S3 bağlantısındaki sıcaklık sensörünü kontrol edin"
+    },
+    {
+      "kod": "9C",
+      "aciklama": "Güneş enerjili DHW ısıtması yok Kurşun kırılması, silindir sıcaklık sensörü Solar kontrol modülündeki sıcaklık sensörünü veya Vitosolik üzerindeki sensörü kontrol edin"
+    },
+    {
+      "kod": "9E",
+      "aciklama": "Normal çalışma Solar devrede akış yok veya akış hızı çok düşük veya sıcaklık sınırlayıcı yanıt verdi Solar devre pompasını ve solar devreyi kontrol edin. Arıza mesajını onaylayın"
+    },
+    {
+      "kod": "9F",
+      "aciklama": "Normal çalışma Güneş kontrol modülü veya Vitosolik arızası Güneş kontrol modülünü veya Vitosolic'i değiştirin"
+    },
+    {
+      "kod": "A3",
+      "aciklama": "Brülör kilitlendi Baca gazı sıcaklık sensörü yanlış yerleştirilmiş Baca gazı sıcaklık sensörünü doğru takın"
+    },
+    {
+      "kod": "A4",
+      "aciklama": "Normal çalışma Maks. sistem basıncı aşıldı Sistem basıncını kontrol edin. Diyaframlı basınç genleşme kabının işlevini ve boyutunu kontrol edin. Isıtma sistemini havalandırın"
+    },
+    {
+      "kod": "A7",
+      "aciklama": "Teslimat koşullarına göre normal çalışma Programlama ünitesi arızalı Programlama ünitesini değiştirin"
+    },
+    {
+      "kod": "b0",
+      "aciklama": "Brülör kilitlendi Kısa devre, baca gazı sıcaklık sensörü Baca gazı sıcaklık sensörünü kontrol edin"
+    },
+    {
+      "kod": "b1",
+      "aciklama": "Teslimat koşullarına göre normal çalışma İletişim hatası, programlama ünitesi Bağlantıları kontrol edin ve gerekirse programlama ünitesini değiştirin"
+    },
+    {
+      "kod": "b5",
+      "aciklama": "Teslimat koşullarına göre normal çalışma Dahili arıza Kontrol ünitesini değiştirin"
+    },
+    {
+      "kod": "b7",
+      "aciklama": "Brülör kilitlendi Arıza, kazan kodlama kartı Kazan kodlama kartını takın veya arızalıysa değiştirin"
+    },
+    {
+      "kod": "b8",
+      "aciklama": "Brülör kilitlendi Kurşun kırılması, baca gazı sıcaklık sensörü Baca gazı sıcaklık sensörünü kontrol edin"
+    },
+    {
+      "kod": "bA",
+      "aciklama": "Karıştırıcı 20 °C akış sıcaklığına ayarlanır İletişim hatası, ısıtma devresi 2 için uzatma kiti (mikser ile) Uzatma kiti bağlantılarını ve kodunu kontrol edin"
+    },
+    {
+      "kod": "bb",
+      "aciklama": "Karıştırıcı 20 °C akış sıcaklığına ayarlanır İletişim hatası, ısıtma devresi 3 için uzatma kiti (mikser ile) Uzatma kiti bağlantılarını ve kodunu kontrol edin"
+    },
+    {
+      "kod": "bC",
+      "aciklama": "Uzaktan kumanda olmadan normal çalışma İletişim hatası, Vitotrol uzaktan kumanda, ısıtma devresi 1 (mikser olmadan) Bağlantıları, kabloyu ve \"Isıtma devresi\" grubundaki \"A0\" kodlama adresini ve uzaktan kumanda ünitesindeki DIP anahtarını kontrol edin. Kablosuz uzaktan kumandalarda: iletim yolu bağlantılarını kontrol edin; uzaktan kumandayı ve kablosuz tekrarlayıcıyı kazanın yakınına yerleştirin. Kablosuz baz istasyonuna KM-BUS bağlantısını kontrol edin. Kablosuz bileşenleri değiştirin"
+    },
+    {
+      "kod": "bd",
+      "aciklama": "Uzaktan kumanda olmadan normal çalışma İletişim hatası, Vitotrol uzaktan kumanda, ısıtma devresi 2 (mikser ile) Bağlantıları, kabloyu ve \"Isıtma devresi\" grubundaki \"A0\" kodlama adresini ve uzaktan kumanda ayarlarını kontrol edin. Kablosuz uzaktan kumandalarda: iletim yolu bağlantılarını kontrol edin; uzaktan kumandayı ve kablosuz tekrarlayıcıyı kazanın yakınına yerleştirin. Kablosuz baz istasyonuna KM-BUS bağlantısını kontrol edin. Kablosuz bileşenleri değiştirin"
+    },
+    {
+      "kod": "bE",
+      "aciklama": "Uzaktan kumanda olmadan normal çalışma İletişim hatası, Vitotrol uzaktan kumanda, ısıtma devresi 3 (mikser ile) Bağlantıları, kabloyu ve \"Isıtma devresi\" grubundaki \"A0\" kodlama adresini ve uzaktan kumanda ayarlarını kontrol edin. Kablosuz uzaktan kumandalarda: iletim yolu bağlantılarını kontrol edin; uzaktan kumandayı ve kablosuz tekrarlayıcıyı kazanın yakınına yerleştirin. Kablosuz baz istasyonuna KM-BUS bağlantısını kontrol edin. Kablosuz bileşenleri değiştirin"
+    },
+    {
+      "kod": "bF",
+      "aciklama": "Normal çalışma Yanlış LON iletişim modülü LON iletişim modülünü değiştirin"
+    },
+    {
+      "kod": "C1",
+      "aciklama": "Normal çalışma İletişim hatası, EA1 uzantısı Bağlantıları kontrol edin"
+    },
+    {
+      "kod": "C2",
+      "aciklama": "Normal çalışma İletişim hatası, solar kontrol modülü veya Vitosolic Güneş kontrol modülünü veya Vitosolik'i kontrol edin"
+    },
+    {
+      "kod": "C3",
+      "aciklama": "Normal çalışma İletişim hatası, AM1 uzantısı Bağlantıları kontrol edin"
+    },
+    {
+      "kod": "C4",
+      "aciklama": "Normal çalışma İletişim hatası, OpenTherm uzantısı OpenTherm uzantısını kontrol edin"
+    },
+    {
+      "kod": "C5",
+      "aciklama": "Normal çalışma, maks. pompa hızı İletişim hatası, değişken hızlı pompa KM-BUS pompasını kontrol edin"
+    },
+    {
+      "kod": "Cd",
+      "aciklama": "Normal çalışma İletişim hatası, Vitocom 100 (KM-BUS) Bağlantıları, Vitocom 100'ü ve \"Genel\"/1 grubundaki \"95\" kodlama adresini kontrol edin"
+    },
+    {
+      "kod": "CF",
+      "aciklama": "Normal çalışma İletişim hatası, LON iletişim modülü LON iletişim modülünü değiştirin"
+    },
+    {
+      "kod": "d6",
+      "aciklama": "Normal çalışma EA1 uzantısındaki DE1 girişi bir arıza bildirir Etkilenen cihazdaki arızanın giderilmesi"
+    },
+    {
+      "kod": "d7",
+      "aciklama": "Normal çalışma EA1 uzantısındaki DE2 girişi bir arıza bildirir Etkilenen cihazdaki arızanın giderilmesi"
+    },
+    {
+      "kod": "d8",
+      "aciklama": "Normal çalışma EA1 uzantısındaki DE3 girişi bir arıza bildirir Etkilenen cihazdaki arızanın giderilmesi"
+    },
+    {
+      "kod": "dA",
+      "aciklama": "Oda etkisi olmadan normal çalışma Kısa devre, oda sıcaklık sensörü, ısıtma devresi 1 (mikser olmadan) Oda sıcaklık sensörünü, ısıtma devresi 1'i kontrol edin"
+    },
+    {
+      "kod": "db",
+      "aciklama": "Oda etkisi olmadan normal çalışma Kısa devre, oda sıcaklık sensörü, ısıtma devresi 2 (mikser ile) Oda sıcaklık sensörünü, ısıtma devresi 2'yi kontrol edin"
+    },
+    {
+      "kod": "dC",
+      "aciklama": "Oda etkisi olmadan normal çalışma Kısa devre, oda sıcaklık sensörü, ısıtma devresi 3 (mikser ile) Oda sıcaklık sensörünü, ısıtma devresini 3 kontrol edin"
+    },
+    {
+      "kod": "dd",
+      "aciklama": "Oda etkisi olmadan normal çalışma Kurşun kopması, oda sıcaklığı sensörü, ısıtma devresi 1 (karıştırıcı olmadan) Oda sıcaklık sensörünü, ısıtma devresi 1'i ve uzaktan kumanda ayarlarını kontrol edin"
+    },
+    {
+      "kod": "dE",
+      "aciklama": "Oda etkisi olmadan normal çalışma Kurşun kopması, oda sıcaklığı sensörü, ısıtma devresi 2 (karıştırıcılı) Oda sıcaklık sensörünü, ısıtma devresi 2'yi ve uzaktan kumanda ayarlarını kontrol edin"
+    },
+    {
+      "kod": "dF",
+      "aciklama": "Oda etkisi olmadan normal çalışma Kurşun kopması, oda sıcaklığı sensörü, ısıtma devresi 3 (karıştırıcılı) Oda sıcaklık sensörünü, ısıtma devresini 3 ve uzaktan kumanda ayarlarını kontrol edin"
+    },
+    {
+      "kod": "E0",
+      "aciklama": "Normal çalışma Harici LON abone hatası Bağlantıları ve LON abonelerini kontrol edin"
+    },
+    {
+      "kod": "E3",
+      "aciklama": "Brülör arıza durumunda Kalibrasyon sırasında ısı transferi çok düşük. Sıcaklık sınırlayıcı kapandı Yeterli ısı transferi sağlayın. Sıfırlama düğmesine basın R"
+    },
+    {
+      "kod": "E4",
+      "aciklama": "Brülör kilitlendi Arıza, 24 V besleme gerilimi Kontrol ünitesini değiştirin"
+    },
+    {
+      "kod": "E5",
+      "aciklama": "Brülör kilitlendi Alev amplifikatörü arızası Kontrol ünitesini değiştirin"
+    },
+    {
+      "kod": "Eb",
+      "aciklama": "Brülör arıza durumunda Kalibrasyon sırasında tekrarlanan alev kaybı İyonizasyon elektrodu ile brülör gazlı bez grubu arasındaki boşluğu kontrol edin. Gaz tipinin tahsisini kontrol edin. Baca sistemini kontrol edin; gerekirse baca gazı resirkülasyonunu çıkarın. Sıfırlama düğmesine basın R"
+    },
+    {
+      "kod": "EC",
+      "aciklama": "Brülör arıza durumunda Kalibrasyon sırasında parametre hatası Sıfırlama düğmesine R basın veya kazan kodlama kartını değiştirin ve ardından sıfırlama düğmesine R basın"
+    },
+    {
+      "kod": "Ed",
+      "aciklama": "Brülör arıza durumunda Dahili arıza Kontrol ünitesini değiştirin"
+    },
+    {
+      "kod": "F0",
+      "aciklama": "Brülör kilitlendi Dahili arıza Kontrol ünitesini değiştirin"
+    },
+    {
+      "kod": "F1",
+      "aciklama": "Brülör arıza durumunda Baca gazı sıcaklığı sınırı aştı Isıtma sistemi dolum seviyesini kontrol edin. Sistemi havalandırın. Baca sistemi soğuduktan sonra sıfırlama düğmesine R basın"
+    },
+    {
+      "kod": "F2",
+      "aciklama": "Brülör arıza durumunda Kazan suyu sıcaklık sensörü yanıt verdi Isıtma sistemi dolum seviyesini kontrol edin. Sirkülasyon pompasını kontrol edin. Sistemi havalandırın. Kazan suyu sıcaklık sensörünü ve bağlantı kablolarını kontrol edin. Sıfırlama düğmesine basın R"
+    },
+    {
+      "kod": "F6",
+      "aciklama": "Brülör arıza durumunda Kazan suyu sıcaklık sensörlerinin sıcaklık değerleri birbirinden çok farklı Kazan suyu sıcaklık sensörlerini değiştirin"
+    },
+    {
+      "kod": "F8",
+      "aciklama": "Brülör arıza durumunda Yakıt valfi geç kapanıyor Gaz solenoid valfini kontrol edin. Her iki kontrol yolunu da kontrol edin. Sıfırlama düğmesine basın R"
+    },
+    {
+      "kod": "FF",
+      "aciklama": "Brülör tıkalı veya arıza durumunda Dahili arıza veya sıfırlama düğmesi R bloke Cihazı yeniden başlatın. Cihaz yeniden başlatılmazsa kontrol ünitesini değiştirin"
+    }
+  ],
+  "ham_icerik": "Vitotronic kontrol ünitesine sahip 200 ve 300 serisi duvar tipi gaz kazanları için arıza kodları Sistem özellikleri Arıza nedeni Ölçü 10 Dış sıcaklık 0 °C'ymiş gibi ayarlanır Kısa devre, dış sıcaklık sensörü Dış sıcaklık sensörünü kontrol edin 18 Dış sıcaklık 0 °C'ymiş gibi ayarlanır Kurşun kopması, dış sıcaklık sensörü Dış sıcaklık sensörünü kontrol edin 19 Dış sıcaklık 0 °C'ymiş gibi ayarlanır RF dış sıcaklık sensörü iletişiminin kesilmesi (RF dış sıcaklık sensörü, KM-BUS ile kablosuz baz istasyonu, kablosuz baz istasyonu veya kablosuz tekrarlayıcı hatalı veya arızalı) Kablosuz bağlantıyı kontrol edin (RF dış sıcaklık sensörünü ve kablosuz tekrarlayıcıyı kazanın yakınına yerleştirin). KM-BUS ile kablosuz baz istasyonunu kontrol edin. Dış sıcaklık sensörünün ve kablosuz tekrarlayıcının oturumunu kapatın, ardından tekrar açın. RF dış sıcaklık sensörünü değiştirin. Kablosuz tekrarlayıcıyı değiştirin. Kablosuz baz istasyonunu değiştirin 20 Akış sıcaklık sensörü olmadan düzenler (düşük kayıplı başlık) Kısa devre, sistem akış sıcaklık sensörü Düşük kayıplı başlık sensörünü kontrol edin 28 Akış sıcaklık sensörü olmadan düzenler (düşük kayıplı başlık) Kurşun kopması, sistem akış sıcaklık sensörü Düşük kayıplı başlık sensörünü kontrol edin. Düşük kayıplı başlık sensörü bağlı değilse, kod 52:0'ı ayarlayın 30 Brülör kilitlendi Kısa devre, kazan suyu sıcaklık sensörü Kazan suyu sıcaklık sensörlerini kontrol edin 38 Brülör kilitlendi Kurşun kırılması, kazan suyu sıcaklık sensörü Kazan suyu sıcaklık sensörlerini kontrol edin 40 Mikser kapatılıyor Kısa devre, akış sıcaklık sensörü, ısıtma devresi 2 (karıştırıcı ile) Akış sıcaklık sensörünü kontrol edin 44 Mikser kapatılıyor Kısa devre, akış sıcaklık sensörü, ısıtma devresi 3 (karıştırıcı ile) Akış sıcaklık sensörünü kontrol edin 48 Mikser kapatılıyor Kısa devre, akış sıcaklık sensörü, ısıtma devresi 2 (karıştırıcı ile) Akış sıcaklık sensörünü kontrol edin 50 Kazan tarafından DHW ısıtması yok Kısa devre, silindir sıcaklık sensörü Silindir sıcaklık sensörünü kontrol edin 58 DHW ısıtması yok Kazan tarafından DHW ısıtması yok Silindir sıcaklık sensörünü kontrol edin 90 Normal çalışma Kısa devre, sıcaklık sensörü Güneş kontrol modülündeki sensörü kontrol edin 91 Normal çalışma Kısa devre, sıcaklık sensörü Güneş kontrol modülündeki sensörü kontrol edin 92 Güneş enerjili DHW ısıtması yok Kısa devre, kolektör sıcaklık sensörü Solar kontrol modülündeki sıcaklık sensörünü veya Vitosolik üzerindeki sensörü kontrol edin 93 Normal çalışma Kısa devre, kolektör dönüş sıcaklık sensörü Vitosolik üzerindeki S3 bağlantısındaki sıcaklık sensörünü kontrol edin 94 Güneş enerjili DHW ısıtması yok Kısa devre, silindir sıcaklık sensörü Güneş kontrol modülündeki sıcaklık sensörü 98 Normal çalışma Kurşun kırılması, sıcaklık sensörü Güneş kontrol modülündeki sensörü kontrol edin 99 Normal çalışma Kurşun kırılması, sıcaklık sensörü Güneş kontrol modülündeki sensörü kontrol edin 1A Brülör kilitlendi Akış sensörü 1, sol (fiş 163) arızalı Sensörü değiştirin 1b Brülör kilitlendi Akış sensörü 2, sağ (soket 163A) arızalı Sensörü değiştirin 1F Brülör kilitlendi Diferansiyel akış hızı çok büyük Isı eşanjörünü yıkayarak temizleyin 4C Mikser kapatılıyor Kurşun kopması, akış sıcaklık sensörü, ısıtma devresi 3 (mikser ile) Akış sıcaklık sensörünü kontrol edin 9A Güneş enerjili DHW ısıtması yok Kurşun kırılması, kolektör sıcaklık sensörü Solar kontrol modülündeki sıcaklık sensörünü veya Vitosolik üzerindeki sensörü kontrol edin 9b Normal çalışma Kurşun kopması, kolektör dönüş sıcaklık sensörü Vitosolik üzerindeki S3 bağlantısındaki sıcaklık sensörünü kontrol edin 9C Güneş enerjili DHW ısıtması yok Kurşun kırılması, silindir sıcaklık sensörü Solar kontrol modülündeki sıcaklık sensörünü veya Vitosolik üzerindeki sensörü kontrol edin 9E Normal çalışma Solar devrede akış yok veya akış hızı çok düşük veya sıcaklık sınırlayıcı yanıt verdi Solar devre pompasını ve solar devreyi kontrol edin. Arıza mesajını onaylayın 9F Normal çalışma Güneş kontrol modülü veya Vitosolik arızası Güneş kontrol modülünü veya Vitosolic'i değiştirin A3 Brülör kilitlendi Baca gazı sıcaklık sensörü yanlış yerleştirilmiş Baca gazı sıcaklık sensörünü doğru takın A4 Normal çalışma Maks. sistem basıncı aşıldı Sistem basıncını kontrol edin (maks. sistem basıncı 6 bar). Diyaframlı basınç genleşme kabının işlevini ve boyutunu kontrol edin. Isıtma sistemini havalandırın A7 Teslimat koşullarına göre normal çalışma Programlama ünitesi arızalı Programlama ünitesini değiştirin b0 Brülör kilitlendi Kısa devre, baca gazı sıcaklık sensörü Baca gazı sıcaklık sensörünü kontrol edin b1 Teslimat koşullarına göre normal çalışma İletişim hatası, programlama ünitesi Bağlantıları kontrol edin ve gerekirse programlama ünitesini değiştirin b5 Teslimat koşullarına göre normal çalışma Dahili arıza Kontrol ünitesini değiştirin b7 Brülör kilitlendi Arıza, kazan kodlama kartı Kazan kodlama kartını takın veya arızalıysa değiştirin b8 Brülör kilitlendi Kurşun kırılması, baca gazı sıcaklık sensörü Baca gazı sıcaklık sensörünü kontrol edin bA Karıştırıcı 20 °C akış sıcaklığına ayarlanır İletişim hatası, ısıtma devresi 2 için uzatma kiti (mikser ile) Uzatma kiti bağlantılarını ve kodunu kontrol edin bb Karıştırıcı 20 °C akış sıcaklığına ayarlanır İletişim hatası, ısıtma devresi 3 için uzatma kiti (mikser ile) Uzatma kiti bağlantılarını ve kodunu kontrol edin bC Uzaktan kumanda olmadan normal çalışma İletişim hatası, Vitotrol uzaktan kumanda, ısıtma devresi 1 (mikser olmadan) Bağlantıları, kabloyu ve \"Isıtma devresi\" grubundaki \"A0\" kodlama adresini ve uzaktan kumanda ünitesindeki DIP anahtarını kontrol edin. Kablosuz uzaktan kumandalarda: iletim yolu bağlantılarını kontrol edin; uzaktan kumandayı ve kablosuz tekrarlayıcıyı kazanın yakınına yerleştirin. Kablosuz baz istasyonuna KM-BUS bağlantısını kontrol edin. Kablosuz bileşenleri değiştirin bd Uzaktan kumanda olmadan normal çalışma İletişim hatası, Vitotrol uzaktan kumanda, ısıtma devresi 2 (mikser ile) Bağlantıları, kabloyu ve \"Isıtma devresi\" grubundaki \"A0\" kodlama adresini ve uzaktan kumanda ayarlarını kontrol edin. Kablosuz uzaktan kumandalarda: iletim yolu bağlantılarını kontrol edin; uzaktan kumandayı ve kablosuz tekrarlayıcıyı kazanın yakınına yerleştirin. Kablosuz baz istasyonuna KM-BUS bağlantısını kontrol edin. Kablosuz bileşenleri değiştirin bE Uzaktan kumanda olmadan normal çalışma İletişim hatası, Vitotrol uzaktan kumanda, ısıtma devresi 3 (mikser ile) Bağlantıları, kabloyu ve \"Isıtma devresi\" grubundaki \"A0\" kodlama adresini ve uzaktan kumanda ayarlarını kontrol edin. Kablosuz uzaktan kumandalarda: iletim yolu bağlantılarını kontrol edin; uzaktan kumandayı ve kablosuz tekrarlayıcıyı kazanın yakınına yerleştirin. Kablosuz baz istasyonuna KM-BUS bağlantısını kontrol edin. Kablosuz bileşenleri değiştirin bF Normal çalışma Yanlış LON iletişim modülü LON iletişim modülünü değiştirin C1 Normal çalışma İletişim hatası, EA1 uzantısı Bağlantıları kontrol edin C2 Normal çalışma İletişim hatası, solar kontrol modülü veya Vitosolic Güneş kontrol modülünü veya Vitosolik'i kontrol edin C3 Normal çalışma İletişim hatası, AM1 uzantısı Bağlantıları kontrol edin C4 Normal çalışma İletişim hatası, OpenTherm uzantısı OpenTherm uzantısını kontrol edin C5 Normal çalışma, maks. pompa hızı İletişim hatası, değişken hızlı pompa KM-BUS pompasını kontrol edin Cd Normal çalışma İletişim hatası, Vitocom 100 (KM-BUS) Bağlantıları, Vitocom 100'ü ve \"Genel\"/1 grubundaki \"95\" kodlama adresini kontrol edin CF Normal çalışma İletişim hatası, LON iletişim modülü LON iletişim modülünü değiştirin d6 Normal çalışma EA1 uzantısındaki DE1 girişi bir arıza bildirir Etkilenen cihazdaki arızanın giderilmesi d7 Normal çalışma EA1 uzantısındaki DE2 girişi bir arıza bildirir Etkilenen cihazdaki arızanın giderilmesi d8 Normal çalışma EA1 uzantısındaki DE3 girişi bir arıza bildirir Etkilenen cihazdaki arızanın giderilmesi dA Oda etkisi olmadan normal çalışma Kısa devre, oda sıcaklık sensörü, ısıtma devresi 1 (mikser olmadan) Oda sıcaklık sensörünü, ısıtma devresi 1'i kontrol edin db Oda etkisi olmadan normal çalışma Kısa devre, oda sıcaklık sensörü, ısıtma devresi 2 (mikser ile) Oda sıcaklık sensörünü, ısıtma devresi 2'yi kontrol edin dC Oda etkisi olmadan normal çalışma Kısa devre, oda sıcaklık sensörü, ısıtma devresi 3 (mikser ile) Oda sıcaklık sensörünü, ısıtma devresini 3 kontrol edin dd Oda etkisi olmadan normal çalışma Kurşun kopması, oda sıcaklığı sensörü, ısıtma devresi 1 (karıştırıcı olmadan) Oda sıcaklık sensörünü, ısıtma devresi 1'i ve uzaktan kumanda ayarlarını kontrol edin dE Oda etkisi olmadan normal çalışma Kurşun kopması, oda sıcaklığı sensörü, ısıtma devresi 2 (karıştırıcılı) Oda sıcaklık sensörünü, ısıtma devresi 2'yi ve uzaktan kumanda ayarlarını kontrol edin dF Oda etkisi olmadan normal çalışma Kurşun kopması, oda sıcaklığı sensörü, ısıtma devresi 3 (karıştırıcılı) Oda sıcaklık sensörünü, ısıtma devresini 3 ve uzaktan kumanda ayarlarını kontrol edin E0 Normal çalışma Harici LON abone hatası Bağlantıları ve LON abonelerini kontrol edin E3 Brülör arıza durumunda Kalibrasyon sırasında ısı transferi çok düşük. Sıcaklık sınırlayıcı kapandı Yeterli ısı transferi sağlayın. Sıfırlama düğmesine basın R E4 Brülör kilitlendi Arıza, 24 V besleme gerilimi Kontrol ünitesini değiştirin E5 Brülör kilitlendi Alev amplifikatörü arızası Kontrol ünitesini değiştirin Eb Brülör arıza durumunda Kalibrasyon sırasında tekrarlanan alev kaybı İyonizasyon elektrodu ile brülör gazlı bez grubu arasındaki boşluğu kontrol edin. Gaz tipinin tahsisini kontrol edin. Baca sistemini kontrol edin; gerekirse baca gazı resirkülasyonunu çıkarın. Sıfırlama düğmesine basın R EC Brülör arıza durumunda Kalibrasyon sırasında parametre hatası Sıfırlama düğmesine R basın veya kazan kodlama kartını değiştirin ve ardından sıfırlama düğmesine R basın Ed Brülör arıza durumunda Dahili arıza Kontrol ünitesini değiştirin F0 Brülör kilitlendi Dahili arıza Kontrol ünitesini değiştirin F1 Brülör arıza durumunda Baca gazı sıcaklığı sınırı aştı Isıtma sistemi dolum seviyesini kontrol edin. Sistemi havalandırın. Baca sistemi soğuduktan sonra sıfırlama düğmesine R basın F2 Brülör arıza durumunda Kazan suyu sıcaklık sensörü yanıt verdi Isıtma sistemi dolum seviyesini kontrol edin. Sirkülasyon pompasını kontrol edin. Sistemi havalandırın. Kazan suyu sıcaklık sensörünü ve bağlantı kablolarını kontrol edin. Sıfırlama düğmesine basın R F6 Brülör arıza durumunda Kazan suyu sıcaklık sensörlerinin sıcaklık değerleri birbirinden çok farklı Kazan suyu sıcaklık sensörlerini değiştirin F8 Brülör arıza durumunda Yakıt valfi geç kapanıyor Gaz solenoid valfini kontrol edin. Her iki kontrol yolunu da kontrol edin. Sıfırlama düğmesine basın R FF Brülör tıkalı veya arıza durumunda Dahili arıza veya sıfırlama düğmesi R bloke Cihazı yeniden başlatın. Cihaz yeniden başlatılmazsa kontrol ünitesini değiştirin",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:33:13Z"
+  }
 }

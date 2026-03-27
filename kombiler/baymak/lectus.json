@@ -2,7 +2,93 @@
   "marka": "BAYMAK",
   "model": "Lectus",
   "slug": "lectus",
-  "ariza_kodu_sayisi": 0,
-  "ariza_kodlari": [],
-  "ham_icerik": "Baymak Lectus E0 Hatası : Hata Parametresi bulunamadı. Anakart kablo bağlantılarını kontrol ediniz.Baymak Lectus E1 Hatası : Güvenlik parametreleri sağlanmamış -Anakart kablo bağlantılarını kontrol edin.Baymak Lectus E2 Hatası : Akış sensörü hatasıBaymak Lectus E3 Hatası : Gidiş suyu sıcaklık sensörü bağlı değil ya da arızalıBaymak Lectus E4 Hatası : Gidiş suyu sıcaklığıBaymak Lectus E5 Hatası : Normal sıcaklık aralığının dışında =Alt limit -10° C =Üst limit 110°Baymak Lectus E6 Hatası : Dönüş suyu sıcaklık sensörü hatasıBaymak Lectus E7 Hatası : Dönüş suyu sıcaklık sensörü bağlı değil yada arızalıBaymak Lectus E8 / E9 Hatası : Gidiş suyu sıcaklığı normal sıcaklık aralığının dışında =Alt limit -10° C Üst limit 110°Baymak Lectus E10 / E11 Hatası : Gidiş-Dönüş suyu sıcaklıkları arasında fark varBaymak Lectus E12 Hatası : Kazan eşanjörü sıcaklığı normal sınırın üzerinde (110°C)Baymak Lectus E14 Hatası : Brülör hatasıBaymak Lectus E16 Hatası : Alav sinyali belirsizBaymak Lectus E17 Hatası : SU-01 Kontrol hatasıBaymak Lectus E34 Hatası : Fan hatasıBaymak Lectus E35 Hatası : Dönüş suyu sıcaklığı 2 dk boyunca gidiş suyu sıcaklığının 5 °C üstüne çıkıyorBaymak Lectus E36 Hatası : Ateşleme 5 defa yapılamadı, iyonizasyon yok.Baymak Lectus E37 / E38 Hatası : Su print ile iletişim yok hatasıBaymak Lectus E39 Hatası : Kilitlenme hatasıBaymak Lectus E40 Hatası : WTW ünitesi kontrol hatası"
+  "ariza_kodu_sayisi": 20,
+  "ariza_kodlari": [
+    {
+      "kod": "E0",
+      "aciklama": "Hata Parametresi bulunamadı. Anakart kablo bağlantılarını kontrol ediniz."
+    },
+    {
+      "kod": "E1",
+      "aciklama": "Güvenlik parametreleri sağlanmamış -Anakart kablo bağlantılarını kontrol edin."
+    },
+    {
+      "kod": "E2",
+      "aciklama": "Akış sensörü hatası"
+    },
+    {
+      "kod": "E3",
+      "aciklama": "Gidiş suyu sıcaklık sensörü bağlı değil ya da arızalı"
+    },
+    {
+      "kod": "E4",
+      "aciklama": "Gidiş suyu sıcaklığı"
+    },
+    {
+      "kod": "E5",
+      "aciklama": "Normal sıcaklık aralığının dışında =Alt limit -10° C =Üst limit 110°"
+    },
+    {
+      "kod": "E6",
+      "aciklama": "Dönüş suyu sıcaklık sensörü hatası"
+    },
+    {
+      "kod": "E7",
+      "aciklama": "Dönüş suyu sıcaklık sensörü bağlı değil yada arızalı"
+    },
+    {
+      "kod": "E8 / E9",
+      "aciklama": "Gidiş suyu sıcaklığı normal sıcaklık aralığının dışında =Alt limit -10° C Üst limit 110°"
+    },
+    {
+      "kod": "E10 / E11",
+      "aciklama": "Gidiş-Dönüş suyu sıcaklıkları arasında fark var"
+    },
+    {
+      "kod": "E12",
+      "aciklama": "Kazan eşanjörü sıcaklığı normal sınırın üzerinde (110°C)"
+    },
+    {
+      "kod": "E14",
+      "aciklama": "Brülör hatası"
+    },
+    {
+      "kod": "E16",
+      "aciklama": "Alav sinyali belirsiz"
+    },
+    {
+      "kod": "E17",
+      "aciklama": "SU-01 Kontrol hatası"
+    },
+    {
+      "kod": "E34",
+      "aciklama": "Fan hatası"
+    },
+    {
+      "kod": "E35",
+      "aciklama": "Dönüş suyu sıcaklığı 2 dk boyunca gidiş suyu sıcaklığının 5 °C üstüne çıkıyor"
+    },
+    {
+      "kod": "E36",
+      "aciklama": "Ateşleme 5 defa yapılamadı, iyonizasyon yok."
+    },
+    {
+      "kod": "E37 / E38",
+      "aciklama": "Su print ile iletişim yok hatası"
+    },
+    {
+      "kod": "E39",
+      "aciklama": "Kilitlenme hatası"
+    },
+    {
+      "kod": "E40",
+      "aciklama": "WTW ünitesi kontrol hatası"
+    }
+  ],
+  "ham_icerik": "Baymak Lectus E0 Hatası : Hata Parametresi bulunamadı. Anakart kablo bağlantılarını kontrol ediniz.Baymak Lectus E1 Hatası : Güvenlik parametreleri sağlanmamış -Anakart kablo bağlantılarını kontrol edin.Baymak Lectus E2 Hatası : Akış sensörü hatasıBaymak Lectus E3 Hatası : Gidiş suyu sıcaklık sensörü bağlı değil ya da arızalıBaymak Lectus E4 Hatası : Gidiş suyu sıcaklığıBaymak Lectus E5 Hatası : Normal sıcaklık aralığının dışında =Alt limit -10° C =Üst limit 110°Baymak Lectus E6 Hatası : Dönüş suyu sıcaklık sensörü hatasıBaymak Lectus E7 Hatası : Dönüş suyu sıcaklık sensörü bağlı değil yada arızalıBaymak Lectus E8 / E9 Hatası : Gidiş suyu sıcaklığı normal sıcaklık aralığının dışında =Alt limit -10° C Üst limit 110°Baymak Lectus E10 / E11 Hatası : Gidiş-Dönüş suyu sıcaklıkları arasında fark varBaymak Lectus E12 Hatası : Kazan eşanjörü sıcaklığı normal sınırın üzerinde (110°C)Baymak Lectus E14 Hatası : Brülör hatasıBaymak Lectus E16 Hatası : Alav sinyali belirsizBaymak Lectus E17 Hatası : SU-01 Kontrol hatasıBaymak Lectus E34 Hatası : Fan hatasıBaymak Lectus E35 Hatası : Dönüş suyu sıcaklığı 2 dk boyunca gidiş suyu sıcaklığının 5 °C üstüne çıkıyorBaymak Lectus E36 Hatası : Ateşleme 5 defa yapılamadı, iyonizasyon yok.Baymak Lectus E37 / E38 Hatası : Su print ile iletişim yok hatasıBaymak Lectus E39 Hatası : Kilitlenme hatasıBaymak Lectus E40 Hatası : WTW ünitesi kontrol hatası",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:11Z"
+  }
 }

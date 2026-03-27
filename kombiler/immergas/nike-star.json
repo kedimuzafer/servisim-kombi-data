@@ -2,48 +2,57 @@
   "marka": "IMMERGAS",
   "model": "Nike Star",
   "slug": "nike-star",
-  "ariza_kodu_sayisi": 10,
+  "ariza_kodu_sayisi": 11,
   "ariza_kodlari": [
     {
       "kod": "01",
-      "aciklama": "Ateşleme"
+      "aciklama": "Ateşleme Arızası"
     },
     {
       "kod": "02",
-      "aciklama": "Aşırı"
+      "aciklama": "Aşırı Isınma Hatası"
     },
     {
       "kod": "03",
-      "aciklama": "Baca"
+      "aciklama": "Baca Sensörü Arızası"
     },
     {
       "kod": "04",
-      "aciklama": "Elektro"
+      "aciklama": "Elektro Mekanik Kontaklarda Problem"
     },
     {
       "kod": "05",
-      "aciklama": "Kalorifer"
+      "aciklama": "Kalorifer Sensörü Arızası"
     },
     {
       "kod": "06",
-      "aciklama": "Sıcak"
+      "aciklama": "Sıcak Su Sensörü Arızası"
     },
     {
       "kod": "10",
-      "aciklama": "Düşük"
+      "aciklama": "Düşük Tesisat Su Basıncı Sorunu"
     },
     {
       "kod": "20",
-      "aciklama": "Yanlış"
+      "aciklama": "Yanlış Alev Sorunu"
     },
     {
       "kod": "27",
-      "aciklama": "Devirdaim"
+      "aciklama": "Devirdaim Sorunu"
     },
     {
       "kod": "28",
-      "aciklama": "Elektrik"
+      "aciklama": "Elektrik Kaçak Durumu"
+    },
+    {
+      "kod": "31",
+      "aciklama": "Oda Termostatı Bağlantı Sorunu"
     }
   ],
-  "ham_icerik": "01 Arıza Kodu : Ateşleme Arızası 02 Arıza Kodu : Aşırı Isınma Hatası 03 Arıza Kodu : Baca Sensörü Arızası 04 Arıza Kodu : Elektro Mekanik Kontaklarda Problem 05 Arıza Kodu : Kalorifer Sensörü Arızası 06 Arıza Kodu : Sıcak Su Sensörü Arızası 10 Arıza Kodu : Düşük Tesisat Su Basıncı Sorunu 20 Arıza Kodu : Yanlış Alev Sorunu 27 Arıza Kodu : Devirdaim Sorunu 28 Arıza Kodu : Elektrik Kaçak Durumu 31 Arıza Kodu : Oda Termostatı Bağlantı Sorunu"
+  "ham_icerik": "01 Arıza Kodu : Ateşleme Arızası 02 Arıza Kodu : Aşırı Isınma Hatası 03 Arıza Kodu : Baca Sensörü Arızası 04 Arıza Kodu : Elektro Mekanik Kontaklarda Problem 05 Arıza Kodu : Kalorifer Sensörü Arızası 06 Arıza Kodu : Sıcak Su Sensörü Arızası 10 Arıza Kodu : Düşük Tesisat Su Basıncı Sorunu 20 Arıza Kodu : Yanlış Alev Sorunu 27 Arıza Kodu : Devirdaim Sorunu 28 Arıza Kodu : Elektrik Kaçak Durumu 31 Arıza Kodu : Oda Termostatı Bağlantı Sorunu",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:48Z"
+  }
 }

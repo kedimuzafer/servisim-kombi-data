@@ -9,7 +9,7 @@
       "aciklama": "Başarısız ateşleme problemi"
     },
     {
-      "kod": "F02",
+      "kod": "E02 - F02",
       "aciklama": "Hatalı alev oluşum sorunu"
     },
     {
@@ -17,16 +17,16 @@
       "aciklama": "Aşırı sıcaklık sorunu"
     },
     {
-      "kod": "F23",
-      "aciklama": "Hava"
+      "kod": "E04 / E05 / E06 / F23",
+      "aciklama": "Hava Akış Problemi"
     },
     {
       "kod": "E08",
-      "aciklama": "İyonizasyon"
+      "aciklama": "İyonizasyon Hatası"
     },
     {
-      "kod": "F25",
-      "aciklama": "Anakart"
+      "kod": "E12 / E21 / F25",
+      "aciklama": "Anakart Hatası"
     },
     {
       "kod": "F13",
@@ -34,11 +34,11 @@
     },
     {
       "kod": "F22",
-      "aciklama": "Düşük"
+      "aciklama": "Düşük Voltaj"
     },
     {
       "kod": "F31",
-      "aciklama": "Kalorifer"
+      "aciklama": "Kalorifer NTC Hatası"
     },
     {
       "kod": "F32",
@@ -46,16 +46,21 @@
     },
     {
       "kod": "F33",
-      "aciklama": "Kullanım"
+      "aciklama": "Kullanım Suyu NTC Hatası"
     },
     {
       "kod": "F37",
-      "aciklama": "Düşük"
+      "aciklama": "Düşük Su Basıncı"
     },
     {
       "kod": "F59",
       "aciklama": "Gaz valfi hatası"
     }
   ],
-  "ham_icerik": "Dolcevita Felice E01 Arıza Kodu : Başarısız ateşleme problemi Dolcevita Felice E02 - F02 Arıza Kodu : Hatalı alev oluşum sorunu Dolcevita Felice E03 Arıza Kodu : Aşırı sıcaklık sorunu Dolcevita Felice E04 / E05 / E06 / F23 Arıza Kodu : Hava Akış Problemi Dolcevita Felice E08 Arıza Kodu : İyonizasyon Hatası Dolcevita Felice E12 / E21 / F25 Arıza Kodu : Anakart Hatası Dolcevita Felice F13 Arıza Kodu : Reset kilitlenmesi Dolcevita Felice F22 Arıza Kodu : Düşük Voltaj Dolcevita Felice F31 Arıza Kodu : Kalorifer NTC Hatası Dolcevita Felice F32 Arıza Kodu : Dış hava sensör arızası Dolcevita Felice F33 Arıza Kodu : Kullanım Suyu NTC Hatası Dolcevita Felice F37 Arıza Kodu : Düşük Su Basıncı Dolcevita Felice F59 Arıza Kodu : Gaz valfi hatası"
+  "ham_icerik": "Dolcevita Felice E01 Arıza Kodu : Başarısız ateşleme problemi Dolcevita Felice E02 - F02 Arıza Kodu : Hatalı alev oluşum sorunu Dolcevita Felice E03 Arıza Kodu : Aşırı sıcaklık sorunu Dolcevita Felice E04 / E05 / E06 / F23 Arıza Kodu : Hava Akış Problemi Dolcevita Felice E08 Arıza Kodu : İyonizasyon Hatası Dolcevita Felice E12 / E21 / F25 Arıza Kodu : Anakart Hatası Dolcevita Felice F13 Arıza Kodu : Reset kilitlenmesi Dolcevita Felice F22 Arıza Kodu : Düşük Voltaj Dolcevita Felice F31 Arıza Kodu : Kalorifer NTC Hatası Dolcevita Felice F32 Arıza Kodu : Dış hava sensör arızası Dolcevita Felice F33 Arıza Kodu : Kullanım Suyu NTC Hatası Dolcevita Felice F37 Arıza Kodu : Düşük Su Basıncı Dolcevita Felice F59 Arıza Kodu : Gaz valfi hatası",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:07Z"
+  }
 }

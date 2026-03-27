@@ -2,7 +2,97 @@
   "marka": "FONDİTAL",
   "model": "Delfis KC Youşmalı",
   "slug": "delfis-kc-yousmali",
-  "ariza_kodu_sayisi": 0,
-  "ariza_kodlari": [],
-  "ham_icerik": "E01 Hata Kodu : Ateşleme Arızası E02 Hata Kodu : Sirkülasyon Hatası E03 Hata Kodu : Baca Sistem Arızası E04 Hata Kodu : Düşük Su Basıncı E05 Hata Kodu : NTC Arızası, gidiş dönüş dengesiz E06 Hata Kodu : DHW sensörü çalışmıyor E07 Hata Kodu : Baca Sensör Arızası E12 Hata Kodu : Tank ısıtıcı sensöründe arıza (KRB) E15 Hata Kodu : Dönüş Suyu NTC Arızası E23 Hata Kodu : Dış Hava Sensör Arızası E24 Hata Kodu : Solar kolektör sensörü SCS’de arıza (kombi kartına bağlı) E27 Hata Kodu : Solar valf sensörü SVS’de arıza (ek solar kartına takılı) E28 Hata Kodu : Solar tank ısıtıcı sensörü SBS’de arıza (kombi kartına takılı) E31 Hata Kodu : Kombi, Uzaktan Kontrolle iletişim kuramıyor E35 Hata Kodu : Aşırı Isınma E40 Hata Kodu : Fan Arızası E41 Hata Kodu : Ana kartla ek kartlar arasında iletişim yok E42 Hata Kodu : Hidrolik konfigürasyona izin verilmiyor E51 / E52 / E53 Hata Kodu : Anakart Arızası E80 Hata Kodu : Akış maksimum sapma ile geri dönüş hatları arasında E81 / E82 / E83 / E84 / E86 Hata Kodu : Ana Eşanjör Sorunu"
+  "ariza_kodu_sayisi": 21,
+  "ariza_kodlari": [
+    {
+      "kod": "E01",
+      "aciklama": "Ateşleme Arızası"
+    },
+    {
+      "kod": "E02",
+      "aciklama": "Sirkülasyon Hatası"
+    },
+    {
+      "kod": "E03",
+      "aciklama": "Baca Sistem Arızası"
+    },
+    {
+      "kod": "E04",
+      "aciklama": "Düşük Su Basıncı"
+    },
+    {
+      "kod": "E05",
+      "aciklama": "NTC Arızası, gidiş dönüş dengesiz"
+    },
+    {
+      "kod": "E06",
+      "aciklama": "DHW sensörü çalışmıyor"
+    },
+    {
+      "kod": "E07",
+      "aciklama": "Baca Sensör Arızası"
+    },
+    {
+      "kod": "E12",
+      "aciklama": "Tank ısıtıcı sensöründe arıza (KRB)"
+    },
+    {
+      "kod": "E15",
+      "aciklama": "Dönüş Suyu NTC Arızası"
+    },
+    {
+      "kod": "E23",
+      "aciklama": "Dış Hava Sensör Arızası"
+    },
+    {
+      "kod": "E24",
+      "aciklama": "Solar kolektör sensörü SCS’de arıza (kombi kartına bağlı)"
+    },
+    {
+      "kod": "E27",
+      "aciklama": "Solar valf sensörü SVS’de arıza (ek solar kartına takılı)"
+    },
+    {
+      "kod": "E28",
+      "aciklama": "Solar tank ısıtıcı sensörü SBS’de arıza (kombi kartına takılı)"
+    },
+    {
+      "kod": "E31",
+      "aciklama": "Kombi, Uzaktan Kontrole iletişim kuramıyor"
+    },
+    {
+      "kod": "E35",
+      "aciklama": "Aşırı Isınma"
+    },
+    {
+      "kod": "E40",
+      "aciklama": "Fan Arızası"
+    },
+    {
+      "kod": "E41",
+      "aciklama": "Ana kartla ek kartlar arasında iletişim yok"
+    },
+    {
+      "kod": "E42",
+      "aciklama": "Hidrolik konfigürasyona izin verilmiyor"
+    },
+    {
+      "kod": "E51 / E52 / E53",
+      "aciklama": "Anakart Arızası"
+    },
+    {
+      "kod": "E80",
+      "aciklama": "Akış maksimum sapma ile geri dönüş hatları arasında"
+    },
+    {
+      "kod": "E81 / E82 / E83 / E84 / E86",
+      "aciklama": "Ana Eşanjör Sorunu"
+    }
+  ],
+  "ham_icerik": "E01 Hata Kodu : Ateşleme Arızası E02 Hata Kodu : Sirkülasyon Hatası E03 Hata Kodu : Baca Sistem Arızası E04 Hata Kodu : Düşük Su Basıncı E05 Hata Kodu : NTC Arızası, gidiş dönüş dengesiz E06 Hata Kodu : DHW sensörü çalışmıyor E07 Hata Kodu : Baca Sensör Arızası E12 Hata Kodu : Tank ısıtıcı sensöründe arıza (KRB) E15 Hata Kodu : Dönüş Suyu NTC Arızası E23 Hata Kodu : Dış Hava Sensör Arızası E24 Hata Kodu : Solar kolektör sensörü SCS’de arıza (kombi kartına bağlı) E27 Hata Kodu : Solar valf sensörü SVS’de arıza (ek solar kartına takılı) E28 Hata Kodu : Solar tank ısıtıcı sensörü SBS’de arıza (kombi kartına takılı) E31 Hata Kodu : Kombi, Uzaktan Kontrolle iletişim kuramıyor E35 Hata Kodu : Aşırı Isınma E40 Hata Kodu : Fan Arızası E41 Hata Kodu : Ana kartla ek kartlar arasında iletişim yok E42 Hata Kodu : Hidrolik konfigürasyona izin verilmiyor E51 / E52 / E53 Hata Kodu : Anakart Arızası E80 Hata Kodu : Akış maksimum sapma ile geri dönüş hatları arasında E81 / E82 / E83 / E84 / E86 Hata Kodu : Ana Eşanjör Sorunu",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:41Z"
+  }
 }

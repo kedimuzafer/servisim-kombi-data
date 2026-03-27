@@ -2,56 +2,73 @@
   "marka": "ALARKO",
   "model": "Süper Comfort",
   "slug": "super-comfort",
-  "ariza_kodu_sayisi": 12,
+  "ariza_kodu_sayisi": 15,
   "ariza_kodlari": [
     {
       "kod": "01",
-      "aciklama": "Ateşleme"
+      "aciklama": "Ateşleme Hatası"
     },
     {
       "kod": "02",
-      "aciklama": "Aşırı"
+      "aciklama": "Aşırı Isınma Uyarısı"
     },
     {
       "kod": "03",
-      "aciklama": "Baca emniyet termostatı arızalı 04"
+      "aciklama": "Baca emniyet termostatı arızalı"
+    },
+    {
+      "kod": "04",
+      "aciklama": "Su Basıncı Düşük"
     },
     {
       "kod": "05",
-      "aciklama": "Isıtma"
+      "aciklama": "Isıtma NTC Hatası"
     },
     {
       "kod": "06",
-      "aciklama": "Kullanım"
+      "aciklama": "Kullanım Suyu NTC Hatası"
     },
     {
       "kod": "07",
-      "aciklama": "Baca"
+      "aciklama": "Baca Süpürme"
+    },
+    {
+      "kod": "08",
+      "aciklama": "Don Koruması"
+    },
+    {
+      "kod": "09",
+      "aciklama": "Don Koruması"
     },
     {
       "kod": "12",
-      "aciklama": "Boyler"
+      "aciklama": "Boyler Sensör Hatası"
     },
     {
       "kod": "13",
-      "aciklama": "Boyler"
+      "aciklama": "Boyler Don Koruması"
     },
     {
       "kod": "14",
-      "aciklama": "Fark basınç anahtarı sorunu. 22"
+      "aciklama": "Fark basınç anahtarı sorunu"
     },
     {
       "kod": "22",
-      "aciklama": "Parametre ayarları gerekiyor. 28"
+      "aciklama": "Parametre ayarları gerekiyor"
     },
     {
       "kod": "28",
-      "aciklama": "Legionella koruma işlevi. 31"
+      "aciklama": "Legionella koruma işlevi"
     },
     {
       "kod": "31",
       "aciklama": "Uzaktan kontrol uygun değil"
     }
   ],
-  "ham_icerik": "01 Arıza Kodu : Ateşleme Hatası 02 Arıza Kodu : Aşırı Isınma Uyarısı 03 Arıza Kodu : Baca emniyet termostatı arızalı 04 Arıza Kodu : Su Basıncı Düşük 05 Arıza Kodu : Isıtma NTC Hatası 06 Arıza Kodu : Kullanım Suyu NTC Hatası 07 Arıza Kodu : Baca Süpürme 08 Arıza Kodu : Don Koruması 09 Arıza Kodu : Don Koruması 12 Arıza Kodu : Boyler Sensör Hatası 13 Arıza Kodu : Boyler Don Koruması 14 Arıza Kodu : Fark basınç anahtarı sorunu. 22 Arıza Kodu : Parametre ayarları gerekiyor. 28 Arıza Kodu : Legionella koruma işlevi. 31 Arıza Kodu : Uzaktan kontrol uygun değil."
+  "ham_icerik": "01 Arıza Kodu : Ateşleme Hatası 02 Arıza Kodu : Aşırı Isınma Uyarısı 03 Arıza Kodu : Baca emniyet termostatı arızalı 04 Arıza Kodu : Su Basıncı Düşük 05 Arıza Kodu : Isıtma NTC Hatası 06 Arıza Kodu : Kullanım Suyu NTC Hatası 07 Arıza Kodu : Baca Süpürme 08 Arıza Kodu : Don Koruması 09 Arıza Kodu : Don Koruması 12 Arıza Kodu : Boyler Sensör Hatası 13 Arıza Kodu : Boyler Don Koruması 14 Arıza Kodu : Fark basınç anahtarı sorunu. 22 Arıza Kodu : Parametre ayarları gerekiyor. 28 Arıza Kodu : Legionella koruma işlevi. 31 Arıza Kodu : Uzaktan kontrol uygun değil.",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:31:59Z"
+  }
 }

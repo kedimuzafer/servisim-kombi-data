@@ -2,7 +2,69 @@
   "marka": "BOSCH",
   "model": "Class 6000 W",
   "slug": "class-6000-w",
-  "ariza_kodu_sayisi": 0,
-  "ariza_kodlari": [],
-  "ham_icerik": "A7 SICAK SU SENSÖRÜ HATASIC1 FAN DEVİRİ DÜŞÜKC4 PROSESTATC6 PROSESTATCE DÜŞÜK BASINÇd7 GAZ VALFİ HATASIE2 KALORİFER SENSÖRÜE9 AŞIRI ISI LİMİTEA İYONİZASYONF7 YANLIŞ İYONFA YANLIŞ İYONII BACA AYARI (PARAMETRE 2.b.d)P CİHAZ TİPİ AYARI (PARAMETRE 3.1.A)Fd RESET KİTLEMESİ"
+  "ariza_kodu_sayisi": 14,
+  "ariza_kodlari": [
+    {
+      "kod": "A7",
+      "aciklama": "Sıcak Su Sensörü Hatası"
+    },
+    {
+      "kod": "C1",
+      "aciklama": "Fan Devri Düşük"
+    },
+    {
+      "kod": "C4",
+      "aciklama": "Prosestat Hatası"
+    },
+    {
+      "kod": "C6",
+      "aciklama": "Prosestat Hatası"
+    },
+    {
+      "kod": "CE",
+      "aciklama": "Düşük Basınç"
+    },
+    {
+      "kod": "D7",
+      "aciklama": "Gaz Valfi Hatası"
+    },
+    {
+      "kod": "E2",
+      "aciklama": "Kalorifer Sensörü"
+    },
+    {
+      "kod": "E9",
+      "aciklama": "Aşırı Isı Limiti"
+    },
+    {
+      "kod": "EA",
+      "aciklama": "İyonizasyon Hatası"
+    },
+    {
+      "kod": "F7",
+      "aciklama": "Yanlış İyon"
+    },
+    {
+      "kod": "FA",
+      "aciklama": "Yanlış İyon"
+    },
+    {
+      "kod": "II",
+      "aciklama": "Baca Ayarı (Parametre 2.b.d)"
+    },
+    {
+      "kod": "P",
+      "aciklama": "Cihaz Tipi Ayarı (Parametre 3.1.A)"
+    },
+    {
+      "kod": "Fd",
+      "aciklama": "Reset Kilitlemesi"
+    }
+  ],
+  "ham_icerik": "A7 SICAK SU SENSÖRÜ HATASIC1 FAN DEVİRİ DÜŞÜKC4 PROSESTATC6 PROSESTATCE DÜŞÜK BASINÇd7 GAZ VALFİ HATASIE2 KALORİFER SENSÖRÜE9 AŞIRI ISI LİMİTEA İYONİZASYONF7 YANLIŞ İYONFA YANLIŞ İYONII BACA AYARI (PARAMETRE 2.b.d)P CİHAZ TİPİ AYARI (PARAMETRE 3.1.A)Fd RESET KİTLEMESİ",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T09:29:40Z"
+  }
 }

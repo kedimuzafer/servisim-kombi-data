@@ -2,7 +2,149 @@
   "marka": "E.C.A.",
   "model": "Citius Premix",
   "slug": "citius-premix",
-  "ariza_kodu_sayisi": 0,
-  "ariza_kodlari": [],
-  "ham_icerik": "A00 Elektronik Kart Yazılım Hatası A01 Ateşleme Hatası - Gaz kesilmiş olabilir - Gaz ayarları bozuk olabilir - Fan venturi susturucu montaj hatası olabilir - Kablo bağlantılarında sorun olabilir - Sifon gideri tıkalı olabilir - Ateşleme elektrodu arızalı olabilir - Gaz valfi arızalı olabilir - Anakart arızalı olabilir A02 Yanlış Alev Sinyali - Anakart arızalı olabilir A03 Aşırı Sıcaklık Uyarısı - Tesisat veya radyatör vanaları kapalı olabilir - Tesisat filtresi tıkalı olabilir - Eşanjör tıkalı olabilir - Emniyet sensörü arızalı olabilir - Pompa arızalı olabilir - Anakart arızalı olabilir A04 Sıcaklık sensörlerinin arızalanması sebebi ile olabilir. A05 Fandan 1 dakikadan uzun süre geri bildirim alınamaması A06 Fan istenilen hıza ulaşamıyor A07 Aşırı baca gazı sıcaklık hatası ( 2. tekrar ) A08 Alev devresi hatası A09 Valf geri bildirim vermiyor A12 EEPROM kontrol hatası A15 Sıcaklık sensörleri ölçüm sapma hatası A16 Gidiş suyu sıcaklık sensör hatası A17 Dönüş suyu sıcaklık sensör hatası A18 Sıcaklık sensör hatası A21 Analog-Dijital Çevirici (ADC) Hatası A33 Dönüş suyu sıcaklık sensör hatası A35 Gidiş suyu sıcaklık sensör hatası A80 Dönüş suyu ve gidiş suyu sıcaklık sensörü arasında sıcaklık fark hatası A82 Alev kaybı hatası (4 dakika içerisinde 3’den fazla alev kaybı) C07 Aşırı Baca Gazı Sıcaklık Hatası C13 Fazla resetleme Hatası C25 Elektronik Kart Arızası C34 Düşük Besleme gerilimi C37 Düşük Su basıncı Hatası C39 Dış Hava Sensör Hatası C40 Yüksek Su Basıncı Hatası C47 Su Basınç Sensörü Hatası C50 Boyler Sensör Hatası C51 PT1000 solar sensör hatası C52 Kullanım suyu sıcaklık sensörü hatası C53 Baca gazı sıcaklık sensörü hatası C54 İyonizasyon devresi hatası C81 Sıcaklık sensörü sapma testi beklemesi"
+  "ariza_kodu_sayisi": 34,
+  "ariza_kodlari": [
+    {
+      "kod": "A00",
+      "aciklama": "Elektronik Kart Yazılım Hatası"
+    },
+    {
+      "kod": "A01",
+      "aciklama": "Ateşleme Hatası - Gaz kesilmiş olabilir - Gaz ayarları bozuk olabilir - Fan venturi susturucu montaj hatası olabilir - Kablo bağlantılarında sorun olabilir - Sifon gideri tıkalı olabilir - Ateşleme elektrodu arızalı olabilir - Gaz valfi arızalı olabilir - Anakart arızalı olabilir"
+    },
+    {
+      "kod": "A02",
+      "aciklama": "Yanlış Alev Sinyali - Anakart arızalı olabilir"
+    },
+    {
+      "kod": "A03",
+      "aciklama": "Aşırı Sıcaklık Uyarısı - Tesisat veya radyatör vanaları kapalı olabilir - Tesisat filtresi tıkalı olabilir - Eşanjör tıkalı olabilir - Emniyet sensörü arızalı olabilir - Pompa arızalı olabilir - Anakart arızalı olabilir"
+    },
+    {
+      "kod": "A04",
+      "aciklama": "Sıcaklık sensörlerinin arızalanması sebebi ile olabilir."
+    },
+    {
+      "kod": "A05",
+      "aciklama": "Fandan 1 dakikadan uzun süre geri bildirim alınamaması"
+    },
+    {
+      "kod": "A06",
+      "aciklama": "Fan istenilen hıza ulaşamıyor"
+    },
+    {
+      "kod": "A07",
+      "aciklama": "Aşırı baca gazı sıcaklık hatası ( 2. tekrar )"
+    },
+    {
+      "kod": "A08",
+      "aciklama": "Alev devresi hatası"
+    },
+    {
+      "kod": "A09",
+      "aciklama": "Valf geri bildirim vermiyor"
+    },
+    {
+      "kod": "A12",
+      "aciklama": "EEPROM kontrol hatası"
+    },
+    {
+      "kod": "A15",
+      "aciklama": "Sıcaklık sensörleri ölçüm sapma hatası"
+    },
+    {
+      "kod": "A16",
+      "aciklama": "Gidiş suyu sıcaklık sensör hatası"
+    },
+    {
+      "kod": "A17",
+      "aciklama": "Dönüş suyu sıcaklık sensör hatası"
+    },
+    {
+      "kod": "A18",
+      "aciklama": "Sıcaklık sensör hatası"
+    },
+    {
+      "kod": "A21",
+      "aciklama": "Analog-Dijital Çevirici (ADC) Hatası"
+    },
+    {
+      "kod": "A33",
+      "aciklama": "Dönüş suyu sıcaklık sensör hatası"
+    },
+    {
+      "kod": "A35",
+      "aciklama": "Gidiş suyu sıcaklık sensör hatası"
+    },
+    {
+      "kod": "A80",
+      "aciklama": "Dönüş suyu ve gidiş suyu sıcaklık sensörü arasında sıcaklık fark hatası"
+    },
+    {
+      "kod": "A82",
+      "aciklama": "Alev kaybı hatası (4 dakika içerisinde 3’den fazla alev kaybı)"
+    },
+    {
+      "kod": "C07",
+      "aciklama": "Aşırı Baca Gazı Sıcaklık Hatası"
+    },
+    {
+      "kod": "C13",
+      "aciklama": "Fazla resetleme Hatası"
+    },
+    {
+      "kod": "C25",
+      "aciklama": "Elektronik Kart Arızası"
+    },
+    {
+      "kod": "C34",
+      "aciklama": "Düşük Besleme gerilimi"
+    },
+    {
+      "kod": "C37",
+      "aciklama": "Düşük Su basıncı Hatası"
+    },
+    {
+      "kod": "C39",
+      "aciklama": "Dış Hava Sensör Hatası"
+    },
+    {
+      "kod": "C40",
+      "aciklama": "Yüksek Su Basıncı Hatası"
+    },
+    {
+      "kod": "C47",
+      "aciklama": "Su Basınç Sensörü Hatası"
+    },
+    {
+      "kod": "C50",
+      "aciklama": "Boyler Sensör Hatası"
+    },
+    {
+      "kod": "C51",
+      "aciklama": "PT1000 solar sensör hatası"
+    },
+    {
+      "kod": "C52",
+      "aciklama": "Kullanım suyu sıcaklık sensörü hatası"
+    },
+    {
+      "kod": "C53",
+      "aciklama": "Baca gazı sıcaklık sensörü hatası"
+    },
+    {
+      "kod": "C54",
+      "aciklama": "İyonizasyon devresi hatası"
+    },
+    {
+      "kod": "C81",
+      "aciklama": "Sıcaklık sensörü sapma testi beklemesi"
+    }
+  ],
+  "ham_icerik": "A00 Elektronik Kart Yazılım Hatası A01 Ateşleme Hatası - Gaz kesilmiş olabilir - Gaz ayarları bozuk olabilir - Fan venturi susturucu montaj hatası olabilir - Kablo bağlantılarında sorun olabilir - Sifon gideri tıkalı olabilir - Ateşleme elektrodu arızalı olabilir - Gaz valfi arızalı olabilir - Anakart arızalı olabilir A02 Yanlış Alev Sinyali - Anakart arızalı olabilir A03 Aşırı Sıcaklık Uyarısı - Tesisat veya radyatör vanaları kapalı olabilir - Tesisat filtresi tıkalı olabilir - Eşanjör tıkalı olabilir - Emniyet sensörü arızalı olabilir - Pompa arızalı olabilir - Anakart arızalı olabilir A04 Sıcaklık sensörlerinin arızalanması sebebi ile olabilir. A05 Fandan 1 dakikadan uzun süre geri bildirim alınamaması A06 Fan istenilen hıza ulaşamıyor A07 Aşırı baca gazı sıcaklık hatası ( 2. tekrar ) A08 Alev devresi hatası A09 Valf geri bildirim vermiyor A12 EEPROM kontrol hatası A15 Sıcaklık sensörleri ölçüm sapma hatası A16 Gidiş suyu sıcaklık sensör hatası A17 Dönüş suyu sıcaklık sensör hatası A18 Sıcaklık sensör hatası A21 Analog-Dijital Çevirici (ADC) Hatası A33 Dönüş suyu sıcaklık sensör hatası A35 Gidiş suyu sıcaklık sensör hatası A80 Dönüş suyu ve gidiş suyu sıcaklık sensörü arasında sıcaklık fark hatası A82 Alev kaybı hatası (4 dakika içerisinde 3’den fazla alev kaybı) C07 Aşırı Baca Gazı Sıcaklık Hatası C13 Fazla resetleme Hatası C25 Elektronik Kart Arızası C34 Düşük Besleme gerilimi C37 Düşük Su basıncı Hatası C39 Dış Hava Sensör Hatası C40 Yüksek Su Basıncı Hatası C47 Su Basınç Sensörü Hatası C50 Boyler Sensör Hatası C51 PT1000 solar sensör hatası C52 Kullanım suyu sıcaklık sensörü hatası C53 Baca gazı sıcaklık sensörü hatası C54 İyonizasyon devresi hatası C81 Sıcaklık sensörü sapma testi beklemesi",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:34Z"
+  }
 }

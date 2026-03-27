@@ -2,56 +2,69 @@
   "marka": "TERMOTEKNİK",
   "model": "Logic",
   "slug": "logic",
-  "ariza_kodu_sayisi": 12,
+  "ariza_kodu_sayisi": 14,
   "ariza_kodlari": [
     {
       "kod": "F1",
-      "aciklama": "Düşük"
+      "aciklama": "Düşük Su Basıncı"
     },
     {
       "kod": "F6",
-      "aciklama": "Dış sensor hatası F7"
+      "aciklama": "Dış sensor hatası"
     },
     {
       "kod": "F7",
-      "aciklama": "Düşük şebeke voltajı F9"
+      "aciklama": "Düşük şebeke voltajı"
     },
     {
       "kod": "F9",
-      "aciklama": "Anakart"
+      "aciklama": "Anakart Hatası"
     },
     {
       "kod": "L5",
-      "aciklama": "Kombi 15"
+      "aciklama": "Kombi 15 Dakikada Yeniden Başlıyor"
     },
     {
       "kod": "L6",
-      "aciklama": "Cihazın yanlış alev algıladığını belirtir. C0"
+      "aciklama": "Cihazın yanlış alev algıladığını belirtir"
+    },
+    {
+      "kod": "C0",
+      "aciklama": "BCC Etkinleştirme Hatası"
+    },
+    {
+      "kod": "C2",
+      "aciklama": "BCC Hatası"
     },
     {
       "kod": "L1",
-      "aciklama": "Aşırı ısınma hatası F2"
+      "aciklama": "Aşırı ısınma hatası"
     },
     {
       "kod": "F2",
-      "aciklama": "Cihazda alev kaybı L2"
+      "aciklama": "Cihazda alev kaybı"
     },
     {
       "kod": "L2",
-      "aciklama": "Ateşleme hatası F3"
+      "aciklama": "Ateşleme hatası"
     },
     {
       "kod": "F3",
-      "aciklama": "Fan hatası F4"
+      "aciklama": "Fan hatası"
     },
     {
       "kod": "F4",
-      "aciklama": "Gidiş"
+      "aciklama": "Gidiş Termistörü Hatası"
     },
     {
       "kod": "F5",
-      "aciklama": "Dönüş"
+      "aciklama": "Dönüş Termistörü Hatası"
     }
   ],
-  "ham_icerik": "F1 Arıza Kodu : Düşük Su Basıncı F6 Arıza Kodu : Dış sensor hatası F7 Arıza Kodu : Düşük şebeke voltajı F9 Arıza Kodu : Anakart Hatası L5 Arıza Kodu : Kombi 15 Dakikada Yeniden Başlıyor L6 Arıza Kodu : Cihazın yanlış alev algıladığını belirtir. C0 Arıza Kodu : BCC Etkinleştirme Hatası C2 Arıza Kodu : BCC Hatası L1 Arıza Kodu : Aşırı ısınma hatası F2 Arıza Kodu : Cihazda alev kaybı L2 Arıza Kodu : Ateşleme hatası F3 Arıza Kodu : Fan hatası F4 Arıza Kodu : Gidiş Termistörü Hatası F5 Arıza Kodu : Dönüş Termistörü Hatası"
+  "ham_icerik": "F1 Arıza Kodu : Düşük Su Basıncı F6 Arıza Kodu : Dış sensor hatası F7 Arıza Kodu : Düşük şebeke voltajı F9 Arıza Kodu : Anakart Hatası L5 Arıza Kodu : Kombi 15 Dakikada Yeniden Başlıyor L6 Arıza Kodu : Cihazın yanlış alev algıladığını belirtir. C0 Arıza Kodu : BCC Etkinleştirme Hatası C2 Arıza Kodu : BCC Hatası L1 Arıza Kodu : Aşırı ısınma hatası F2 Arıza Kodu : Cihazda alev kaybı L2 Arıza Kodu : Ateşleme hatası F3 Arıza Kodu : Fan hatası F4 Arıza Kodu : Gidiş Termistörü Hatası F5 Arıza Kodu : Dönüş Termistörü Hatası",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:54Z"
+  }
 }

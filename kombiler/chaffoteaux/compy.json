@@ -2,7 +2,73 @@
   "marka": "CHAFFOTEAUX",
   "model": "Compy",
   "slug": "compy",
-  "ariza_kodu_sayisi": 0,
-  "ariza_kodlari": [],
-  "ham_icerik": "30 Ledi Yanıyor : Anakart ile iletişim Sorunu 40 Ledi Yanıyor : Baca çekişi sorunu 50 Ledi Yanıyor : Sirkülasyon Yok 80 Ledi Yanıyor : Aşırı Isınma Sorunu 70 ve 80 Ledi Yanıyor : Alev Yok 60 ve 80 Ledi Yanıyor : Don Koruma Devrede 60 ve 70 Ledi Yanıyor : Donma Koruma Devrede 60,70 ve 80 Ledi Yanıyor : Sirkülasyon Yok 50,70 ve 80 Ledi Yanıyor : Kalorifer NTC Sensörü Isıyı Algılamıyor 50 ve 60 Ledi Yanıyor : Kalorifer NTC Sensöründe Kısa Devre 50,60 ve 80 Ledi Yanıyor : Kalorifer Dönüş NTC Isıyı Algılamıyor 50,60 ve 70 Ledi Yanıyor : Kalorifer Dönüş NTC Kısa Devre. 40 ve 70 Ledi Yanıyor : Alev kesintisi (cihaz ateşleme denemesi yapıyor) 40 ve 60 Ledi Yanıyor : Anakart Arızası 40,50,60,70 ve 80 Ledi Yanıyor : Ekran Kartı ile iletişim Sorunu"
+  "ariza_kodu_sayisi": 15,
+  "ariza_kodlari": [
+    {
+      "kod": "30 Ledi Yanıyor",
+      "aciklama": "Anakart ile iletişim Sorunu"
+    },
+    {
+      "kod": "40 Ledi Yanıyor",
+      "aciklama": "Baca çekişi sorunu"
+    },
+    {
+      "kod": "50 Ledi Yanıyor",
+      "aciklama": "Sirkülasyon Yok"
+    },
+    {
+      "kod": "80 Ledi Yanıyor",
+      "aciklama": "Aşırı Isınma Sorunu"
+    },
+    {
+      "kod": "70 ve 80 Ledi Yanıyor",
+      "aciklama": "Alev Yok"
+    },
+    {
+      "kod": "60 ve 80 Ledi Yanıyor",
+      "aciklama": "Don Koruma Devrede"
+    },
+    {
+      "kod": "60 ve 70 Ledi Yanıyor",
+      "aciklama": "Donma Koruma Devrede"
+    },
+    {
+      "kod": "60,70 ve 80 Ledi Yanıyor",
+      "aciklama": "Sirkülasyon Yok"
+    },
+    {
+      "kod": "50,70 ve 80 Ledi Yanıyor",
+      "aciklama": "Kalorifer NTC Sensörü Isıyı Algılamıyor"
+    },
+    {
+      "kod": "50 ve 60 Ledi Yanıyor",
+      "aciklama": "Kalorifer NTC Sensöründe Kısa Devre"
+    },
+    {
+      "kod": "50,60 ve 80 Ledi Yanıyor",
+      "aciklama": "Kalorifer Dönüş NTC Isıyı Algılamıyor"
+    },
+    {
+      "kod": "50,60 ve 70 Ledi Yanıyor",
+      "aciklama": "Kalorifer Dönüş NTC Kısa Devre"
+    },
+    {
+      "kod": "40 ve 70 Ledi Yanıyor",
+      "aciklama": "Alev kesintisi (cihaz ateşleme denemesi yapıyor)"
+    },
+    {
+      "kod": "40 ve 60 Ledi Yanıyor",
+      "aciklama": "Anakart Arızası"
+    },
+    {
+      "kod": "40,50,60,70 ve 80 Ledi Yanıyor",
+      "aciklama": "Ekran Kartı ile iletişim Sorunu"
+    }
+  ],
+  "ham_icerik": "30 Ledi Yanıyor : Anakart ile iletişim Sorunu 40 Ledi Yanıyor : Baca çekişi sorunu 50 Ledi Yanıyor : Sirkülasyon Yok 80 Ledi Yanıyor : Aşırı Isınma Sorunu 70 ve 80 Ledi Yanıyor : Alev Yok 60 ve 80 Ledi Yanıyor : Don Koruma Devrede 60 ve 70 Ledi Yanıyor : Donma Koruma Devrede 60,70 ve 80 Ledi Yanıyor : Sirkülasyon Yok 50,70 ve 80 Ledi Yanıyor : Kalorifer NTC Sensörü Isıyı Algılamıyor 50 ve 60 Ledi Yanıyor : Kalorifer NTC Sensöründe Kısa Devre 50,60 ve 80 Ledi Yanıyor : Kalorifer Dönüş NTC Isıyı Algılamıyor 50,60 ve 70 Ledi Yanıyor : Kalorifer Dönüş NTC Kısa Devre. 40 ve 70 Ledi Yanıyor : Alev kesintisi (cihaz ateşleme denemesi yapıyor) 40 ve 60 Ledi Yanıyor : Anakart Arızası 40,50,60,70 ve 80 Ledi Yanıyor : Ekran Kartı ile iletişim Sorunu",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:21Z"
+  }
 }

@@ -2,52 +2,61 @@
   "marka": "COPA",
   "model": "AKIS",
   "slug": "akis",
-  "ariza_kodu_sayisi": 11,
+  "ariza_kodu_sayisi": 12,
   "ariza_kodlari": [
     {
       "kod": "E01",
-      "aciklama": "Başarısız"
+      "aciklama": "Başarısız Ateşleme"
     },
     {
       "kod": "E02",
-      "aciklama": "Aşırı"
+      "aciklama": "Aşırı Isınma"
     },
     {
       "kod": "E03",
-      "aciklama": "Baca"
+      "aciklama": "Baca Sistem Sorunu"
     },
     {
       "kod": "E04",
-      "aciklama": "Kombi bacasında tıkanma yada yerinden çıkmış olabilir kontrol edin ve temizleyin. E05"
+      "aciklama": "Kombi bacasında tıkanma yada yerinden çıkmış olabilir kontrol edin ve temizleyin"
     },
     {
       "kod": "E05",
-      "aciklama": "Kalorifer"
+      "aciklama": "Kalorifer NTC hatası"
     },
     {
       "kod": "E06",
-      "aciklama": "Sıcak suT"
+      "aciklama": "Sıcak suT NTC hatası"
     },
     {
       "kod": "E10",
-      "aciklama": "Kombi su basıncı düşük E25 / E26"
+      "aciklama": "Kombi su basıncı düşük"
     },
     {
-      "kod": "E26",
-      "aciklama": "Aşırı ısınma E35"
+      "kod": "E25 / E26",
+      "aciklama": "Aşırı ısınma"
     },
     {
       "kod": "E35",
-      "aciklama": "Ateşleme hatası E80"
+      "aciklama": "Ateşleme hatası"
     },
     {
       "kod": "E80",
-      "aciklama": "Kombinizin ana kartı bozulmuş olabilir E97"
+      "aciklama": "Kombinizin ana kartı bozulmuş olabilir"
     },
     {
       "kod": "E97",
-      "aciklama": "Voltaj dengesiz E98, E99"
+      "aciklama": "Voltaj dengesiz"
+    },
+    {
+      "kod": "E98, E99",
+      "aciklama": "Kombi ana kartı arızalı"
     }
   ],
-  "ham_icerik": "E01 Arıza kodu : Başarısız Ateşleme E02 Arıza Kodu : Aşırı Isınma E03 Arıza Kodu : Baca Sistem Sorunu E04 Arıza Kodu : Kombi bacasında tıkanma yada yerinden çıkmış olabilir kontrol edin ve temizleyin. E05 Arıza Kodu : Kalorifer NTC hatası E06 Arıza Kodu : Sıcak suT NTC hatası E10 Arıza Kodu : Kombi su basıncı düşük E25 / E26 Arıza Kodu : Aşırı ısınma E35 Arıza Kodu : Ateşleme hatası E80 Arıza Kodu : Kombinizin ana kartı bozulmuş olabilir E97 Arıza Kodu : Voltaj dengesiz E98, E99 Arıza Kodları : Kombi ana kartı arızalı"
+  "ham_icerik": "E01 Arıza kodu : Başarısız Ateşleme E02 Arıza Kodu : Aşırı Isınma E03 Arıza Kodu : Baca Sistem Sorunu E04 Arıza Kodu : Kombi bacasında tıkanma yada yerinden çıkmış olabilir kontrol edin ve temizleyin. E05 Arıza Kodu : Kalorifer NTC hatası E06 Arıza Kodu : Sıcak suT NTC hatası E10 Arıza Kodu : Kombi su basıncı düşük E25 / E26 Arıza Kodu : Aşırı ısınma E35 Arıza Kodu : Ateşleme hatası E80 Arıza Kodu : Kombinizin ana kartı bozulmuş olabilir E97 Arıza Kodu : Voltaj dengesiz E98, E99 Arıza Kodları : Kombi ana kartı arızalı",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:21Z"
+  }
 }

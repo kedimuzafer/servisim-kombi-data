@@ -2,7 +2,41 @@
   "marka": "Şofbenler",
   "model": "Termodinamik",
   "slug": "termodinamik",
-  "ariza_kodu_sayisi": 0,
-  "ariza_kodlari": [],
-  "ham_icerik": "Termodinamik Şofben E0 Hatası : NTC Sensör Arızası Termodinamik Şofben E1 Hatası : Ateşleme Arızası Termodinamik Şofben E2 Hatası : Alev Yok Termodinamik Şofben E3 Hatası : Aşırı Isınma Termodinamik Şofben E5 Hatası : Fan yada Prosestad Arızası Termodinamik Şofben E7 Hatası : Gaz valfi Arızası Termodinamik Şofben Eb Hatası : Yanıltıcı Artık Alev"
+  "ariza_kodu_sayisi": 7,
+  "ariza_kodlari": [
+    {
+      "kod": "E0",
+      "aciklama": "NTC Sensör Arızası"
+    },
+    {
+      "kod": "E1",
+      "aciklama": "Ateşleme Arızası"
+    },
+    {
+      "kod": "E2",
+      "aciklama": "Alev Yok"
+    },
+    {
+      "kod": "E3",
+      "aciklama": "Aşırı Isınma"
+    },
+    {
+      "kod": "E5",
+      "aciklama": "Fan yada Prosestad Arızası"
+    },
+    {
+      "kod": "E7",
+      "aciklama": "Gaz valfi Arızası"
+    },
+    {
+      "kod": "Eb",
+      "aciklama": "Yanıltıcı Artık Alev"
+    }
+  ],
+  "ham_icerik": "Termodinamik Şofben E0 Hatası : NTC Sensör Arızası Termodinamik Şofben E1 Hatası : Ateşleme Arızası Termodinamik Şofben E2 Hatası : Alev Yok Termodinamik Şofben E3 Hatası : Aşırı Isınma Termodinamik Şofben E5 Hatası : Fan yada Prosestad Arızası Termodinamik Şofben E7 Hatası : Gaz valfi Arızası Termodinamik Şofben Eb Hatası : Yanıltıcı Artık Alev",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:52Z"
+  }
 }

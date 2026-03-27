@@ -5,97 +5,102 @@
   "ariza_kodu_sayisi": 23,
   "ariza_kodlari": [
     {
-      "kod": "01",
-      "aciklama": "STB limit ternostat yüksek sıcaklığı,"
+      "kod": "STB",
+      "aciklama": "Limit termostat yüksek sıcaklığı, Emniyet limit termostatı (Termostat) tetiklendi. Isı eşanjörü kapağındaki sıcaklık 110°C’ı aştı. Yanma odası kirli olabilir Emniyet sıcaklık termostatı arızalı olabilir Sistem hava yapmış olabilirSirkülasyon pompası arızalı olabilir"
     },
     {
-      "kod": "02",
-      "aciklama": "TB termostat yüksek sıcaklığı"
+      "kod": "TB",
+      "aciklama": "Termostat yüksek sıcaklığı. Gidiş veya dönüşte bulunan sıcaklık sensörlerinden biri, sıcaklık sınırını (105°C) aştı Tesisat basıncını kontrol edin Isıtma sistemi havasını alın. Termostat gidiş/dönüş sensörü arızalı olabilir Kablo ve soket kontrolü gerçekleştirin Pompanın çalışıp çalışmadığını kontrol edin. Çalışmıyorsa, kablo ve soketleri kont­rol edin. Gerekiyorsa pompayı değiştirin. Anakart pompaya elektrik gönderiyormu ? Kartı tamir edin"
     },
     {
-      "kod": "03",
-      "aciklama": "Gidiş-Dönüş delta T sapması"
+      "kod": "delta T",
+      "aciklama": "Gidiş-Dönüş delta T sapması. Sensör testi başarısız, gidiş ve dönüş sensörleri arası sıcaklık farkı > 5°C Sensörleri kontrol edin gerekirse değiştirin"
     },
     {
-      "kod": "04",
-      "aciklama": "Alev oluşmamakta"
+      "kod": "A1",
+      "aciklama": "Alev oluşmamakta. Yakıcı başlatıldığındaki emniyet süresi sonuna kadar alev oluşmuyor Gözetleme elektrodu arızalı olabilir Ateşleme elektrodu arızalı, ateşleme trafosu arızalı olabilir Gaz hattını kontrol edin (gaz vanası açık mı?) İyonizasyon elektrodu, Elektrodun durumu kontrol edin gerekirse ayarlayın veya değiştirin Ateşleme elektroduna ait konumu kontrol edin gerekirse ayarlayın. Ateşleme trafo­sunu ve kabloları kontrol edin. Gaz valfinin açılıp açılmadığını kontrol edin, açılmıyorsa kablo ve soketi kontrol edip testi tekrarlayın. Arıza durumunda gaz vafini değiştirin."
     },
     {
-      "kod": "05",
-      "aciklama": "Alev kesintisi"
+      "kod": "A2",
+      "aciklama": "Alev kesintisi Çalışma esnasındaki alev kesintisi, İyonizasyon elektrodu arızalı Atık gaz yolu tıkalı Yoğuşma suyu akışı tıkalı Gaz tipi ayarı Gaz basıncı Atık gazın yeniden sirkülasyonu (Besleme havasındaki atık gaz) Gaz yakıtlı yoğuşmalı kazan kirli Gaz tipi ayarı: – Gaz tipi ayarını gaz valfinde ve H12‘de kontrol edin. Gaz basıncı: – Gaz bağlantısı basıncını (gidiş basıncı) kontrol edin. İyonizasyon elektrodu: – Elektrodun durumu kontrol edin, gerekirse temizleyin veya değiştirin. – Mesafeyi ve pozisyonu ayarlayın veya gerekirse değiştirin. Atık gazın yeniden sirkülasyonu: – Cihaz içindeki ve dışında atık gaz hattını kontrol edin (sızıntı, blokaj, tıkanma) gerekirse gaz/hava karışımını (venturi) değiştirin. Reset tuşuna basın."
     },
     {
-      "kod": "06",
-      "aciklama": "TW (termostat)"
+      "kod": "TW",
+      "aciklama": "Yüksek sıcaklık Atık gaz sıcaklığı 115°C atık gaz sıcaklık termostatı kapatma sıcaklık sınırını aşmıştır Yanma odası Atık gaz sıcaklık termostat Yanma odası: – Yanma odası çok kirlenmişse, bakım uygulayın veya değiştirin. Atık gaz termostatı: – Kablo ve soket bağlantısının kontrolünü gerçekleştirin. – Şayet elektrik bağlantısı normal ve fonksi­yon yoksa. Termostatı değiştirin."
     },
     {
-      "kod": "11",
-      "aciklama": "Sahte alev"
+      "kod": "A3",
+      "aciklama": "Sahte alev Alev sinyali, yakıcı beklemedeyken algılanıyor Gözetleme elektrodunu kontrol edin Reset tuşuna basın"
     },
     {
-      "kod": "07",
-      "aciklama": "TB-Atık gaz yüksek sıcaklığı"
+      "kod": "TB-Atık gaz",
+      "aciklama": "Yüksek sıcaklık Atık gaz sıcaklığı 115°C atık gaz sıcaklık termostatı kapatma sıcaklık sınırını aşmıştır Yanma odası Atık gaz sıcaklık termostat Yanma odası: – Yanma odası çok kirlenmişse, bakım uygulayın veya değiştirin. Atık gaz termostatı: – Kablo ve soket bağlantısının kontrolünü gerçekleştirin. – Şayet elektrik bağlantısı normal ve fonksi­yon yoksa. Termostatı değiştirin."
     },
     {
-      "kod": "12",
-      "aciklama": "Kazan sensörü arızalı"
+      "kod": "A4",
+      "aciklama": "Kazan sensörü arızalı Kazan sensörü veya kablosunda kısa devre veya pompada açık devre mevcut Pompa: – Pompa minimum devrini arttırın. Gidiş suyunda aşırı sıcaklık – Pompa minimum devrini arttırın. Kazan sensörü: – Kablo ve soket bağlantısının kontrolünü gerçekleştirin. – Şayet normalse ve fonksiyon yoksa, kazan sensörünü değiştirin. Reset tuşuna basın."
     },
     {
-      "kod": "13",
-      "aciklama": "Atık gaz sensörü arızalı"
+      "kod": "A5",
+      "aciklama": "Atık gaz sensörü arızalı Atık gaz sensörü veya sensör kablosunda kısa devre veya kesinti mevcut Atık gaz sıcaklık sensörü: – Kablo ve soket bağlantısının kontrolünü gerçekleştirin. – Şayet elektrik bağlantısı normal ve fonksi­yon yoksa. Sensörü değiştirin. Reset / Şebeke gerilimini kapatın/açın"
     },
     {
-      "kod": "14",
-      "aciklama": "Kullanım suyu sesörü arızalı"
+      "kod": "A6",
+      "aciklama": "Kullanım suyu sesörü arızalı. Kullanım suyu sensörü (boyler sensörü) veya sensör kablosunda kısa devre veya kesinti mevcut Kullanım suyu sıcaklık sensörü: – Kablo ve soket bağlantısının kontrolünü gerçekleştirin. – Şayet normalse, sensörü değiştirin. Reset tuşuna basın."
     },
     {
-      "kod": "15",
-      "aciklama": "Dış hava sıcaklık sensörü arızalı"
+      "kod": "A7",
+      "aciklama": "Dış hava sıcaklık sensörü arızalı Dış hava sensörü veya sensör kablosunda kısa devre veya kesinti mevcut Dış hava sıcaklık sensörü: – Kablo ve soket bağlantısını kontrolünü gerçekleştirin. – Sinyal alışının kesintiye uğrayıp uğramadı­ğını veya dış hava sensör pilinin boş olup olmadığını kontrol edin"
     },
     {
-      "kod": "16",
-      "aciklama": "Dönüş suyu sensörü arızası"
+      "kod": "A8",
+      "aciklama": "Dönüş suyu sensörü arızası Dönüş suyu sensörü veya sensör kablosunda kısa devre veya kesinti mevcut Dönüş suyu sensörü: – Kablo ve soket bağlantısını kontrolünü gerçekleştirin. – Şayet normalse ve fonksiyon yoksa, dönüş sensörünü değiştirin."
     },
     {
-      "kod": "24",
-      "aciklama": "Fan devri &lt;(çok düşük)"
+      "kod": "A10",
+      "aciklama": "Fan devri <(çok düşük) Fan ayar devrine erişilemiyor Fan: – Kabloyu, soket bağlantılarını, beslemegerilimini ve kumandayı kontrol edin. – Şayet normal ve fonksiyon yoksa. Fanı değiştirin Reset tuşuna basın."
     },
     {
-      "kod": "27",
-      "aciklama": "Kullanım suyu sensörüarızalı (geçerli parametre algımala kontrolü)"
+      "kod": "A11",
+      "aciklama": "Kullanım suyu sensörüarızalı (geçerli parametre algımala kontrolü) Kullanım suyu sensörü arızalı Boyler tankı sensörü arızalı Kullanım suyu sensörü: – Kablo ve soket bağlantısının kontrolünü gerçekleştirin. – Şayet normalse ve fonksiyon yoksa, sensörü değiştirin."
     },
     {
-      "kod": "30",
-      "aciklama": "CRC yakıcı kontrolünitesi (geçerli parametre algılama kontrolü)"
+      "kod": "A12",
+      "aciklama": "CRC yakıcı kontrolünitesi (geçerli parametre algılama kontrolü) EEPROM (kontrolör iç belliği) verileri geçersiz Şebeke gerilimini kapatın/açın Değişiklik yoksa devre kartını değiştirin"
     },
     {
-      "kod": "32",
-      "aciklama": "VAC-beslemesi"
+      "kod": "A13",
+      "aciklama": "VAC-beslemesi VAC-beslemesi, izin verilen aralık dışında ( < 170VAC) – Gerilim beslemesini kontrol edin. Şebeke gerilimini kapatın/açın"
     },
     {
-      "kod": "47",
-      "aciklama": "Gidiş/dönüş sensörünün kontrolü başarısız"
+      "kod": "A14",
+      "aciklama": "Gidiş/dönüş sensörünün kontrolü başarısız Yakıcı başlatıldıktan sonra gidiş/dönüş sensörü değeri değişiklik göstermiyor (2dakika) Sistem basıncı çok düşük Isıtma devresinde hava Pompa arızalı / düşük güç Gidiş / dönüş sensörünü kontrol edin Tesisat basıncını kontrol edin. Tesisatın havasını alın. – Minimum pompa devrini arttırın Pompa: – Pompanın çalışıp çalışmadığını kontrol edin. – Çalışmıyorsa, kablo ve soketleri kontrol edin. – Şayet elektrik bağlantısı normal ve fonksiyon yoksa: Pompayı değiştirin"
     },
     {
-      "kod": "85",
-      "aciklama": "Valf geri bildirim hatası"
+      "kod": "A15",
+      "aciklama": "Valf geri bildirim hatası Valf geri bildirimleri, kontrol ünitesi komutlarına uygunluk göstermiyor"
     },
     {
-      "kod": "96",
-      "aciklama": "Reset"
+      "kod": "A16",
+      "aciklama": "Reset Reset tuşuna çok sık basılmış Şebeke gerilimini kapatın/açın"
     },
     {
-      "kod": "98",
-      "aciklama": "Alev algılama hatası"
+      "kod": "A17",
+      "aciklama": "Alev algılama hatası Yakıcı kontrol ünitesinde dahili arıza Gözetleme elektrodunda kısa devre Alev yükselteç devresinde arıza Gözetleme elektrodunu kontrol edin. Alev yükselteç devresinde arıza: – Reset tuşuna basın."
     },
     {
-      "kod": "99",
-      "aciklama": "Yakıcı kontrol ünitesi sistem hatası"
+      "kod": "A18",
+      "aciklama": "Yakıcı kontrol ünitesi sistem hatası Yakıcı kontrol ünitesi arızası. Devre kartı arızası. Yakıcı kontrol ünitesinde dahili arıza: Devre kartı: – Soket bağlantısı veya gerilim beslemesini kontrol edin. – Şayet normalse, devre kartını değiştirin. Reset tuşuna basın."
     },
     {
-      "kod": "107",
-      "aciklama": "Isıtma devresi basıncı"
+      "kod": "A19",
+      "aciklama": "Isıtma devresi basıncı Sistem basıncı çok düşük / çok yüksek Besleme hattı basınç sensörü arızalı Basınç sensörü arızalı Tesisat basıncını kontrol edin. Besleme hattının arızalı olup olmadığını kontrol edin. Basınç sensörü: – Kablo ve soket bağlantısının kontrolünü gerçekleştirin. – Şayet normalse ve fonksiyon yoksa, basınç sensörünü değiştirin."
     }
   ],
-  "ham_icerik": "WoLF FGB 01 Arıza Kodu : STB limit ternostat yüksek sıcaklığı, Emniyet limit termostatı (Termostat) tetiklendi. Isı eşanjörü kapağındaki sıcaklık 110°C’ı aştı. Yanma odası kirli olabilir Emniyet sıcaklık termostatı arızalı olabilir Sistem hava yapmış olabilirSirkülasyon pompası arızalı olabilir WoLF FGB 02 Arıza Kodu : TB termostat yüksek sıcaklığı. Gidiş veya dönüşte bulunan sıcaklık sensörlerinden biri, sıcaklık sınırını (105°C) aştı Tesisat basıncını kontrol edin Isıtma sistemi havasını alın. Termostat gidiş/dönüş sensörü arızalı olabilir Kablo ve soket kontrolü gerçekleştirin Pompanın çalışıp çalışmadığını kontrol edin. Çalışmıyorsa, kablo ve soketleri kont­rol edin. Gerekiyorsa pompayı değiştirin. Anakart pompaya elektrik gönderiyormu ? Kartı tamir edin WoLF FGB 03 Arıza Kodu : Gidiş-Dönüş delta T sapması. Sensör testi başarısız, gidiş ve dönüş sensörleri arası sıcaklık farkı &gt; 5°C Sensörleri kontrol edin gerekirse değiştirin WoLF FGB 04 Arıza Kodu : Alev oluşmamakta. Yakıcı başlatıldığındaki emniyet süresi sonuna kadar alev oluşmuyor Gözetleme elektrodu arızalı olabilir Ateşleme elektrodu arızalı, ateşleme trafosu arızalı olabilir Gaz hattını kontrol edin (gaz vanası açık mı?) İyonizasyon elektrodu, Elektrodun durumu kontrol edin gerekirse ayarlayın veya değiştirin Ateşleme elektroduna ait konumu kontrol edin gerekirse ayarlayın. Ateşleme trafo­sunu ve kabloları kontrol edin. Gaz valfinin açılıp açılmadığını kontrol edin, açılmıyorsa kablo ve soketi kontrol edip testi tekrarlayın. Arıza durumunda gaz vafini değiştirin. WoLF FGB 05 Arıza Kodu : Alev kesintisi Çalışma esnasındaki alev kesintisi, İyonizasyon elektrodu arızalı Atık gaz yolu tıkalı Yoğuşma suyu akışı tıkalı Gaz tipi ayarı Gaz basıncı Atık gazın yeniden sirkülasyonu (Besleme havasındaki atık gaz) Gaz yakıtlı yoğuşmalı kazan kirli Gaz tipi ayarı: – Gaz tipi ayarını gaz valfinde ve H12‘de kontrol edin. Gaz basıncı: – Gaz bağlantısı basıncını (gidiş basıncı) kontrol edin. İyonizasyon elektrodu: – Elektrodun durumu kontrol edin, gerekirse temizleyin veya değiştirin. – Mesafeyi ve pozisyonu ayarlayın veya gerekirse değiştirin. Atık gazın yeniden sirkülasyonu: – Cihaz içindeki ve dışında atık gaz hattını kontrol edin (sızıntı, blokaj, tıkanma) gerekirse gaz/hava karışımını (venturi) değiştirin. Reset tuşuna basın. WoLF FGB 06 Arıza Kodu : TW (termostat) Yüksek sıcaklık Atık gaz sıcaklığı 115°C atık gaz sıcaklık termostatı kapatma sıcaklık sınırını aşmıştır Yanma odası Atık gaz sıcaklık termostat Yanma odası: – Yanma odası çok kirlenmişse, bakım uygulayın veya değiştirin. Atık gaz termostatı: – Kablo ve soket bağlantısının kontrolünü gerçekleştirin. – Şayet elektrik bağlantısı normal ve fonksi­yon yoksa. Termostatı değiştirin. WoLF FGB 11 Arıza Kodu : Sahte alev Alev sinyali, yakıcı beklemedeyken algılanıyor Gözetleme elektrodunu kontrol edin Reset tuşuna basın WoLF FGB 07 Arıza Kodu : TB-Atık gaz yüksek sıcaklığı Atık gaz sıcaklığı 115°C atık gaz sıcaklık termostatı kapatma sıcaklık sınırını aşmıştır Yanma odası Atık gaz sıcaklık termostat Yanma odası: – Yanma odası çok kirlenmişse, bakım uygulayın veya değiştirin. Atık gaz termostatı: – Kablo ve soket bağlantısının kontrolünü gerçekleştirin. – Şayet elektrik bağlantısı normal ve fonksi­yon yoksa. Termostatı değiştirin. WoLF FGB 12 Arıza Kodu : Kazan sensörü arızalı Kazan sensörü veya kablosunda kısa devre veya pompada açık devre mevcut Pompa: – Pompa minimum devrini arttırın. Gidiş suyunda aşırı sıcaklık – Pompa minimum devrini arttırın. Kazan sensörü: – Kablo ve soket bağlantısının kontrolünü gerçekleştirin. – Şayet normalse ve fonksiyon yoksa, kazan sensörünü değiştirin. Reset tuşuna basın. WoLF FGB 13 Arıza Kodu : Atık gaz sensörü arızalı Atık gaz sensörü veya sensör kablosunda kısa devre veya kesinti mevcut Atık gaz sıcaklık sensörü: – Kablo ve soket bağlantısının kontrolünü gerçekleştirin. – Şayet elektrik bağlantısı normal ve fonksi­yon yoksa. Sensörü değiştirin. Reset / Şebeke gerilimini kapatın/açın WoLF FGB 14 Arıza Kodu : Kullanım suyu sesörü arızalı. Kullanım suyu sensörü (boyler sensörü) veya sensör kablosunda kısa devre veya kesinti mevcut Kullanım suyu sıcaklık sensörü: – Kablo ve soket bağlantısının kontrolünü gerçekleştirin. – Şayet normalse, sensörü değiştirin. Reset tuşuna basın. WoLF FGB 15 Arıza Kodu : Dış hava sıcaklık sensörü arızalı Dış hava sensörü veya sensör kablosunda kısa devre veya kesinti mevcut Dış hava sıcaklık sensörü: – Kablo ve soket bağlantısının kontrolünü gerçekleştirin. – Sinyal alışının kesintiye uğrayıp uğramadı­ğını veya dış hava sensör pilinin boş olup olmadığını kontrol edin WoLF FGB 16 Arıza Kodu : Dönüş suyu sensörü arızası Dönüş suyu sensörü veya sensör kablosunda kısa devre veya kesinti mevcut Dönüş suyu sensörü: – Kablo ve soket bağlantısının kontrolünü gerçekleştirin. – Şayet normalse ve fonksiyon yoksa, dönüş sensörünü değiştirin. WoLF FGB 24 Arıza Kodu : Fan devri &lt;(çok düşük) Fan ayar devrine erişilemiyor Fan: – Kabloyu, soket bağlantılarını, beslemegerilimini ve kumandayı kontrol edin. – Şayet normal ve fonksiyon yoksa. Fanı değiştirin Reset tuşuna basın. WoLF FGB 27 Arıza Kodu : Kullanım suyu sensörüarızalı (geçerli parametre algımala kontrolü) Kullanım suyu sensörü arızalı Boyler tankı sensörü arızalı Kullanım suyu sensörü: – Kablo ve soket bağlantısının kontrolünü gerçekleştirin. – Şayet normalse ve fonksiyon yoksa, sensörü değiştirin. WoLF FGB 30 Arıza Kodu : CRC yakıcı kontrolünitesi (geçerli parametre algılama kontrolü) EEPROM (kontrolör iç belliği) verileri geçersiz Şebeke gerilimini kapatın/açın Değişiklik yoksa devre kartını değiştirin WoLF FGB 32 Arıza Kodu : VAC-beslemesi VAC-beslemesi, izin verilen aralık dışında ( &lt; 170VAC) – Gerilim beslemesini kontrol edin. Şebeke gerilimini kapatın/açın WoLF FGB 47 Arıza Kodu : Gidiş/dönüş sensörünün kontrolü başarısız Yakıcı başlatıldıktan sonra gidiş/dönüş sensörü değeri değişiklik göstermiyor (2dakika) Sistem basıncı çok düşük Isıtma devresinde hava Pompa arızalı / düşük güç Gidiş / dönüş sensörünü kontrol edin Tesisat basıncını kontrol edin. Tesisatın havasını alın. – Minimum pompa devrini arttırın Pompa: – Pompanın çalışıp çalışmadığını kontrol edin. – Çalışmıyorsa, kablo ve soketleri kontrol edin. – Şayet elektrik bağlantısı normal ve fonksiyon yoksa: Pompayı değiştirin WoLF FGB 85 Arıza Kodu : Valf geri bildirim hatası Valf geri bildirimleri, kontrol ünitesi komutlarına uygunluk göstermiyor WoLF FGB 96 Arıza Kodu : Reset Reset tuşuna çok sık basılmış Şebeke gerilimini kapatın/açın WoLF FGB 98 Arıza Kodu : Alev algılama hatası Yakıcı kontrol ünitesinde dahili arıza Gözetleme elektrodunda kısa devre Alev yükselteç devresinde arıza Gözetleme elektrodunu kontrol edin. Alev yükselteç devresinde arıza: – Reset tuşuna basın. WoLF FGB 99 Arıza Kodu : Yakıcı kontrol ünitesi sistem hatası Yakıcı kontrol ünitesi arızası. Devre kartı arızası. Yakıcı kontrol ünitesinde dahili arıza: Devre kartı: – Soket bağlantısı veya gerilim beslemesini kontrol edin. – Şayet normalse, devre kartını değiştirin. Reset tuşuna basın. WoLF FGB 107 Arıza Kodu : Isıtma devresi basıncı Sistem basıncı çok düşük / çok yüksek Besleme hattı basınç sensörü arızalı Basınç sensörü arızalı Tesisat basıncını kontrol edin. Besleme hattının arızalı olup olmadığını kontrol edin. Basınç sensörü: – Kablo ve soket bağlantısının kontrolünü gerçekleştirin. – Şayet normalse ve fonksiyon yoksa, basınç sensörünü değiştirin."
+  "ham_icerik": "WoLF FGB 01 Arıza Kodu : STB limit ternostat yüksek sıcaklığı, Emniyet limit termostatı (Termostat) tetiklendi. Isı eşanjörü kapağındaki sıcaklık 110°C’ı aştı. Yanma odası kirli olabilir Emniyet sıcaklık termostatı arızalı olabilir Sistem hava yapmış olabilirSirkülasyon pompası arızalı olabilir WoLF FGB 02 Arıza Kodu : TB termostat yüksek sıcaklığı. Gidiş veya dönüşte bulunan sıcaklık sensörlerinden biri, sıcaklık sınırını (105°C) aştı Tesisat basıncını kontrol edin Isıtma sistemi havasını alın. Termostat gidiş/dönüş sensörü arızalı olabilir Kablo ve soket kontrolü gerçekleştirin Pompanın çalışıp çalışmadığını kontrol edin. Çalışmıyorsa, kablo ve soketleri kont­rol edin. Gerekiyorsa pompayı değiştirin. Anakart pompaya elektrik gönderiyormu ? Kartı tamir edin WoLF FGB 03 Arıza Kodu : Gidiş-Dönüş delta T sapması. Sensör testi başarısız, gidiş ve dönüş sensörleri arası sıcaklık farkı &gt; 5°C Sensörleri kontrol edin gerekirse değiştirin WoLF FGB 04 Arıza Kodu : Alev oluşmamakta. Yakıcı başlatıldığındaki emniyet süresi sonuna kadar alev oluşmuyor Gözetleme elektrodu arızalı olabilir Ateşleme elektrodu arızalı, ateşleme trafosu arızalı olabilir Gaz hattını kontrol edin (gaz vanası açık mı?) İyonizasyon elektrodu, Elektrodun durumu kontrol edin gerekirse ayarlayın veya değiştirin Ateşleme elektroduna ait konumu kontrol edin gerekirse ayarlayın. Ateşleme trafo­sunu ve kabloları kontrol edin. Gaz valfinin açılıp açılmadığını kontrol edin, açılmıyorsa kablo ve soketi kontrol edip testi tekrarlayın. Arıza durumunda gaz vafini değiştirin. WoLF FGB 05 Arıza Kodu : Alev kesintisi Çalışma esnasındaki alev kesintisi, İyonizasyon elektrodu arızalı Atık gaz yolu tıkalı Yoğuşma suyu akışı tıkalı Gaz tipi ayarı Gaz basıncı Atık gazın yeniden sirkülasyonu (Besleme havasındaki atık gaz) Gaz yakıtlı yoğuşmalı kazan kirli Gaz tipi ayarı: – Gaz tipi ayarını gaz valfinde ve H12‘de kontrol edin. Gaz basıncı: – Gaz bağlantısı basıncını (gidiş basıncı) kontrol edin. İyonizasyon elektrodu: – Elektrodun durumu kontrol edin, gerekirse temizleyin veya değiştirin. – Mesafeyi ve pozisyonu ayarlayın veya gerekirse değiştirin. Atık gazın yeniden sirkülasyonu: – Cihaz içindeki ve dışında atık gaz hattını kontrol edin (sızıntı, blokaj, tıkanma) gerekirse gaz/hava karışımını (venturi) değiştirin. Reset tuşuna basın. WoLF FGB 06 Arıza Kodu : TW (termostat) Yüksek sıcaklık Atık gaz sıcaklığı 115°C atık gaz sıcaklık termostatı kapatma sıcaklık sınırını aşmıştır Yanma odası Atık gaz sıcaklık termostat Yanma odası: – Yanma odası çok kirlenmişse, bakım uygulayın veya değiştirin. Atık gaz termostatı: – Kablo ve soket bağlantısının kontrolünü gerçekleştirin. – Şayet elektrik bağlantısı normal ve fonksi­yon yoksa. Termostatı değiştirin. WoLF FGB 11 Arıza Kodu : Sahte alev Alev sinyali, yakıcı beklemedeyken algılanıyor Gözetleme elektrodunu kontrol edin Reset tuşuna basın WoLF FGB 07 Arıza Kodu : TB-Atık gaz yüksek sıcaklığı Atık gaz sıcaklığı 115°C atık gaz sıcaklık termostatı kapatma sıcaklık sınırını aşmıştır Yanma odası Atık gaz sıcaklık termostat Yanma odası: – Yanma odası çok kirlenmişse, bakım uygulayın veya değiştirin. Atık gaz termostatı: – Kablo ve soket bağlantısının kontrolünü gerçekleştirin. – Şayet elektrik bağlantısı normal ve fonksi­yon yoksa. Termostatı değiştirin. WoLF FGB 12 Arıza Kodu : Kazan sensörü arızalı Kazan sensörü veya kablosunda kısa devre veya pompada açık devre mevcut Pompa: – Pompa minimum devrini arttırın. Gidiş suyunda aşırı sıcaklık – Pompa minimum devrini arttırın. Kazan sensörü: – Kablo ve soket bağlantısının kontrolünü gerçekleştirin. – Şayet normalse ve fonksiyon yoksa, kazan sensörünü değiştirin. Reset tuşuna basın. WoLF FGB 13 Arıza Kodu : Atık gaz sensörü arızalı Atık gaz sensörü veya sensör kablosunda kısa devre veya kesinti mevcut Atık gaz sıcaklık sensörü: – Kablo ve soket bağlantısının kontrolünü gerçekleştirin. – Şayet elektrik bağlantısı normal ve fonksi­yon yoksa. Sensörü değiştirin. Reset / Şebeke gerilimini kapatın/açın WoLF FGB 14 Arıza Kodu : Kullanım suyu sesörü arızalı. Kullanım suyu sensörü (boyler sensörü) veya sensör kablosunda kısa devre veya kesinti mevcut Kullanım suyu sıcaklık sensörü: – Kablo ve soket bağlantısının kontrolünü gerçekleştirin. – Şayet normalse, sensörü değiştirin. Reset tuşuna basın. WoLF FGB 15 Arıza Kodu : Dış hava sıcaklık sensörü arızalı Dış hava sensörü veya sensör kablosunda kısa devre veya kesinti mevcut Dış hava sıcaklık sensörü: – Kablo ve soket bağlantısının kontrolünü gerçekleştirin. – Sinyal alışının kesintiye uğrayıp uğramadı­ğını veya dış hava sensör pilinin boş olup olmadığını kontrol edin WoLF FGB 16 Arıza Kodu : Dönüş suyu sensörü arızası Dönüş suyu sensörü veya sensör kablosunda kısa devre veya kesinti mevcut Dönüş suyu sensörü: – Kablo ve soket bağlantısının kontrolünü gerçekleştirin. – Şayet normalse ve fonksiyon yoksa, dönüş sensörünü değiştirin. WoLF FGB 24 Arıza Kodu : Fan devri &lt;(çok düşük) Fan ayar devrine erişilemiyor Fan: – Kabloyu, soket bağlantılarını, beslemegerilimini ve kumandayı kontrol edin. – Şayet normal ve fonksiyon yoksa. Fanı değiştirin Reset tuşuna basın. WoLF FGB 27 Arıza Kodu : Kullanım suyu sensörüarızalı (geçerli parametre algımala kontrolü) Kullanım suyu sensörü arızalı Boyler tankı sensörü arızalı Kullanım suyu sensörü: – Kablo ve soket bağlantısının kontrolünü gerçekleştirin. – Şayet normalse ve fonksiyon yoksa, sensörü değiştirin. WoLF FGB 30 Arıza Kodu : CRC yakıcı kontrolünitesi (geçerli parametre algılama kontrolü) EEPROM (kontrolör iç belliği) verileri geçersiz Şebeke gerilimini kapatın/açın Değişiklik yoksa devre kartını değiştirin WoLF FGB 32 Arıza Kodu : VAC-beslemesi VAC-beslemesi, izin verilen aralık dışında ( &lt; 170VAC) – Gerilim beslemesini kontrol edin. Şebeke gerilimini kapatın/açın WoLF FGB 47 Arıza Kodu : Gidiş/dönüş sensörünün kontrolü başarısız Yakıcı başlatıldıktan sonra gidiş/dönüş sensörü değeri değişiklik göstermiyor (2dakika) Sistem basıncı çok düşük Isıtma devresinde hava Pompa arızalı / düşük güç Gidiş / dönüş sensörünü kontrol edin Tesisat basıncını kontrol edin. Tesisatın havasını alın. – Minimum pompa devrini arttırın Pompa: – Pompanın çalışıp çalışmadığını kontrol edin. – Çalışmıyorsa, kablo ve soketleri kontrol edin. – Şayet elektrik bağlantısı normal ve fonksiyon yoksa: Pompayı değiştirin WoLF FGB 85 Arıza Kodu : Valf geri bildirim hatası Valf geri bildirimleri, kontrol ünitesi komutlarına uygunluk göstermiyor WoLF FGB 96 Arıza Kodu : Reset Reset tuşuna çok sık basılmış Şebeke gerilimini kapatın/açın WoLF FGB 98 Arıza Kodu : Alev algılama hatası Yakıcı kontrol ünitesinde dahili arıza Gözetleme elektrodunda kısa devre Alev yükselteç devresinde arıza Gözetleme elektrodunu kontrol edin. Alev yükselteç devresinde arıza: – Reset tuşuna basın. WoLF FGB 99 Arıza Kodu : Yakıcı kontrol ünitesi sistem hatası Yakıcı kontrol ünitesi arızası. Devre kartı arızası. Yakıcı kontrol ünitesinde dahili arıza: Devre kartı: – Soket bağlantısı veya gerilim beslemesini kontrol edin. – Şayet normalse, devre kartını değiştirin. Reset tuşuna basın. WoLF FGB 107 Arıza Kodu : Isıtma devresi basıncı Sistem basıncı çok düşük / çok yüksek Besleme hattı basınç sensörü arızalı Basınç sensörü arızalı Tesisat basıncını kontrol edin. Besleme hattının arızalı olup olmadığını kontrol edin. Basınç sensörü: – Kablo ve soket bağlantısının kontrolünü gerçekleştirin. – Şayet normalse ve fonksiyon yoksa, basınç sensörünü değiştirin.",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:05Z"
+  }
 }

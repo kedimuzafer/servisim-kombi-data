@@ -2,7 +2,85 @@
   "marka": "FERROLI",
   "model": "DIVAtech",
   "slug": "divatech",
-  "ariza_kodu_sayisi": 0,
-  "ariza_kodlari": [],
-  "ham_icerik": "A01 Hata Kodu : Ateşleme Hatası A02 Hata Kodu : Yanlış Alev Hatası A03 Hata Kodu : Arı Isınma Uyarısı F04/F07/A23/A24 Hata Kodu : Kart Hatası A05 Hata Kodu : Fan arızası A06 Hata Kodu : Alev Yok A09/A16/F50 Hata Kodu : Gaz valfi sorunu F10/F14 Hata Kodu : Kalorifer NTC Arızası F11 Hata Kodu : Sıcak su NTC Arızası F20 Hata Kodu : Yanma kontrol sorunu A21/A51 Hata Kodu : Uygunsuz yanma durumu F34 Hata Kodu : Düşük voltaj hatası F35 Hata Kodu : Şebeke frekansı normal değil F37 Hata Kodu : Tesisat su basıncı düşük F39 Hata Kodu : Harici sensör arızası A41 Hata Kodu : Sensör konumlandırılmasında sorun F42 Hata Kodu : Isıtma sensör arızası F43 Hata Kodu : Eşanjör koruması devrede"
+  "ariza_kodu_sayisi": 18,
+  "ariza_kodlari": [
+    {
+      "kod": "A01",
+      "aciklama": "Ateşleme Hatası"
+    },
+    {
+      "kod": "A02",
+      "aciklama": "Yanlış Alev Hatası"
+    },
+    {
+      "kod": "A03",
+      "aciklama": "Arı Isınma Uyarısı"
+    },
+    {
+      "kod": "F04/F07/A23/A24",
+      "aciklama": "Kart Hatası"
+    },
+    {
+      "kod": "A05",
+      "aciklama": "Fan arızası"
+    },
+    {
+      "kod": "A06",
+      "aciklama": "Alev Yok"
+    },
+    {
+      "kod": "A09/A16/F50",
+      "aciklama": "Gaz valfi sorunu"
+    },
+    {
+      "kod": "F10/F14",
+      "aciklama": "Kalorifer NTC Arızası"
+    },
+    {
+      "kod": "F11",
+      "aciklama": "Sıcak su NTC Arızası"
+    },
+    {
+      "kod": "F20",
+      "aciklama": "Yanma kontrol sorunu"
+    },
+    {
+      "kod": "A21/A51",
+      "aciklama": "Uygunsuz yanma durumu"
+    },
+    {
+      "kod": "F34",
+      "aciklama": "Düşük voltaj hatası"
+    },
+    {
+      "kod": "F35",
+      "aciklama": "Şebeke frekansı normal değil"
+    },
+    {
+      "kod": "F37",
+      "aciklama": "Tesisat su basıncı düşük"
+    },
+    {
+      "kod": "F39",
+      "aciklama": "Harici sensör arızası"
+    },
+    {
+      "kod": "A41",
+      "aciklama": "Sensör konumlandırılmasında sorun"
+    },
+    {
+      "kod": "F42",
+      "aciklama": "Isıtma sensör arızası"
+    },
+    {
+      "kod": "F43",
+      "aciklama": "Eşanjör koruması devrede"
+    }
+  ],
+  "ham_icerik": "A01 Hata Kodu : Ateşleme Hatası A02 Hata Kodu : Yanlış Alev Hatası A03 Hata Kodu : Arı Isınma Uyarısı F04/F07/A23/A24 Hata Kodu : Kart Hatası A05 Hata Kodu : Fan arızası A06 Hata Kodu : Alev Yok A09/A16/F50 Hata Kodu : Gaz valfi sorunu F10/F14 Hata Kodu : Kalorifer NTC Arızası F11 Hata Kodu : Sıcak su NTC Arızası F20 Hata Kodu : Yanma kontrol sorunu A21/A51 Hata Kodu : Uygunsuz yanma durumu F34 Hata Kodu : Düşük voltaj hatası F35 Hata Kodu : Şebeke frekansı normal değil F37 Hata Kodu : Tesisat su basıncı düşük F39 Hata Kodu : Harici sensör arızası A41 Hata Kodu : Sensör konumlandırılmasında sorun F42 Hata Kodu : Isıtma sensör arızası F43 Hata Kodu : Eşanjör koruması devrede",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:38Z"
+  }
 }

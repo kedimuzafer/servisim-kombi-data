@@ -2,7 +2,45 @@
   "marka": "MAKTEK",
   "model": "Ruby",
   "slug": "ruby",
-  "ariza_kodu_sayisi": 0,
-  "ariza_kodlari": [],
-  "ham_icerik": "E1 FAN PROSESTATE2 KALORİFER SENSÖRE3 SICAK SU SENSÖRE4 AŞIRI ISI LİMİTE6 GAZ VALFİ HATASIE7 İYONİZASYONEb İYONİZASYONEP SENSÖR HATASI"
+  "ariza_kodu_sayisi": 8,
+  "ariza_kodlari": [
+    {
+      "kod": "E1",
+      "aciklama": "Fan Prosestat"
+    },
+    {
+      "kod": "E2",
+      "aciklama": "Kalorifer Sensör"
+    },
+    {
+      "kod": "E3",
+      "aciklama": "Sıcak Su Sensör"
+    },
+    {
+      "kod": "E4",
+      "aciklama": "Aşırı Isı Limite"
+    },
+    {
+      "kod": "E6",
+      "aciklama": "Gaz Valfi Hatası"
+    },
+    {
+      "kod": "E7",
+      "aciklama": "İyonizasyon"
+    },
+    {
+      "kod": "Eb",
+      "aciklama": "İyonizasyon"
+    },
+    {
+      "kod": "EP",
+      "aciklama": "Sensör Hatası"
+    }
+  ],
+  "ham_icerik": "E1 FAN PROSESTATE2 KALORİFER SENSÖRE3 SICAK SU SENSÖRE4 AŞIRI ISI LİMİTE6 GAZ VALFİ HATASIE7 İYONİZASYONEb İYONİZASYONEP SENSÖR HATASI",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T09:30:05Z"
+  }
 }

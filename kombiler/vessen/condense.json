@@ -2,31 +2,35 @@
   "marka": "VESSEN",
   "model": "Condense",
   "slug": "condense",
-  "ariza_kodu_sayisi": 13,
+  "ariza_kodu_sayisi": 16,
   "ariza_kodlari": [
     {
       "kod": "E01",
-      "aciklama": "Başarısız"
+      "aciklama": "Başarısız Ateşleme"
     },
     {
       "kod": "E02",
-      "aciklama": "Hatalı"
+      "aciklama": "Hatalı Alev Oluşumu"
     },
     {
       "kod": "E03",
-      "aciklama": "Aşırı"
+      "aciklama": "Aşırı Isınma"
     },
     {
-      "kod": "06",
-      "aciklama": "Presostat"
+      "kod": "E04 / 05 / 06",
+      "aciklama": "Presostat Arızası"
     },
     {
       "kod": "E08",
-      "aciklama": "İyonizasyon /"
+      "aciklama": "İyonizasyon / Elektronik Kart Arızası"
     },
     {
-      "kod": "21",
-      "aciklama": "Elektronik"
+      "kod": "E09",
+      "aciklama": "Gaz Valfi Geri Besleme Arızası"
+    },
+    {
+      "kod": "E12 / 21",
+      "aciklama": "Elektronik Kart Arızası"
     },
     {
       "kod": "F13",
@@ -34,28 +38,41 @@
     },
     {
       "kod": "F22",
-      "aciklama": "Düşük"
+      "aciklama": "Düşük Voltaj"
     },
     {
       "kod": "F23",
-      "aciklama": "Presostat"
+      "aciklama": "Presostat Arızası"
     },
     {
       "kod": "F25",
-      "aciklama": "Elektronik"
+      "aciklama": "Elektronik Kart Arızası"
     },
     {
       "kod": "F31",
-      "aciklama": "Kalorifer"
+      "aciklama": "Kalorifer NTC Sensör Arızası"
+    },
+    {
+      "kod": "F32",
+      "aciklama": "Dış Hava Sensör Arızası"
     },
     {
       "kod": "F33",
-      "aciklama": "Kullanım"
+      "aciklama": "Kullanım Suyu NTC Sensör Arızası"
     },
     {
       "kod": "F37",
-      "aciklama": "Düşük"
+      "aciklama": "Düşük Su Basıncı"
+    },
+    {
+      "kod": "F59",
+      "aciklama": "Gaz Valfi Arızası"
     }
   ],
-  "ham_icerik": "Vessen E01 Arıza Kodu : Başarısız Ateşleme Vessen E02 Arıza Kodu : Hatalı Alev Oluşumu Vessen E03 Arıza Kodu : Aşırı Isınma Vessen E04 / 05 / 06 Arıza Kodu : Presostat Arızası Vessen E08 Arıza Kodu : İyonizasyon / Elektronik Kart Arızası Vessen E09 Arıza Kodu : Gaz Valfi Geri Besleme Arızası Vessen E12 / 21 Arıza Kodu : Elektronik Kart Arızası Vessen F13 Arıza Kodu : Reset kilitlenmesi Vessen F22 Arıza Kodu : Düşük Voltaj Vessen F23 Arıza Kodu : Presostat Arızası Vessen F25 Arıza Kodu : Elektronik Kart Arızası Vessen F31 Arıza Kodu : Kalorifer NTC Sensör Arızası Vessen F32 Arıza Kodu : Dış Hava Sensör Arızası Vessen F33 Arıza Kodu : Kullanım Suyu NTC Sensör Arızası Vessen F37 Arıza Kodu : Düşük Su Basıncı Vessen F59 Arıza Kodu : Gaz Valfi Arızası"
+  "ham_icerik": "Vessen E01 Arıza Kodu : Başarısız Ateşleme Vessen E02 Arıza Kodu : Hatalı Alev Oluşumu Vessen E03 Arıza Kodu : Aşırı Isınma Vessen E04 / 05 / 06 Arıza Kodu : Presostat Arızası Vessen E08 Arıza Kodu : İyonizasyon / Elektronik Kart Arızası Vessen E09 Arıza Kodu : Gaz Valfi Geri Besleme Arızası Vessen E12 / 21 Arıza Kodu : Elektronik Kart Arızası Vessen F13 Arıza Kodu : Reset kilitlenmesi Vessen F22 Arıza Kodu : Düşük Voltaj Vessen F23 Arıza Kodu : Presostat Arızası Vessen F25 Arıza Kodu : Elektronik Kart Arızası Vessen F31 Arıza Kodu : Kalorifer NTC Sensör Arızası Vessen F32 Arıza Kodu : Dış Hava Sensör Arızası Vessen F33 Arıza Kodu : Kullanım Suyu NTC Sensör Arızası Vessen F37 Arıza Kodu : Düşük Su Basıncı Vessen F59 Arıza Kodu : Gaz Valfi Arızası",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:58Z"
+  }
 }

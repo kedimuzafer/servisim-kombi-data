@@ -2,12 +2,53 @@
   "marka": "BUDERUS",
   "model": "Heiztechnik",
   "slug": "heiztechnik",
-  "ariza_kodu_sayisi": 1,
+  "ariza_kodu_sayisi": 10,
   "ariza_kodlari": [
     {
+      "kod": "1",
+      "aciklama": "Baca çekişi yok."
+    },
+    {
+      "kod": "2",
+      "aciklama": "Aşırı ısınma sorunu."
+    },
+    {
+      "kod": "3",
+      "aciklama": "Alev oluşumu yok."
+    },
+    {
+      "kod": "4",
+      "aciklama": "İstenilen sıcaklığa ulaşıldı."
+    },
+    {
+      "kod": "5",
+      "aciklama": "Kullanım suyu 85°C de."
+    },
+    {
+      "kod": "6",
+      "aciklama": "İyonizasyon sorunu."
+    },
+    {
+      "kod": "7",
+      "aciklama": "Bacada tıkanma var."
+    },
+    {
+      "kod": "8",
+      "aciklama": "Sigorta sorunu."
+    },
+    {
+      "kod": "9",
+      "aciklama": "Elektronik kart sorunu."
+    },
+    {
       "kod": "E",
-      "aciklama": "Voltaj düşük"
+      "aciklama": "Voltaj düşük."
     }
   ],
-  "ham_icerik": "1 Arızası: Baca çekişi yok. 2 Arızası: Aşırı ısınma sorunu. 3 Arızası: Alev oluşumu yok. 4 Arızası: İstenilen sıcaklığa ulaşıldı. 5 Arızası: Kullanım suyu 85°C de. 6 Arızası: İyonizasyon sorunu. 7 Arızası: Bacada tıkanma var. 8 Arızası: Sigorta sorunu. 9 Arızası: Elektronik kart sorunu. E Arızası: Voltaj düşük."
+  "ham_icerik": "1 Arızası: Baca çekişi yok. 2 Arızası: Aşırı ısınma sorunu. 3 Arızası: Alev oluşumu yok. 4 Arızası: İstenilen sıcaklığa ulaşıldı. 5 Arızası: Kullanım suyu 85°C de. 6 Arızası: İyonizasyon sorunu. 7 Arızası: Bacada tıkanma var. 8 Arızası: Sigorta sorunu. 9 Arızası: Elektronik kart sorunu. E Arızası: Voltaj düşük.",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:18Z"
+  }
 }

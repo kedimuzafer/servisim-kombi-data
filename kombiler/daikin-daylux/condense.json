@@ -2,39 +2,55 @@
   "marka": "DAIKIN - DAYLUX",
   "model": "Condense",
   "slug": "condense",
-  "ariza_kodu_sayisi": 15,
+  "ariza_kodu_sayisi": 23,
   "ariza_kodlari": [
     {
       "kod": "LP",
-      "aciklama": "Düşük"
+      "aciklama": "Düşük Su Basıncı"
     },
     {
       "kod": "HL",
-      "aciklama": "Aşırı"
+      "aciklama": "Aşırı Isınma"
     },
     {
       "kod": "AF",
       "aciklama": "Prosestat devrede değil"
     },
     {
-      "kod": "C",
-      "aciklama": "Ateşleme hatası veya brülör kontrol hatası G1 – 01"
+      "kod": "Hb",
+      "aciklama": "CH dönüş NTC hatası"
     },
     {
-      "kod": "01",
-      "aciklama": "Gaz valfi modülasyon hatası A5"
+      "kod": "db",
+      "aciklama": "Kullanım suyu NTC hatası"
+    },
+    {
+      "kod": "bC",
+      "aciklama": "Ateşleme hatası veya brülör kontrol hatası"
+    },
+    {
+      "kod": "G1 – 01",
+      "aciklama": "Gaz valfi modülasyon hatası"
     },
     {
       "kod": "A5",
       "aciklama": "Prosestat kontağı kapalı-kararsızlık hatası"
     },
     {
+      "kod": "Fr",
+      "aciklama": "Donma Koruma Modu"
+    },
+    {
       "kod": "HP",
       "aciklama": "Yüksek su basıncı"
     },
     {
+      "kod": "Ht",
+      "aciklama": "CH gidiş NTC aşırı ısınma"
+    },
+    {
       "kod": "FL",
-      "aciklama": "Baca gazı"
+      "aciklama": "Baca gazı NTC aşırı ısınma hatası"
     },
     {
       "kod": "CL",
@@ -42,28 +58,49 @@
     },
     {
       "kod": "FE",
-      "aciklama": "Fan encoder sinyali hatası rb"
+      "aciklama": "Fan encoder sinyali hatası"
     },
     {
-      "kod": "2",
-      "aciklama": "İyonizasyon"
+      "kod": "rb",
+      "aciklama": "CH Dönüş NTC hatası"
     },
     {
-      "kod": "4",
-      "aciklama": "Beklenmeyen"
+      "kod": "Fb",
+      "aciklama": "Baca gazı NTC prob hatası"
     },
     {
-      "kod": "5",
-      "aciklama": "Gaz valfi geribesleme hatası 2 b6"
+      "kod": "b2",
+      "aciklama": "İyonizasyon Bileşen Hatası"
     },
     {
-      "kod": "6",
+      "kod": "b4",
+      "aciklama": "Beklenmeyen İyonizasyon Hatası"
+    },
+    {
+      "kod": "b3",
+      "aciklama": "Gaz Valfi Geri besleme Hatası"
+    },
+    {
+      "kod": "b5",
+      "aciklama": "Gaz valfi geribesleme hatası 2"
+    },
+    {
+      "kod": "b6",
       "aciklama": "Beklenmeyen gaz valfi geri besleme hatası"
     },
     {
       "kod": "LE",
       "aciklama": "Düşük voltaj hatası"
+    },
+    {
+      "kod": "Fh",
+      "aciklama": "Yüksek baca gazı sıcaklığı uyarısı"
     }
   ],
-  "ham_icerik": "LP Arıza Kodu : Düşük Su Basıncı HL Arıza Kodu : Aşırı Isınma AF Arıza Kodu : Prosestat devrede değil Hb Arıza Kodu : CH dönüş NTC hatası db Arıza Kodu : Kullanım suyu NTC hatası bC Arıza Kodu : Ateşleme hatası veya brülör kontrol hatası G1 – 01 Arıza Kodu : Gaz valfi modülasyon hatası A5 Arıza Kodu : Prosestat kontağı kapalı-kararsızlık hatası Fr Arıza Kodu : Donma HP Arıza Kodu : Yüksek su basıncı Ht Arıza Kodu : CH gidiş NTC aşırı ısınma FL Arıza Kodu : Baca gazı NTC aşırı ısınma hatası CL Arıza Kodu : Reküperatör yoğuşma suyu hata tespiti FE Arıza Kodu : Fan encoder sinyali hatası rb Arıza Kodu : CH Dönüş NTC hatası Fb Arıza Kodu : Baca gazı NTC prob hatası b2 Arıza Kodu : İyonizasyon Bileşen Hatası b4 Arıza Kodu : Beklenmeyen İyonizasyon Hatası b3 Arıza Kodu : Gaz Valfi Geri besleme Hatası b5 Arıza Kodu : Gaz valfi geribesleme hatası 2 b6 Arıza Kodu : Beklenmeyen gaz valfi geri besleme hatası LE Arıza Kodu : Düşük voltaj hatası Fh Arıza Kodu : Yüksek baca gazı sıcaklığı uyarısı"
+  "ham_icerik": "LP Arıza Kodu : Düşük Su Basıncı HL Arıza Kodu : Aşırı Isınma AF Arıza Kodu : Prosestat devrede değil Hb Arıza Kodu : CH dönüş NTC hatası db Arıza Kodu : Kullanım suyu NTC hatası bC Arıza Kodu : Ateşleme hatası veya brülör kontrol hatası G1 – 01 Arıza Kodu : Gaz valfi modülasyon hatası A5 Arıza Kodu : Prosestat kontağı kapalı-kararsızlık hatası Fr Arıza Kodu : Donma HP Arıza Kodu : Yüksek su basıncı Ht Arıza Kodu : CH gidiş NTC aşırı ısınma FL Arıza Kodu : Baca gazı NTC aşırı ısınma hatası CL Arıza Kodu : Reküperatör yoğuşma suyu hata tespiti FE Arıza Kodu : Fan encoder sinyali hatası rb Arıza Kodu : CH Dönüş NTC hatası Fb Arıza Kodu : Baca gazı NTC prob hatası b2 Arıza Kodu : İyonizasyon Bileşen Hatası b4 Arıza Kodu : Beklenmeyen İyonizasyon Hatası b3 Arıza Kodu : Gaz Valfi Geri besleme Hatası b5 Arıza Kodu : Gaz valfi geribesleme hatası 2 b6 Arıza Kodu : Beklenmeyen gaz valfi geri besleme hatası LE Arıza Kodu : Düşük voltaj hatası Fh Arıza Kodu : Yüksek baca gazı sıcaklığı uyarısı",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:23Z"
+  }
 }

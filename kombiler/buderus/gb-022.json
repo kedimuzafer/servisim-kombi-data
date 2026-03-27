@@ -2,7 +2,173 @@
   "marka": "BUDERUS",
   "model": "GB 022",
   "slug": "gb-022",
-  "ariza_kodu_sayisi": 0,
-  "ariza_kodlari": [],
-  "ham_icerik": "1C ATIK GAZ SENSÖRÜ HATASI E1 KUMANDA PANELİ HATASI2F KALORİFER VE EMNİYET SENSÖRLERİ ARASINDA ISI FARKI 2P AŞIRI ISI LİMİT 3A ALEV KOPMASI FAN DEVİR HATASI 3L FAN GERİ BESLEME HATASI 3Y FAN DEVİR HATASI 4A KALORİFER VE EMNİYET SENSÖRÜ AŞIRI ISI ALGILADI 4E KALORİFER VE EMNİYET SENSÖRLERİ ARASINDA KISA DEVRE 4L AŞIRI ISI LİMİT EMNİYET SENSÖRÜ KONTAKLARI KISA DEVRE 4P KALORİFER VE EMNİYET SENSÖRÜ KABLOLARINDA İLETİŞİM KOPMASI 6A İYANİZASYON O E TERMOSTAT AŞAMASI6C YANLIŞ İYONİZASYON 6L İYANİZASYON (İŞLETİM ESNASINDA ALEV KOPMASI) 7C ŞEBEKE GERİLİMİ HATASI 9A SİSTEM HATASI 9F GAZ VALFİ KABLO İLETİŞİMİ HATASI 9H DAHİLİ HATA 9L DAHİLİ HATA 9P DAHİLİ HATA 9Y GAZ VALFİ HATASI E1 KUMANDA PANELİ HATASIE2 KUMANDA PANELİ HATASIE3 KUMANDA PANELİ HATASIE4 KUMANDA PANELİ HATASIEA KUMANDA PANELİ HATASIEC KUMANDA PANELİ HATASIEF KİM MODÜLÜ HATASIO CİHAZ İLETİŞİME HAZIRO A DEVREYE GİRME ÇIKMA OPTİMİZASYON ÇALIŞMADAN SONRA 10 DAK.O C 3 YOLLU VEYA POMPA AKTİFLEŞENE KADAR BEKLEMEO H TERMOSTAT SONRASI BEKLEMEO L ATEŞLEME AŞAMASIO U CİHAZİ İLETİŞİME HAZIR DURUMA GETİRMEO Y KALORİFER ISISIAYARLANAN DEĞERDEN DAHA YÜKSEK8 B AÇILMA SIRASI GÖSTERGE TESTİH SICAK SU SİSTEMİ AKTİF-H KALORİFER SİSTEMİ AKTİFHı KALORİFER TAM YÜK ÇALIŞIYORL o KALORİFER KISMİ YÜKTE ÇALIŞIYORr E RESET SONRASI TEKRAR BAŞLAMA"
+  "ariza_kodu_sayisi": 40,
+  "ariza_kodlari": [
+    {
+      "kod": "1C",
+      "aciklama": "Atik Gaz Sensörü Hatası"
+    },
+    {
+      "kod": "E1",
+      "aciklama": "Kumanda Paneli Hatası"
+    },
+    {
+      "kod": "2F",
+      "aciklama": "Kalorifer Ve Emniyet Sensörleri Arasinda Isı Farkı"
+    },
+    {
+      "kod": "2P",
+      "aciklama": "Aşırı Isı Limit"
+    },
+    {
+      "kod": "3A",
+      "aciklama": "Alev Kopması Fan Devir Hatası"
+    },
+    {
+      "kod": "3L",
+      "aciklama": "Fan Geri Besleme Hatası"
+    },
+    {
+      "kod": "3Y",
+      "aciklama": "Fan Devir Hatası"
+    },
+    {
+      "kod": "4A",
+      "aciklama": "Kalorifer Ve Emniyet Sensörü Aşırı Isı Algıladı"
+    },
+    {
+      "kod": "4E",
+      "aciklama": "Kalorifer Ve Emniyet Sensörleri Arasinda Kısa Devre"
+    },
+    {
+      "kod": "4L",
+      "aciklama": "Aşırı Isı Limit Emniyet Sensörü Kontakları Kısa Devre"
+    },
+    {
+      "kod": "4P",
+      "aciklama": "Kalorifer Ve Emniyet Sensörü Kablolarinda İletişim Kopması"
+    },
+    {
+      "kod": "6A",
+      "aciklama": "İyonizasyon Termostat Aşaması"
+    },
+    {
+      "kod": "6C",
+      "aciklama": "Yanlış İyonizasyon"
+    },
+    {
+      "kod": "6L",
+      "aciklama": "İyonizasyon (İşletim Esnasında Alev Kopması)"
+    },
+    {
+      "kod": "7C",
+      "aciklama": "Şebeke Gerilimi Hatası"
+    },
+    {
+      "kod": "9A",
+      "aciklama": "Sistem Hatası"
+    },
+    {
+      "kod": "9F",
+      "aciklama": "Gaz Valfi Kablo İletişimi Hatası"
+    },
+    {
+      "kod": "9H",
+      "aciklama": "Dahili Hata"
+    },
+    {
+      "kod": "9L",
+      "aciklama": "Dahili Hata"
+    },
+    {
+      "kod": "9P",
+      "aciklama": "Dahili Hata"
+    },
+    {
+      "kod": "9Y",
+      "aciklama": "Gaz Valfi Hatası"
+    },
+    {
+      "kod": "E2",
+      "aciklama": "Kumanda Paneli Hatası"
+    },
+    {
+      "kod": "E3",
+      "aciklama": "Kumanda Paneli Hatası"
+    },
+    {
+      "kod": "E4",
+      "aciklama": "Kumanda Paneli Hatası"
+    },
+    {
+      "kod": "EA",
+      "aciklama": "Kumanda Paneli Hatası"
+    },
+    {
+      "kod": "EC",
+      "aciklama": "Kumanda Paneli Hatası"
+    },
+    {
+      "kod": "EF",
+      "aciklama": "Kim Modülü Hatası"
+    },
+    {
+      "kod": "0C",
+      "aciklama": "Cihaz İletişime Hazır"
+    },
+    {
+      "kod": "0A",
+      "aciklama": "Devreye Girme Çıkma Optimizasyon Çalışmadan Sonra 10 Dak."
+    },
+    {
+      "kod": "0C 3",
+      "aciklama": "Yollu Veya Pompa Aktifleșene Kadar Bekleme"
+    },
+    {
+      "kod": "0",
+      "aciklama": "Termostat Sonrası Bekleme"
+    },
+    {
+      "kod": "0L",
+      "aciklama": "Ateşleme Aşaması"
+    },
+    {
+      "kod": "0U",
+      "aciklama": "Cihazı İletişime Hazır Duruma Getirme"
+    },
+    {
+      "kod": "0Y",
+      "aciklama": "Kalorifer Isısı Ayarlanan Değerden Daha Yüksek"
+    },
+    {
+      "kod": "8B",
+      "aciklama": "Açılma Sırası Gösterge Testi"
+    },
+    {
+      "kod": "H",
+      "aciklama": "Sıcak Su Sistemi Aktif"
+    },
+    {
+      "kod": "H",
+      "aciklama": "Kalorifer Sistemi Aktif"
+    },
+    {
+      "kod": "Hı",
+      "aciklama": "Kalorifer Tam Yük Çalışıyor"
+    },
+    {
+      "kod": "L",
+      "aciklama": "Kalorifer Kısmi Yükte Çalışıyor"
+    },
+    {
+      "kod": "r",
+      "aciklama": "Reset Sonrası Tekrar Başlama"
+    }
+  ],
+  "ham_icerik": "1C ATIK GAZ SENSÖRÜ HATASI E1 KUMANDA PANELİ HATASI2F KALORİFER VE EMNİYET SENSÖRLERİ ARASINDA ISI FARKI 2P AŞIRI ISI LİMİT 3A ALEV KOPMASI FAN DEVİR HATASI 3L FAN GERİ BESLEME HATASI 3Y FAN DEVİR HATASI 4A KALORİFER VE EMNİYET SENSÖRÜ AŞIRI ISI ALGILADI 4E KALORİFER VE EMNİYET SENSÖRLERİ ARASINDA KISA DEVRE 4L AŞIRI ISI LİMİT EMNİYET SENSÖRÜ KONTAKLARI KISA DEVRE 4P KALORİFER VE EMNİYET SENSÖRÜ KABLOLARINDA İLETİŞİM KOPMASI 6A İYANİZASYON O E TERMOSTAT AŞAMASI6C YANLIŞ İYONİZASYON 6L İYANİZASYON (İŞLETİM ESNASINDA ALEV KOPMASI) 7C ŞEBEKE GERİLİMİ HATASI 9A SİSTEM HATASI 9F GAZ VALFİ KABLO İLETİŞİMİ HATASI 9H DAHİLİ HATA 9L DAHİLİ HATA 9P DAHİLİ HATA 9Y GAZ VALFİ HATASI E1 KUMANDA PANELİ HATASIE2 KUMANDA PANELİ HATASIE3 KUMANDA PANELİ HATASIE4 KUMANDA PANELİ HATASIEA KUMANDA PANELİ HATASIEC KUMANDA PANELİ HATASIEF KİM MODÜLÜ HATASIO CİHAZ İLETİŞİME HAZIRO A DEVREYE GİRME ÇIKMA OPTİMİZASYON ÇALIŞMADAN SONRA 10 DAK.O C 3 YOLLU VEYA POMPA AKTİFLEŞENE KADAR BEKLEMEO H TERMOSTAT SONRASI BEKLEMEO L ATEŞLEME AŞAMASIO U CİHAZİ İLETİŞİME HAZIR DURUMA GETİRMEO Y KALORİFER ISISIAYARLANAN DEĞERDEN DAHA YÜKSEK8 B AÇILMA SIRASI GÖSTERGE TESTİH SICAK SU SİSTEMİ AKTİF-H KALORİFER SİSTEMİ AKTİFHı KALORİFER TAM YÜK ÇALIŞIYORL o KALORİFER KISMİ YÜKTE ÇALIŞIYORr E RESET SONRASI TEKRAR BAŞLAMA",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T09:29:53Z"
+  }
 }

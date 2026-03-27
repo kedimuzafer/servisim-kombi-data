@@ -2,7 +2,37 @@
   "marka": "BAYMAK",
   "model": "Luna 240",
   "slug": "luna-240",
-  "ariza_kodu_sayisi": 0,
-  "ariza_kodlari": [],
-  "ham_icerik": "30 Derece : Başarısız AteşlemeAnakart, gaz valfi ya da elektrotlarda sorun olabilmektedir. 40 Derece : Aşırı IsınmaAna eşanjörde, emniyet termostatında, üç yollu vanada ya da pompada sorun olabilir. Ayrıca kalorifer filtresinin tıkalı olması veya tesisatta vanaların kapalı olması halinde de bu sorun yaşanabilir. 50 Derece : Baca Sistem ArızasıBaymak Baxi Luna model kombiler hermetik ve bacalı olarak piyasaya sürülmüştür. Fi modeller hermetik olup i modeller bacalıdır. Hermetik cihazlarda bu sorun yaşandığı zaman; anakart, fan, prosestat arızalı olabilir. Dışarı uzanan hava akım borusunun yerinden çıkmış olması ya da boyutunun uzun olması sebebi ile de bu sorun yaşanabilmektedir. Bacalı cihazlarda bu sorun yaşandığı zaman; baca sensöründe problem olabilir, baca tıkalı olabilir ya da çekiş gücü yetersiz olabilir. 60 Derece : Yetersiz Su Basıncı veya Pompa Arızası 70 Derece : Sıcak Su NTC hatası. 80 Derece : Kalorifer NTC Hatası."
+  "ariza_kodu_sayisi": 6,
+  "ariza_kodlari": [
+    {
+      "kod": "30 Derece",
+      "aciklama": "Başarısız Ateşleme Anakart, gaz valfi ya da elektrotlarda sorun olabilmektedir."
+    },
+    {
+      "kod": "40 Derece",
+      "aciklama": "Aşırı Isınma Ana eşanjörde, emniyet termostatında, üç yollu vanada ya da pompada sorun olabilir. Ayrıca kalorifer filtresinin tıkalı olması veya tesisatta vanaların kapalı olması halinde de bu sorun yaşanabilir."
+    },
+    {
+      "kod": "50 Derece",
+      "aciklama": "Baca Sistem Arızası Hermetik cihazlarda anakart, fan, prosestat arızalı olabilir. Dışarı uzanan hava akım borusunun yerinden çıkmış olması ya da boyutunun uzun olması sebebi ile de bu sorun yaşanabilmektedir. Bacalı cihazlarda baca sensöründe problem olabilir, baca tıkalı olabilir ya da çekiş gücü yetersiz olabilir."
+    },
+    {
+      "kod": "60 Derece",
+      "aciklama": "Yetersiz Su Basıncı veya Pompa Arızası"
+    },
+    {
+      "kod": "70 Derece",
+      "aciklama": "Sıcak Su NTC hatası."
+    },
+    {
+      "kod": "80 Derece",
+      "aciklama": "Kalorifer NTC Hatası."
+    }
+  ],
+  "ham_icerik": "30 Derece : Başarısız AteşlemeAnakart, gaz valfi ya da elektrotlarda sorun olabilmektedir. 40 Derece : Aşırı IsınmaAna eşanjörde, emniyet termostatında, üç yollu vanada ya da pompada sorun olabilir. Ayrıca kalorifer filtresinin tıkalı olması veya tesisatta vanaların kapalı olması halinde de bu sorun yaşanabilir. 50 Derece : Baca Sistem ArızasıBaymak Baxi Luna model kombiler hermetik ve bacalı olarak piyasaya sürülmüştür. Fi modeller hermetik olup i modeller bacalıdır. Hermetik cihazlarda bu sorun yaşandığı zaman; anakart, fan, prosestat arızalı olabilir. Dışarı uzanan hava akım borusunun yerinden çıkmış olması ya da boyutunun uzun olması sebebi ile de bu sorun yaşanabilmektedir. Bacalı cihazlarda bu sorun yaşandığı zaman; baca sensöründe problem olabilir, baca tıkalı olabilir ya da çekiş gücü yetersiz olabilir. 60 Derece : Yetersiz Su Basıncı veya Pompa Arızası 70 Derece : Sıcak Su NTC hatası. 80 Derece : Kalorifer NTC Hatası.",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:10Z"
+  }
 }

@@ -2,7 +2,557 @@
   "marka": "ECODENSE",
   "model": "wt-s serisi Duvar Tipi Kazan",
   "slug": "wt-s-serisi-duvar-tipi-kazan",
-  "ariza_kodu_sayisi": 0,
-  "ariza_kodlari": [],
-  "ham_icerik": "10 Dış hava sıcaklığı, sensör hatası 20 Kazan sıcaklığı 1, sensör hatası 25 Katı yakıt kazanı sıcaklığı, sensör hatası 26 Genel akış suyu sıcaklığı, sensör hatası 28 Baca gazı sıcaklığı, sensör hatası 30 Akış suyu sıcaklığı 1, sensör hatası 31 Akış suyu sıcaklığı 1, soğutma, sensör hatası 32 Akış suyu sıcaklığı 2, sensör hatası 38 Akış suyu sıcaklığı, ana kontrol cihazı, sensör hatası 40 Dönüş suyu sıcaklığı 1, sensör hatası 46 Kaskad dönüş suyu sıcaklığı, sensör hatası 47 Genel dönüş suyu sıcaklığı, sensör hatası 50 DHW sıcaklığı 1 sensör hatası 52 DHW sıcaklığı 2 sensör hatası 54 Akış suyu sıcaklığı DHW, sensör hatası 57 DHW, resirkülasyon sensör hatası 60 Oda sıcaklığı1, sensör hatası 65 Oda sıcaklığı2, sensör hatası 68 Oda sıcaklığı3, sensör hatası 70 Depolama tankı sıcaklığı 1 (üst), sensör hatası 71 Depolama tankı sıcaklığı 2 (alt), sensör hatası 72 Depolama tankı sıcaklığı 3 (orta), sensör hatası 73 Kolektör sıcaklığı 1, sensör hatası 78 Su basıncı, sensör hatası 82 LPB adres çakışması 83 BSB kablosu kesitsel/haberleşme yok 84 BSB kablo adres çakışması 85 BSB RF haberleşme hatası 91 EEPROM’da veri fazla çalışma 98 Ilave modül 1, hata 99 Ilave modül 2, hata 100 2 zaman saati lider 102 Yedekleme olmadan lider zaman saati 103 Haberleşme hatası 105 Bakım mesajı 109 Kazan sıcaklığı denetimi 110 STB (SLT) kilitleme 111 Sıcaklık sınırı emniyet kapaması 117 Su basıncı çok yüksek 118 Su basıncı çok düşük 119 Su basınç anahtarı devreden çıkma 121 Isıtma devresi 1 akış suyu sıcaklığına ulaşılamadı 122 Isıtma devresi 2 akış suyu sıcaklığına ulaşılamadı 125 Maksimum kazan sıcaklığı aşıldı 126 DHW besleme sıcaklığına ulaşılamadı 127 DHW lejyonella sıcaklığına ulaşılamadı 128 Çalışmada alev kaybı 129 Yanlış hava beslemesi 130 Baca gazı sıcaklığı limiti aşıldı 132 Gaz basınç anahtarı emniyet kapaması 133 Alev oluşumu için emniyet zamanı aşıldı 146 Sensör/kontrol elemanı konfigürasyon hatası 151 LMS14… dahili hata 152 Parametre hatası 153 Cihaz manuel olarak kilitli 160 Fan hız eşiğine ulaşılamadı 162 Hava basınç anahtarı kapanmıyor 164 Akış/basınç anahtarı, ısıtma devresi hatası 166 Hava basınç anahtarı hatası, açılmıyor 169 Sitherm Pro sistem hatası 170 Su basıncı sensör hatası, primer taraf 171 Alarm kontağı 1 aktif 172 Alarm kontağı 2 aktif 173 Alarm kontağı 3 aktif 174 Alarm kontağı 4 aktif 176 Su basıncı 2 çok yüksek 177 Su basıncı 2 çok düşük 178 Isıtma devresi 1 sıcaklık sınırlayıcı 179 Isıtma devresi 2 sıcaklık sınırlayıcı 183 Cihaz parametre modunda 195 Her şarj edilme başına geçen maksimum süre aşıldı 196 Hafta başına şarj edilme maksimum süresi aşıldı 209 Isıtma devresi hatası 214 Motorun izlenmesi 215 Ayrıştırıcı vana fan havası hatası 216 Kazan hatası 217 Sensör hatası 218 Basınç denetimi 241 Verim ölçümü için akış sensörü hatası 242 Verim ölçümü için dönüş sensörü hatası 243 Yüzme havuzu sensör hatası 260 217 Akış suyu sıcaklığı 3, sensör hatası 270 215 Eşanjör sıcaklık farkı çok yüksek 317 214 Şebeke frekansı izin verilen aralık dışında 372 209 Isıtma devresi 3 sıcaklık sınırlayıcı 320 217 DHW besleme sıcaklığı, sensör hatası 321 217 DHW çıkış sıcaklığı, sensör hatası 322 218 Su basıncı 3 çok yüksek 323 218 Su basıncı 3 çok düşük 324 146 BX girişi, aynı sensör 325 146 BX girişi/ilave modül, aynı sensor 326 146 BX girişi/karışım grubu , aynı sensor 327 146 İlave modül, aynı işlev 328 146 Karışım grubu, aynı işlev 329 146 İlave modül/karışım grubu, aynı işlev 330 146 Sensör girişi BX1 işlev yok 331 146 Sensör girişi BX2 işlev yok 332 146 Sensör girişi BX3 işlev yok 333 146 Sensör girişi BX4 işlev yok 335 146 Sensör girişi BX21 işlev yok 336 146 Sensör girişi BX22 işlev yok 339 146 Kolektör pompası Q5 kayıp 340 146 Kolektör pompası Q16 kayıp 341 146 B6 sensörü kayıp 342 146 Güneş enerjisi beslemesi B31 sensörü kayıp 343 146 Güneş enerjisi entegrasyonu kayıp 344 146 Güneş enerjisi kontrol elemanı yedek tank K8 kayıp 345 146 Güneş enerjisi kontrol elemanı yüzme havuzu K18 kayıp 346 146 Katı yakıt kazanı pompası Q10 kayıp 347 146 Katı yakıt kazanı kıyaslama sensörü kayıp 348 146 Katı yakıt kazanı adres hatası 349 146 Akümülasyon tankı geri dönüş vanası Y15 kayıp 350 146 Akümülasyon tankı adres hatası 351 146 Ana kontrol cihazı/sistem pompası, adres hatası 352 146 Basınçsız başlık, adres hatası 353 146 B10 sensörü kayıp 371 209 Isıtma devresi 3 akış suyu sıcaklığı 373 103 Ilave modül 3 374 169 Sitherm Pro hesaplama 375 169 BV step motor 376 169 Drift testi limit değeri 377 169 Drift testi önlendi 378 151 Dahili tekrarlama 382 129 Tekrarlama hızı 384 151 Yardımcı ışık 385 151 Şebeke düşük voltaj 386 129 Fan hızı toleransı 387 129 Hava basıncı toleransı 388 146 DHW sensörü işlev yok 426 151 Baca gazı damperi geri bildirim 427 152 Baca gazı damperi konfigürasyonu 429 218 Dinamik su basıncı çok yüksek 430 218 Dinamik su basıncı çok düşük 431 217 Primer eşanjör sensörü 432 151 Toprak işlevi bağlı değil 433 216 Primer eşanjör sıcaklığı çok yüksek"
+  "ariza_kodu_sayisi": 136,
+  "ariza_kodlari": [
+    {
+      "kod": "10",
+      "aciklama": "Dış hava sıcaklığı, sensör hatası"
+    },
+    {
+      "kod": "20",
+      "aciklama": "Kazan sıcaklığı 1, sensör hatası"
+    },
+    {
+      "kod": "25",
+      "aciklama": "Katı yakıt kazanı sıcaklığı, sensör hatası"
+    },
+    {
+      "kod": "26",
+      "aciklama": "Genel akış suyu sıcaklığı, sensör hatası"
+    },
+    {
+      "kod": "28",
+      "aciklama": "Baca gazı sıcaklığı, sensör hatası"
+    },
+    {
+      "kod": "30",
+      "aciklama": "Akış suyu sıcaklığı 1, sensör hatası"
+    },
+    {
+      "kod": "31",
+      "aciklama": "Akış suyu sıcaklığı 1, soğutma, sensör hatası"
+    },
+    {
+      "kod": "32",
+      "aciklama": "Akış suyu sıcaklığı 2, sensör hatası"
+    },
+    {
+      "kod": "38",
+      "aciklama": "Akış suyu sıcaklığı, ana kontrol cihazı, sensör hatası"
+    },
+    {
+      "kod": "40",
+      "aciklama": "Dönüş suyu sıcaklığı 1, sensör hatası"
+    },
+    {
+      "kod": "46",
+      "aciklama": "Kaskad dönüş suyu sıcaklığı, sensör hatası"
+    },
+    {
+      "kod": "47",
+      "aciklama": "Genel dönüş suyu sıcaklığı, sensör hatası"
+    },
+    {
+      "kod": "50",
+      "aciklama": "DHW sıcaklığı 1 sensör hatası"
+    },
+    {
+      "kod": "52",
+      "aciklama": "DHW sıcaklığı 2 sensör hatası"
+    },
+    {
+      "kod": "54",
+      "aciklama": "Akış suyu sıcaklığı DHW, sensör hatası"
+    },
+    {
+      "kod": "57",
+      "aciklama": "DHW, resirkülasyon sensör hatası"
+    },
+    {
+      "kod": "60",
+      "aciklama": "Oda sıcaklığı1, sensör hatası"
+    },
+    {
+      "kod": "65",
+      "aciklama": "Oda sıcaklığı2, sensör hatası"
+    },
+    {
+      "kod": "68",
+      "aciklama": "Oda sıcaklığı3, sensör hatası"
+    },
+    {
+      "kod": "70",
+      "aciklama": "Depolama tankı sıcaklığı 1 (üst), sensör hatası"
+    },
+    {
+      "kod": "71",
+      "aciklama": "Depolama tankı sıcaklığı 2 (alt), sensör hatası"
+    },
+    {
+      "kod": "72",
+      "aciklama": "Depolama tankı sıcaklığı 3 (orta), sensör hatası"
+    },
+    {
+      "kod": "73",
+      "aciklama": "Kolektör sıcaklığı 1, sensör hatası"
+    },
+    {
+      "kod": "78",
+      "aciklama": "Su basıncı, sensör hatası"
+    },
+    {
+      "kod": "82",
+      "aciklama": "LPB adres çakışması"
+    },
+    {
+      "kod": "83",
+      "aciklama": "BSB kablosu kesitsel/haberleşme yok"
+    },
+    {
+      "kod": "84",
+      "aciklama": "BSB kablo adres çakışması"
+    },
+    {
+      "kod": "85",
+      "aciklama": "BSB RF haberleşme hatası"
+    },
+    {
+      "kod": "91",
+      "aciklama": "EEPROM’da veri fazla çalışma"
+    },
+    {
+      "kod": "98",
+      "aciklama": "Ilave modül 1, hata"
+    },
+    {
+      "kod": "99",
+      "aciklama": "Ilave modül 2, hata"
+    },
+    {
+      "kod": "100",
+      "aciklama": "2 zaman saati lider"
+    },
+    {
+      "kod": "102",
+      "aciklama": "Yedekleme olmadan lider zaman saati"
+    },
+    {
+      "kod": "103",
+      "aciklama": "Haberleşme hatası"
+    },
+    {
+      "kod": "105",
+      "aciklama": "Bakım mesajı"
+    },
+    {
+      "kod": "109",
+      "aciklama": "Kazan sıcaklığı denetimi"
+    },
+    {
+      "kod": "110",
+      "aciklama": "STB (SLT) kilitleme"
+    },
+    {
+      "kod": "111",
+      "aciklama": "Sıcaklık sınırı emniyet kapaması"
+    },
+    {
+      "kod": "117",
+      "aciklama": "Su basıncı çok yüksek"
+    },
+    {
+      "kod": "118",
+      "aciklama": "Su basıncı çok düşük"
+    },
+    {
+      "kod": "119",
+      "aciklama": "Su basınç anahtarı devreden çıkma"
+    },
+    {
+      "kod": "121",
+      "aciklama": "Isıtma devresi 1 akış suyu sıcaklığına ulaşılamadı"
+    },
+    {
+      "kod": "122",
+      "aciklama": "Isıtma devresi 2 akış suyu sıcaklığına ulaşılamadı"
+    },
+    {
+      "kod": "125",
+      "aciklama": "Maksimum kazan sıcaklığı aşıldı"
+    },
+    {
+      "kod": "126",
+      "aciklama": "DHW besleme sıcaklığına ulaşılamadı"
+    },
+    {
+      "kod": "127",
+      "aciklama": "DHW lejyonella sıcaklığına ulaşılamadı"
+    },
+    {
+      "kod": "128",
+      "aciklama": "Çalışmada alev kaybı"
+    },
+    {
+      "kod": "129",
+      "aciklama": "Yanlış hava beslemesi"
+    },
+    {
+      "kod": "130",
+      "aciklama": "Baca gazı sıcaklığı limiti aşıldı"
+    },
+    {
+      "kod": "132",
+      "aciklama": "Gaz basınç anahtarı emniyet kapaması"
+    },
+    {
+      "kod": "133",
+      "aciklama": "Alev oluşumu için emniyet zamanı aşıldı"
+    },
+    {
+      "kod": "146",
+      "aciklama": "Sensör/kontrol elemanı konfigürasyon hatası"
+    },
+    {
+      "kod": "151",
+      "aciklama": "LMS14… dahili hata"
+    },
+    {
+      "kod": "152",
+      "aciklama": "Parametre hatası"
+    },
+    {
+      "kod": "153",
+      "aciklama": "Cihaz manuel olarak kilitli"
+    },
+    {
+      "kod": "160",
+      "aciklama": "Fan hız eşiğine ulaşılamadı"
+    },
+    {
+      "kod": "162",
+      "aciklama": "Hava basınç anahtarı kapanmıyor"
+    },
+    {
+      "kod": "164",
+      "aciklama": "Akış/basınç anahtarı, ısıtma devresi hatası"
+    },
+    {
+      "kod": "166",
+      "aciklama": "Hava basınç anahtarı hatası, açılmıyor"
+    },
+    {
+      "kod": "169",
+      "aciklama": "Sitherm Pro sistem hatası"
+    },
+    {
+      "kod": "170",
+      "aciklama": "Su basıncı sensör hatası, primer taraf"
+    },
+    {
+      "kod": "171",
+      "aciklama": "Alarm kontağı 1 aktif"
+    },
+    {
+      "kod": "172",
+      "aciklama": "Alarm kontağı 2 aktif"
+    },
+    {
+      "kod": "173",
+      "aciklama": "Alarm kontağı 3 aktif"
+    },
+    {
+      "kod": "174",
+      "aciklama": "Alarm kontağı 4 aktif"
+    },
+    {
+      "kod": "176",
+      "aciklama": "Su basıncı 2 çok yüksek"
+    },
+    {
+      "kod": "177",
+      "aciklama": "Su basıncı 2 çok düşük"
+    },
+    {
+      "kod": "178",
+      "aciklama": "Isıtma devresi 1 sıcaklık sınırlayıcı"
+    },
+    {
+      "kod": "179",
+      "aciklama": "Isıtma devresi 2 sıcaklık sınırlayıcı"
+    },
+    {
+      "kod": "183",
+      "aciklama": "Cihaz parametre modunda"
+    },
+    {
+      "kod": "195",
+      "aciklama": "Her şarj edilme başına geçen maksimum süre aşıldı"
+    },
+    {
+      "kod": "196",
+      "aciklama": "Hafta başına şarj edilme maksimum süresi aşıldı"
+    },
+    {
+      "kod": "209",
+      "aciklama": "Isıtma devresi hatası"
+    },
+    {
+      "kod": "214",
+      "aciklama": "Motorun izlenmesi"
+    },
+    {
+      "kod": "215",
+      "aciklama": "Ayrıştırıcı vana fan havası hatası"
+    },
+    {
+      "kod": "216",
+      "aciklama": "Kazan hatası"
+    },
+    {
+      "kod": "217",
+      "aciklama": "Sensör hatası"
+    },
+    {
+      "kod": "218",
+      "aciklama": "Basınç denetimi"
+    },
+    {
+      "kod": "241",
+      "aciklama": "Verim ölçümü için akış sensörü hatası"
+    },
+    {
+      "kod": "242",
+      "aciklama": "Verim ölçümü için dönüş sensörü hatası"
+    },
+    {
+      "kod": "243",
+      "aciklama": "Yüzme havuzu sensör hatası"
+    },
+    {
+      "kod": "260",
+      "aciklama": "217 Akış suyu sıcaklığı 3, sensör hatası"
+    },
+    {
+      "kod": "270",
+      "aciklama": "215 Eşanjör sıcaklık farkı çok yüksek"
+    },
+    {
+      "kod": "317",
+      "aciklama": "214 Şebeke frekansı izin verilen aralık dışında"
+    },
+    {
+      "kod": "372",
+      "aciklama": "209 Isıtma devresi 3 sıcaklık sınırlayıcı"
+    },
+    {
+      "kod": "320",
+      "aciklama": "217 DHW besleme sıcaklığı, sensör hatası"
+    },
+    {
+      "kod": "321",
+      "aciklama": "217 DHW çıkış sıcaklığı, sensör hatası"
+    },
+    {
+      "kod": "322",
+      "aciklama": "218 Su basıncı 3 çok yüksek"
+    },
+    {
+      "kod": "323",
+      "aciklama": "218 Su basıncı 3 çok düşük"
+    },
+    {
+      "kod": "324",
+      "aciklama": "146 BX girişi, aynı sensör"
+    },
+    {
+      "kod": "325",
+      "aciklama": "146 BX girişi/ilave modül, aynı sensor"
+    },
+    {
+      "kod": "326",
+      "aciklama": "146 BX girişi/karışım grubu , aynı sensor"
+    },
+    {
+      "kod": "327",
+      "aciklama": "146 İlave modül, aynı işlev"
+    },
+    {
+      "kod": "328",
+      "aciklama": "146 Karışım grubu, aynı işlev"
+    },
+    {
+      "kod": "329",
+      "aciklama": "146 İlave modül/karışım grubu, aynı işlev"
+    },
+    {
+      "kod": "330",
+      "aciklama": "146 Sensör girişi BX1 işlev yok"
+    },
+    {
+      "kod": "331",
+      "aciklama": "146 Sensör girişi BX2 işlev yok"
+    },
+    {
+      "kod": "332",
+      "aciklama": "146 Sensör girişi BX3 işlev yok"
+    },
+    {
+      "kod": "333",
+      "aciklama": "146 Sensör girişi BX4 işlev yok"
+    },
+    {
+      "kod": "335",
+      "aciklama": "146 Sensör girişi BX21 işlev yok"
+    },
+    {
+      "kod": "336",
+      "aciklama": "146 Sensör girişi BX22 işlev yok"
+    },
+    {
+      "kod": "339",
+      "aciklama": "146 Kolektör pompası Q5 kayıp"
+    },
+    {
+      "kod": "340",
+      "aciklama": "146 Kolektör pompası Q16 kayıp"
+    },
+    {
+      "kod": "341",
+      "aciklama": "146 B6 sensörü kayıp"
+    },
+    {
+      "kod": "342",
+      "aciklama": "146 Güneş enerjisi beslemesi B31 sensörü kayıp"
+    },
+    {
+      "kod": "343",
+      "aciklama": "146 Güneş enerjisi entegrasyonu kayıp"
+    },
+    {
+      "kod": "344",
+      "aciklama": "146 Güneş enerjisi kontrol elemanı yedek tank K8 kayıp"
+    },
+    {
+      "kod": "345",
+      "aciklama": "146 Güneş enerjisi kontrol elemanı yüzme havuzu K18 kayıp"
+    },
+    {
+      "kod": "346",
+      "aciklama": "146 Katı yakıt kazanı pompası Q10 kayıp"
+    },
+    {
+      "kod": "347",
+      "aciklama": "146 Katı yakıt kazanı kıyaslama sensörü kayıp"
+    },
+    {
+      "kod": "348",
+      "aciklama": "146 Katı yakıt kazanı adres hatası"
+    },
+    {
+      "kod": "349",
+      "aciklama": "146 Akümülasyon tankı geri dönüş vanası Y15 kayıp"
+    },
+    {
+      "kod": "350",
+      "aciklama": "146 Akümülasyon tankı adres hatası"
+    },
+    {
+      "kod": "351",
+      "aciklama": "146 Ana kontrol cihazı/sistem pompası, adres hatası"
+    },
+    {
+      "kod": "352",
+      "aciklama": "146 Basınçsız başlık, adres hatası"
+    },
+    {
+      "kod": "353",
+      "aciklama": "146 B10 sensörü kayıp"
+    },
+    {
+      "kod": "371",
+      "aciklama": "209 Isıtma devresi 3 akış suyu sıcaklığı"
+    },
+    {
+      "kod": "373",
+      "aciklama": "103 Ilave modül 3"
+    },
+    {
+      "kod": "374",
+      "aciklama": "169 Sitherm Pro hesaplama"
+    },
+    {
+      "kod": "375",
+      "aciklama": "169 BV step motor"
+    },
+    {
+      "kod": "376",
+      "aciklama": "169 Drift testi limit değeri"
+    },
+    {
+      "kod": "377",
+      "aciklama": "169 Drift testi önlendi"
+    },
+    {
+      "kod": "378",
+      "aciklama": "151 Dahili tekrarlama"
+    },
+    {
+      "kod": "382",
+      "aciklama": "129 Tekrarlama hızı"
+    },
+    {
+      "kod": "384",
+      "aciklama": "151 Yardımcı ışık"
+    },
+    {
+      "kod": "385",
+      "aciklama": "151 Şebeke düşük voltaj"
+    },
+    {
+      "kod": "386",
+      "aciklama": "129 Fan hızı toleransı"
+    },
+    {
+      "kod": "387",
+      "aciklama": "129 Hava basıncı toleransı"
+    },
+    {
+      "kod": "388",
+      "aciklama": "146 DHW sensörü işlev yok"
+    },
+    {
+      "kod": "426",
+      "aciklama": "151 Baca gazı damperi geri bildirim"
+    },
+    {
+      "kod": "427",
+      "aciklama": "152 Baca gazı damperi konfigürasyonu"
+    },
+    {
+      "kod": "429",
+      "aciklama": "218 Dinamik su basıncı çok yüksek"
+    },
+    {
+      "kod": "430",
+      "aciklama": "218 Dinamik su basıncı çok düşük"
+    },
+    {
+      "kod": "431",
+      "aciklama": "217 Primer eşanjör sensörü"
+    },
+    {
+      "kod": "432",
+      "aciklama": "151 Toprak işlevi bağlı değil"
+    },
+    {
+      "kod": "433",
+      "aciklama": "216 Primer eşanjör sıcaklığı çok yüksek"
+    }
+  ],
+  "ham_icerik": "10 Dış hava sıcaklığı, sensör hatası 20 Kazan sıcaklığı 1, sensör hatası 25 Katı yakıt kazanı sıcaklığı, sensör hatası 26 Genel akış suyu sıcaklığı, sensör hatası 28 Baca gazı sıcaklığı, sensör hatası 30 Akış suyu sıcaklığı 1, sensör hatası 31 Akış suyu sıcaklığı 1, soğutma, sensör hatası 32 Akış suyu sıcaklığı 2, sensör hatası 38 Akış suyu sıcaklığı, ana kontrol cihazı, sensör hatası 40 Dönüş suyu sıcaklığı 1, sensör hatası 46 Kaskad dönüş suyu sıcaklığı, sensör hatası 47 Genel dönüş suyu sıcaklığı, sensör hatası 50 DHW sıcaklığı 1 sensör hatası 52 DHW sıcaklığı 2 sensör hatası 54 Akış suyu sıcaklığı DHW, sensör hatası 57 DHW, resirkülasyon sensör hatası 60 Oda sıcaklığı1, sensör hatası 65 Oda sıcaklığı2, sensör hatası 68 Oda sıcaklığı3, sensör hatası 70 Depolama tankı sıcaklığı 1 (üst), sensör hatası 71 Depolama tankı sıcaklığı 2 (alt), sensör hatası 72 Depolama tankı sıcaklığı 3 (orta), sensör hatası 73 Kolektör sıcaklığı 1, sensör hatası 78 Su basıncı, sensör hatası 82 LPB adres çakışması 83 BSB kablosu kesitsel/haberleşme yok 84 BSB kablo adres çakışması 85 BSB RF haberleşme hatası 91 EEPROM’da veri fazla çalışma 98 Ilave modül 1, hata 99 Ilave modül 2, hata 100 2 zaman saati lider 102 Yedekleme olmadan lider zaman saati 103 Haberleşme hatası 105 Bakım mesajı 109 Kazan sıcaklığı denetimi 110 STB (SLT) kilitleme 111 Sıcaklık sınırı emniyet kapaması 117 Su basıncı çok yüksek 118 Su basıncı çok düşük 119 Su basınç anahtarı devreden çıkma 121 Isıtma devresi 1 akış suyu sıcaklığına ulaşılamadı 122 Isıtma devresi 2 akış suyu sıcaklığına ulaşılamadı 125 Maksimum kazan sıcaklığı aşıldı 126 DHW besleme sıcaklığına ulaşılamadı 127 DHW lejyonella sıcaklığına ulaşılamadı 128 Çalışmada alev kaybı 129 Yanlış hava beslemesi 130 Baca gazı sıcaklığı limiti aşıldı 132 Gaz basınç anahtarı emniyet kapaması 133 Alev oluşumu için emniyet zamanı aşıldı 146 Sensör/kontrol elemanı konfigürasyon hatası 151 LMS14… dahili hata 152 Parametre hatası 153 Cihaz manuel olarak kilitli 160 Fan hız eşiğine ulaşılamadı 162 Hava basınç anahtarı kapanmıyor 164 Akış/basınç anahtarı, ısıtma devresi hatası 166 Hava basınç anahtarı hatası, açılmıyor 169 Sitherm Pro sistem hatası 170 Su basıncı sensör hatası, primer taraf 171 Alarm kontağı 1 aktif 172 Alarm kontağı 2 aktif 173 Alarm kontağı 3 aktif 174 Alarm kontağı 4 aktif 176 Su basıncı 2 çok yüksek 177 Su basıncı 2 çok düşük 178 Isıtma devresi 1 sıcaklık sınırlayıcı 179 Isıtma devresi 2 sıcaklık sınırlayıcı 183 Cihaz parametre modunda 195 Her şarj edilme başına geçen maksimum süre aşıldı 196 Hafta başına şarj edilme maksimum süresi aşıldı 209 Isıtma devresi hatası 214 Motorun izlenmesi 215 Ayrıştırıcı vana fan havası hatası 216 Kazan hatası 217 Sensör hatası 218 Basınç denetimi 241 Verim ölçümü için akış sensörü hatası 242 Verim ölçümü için dönüş sensörü hatası 243 Yüzme havuzu sensör hatası 260 217 Akış suyu sıcaklığı 3, sensör hatası 270 215 Eşanjör sıcaklık farkı çok yüksek 317 214 Şebeke frekansı izin verilen aralık dışında 372 209 Isıtma devresi 3 sıcaklık sınırlayıcı 320 217 DHW besleme sıcaklığı, sensör hatası 321 217 DHW çıkış sıcaklığı, sensör hatası 322 218 Su basıncı 3 çok yüksek 323 218 Su basıncı 3 çok düşük 324 146 BX girişi, aynı sensör 325 146 BX girişi/ilave modül, aynı sensor 326 146 BX girişi/karışım grubu , aynı sensor 327 146 İlave modül, aynı işlev 328 146 Karışım grubu, aynı işlev 329 146 İlave modül/karışım grubu, aynı işlev 330 146 Sensör girişi BX1 işlev yok 331 146 Sensör girişi BX2 işlev yok 332 146 Sensör girişi BX3 işlev yok 333 146 Sensör girişi BX4 işlev yok 335 146 Sensör girişi BX21 işlev yok 336 146 Sensör girişi BX22 işlev yok 339 146 Kolektör pompası Q5 kayıp 340 146 Kolektör pompası Q16 kayıp 341 146 B6 sensörü kayıp 342 146 Güneş enerjisi beslemesi B31 sensörü kayıp 343 146 Güneş enerjisi entegrasyonu kayıp 344 146 Güneş enerjisi kontrol elemanı yedek tank K8 kayıp 345 146 Güneş enerjisi kontrol elemanı yüzme havuzu K18 kayıp 346 146 Katı yakıt kazanı pompası Q10 kayıp 347 146 Katı yakıt kazanı kıyaslama sensörü kayıp 348 146 Katı yakıt kazanı adres hatası 349 146 Akümülasyon tankı geri dönüş vanası Y15 kayıp 350 146 Akümülasyon tankı adres hatası 351 146 Ana kontrol cihazı/sistem pompası, adres hatası 352 146 Basınçsız başlık, adres hatası 353 146 B10 sensörü kayıp 371 209 Isıtma devresi 3 akış suyu sıcaklığı 373 103 Ilave modül 3 374 169 Sitherm Pro hesaplama 375 169 BV step motor 376 169 Drift testi limit değeri 377 169 Drift testi önlendi 378 151 Dahili tekrarlama 382 129 Tekrarlama hızı 384 151 Yardımcı ışık 385 151 Şebeke düşük voltaj 386 129 Fan hızı toleransı 387 129 Hava basıncı toleransı 388 146 DHW sensörü işlev yok 426 151 Baca gazı damperi geri bildirim 427 152 Baca gazı damperi konfigürasyonu 429 218 Dinamik su basıncı çok yüksek 430 218 Dinamik su basıncı çok düşük 431 217 Primer eşanjör sensörü 432 151 Toprak işlevi bağlı değil 433 216 Primer eşanjör sıcaklığı çok yüksek",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:43Z"
+  }
 }

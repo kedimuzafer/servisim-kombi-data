@@ -2,72 +2,81 @@
   "marka": "DEMİRDÖKÜM",
   "model": "Millennium Plus",
   "slug": "millennium-plus",
-  "ariza_kodu_sayisi": 16,
+  "ariza_kodu_sayisi": 17,
   "ariza_kodlari": [
     {
-      "kod": "F4",
-      "aciklama": "Ateşleme"
+      "kod": "F1",
+      "aciklama": "Ateşleme Hatası"
     },
     {
       "kod": "F2",
-      "aciklama": "Baca"
+      "aciklama": "Baca Hava Akış Problemi"
     },
     {
       "kod": "F3",
-      "aciklama": "Baca"
+      "aciklama": "Baca Prosestad Arızası"
     },
     {
       "kod": "F5",
-      "aciklama": "Aşırı"
+      "aciklama": "Aşırı Isınma Sorunu"
     },
     {
       "kod": "F6",
-      "aciklama": "Sıcak"
+      "aciklama": "Sıcak Su Sensör Arızası"
     },
     {
       "kod": "F9",
-      "aciklama": "Kalorifer"
+      "aciklama": "Kalorifer Sensör Hatası"
     },
     {
       "kod": "F11",
-      "aciklama": "Elektronik"
+      "aciklama": "Elektronik Kart Sorunu"
     },
     {
       "kod": "F12",
-      "aciklama": "Ekran"
+      "aciklama": "Ekran Kartı Sorunu"
+    },
+    {
+      "kod": "F13",
+      "aciklama": "Ana Kart Sorunu"
     },
     {
       "kod": "F14",
-      "aciklama": "Aşırı"
+      "aciklama": "Aşırı Isınma Sorunu"
     },
     {
       "kod": "F15",
-      "aciklama": "3 yollu vana motoru"
+      "aciklama": "3 yollu vana motoru Arızası"
     },
     {
       "kod": "F16",
-      "aciklama": "İyonizasyon"
+      "aciklama": "İyonizasyon Hatası"
     },
     {
       "kod": "F17",
-      "aciklama": "Voltaj"
+      "aciklama": "Voltaj Hatası"
     },
     {
       "kod": "F19",
-      "aciklama": "Kullanım suyu"
+      "aciklama": "Kullanım suyu Ntc Hatası"
     },
     {
       "kod": "F20",
-      "aciklama": "Kart"
+      "aciklama": "Kart Arızası"
     },
     {
       "kod": "F21",
-      "aciklama": "Su basıncı hatası F22"
+      "aciklama": "Su basıncı hatası"
     },
     {
       "kod": "F22",
-      "aciklama": "Su basıncı"
+      "aciklama": "Su basıncı Hatası"
     }
   ],
-  "ham_icerik": "F1 – F4 Arıza Kodu : Ateşleme Hatası F2 Arıza Kodu : Baca Hava Akış Problemi F3 Arıza Kodu : Baca Prosestad Arızası F5 Arıza Kodu : Aşırı Isınma Sorunu F6 Arıza Kodu : Sıcak Su Sensör Arızası F9 Arıza Kodu : Kalorifer Sensör Hatası F11 Arıza Kodu : Elektronik Kart Sorunu F12 Arıza Kodu : Ekran Kartı Sorunu F13 Arıza Kodu : Ana Kart Sorunu F14 Arıza Kodu : Aşırı Isınma Sorunu F15 Arıza Kodu : 3 yollu vana motoru Arızası F16 Arıza Kodu : İyonizasyon Hatası F17 Arıza Kodu : Voltaj Hatası F19 Arıza Kodu : Kullanım suyu Ntc Hatası F20 Arıza Kodu : Kart Arızası F21 Arıza Kodu : Su basıncı hatası F22 Arıza Kodu : Su basıncı Hatası"
+  "ham_icerik": "F1 – F4 Arıza Kodu : Ateşleme Hatası F2 Arıza Kodu : Baca Hava Akış Problemi F3 Arıza Kodu : Baca Prosestad Arızası F5 Arıza Kodu : Aşırı Isınma Sorunu F6 Arıza Kodu : Sıcak Su Sensör Arızası F9 Arıza Kodu : Kalorifer Sensör Hatası F11 Arıza Kodu : Elektronik Kart Sorunu F12 Arıza Kodu : Ekran Kartı Sorunu F13 Arıza Kodu : Ana Kart Sorunu F14 Arıza Kodu : Aşırı Isınma Sorunu F15 Arıza Kodu : 3 yollu vana motoru Arızası F16 Arıza Kodu : İyonizasyon Hatası F17 Arıza Kodu : Voltaj Hatası F19 Arıza Kodu : Kullanım suyu Ntc Hatası F20 Arıza Kodu : Kart Arızası F21 Arıza Kodu : Su basıncı hatası F22 Arıza Kodu : Su basıncı Hatası",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:27Z"
+  }
 }

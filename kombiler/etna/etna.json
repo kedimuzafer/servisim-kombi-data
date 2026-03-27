@@ -2,16 +2,37 @@
   "marka": "ETNA",
   "model": "ETNA",
   "slug": "etna",
-  "ariza_kodu_sayisi": 2,
+  "ariza_kodu_sayisi": 6,
   "ariza_kodlari": [
     {
       "kod": "E0",
-      "aciklama": "Ateşleme Hatası Etna Kombi E1 Arızası : Yetersiz Su Basıncı Etna Kombi E2 Arızası : Alev Yok Etna Ko"
+      "aciklama": "Ateşleme Hatası"
+    },
+    {
+      "kod": "E1",
+      "aciklama": "Yetersiz Su Basıncı"
+    },
+    {
+      "kod": "E2",
+      "aciklama": "Alev Yok"
     },
     {
       "kod": "E3",
-      "aciklama": "Kalorifer NTC Sensör Hatası Etna Kombi E4 Arızası : Sıcak Kullanım suyu sensör arızası Etna Kombi E6"
+      "aciklama": "Kalorifer NTC Sensör Hatası"
+    },
+    {
+      "kod": "E4",
+      "aciklama": "Sıcak Kullanım suyu sensör arızası"
+    },
+    {
+      "kod": "E6",
+      "aciklama": "Aşırı ısı emniyet termostatı arızalı."
     }
   ],
-  "ham_icerik": "Etna Kombi E0 Arızası : Ateşleme Hatası Etna Kombi E1 Arızası : Yetersiz Su Basıncı Etna Kombi E2 Arızası : Alev Yok Etna Kombi E3 Arızası : Kalorifer NTC Sensör Hatası Etna Kombi E4 Arızası : Sıcak Kullanım suyu sensör arızası Etna Kombi E6 Arızası : Aşırı ısı emniyet termostatı arızalı."
+  "ham_icerik": "Etna Kombi E0 Arızası : Ateşleme Hatası Etna Kombi E1 Arızası : Yetersiz Su Basıncı Etna Kombi E2 Arızası : Alev Yok Etna Kombi E3 Arızası : Kalorifer NTC Sensör Hatası Etna Kombi E4 Arızası : Sıcak Kullanım suyu sensör arızası Etna Kombi E6 Arızası : Aşırı ısı emniyet termostatı arızalı.",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:37Z"
+  }
 }

@@ -10,36 +10,41 @@
     },
     {
       "kod": "E02",
-      "aciklama": "Aşırı"
+      "aciklama": "Aşırı Isınma Sorunu"
     },
     {
       "kod": "E03",
-      "aciklama": "Baca"
+      "aciklama": "Baca Sistem Sorunu"
     },
     {
       "kod": "E05",
-      "aciklama": "Kalorifer"
+      "aciklama": "Kalorifer NTC Hatası"
     },
     {
       "kod": "E06",
-      "aciklama": "Sıcak"
+      "aciklama": "Sıcak Su NTC Hatası"
     },
     {
       "kod": "E10",
-      "aciklama": "Düşük"
+      "aciklama": "Düşük Basınç"
     },
     {
-      "kod": "E26",
-      "aciklama": "Pompa"
+      "kod": "E25/E26",
+      "aciklama": "Pompa Arızası"
     },
     {
       "kod": "E35",
-      "aciklama": "Alev"
+      "aciklama": "Alev Oluşum Arızası"
     },
     {
       "kod": "E96",
-      "aciklama": "Düşük"
+      "aciklama": "Düşük Voltaj Sorunu"
     }
   ],
-  "ham_icerik": "Baymak Dolcevita E01 Arıza Kodu : Başarısız ateşleme Baymak Dolcevita E02 Arıza Kodu : Aşırı Isınma Sorunu Baymak Dolcevita E03 Arıza Kodu : Baca Sistem Sorunu Baymak Dolcevita E05 Arıza Kodu : Kalorifer NTC Hatası Baymak Dolcevita E06 Arıza Kodu : Sıcak Su NTC Hatası Baymak Dolcevita E10 Arıza Kodu : Düşük Basınç. Baymak Dolcevita E25/E26 Arıza Kodu : Pompa Arızası Baymak Dolcevita E35 Arıza Kodu : Alev Oluşum Arızası. Baymak Dolcevita E96 Arıza Kodu : Düşük Voltaj Sorunu"
+  "ham_icerik": "Baymak Dolcevita E01 Arıza Kodu : Başarısız ateşleme Baymak Dolcevita E02 Arıza Kodu : Aşırı Isınma Sorunu Baymak Dolcevita E03 Arıza Kodu : Baca Sistem Sorunu Baymak Dolcevita E05 Arıza Kodu : Kalorifer NTC Hatası Baymak Dolcevita E06 Arıza Kodu : Sıcak Su NTC Hatası Baymak Dolcevita E10 Arıza Kodu : Düşük Basınç. Baymak Dolcevita E25/E26 Arıza Kodu : Pompa Arızası Baymak Dolcevita E35 Arıza Kodu : Alev Oluşum Arızası. Baymak Dolcevita E96 Arıza Kodu : Düşük Voltaj Sorunu",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:07Z"
+  }
 }

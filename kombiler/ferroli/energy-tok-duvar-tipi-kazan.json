@@ -2,7 +2,89 @@
   "marka": "FERROLI",
   "model": "Energy tok duvar tipi kazan",
   "slug": "energy-tok-duvar-tipi-kazan",
-  "ariza_kodu_sayisi": 0,
-  "ariza_kodlari": [],
-  "ham_icerik": "A01 : Ateşleme hatası gaz yok elektrotlar gaz valfi anakart A02 : Yanlış alev hatası elektrotlar anakart A03 : Aşırı ısınma hatası termostat arızalı tesisat vanaları kapalı filtre tıklalı pompa arızalı anakart arızalı A04 : Son 24 saatte 3 kez F07 hatası A05 : Son 1 saatte art arda F15 hatası A06 : Ateşleme sonrası alev yok iyonizasyon elektrodu yoğuşma sifonu tıkalı baca bağlantıları brülör kirli F07 : Yüksek atık gaz sıcaklığı baca bağlantıları sensör arızalı F10 : 1. Dağıtım sensörü hatası kablo bağlantıları sensör bozuk F11 : Dönüş sensörü hatası kablo bağlantıları sensör bozuk F13 : Atık gaz sensörü hatası kablo bağlantıları sensör bozuk F14 : 2. Dağıtım sensörü hatası kablo bağlantıları sensör bozuk F15 : Fan hatası fan arızalı anakart arızalı F34 : Düşük voltaj voltajı düşük anakart arızalı F35 : Ana kablo frekans bozukluğu F37 : Düşük su basıncı su basıncı basınç sondası F39 : Harici sensör hatası A41 : Sensör hatası kablo bağlantıları ısıtma sensörü arızalı F42 : Isıtma sensörü hatası kablo bağlantıları sensör arızalı A62 : Gaz valfi hatası gaz valfi bağlantıları gaz valfi arızalı anakart arızalı"
+  "ariza_kodu_sayisi": 19,
+  "ariza_kodlari": [
+    {
+      "kod": "A01",
+      "aciklama": "Ateşleme hatası gaz yok elektrotlar gaz valfi anakart"
+    },
+    {
+      "kod": "A02",
+      "aciklama": "Yanlış alev hatası elektrotlar anakart"
+    },
+    {
+      "kod": "A03",
+      "aciklama": "Aşırı ısınma hatası termostat arızalı tesisat vanaları kapalı filtre tıkalı pompa arızalı anakart arızalı"
+    },
+    {
+      "kod": "A04",
+      "aciklama": "Son 24 saatte 3 kez F07 hatası"
+    },
+    {
+      "kod": "A05",
+      "aciklama": "Son 1 saatte art arda F15 hatası"
+    },
+    {
+      "kod": "A06",
+      "aciklama": "Ateşleme sonrası alev yok iyonizasyon elektrodu yoğuşma sifonu tıkalı baca bağlantıları brülör kirli"
+    },
+    {
+      "kod": "F07",
+      "aciklama": "Yüksek atık gaz sıcaklığı baca bağlantıları sensör arızalı"
+    },
+    {
+      "kod": "F10",
+      "aciklama": "1. Dağıtım sensörü hatası kablo bağlantıları sensör bozuk"
+    },
+    {
+      "kod": "F11",
+      "aciklama": "Dönüş sensörü hatası kablo bağlantıları sensör bozuk"
+    },
+    {
+      "kod": "F13",
+      "aciklama": "Atık gaz sensörü hatası kablo bağlantıları sensör bozuk"
+    },
+    {
+      "kod": "F14",
+      "aciklama": "2. Dağıtım sensörü hatası kablo bağlantıları sensör bozuk"
+    },
+    {
+      "kod": "F15",
+      "aciklama": "Fan hatası fan arızalı anakart arızalı"
+    },
+    {
+      "kod": "F34",
+      "aciklama": "Düşük voltaj voltajı düşük anakart arızalı"
+    },
+    {
+      "kod": "F35",
+      "aciklama": "Ana kablo frekans bozukluğu"
+    },
+    {
+      "kod": "F37",
+      "aciklama": "Düşük su basıncı su basıncı basınç sondası"
+    },
+    {
+      "kod": "F39",
+      "aciklama": "Harici sensör hatası"
+    },
+    {
+      "kod": "A41",
+      "aciklama": "Sensör hatası kablo bağlantıları ısıtma sensörü arızalı"
+    },
+    {
+      "kod": "F42",
+      "aciklama": "Isıtma sensörü hatası kablo bağlantıları sensör arızalı"
+    },
+    {
+      "kod": "A62",
+      "aciklama": "Gaz valfi hatası gaz valfi bağlantıları gaz valfi arızalı anakart arızalı"
+    }
+  ],
+  "ham_icerik": "A01 : Ateşleme hatası gaz yok elektrotlar gaz valfi anakart A02 : Yanlış alev hatası elektrotlar anakart A03 : Aşırı ısınma hatası termostat arızalı tesisat vanaları kapalı filtre tıklalı pompa arızalı anakart arızalı A04 : Son 24 saatte 3 kez F07 hatası A05 : Son 1 saatte art arda F15 hatası A06 : Ateşleme sonrası alev yok iyonizasyon elektrodu yoğuşma sifonu tıkalı baca bağlantıları brülör kirli F07 : Yüksek atık gaz sıcaklığı baca bağlantıları sensör arızalı F10 : 1. Dağıtım sensörü hatası kablo bağlantıları sensör bozuk F11 : Dönüş sensörü hatası kablo bağlantıları sensör bozuk F13 : Atık gaz sensörü hatası kablo bağlantıları sensör bozuk F14 : 2. Dağıtım sensörü hatası kablo bağlantıları sensör bozuk F15 : Fan hatası fan arızalı anakart arızalı F34 : Düşük voltaj voltajı düşük anakart arızalı F35 : Ana kablo frekans bozukluğu F37 : Düşük su basıncı su basıncı basınç sondası F39 : Harici sensör hatası A41 : Sensör hatası kablo bağlantıları ısıtma sensörü arızalı F42 : Isıtma sensörü hatası kablo bağlantıları sensör arızalı A62 : Gaz valfi hatası gaz valfi bağlantıları gaz valfi arızalı anakart arızalı",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:46Z"
+  }
 }

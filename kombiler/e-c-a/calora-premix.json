@@ -2,7 +2,125 @@
   "marka": "E.C.A.",
   "model": "Calora Premix",
   "slug": "calora-premix",
-  "ariza_kodu_sayisi": 0,
-  "ariza_kodlari": [],
-  "ham_icerik": "E01 Hata Kodu : Alev Yok E02 Hata Kodu : Yanlış Alev E05 Hata Kodu : Fandan uzun süredir geri bildirim gelmiyor E08 Hata Kodu : Alev Devresi Hatası E09 Hata Kodu : Gaz valfi sorunu E12 Hata Kodu : EEPROM kontrol hatası E15 Hata Kodu : Sıcaklık sensörü algılama arızası E16 Hata Kodu : Kalorifer devresi gidiş suyu sıcaklık sensör hatası E17 Hata Kodu : Kalorifer devresi dönüş suyu sıcaklık sensör hatası E18 Hata Kodu : Kullanım Suyu Sensör Hatası E21 Hata Kodu : Analog-Dijital çevirici hatası E33 Hata Kodu: Kalorifer dönüş suyu sıcaklık sensör hatası E35 Hata Kodu: Kalorifer gidiş suyu sıcaklık sensöründe hata E54 Hata Kodu : Yoğuşma Sifonu tıkalı olabilir E80 Hata Kodu : Kalorifer dönüş ve gidiş suyu sıcaklık arasında sıcaklık farkı E82 Hata Kodu : Alev oluşmadı F07 Hata Kodu : Baca gazı sıcaklık sorunu F13 Hata Kodu : Aşırı resetleme hatası F34 Hata Kodu : Düşük elektrik şebeke sorunu F37 Hata Kodu : Düşük Su Basıncı Uyarısı F39 Hata Kodu : Dış hava sensöründe hata F40 Hata Kodu : Yüksek su basınç uyarısı F47 Hata Kodu : Su basınç sensör arızası F50 Hata Kodu : Boyler sensör arızası F51 Hata Kodu : PT1000 solar sensör arızası F52 Hata Kodu : Kullanım suyu sıcaklık sensörü arızası F53 Hata Kodu : Baca gazı sıcaklık sensörü uyarısı F81 Hata Kodu : Sıcaklık sensörü sağma testi bekleme uyarısı"
+  "ariza_kodu_sayisi": 28,
+  "ariza_kodlari": [
+    {
+      "kod": "E01",
+      "aciklama": "Alev Yok"
+    },
+    {
+      "kod": "E02",
+      "aciklama": "Yanlış Alev"
+    },
+    {
+      "kod": "E05",
+      "aciklama": "Fandan uzun süredir geri bildirim gelmiyor"
+    },
+    {
+      "kod": "E08",
+      "aciklama": "Alev Devresi Hatası"
+    },
+    {
+      "kod": "E09",
+      "aciklama": "Gaz valfi sorunu"
+    },
+    {
+      "kod": "E12",
+      "aciklama": "EEPROM kontrol hatası"
+    },
+    {
+      "kod": "E15",
+      "aciklama": "Sıcaklık sensörü algılama arızası"
+    },
+    {
+      "kod": "E16",
+      "aciklama": "Kalorifer devresi gidiş suyu sıcaklık sensör hatası"
+    },
+    {
+      "kod": "E17",
+      "aciklama": "Kalorifer devresi dönüş suyu sıcaklık sensör hatası"
+    },
+    {
+      "kod": "E18",
+      "aciklama": "Kullanım Suyu Sensör Hatası"
+    },
+    {
+      "kod": "E21",
+      "aciklama": "Analog-Dijital çevirici hatası"
+    },
+    {
+      "kod": "E33",
+      "aciklama": "Kalorifer dönüş suyu sıcaklık sensör hatası"
+    },
+    {
+      "kod": "E35",
+      "aciklama": "Kalorifer gidiş suyu sıcaklık sensöründe hata"
+    },
+    {
+      "kod": "E54",
+      "aciklama": "Yoğuşma Sifonu tıkalı olabilir"
+    },
+    {
+      "kod": "E80",
+      "aciklama": "Kalorifer dönüş ve gidiş suyu sıcaklık arasında sıcaklık farkı"
+    },
+    {
+      "kod": "E82",
+      "aciklama": "Alev oluşmadı"
+    },
+    {
+      "kod": "F07",
+      "aciklama": "Baca gazı sıcaklık sorunu"
+    },
+    {
+      "kod": "F13",
+      "aciklama": "Aşırı resetleme hatası"
+    },
+    {
+      "kod": "F34",
+      "aciklama": "Düşük elektrik şebeke sorunu"
+    },
+    {
+      "kod": "F37",
+      "aciklama": "Düşük Su Basıncı Uyarısı"
+    },
+    {
+      "kod": "F39",
+      "aciklama": "Dış hava sensöründe hata"
+    },
+    {
+      "kod": "F40",
+      "aciklama": "Yüksek su basınç uyarısı"
+    },
+    {
+      "kod": "F47",
+      "aciklama": "Su basınç sensör arızası"
+    },
+    {
+      "kod": "F50",
+      "aciklama": "Boyler sensör arızası"
+    },
+    {
+      "kod": "F51",
+      "aciklama": "PT1000 solar sensör arızası"
+    },
+    {
+      "kod": "F52",
+      "aciklama": "Kullanım suyu sıcaklık sensörü arızası"
+    },
+    {
+      "kod": "F53",
+      "aciklama": "Baca gazı sıcaklık sensörü uyarısı"
+    },
+    {
+      "kod": "F81",
+      "aciklama": "Sıcaklık sensörü sağma testi bekleme uyarısı"
+    }
+  ],
+  "ham_icerik": "E01 Hata Kodu : Alev Yok E02 Hata Kodu : Yanlış Alev E05 Hata Kodu : Fandan uzun süredir geri bildirim gelmiyor E08 Hata Kodu : Alev Devresi Hatası E09 Hata Kodu : Gaz valfi sorunu E12 Hata Kodu : EEPROM kontrol hatası E15 Hata Kodu : Sıcaklık sensörü algılama arızası E16 Hata Kodu : Kalorifer devresi gidiş suyu sıcaklık sensör hatası E17 Hata Kodu : Kalorifer devresi dönüş suyu sıcaklık sensör hatası E18 Hata Kodu : Kullanım Suyu Sensör Hatası E21 Hata Kodu : Analog-Dijital çevirici hatası E33 Hata Kodu: Kalorifer dönüş suyu sıcaklık sensör hatası E35 Hata Kodu: Kalorifer gidiş suyu sıcaklık sensöründe hata E54 Hata Kodu : Yoğuşma Sifonu tıkalı olabilir E80 Hata Kodu : Kalorifer dönüş ve gidiş suyu sıcaklık arasında sıcaklık farkı E82 Hata Kodu : Alev oluşmadı F07 Hata Kodu : Baca gazı sıcaklık sorunu F13 Hata Kodu : Aşırı resetleme hatası F34 Hata Kodu : Düşük elektrik şebeke sorunu F37 Hata Kodu : Düşük Su Basıncı Uyarısı F39 Hata Kodu : Dış hava sensöründe hata F40 Hata Kodu : Yüksek su basınç uyarısı F47 Hata Kodu : Su basınç sensör arızası F50 Hata Kodu : Boyler sensör arızası F51 Hata Kodu : PT1000 solar sensör arızası F52 Hata Kodu : Kullanım suyu sıcaklık sensörü arızası F53 Hata Kodu : Baca gazı sıcaklık sensörü uyarısı F81 Hata Kodu : Sıcaklık sensörü sağma testi bekleme uyarısı",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:33Z"
+  }
 }

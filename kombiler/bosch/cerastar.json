@@ -2,7 +2,61 @@
   "marka": "BOSCH",
   "model": "Cerastar",
   "slug": "cerastar",
-  "ariza_kodu_sayisi": 0,
-  "ariza_kodlari": [],
-  "ham_icerik": "Bosch Cerastar A3 Hata Kodu : Baca Sensör Uyarısı Bosch Cerastar A4 Hata Kodu : Baca Sensör Uyarısı Bosch Cerastar A7 Hata Kodu : Kullanım Suyu NTC Sensör Sorunu Bosch Cerastar E9 Hata Kodu : Aşırı Isınma Sorunu Bosch Cerastar AC Hata Kodu : Dış Hava Sensör Hatası Bosch Cerastar C1 Hata Kodu : Hava Prosestat Hatası Bosch Cerastar C4 Hata Kodu : Hava Prosestat Hatası Bosch Cerastar C6 Hata Kodu : Hava Prosestat Hatası Bosch Cerastar CC Hata Kodu : Dış hava sıcaklık sensöründe (NTC) kesinti Bosch Cerastar EA Hata Kodu : Ateşleme Sorunu Bosch Cerastar E0 Hata Kodu : Anakart Arızası Bosch Cerastar F7 - FA Hata Kodu : Yanlış iyonizasyon sinyali sorunu."
+  "ariza_kodu_sayisi": 12,
+  "ariza_kodlari": [
+    {
+      "kod": "A3",
+      "aciklama": "Baca Sensör Uyarısı"
+    },
+    {
+      "kod": "A4",
+      "aciklama": "Baca Sensör Uyarısı"
+    },
+    {
+      "kod": "A7",
+      "aciklama": "Kullanım Suyu NTC Sensör Sorunu"
+    },
+    {
+      "kod": "E9",
+      "aciklama": "Aşırı Isınma Sorunu"
+    },
+    {
+      "kod": "AC",
+      "aciklama": "Dış Hava Sensör Hatası"
+    },
+    {
+      "kod": "C1",
+      "aciklama": "Hava Prosestat Hatası"
+    },
+    {
+      "kod": "C4",
+      "aciklama": "Hava Prosestat Hatası"
+    },
+    {
+      "kod": "C6",
+      "aciklama": "Hava Prosestat Hatası"
+    },
+    {
+      "kod": "CC",
+      "aciklama": "Dış hava sıcaklık sensöründe (NTC) kesinti"
+    },
+    {
+      "kod": "EA",
+      "aciklama": "Ateşleme Sorunu"
+    },
+    {
+      "kod": "E0",
+      "aciklama": "Anakart Arızası"
+    },
+    {
+      "kod": "F7 - FA",
+      "aciklama": "Yanlış iyonizasyon sinyali sorunu."
+    }
+  ],
+  "ham_icerik": "Bosch Cerastar A3 Hata Kodu : Baca Sensör Uyarısı Bosch Cerastar A4 Hata Kodu : Baca Sensör Uyarısı Bosch Cerastar A7 Hata Kodu : Kullanım Suyu NTC Sensör Sorunu Bosch Cerastar E9 Hata Kodu : Aşırı Isınma Sorunu Bosch Cerastar AC Hata Kodu : Dış Hava Sensör Hatası Bosch Cerastar C1 Hata Kodu : Hava Prosestat Hatası Bosch Cerastar C4 Hata Kodu : Hava Prosestat Hatası Bosch Cerastar C6 Hata Kodu : Hava Prosestat Hatası Bosch Cerastar CC Hata Kodu : Dış hava sıcaklık sensöründe (NTC) kesinti Bosch Cerastar EA Hata Kodu : Ateşleme Sorunu Bosch Cerastar E0 Hata Kodu : Anakart Arızası Bosch Cerastar F7 - FA Hata Kodu : Yanlış iyonizasyon sinyali sorunu.",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:15Z"
+  }
 }

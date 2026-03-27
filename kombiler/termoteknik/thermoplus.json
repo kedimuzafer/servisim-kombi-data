@@ -2,32 +2,41 @@
   "marka": "TERMOTEKNİK",
   "model": "Thermoplus",
   "slug": "thermoplus",
-  "ariza_kodu_sayisi": 6,
+  "ariza_kodu_sayisi": 7,
   "ariza_kodlari": [
     {
       "kod": "A01",
-      "aciklama": "Ateşleme"
+      "aciklama": "Ateşleme Hatası"
     },
     {
       "kod": "A03",
-      "aciklama": "Aşırı ısınma hatası E03"
+      "aciklama": "Aşırı ısınma hatası"
+    },
+    {
+      "kod": "E03",
+      "aciklama": "Fan Proestat Hatası"
     },
     {
       "kod": "E05",
-      "aciklama": "Kalorifer"
+      "aciklama": "Kalorifer NTC Hatası"
     },
     {
       "kod": "E06",
-      "aciklama": "Sıcak"
+      "aciklama": "Sıcak Su NTC Hatası"
     },
     {
       "kod": "E10",
-      "aciklama": "Düşük"
+      "aciklama": "Düşük Su Basıncı"
     },
     {
       "kod": "E26",
-      "aciklama": "Aşırı"
+      "aciklama": "Aşırı Isınma"
     }
   ],
-  "ham_icerik": "A01 Arıza Kodu: Ateşleme Hatası A03 Arıza Kodu: Aşırı ısınma hatası E03 Arıza Kodu: Fan Proestat Hatası E05 Arıza Kodu: Kalorifer NTC Hatası E06 Arıza Kodu: Sıcak Su NTC Hatası E10 Arıza Kodu: Düşük Su Basıncı E26 Arıza Kodu: Aşırı Isınma"
+  "ham_icerik": "A01 Arıza Kodu: Ateşleme Hatası A03 Arıza Kodu: Aşırı ısınma hatası E03 Arıza Kodu: Fan Proestat Hatası E05 Arıza Kodu: Kalorifer NTC Hatası E06 Arıza Kodu: Sıcak Su NTC Hatası E10 Arıza Kodu: Düşük Su Basıncı E26 Arıza Kodu: Aşırı Isınma",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:54Z"
+  }
 }

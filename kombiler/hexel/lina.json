@@ -2,7 +2,81 @@
   "marka": "HEXEL",
   "model": "Lina",
   "slug": "lina",
-  "ariza_kodu_sayisi": 0,
-  "ariza_kodlari": [],
-  "ham_icerik": "ER01 Hatası : Ateşleme sorunu ER03 Hatası : Kaloriferler gidiş sensörü arızalı ER04 Hatası : Ntc sensörün arızalı olduğunu anlatan hata kodudur. ER06 Hatası : Aşırı Isınma ER08 Hatası : Kalorifer tesisatında düşük su basınç sorunu ER09 Hatası : Aşırı ısınma limit termostat kilitlemesi ER10 Hatası : kalorifer tesisatında yüksek su basınç ER17 Hatası : Baca gazı sıcaklık sensörü hatası ER24 Hatası : Kaloriferler dönüş sensörü arızalı ER25 Hatası : Donma hatası. ER30 Hatası : Fan enkoder sinyali gelmiyor hatası ER40 Hatası : Fan enkoder sinyali hatalı. ER41 Hatası : Hatalı alev oluşumu. ER42 Hatası : Alev algılama devresi hatası ER43 Hatası : Sifon dolu uyarısı. ER44 Hatası : Gaz valfi geri beslemesi kilitlemesi hatası ER45 Hatası : Baca gazı aşırı ısınma kilitlemesi."
+  "ariza_kodu_sayisi": 17,
+  "ariza_kodlari": [
+    {
+      "kod": "ER01",
+      "aciklama": "Ateşleme sorunu"
+    },
+    {
+      "kod": "ER03",
+      "aciklama": "Kaloriferler gidiş sensörü arızalı"
+    },
+    {
+      "kod": "ER04",
+      "aciklama": "Ntc sensörün arızalı olduğunu anlatan hata kodudur"
+    },
+    {
+      "kod": "ER06",
+      "aciklama": "Aşırı Isınma"
+    },
+    {
+      "kod": "ER08",
+      "aciklama": "Kalorifer tesisatında düşük su basınç sorunu"
+    },
+    {
+      "kod": "ER09",
+      "aciklama": "Aşırı ısınma limit termostat kilitlemesi"
+    },
+    {
+      "kod": "ER10",
+      "aciklama": "Kalorifer tesisatında yüksek su basınç"
+    },
+    {
+      "kod": "ER17",
+      "aciklama": "Baca gazı sıcaklık sensörü hatası"
+    },
+    {
+      "kod": "ER24",
+      "aciklama": "Kaloriferler dönüş sensörü arızalı"
+    },
+    {
+      "kod": "ER25",
+      "aciklama": "Donma hatası"
+    },
+    {
+      "kod": "ER30",
+      "aciklama": "Fan enkoder sinyali gelmiyor hatası"
+    },
+    {
+      "kod": "ER40",
+      "aciklama": "Fan enkoder sinyali hatalı"
+    },
+    {
+      "kod": "ER41",
+      "aciklama": "Hatalı alev oluşumu"
+    },
+    {
+      "kod": "ER42",
+      "aciklama": "Alev algılama devresi hatası"
+    },
+    {
+      "kod": "ER43",
+      "aciklama": "Sifon dolu uyarısı"
+    },
+    {
+      "kod": "ER44",
+      "aciklama": "Gaz valfi geri beslemesi kilitlemesi hatası"
+    },
+    {
+      "kod": "ER45",
+      "aciklama": "Baca gazı aşırı ısınma kilitlemesi"
+    }
+  ],
+  "ham_icerik": "ER01 Hatası : Ateşleme sorunu ER03 Hatası : Kaloriferler gidiş sensörü arızalı ER04 Hatası : Ntc sensörün arızalı olduğunu anlatan hata kodudur. ER06 Hatası : Aşırı Isınma ER08 Hatası : Kalorifer tesisatında düşük su basınç sorunu ER09 Hatası : Aşırı ısınma limit termostat kilitlemesi ER10 Hatası : kalorifer tesisatında yüksek su basınç ER17 Hatası : Baca gazı sıcaklık sensörü hatası ER24 Hatası : Kaloriferler dönüş sensörü arızalı ER25 Hatası : Donma hatası. ER30 Hatası : Fan enkoder sinyali gelmiyor hatası ER40 Hatası : Fan enkoder sinyali hatalı. ER41 Hatası : Hatalı alev oluşumu. ER42 Hatası : Alev algılama devresi hatası ER43 Hatası : Sifon dolu uyarısı. ER44 Hatası : Gaz valfi geri beslemesi kilitlemesi hatası ER45 Hatası : Baca gazı aşırı ısınma kilitlemesi.",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:42Z"
+  }
 }

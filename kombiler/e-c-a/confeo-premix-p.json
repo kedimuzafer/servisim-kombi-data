@@ -2,7 +2,165 @@
   "marka": "E.C.A.",
   "model": "Confeo Premix P",
   "slug": "confeo-premix-p",
-  "ariza_kodu_sayisi": 0,
-  "ariza_kodlari": [],
-  "ham_icerik": "E01 Ateşleme HatasıE02 Yanlış Alev SinyaliE03 Aşırı Sıcaklık UyarısıE15 Sıcaklık Sensörleri Ölçüm Sapma HatasıE16 Gidiş Suyu Sıcaklık Sensör HatasıE17 Dönüş Suyu Sıcaklık Sensör HatasıE18 Sıcaklık Sensör HatasıE33 Dönüş suyu sıcaklık sensör hatasıE35 Gidiş suyu sıcaklık sensör hatasıE38 Son su dolumundan 1 hafta sonra düşük su basıncı hatasıE44 Gaz valfi açılma hatasıE64 Donanım hatası 1E65 Donanım hatası 2E80 Swap test hatasıE82 Alev kaybı hatası (Art arda 12den fazla alev kaybı)E83 Baca gazı yüksek sıcaklık uyarısı (son bir ayda iki kez F07 hatası )E98 Donanım hatası 3E99 Donanım hatası 4F05 Fan geri bildirim hatasıF07 Aşırı Baca Gazı Sıcaklık HatasıF10 Yetersiz su sirkülasyon hatasıF13 Fazla resetleme hatasıF34 Düşük Besleme gerilimiF36 Şebeke frekansı hatasıF37 Düşük Su basıncı HatasıF39 Dış Hava Sensör HatasıF40 Yüksek Su Basıncı HatasıF41 Su dolumu (oto) çalıştırılıyorF42 Su dolumu (oto) tamamlanmadıF43 Otomatik su dolumundan sonra düşük su basıncı hatasıF47 Su Basınç Sensörü HatasıF49 Modülasyonlu oda termostatı iletişim hatasıF50 Boyler Sensör HatasıF51 PT1000 solar sensör hatasıF52 Kullanım suyu sıcaklık sensörü hatasıF53 Baca gazı sıcaklık sensörü hatasıF81 Sıcaklık sensörü sapma testi beklemesiF201 Anakart-arayüz kartı iletişim hatası KESTİRİMCİ BAKIM UYARILARI 1 Alev kaybı riski 2 Su Tahliye Riski 3 Düşük su basıncı riski"
+  "ariza_kodu_sayisi": 38,
+  "ariza_kodlari": [
+    {
+      "kod": "E01",
+      "aciklama": "Ateşleme Hatası"
+    },
+    {
+      "kod": "E02",
+      "aciklama": "Yanlış Alev Sinyali"
+    },
+    {
+      "kod": "E03",
+      "aciklama": "Aşırı Sıcaklık Uyarısı"
+    },
+    {
+      "kod": "E15",
+      "aciklama": "Sıcaklık Sensörleri Ölçüm Sapma Hatası"
+    },
+    {
+      "kod": "E16",
+      "aciklama": "Gidiş Suyu Sıcaklık Sensör Hatası"
+    },
+    {
+      "kod": "E17",
+      "aciklama": "Dönüş Suyu Sıcaklık Sensör Hatası"
+    },
+    {
+      "kod": "E18",
+      "aciklama": "Sıcaklık Sensör Hatası"
+    },
+    {
+      "kod": "E33",
+      "aciklama": "Dönüş suyu sıcaklık sensör hatası"
+    },
+    {
+      "kod": "E35",
+      "aciklama": "Gidiş suyu sıcaklık sensör hatası"
+    },
+    {
+      "kod": "E38",
+      "aciklama": "Son su dolumundan 1 hafta sonra düşük su basıncı hatası"
+    },
+    {
+      "kod": "E44",
+      "aciklama": "Gaz valfi açılma hatası"
+    },
+    {
+      "kod": "E64",
+      "aciklama": "Donanım hatası 1"
+    },
+    {
+      "kod": "E65",
+      "aciklama": "Donanım hatası 2"
+    },
+    {
+      "kod": "E80",
+      "aciklama": "Swap test hatası"
+    },
+    {
+      "kod": "E82",
+      "aciklama": "Alev kaybı hatası (Art arda 12den fazla alev kaybı)"
+    },
+    {
+      "kod": "E83",
+      "aciklama": "Baca gazı yüksek sıcaklık uyarısı (son bir ayda iki kez F07 hatası )"
+    },
+    {
+      "kod": "E98",
+      "aciklama": "Donanım hatası 3"
+    },
+    {
+      "kod": "E99",
+      "aciklama": "Donanım hatası 4"
+    },
+    {
+      "kod": "F05",
+      "aciklama": "Fan geri bildirim hatası"
+    },
+    {
+      "kod": "F07",
+      "aciklama": "Aşırı Baca Gazı Sıcaklık Hatası"
+    },
+    {
+      "kod": "F10",
+      "aciklama": "Yetersiz su sirkülasyon hatası"
+    },
+    {
+      "kod": "F13",
+      "aciklama": "Fazla resetleme hatası"
+    },
+    {
+      "kod": "F34",
+      "aciklama": "Düşük Besleme gerilimi"
+    },
+    {
+      "kod": "F36",
+      "aciklama": "Şebeke frekansı hatası"
+    },
+    {
+      "kod": "F37",
+      "aciklama": "Düşük Su basıncı Hatası"
+    },
+    {
+      "kod": "F39",
+      "aciklama": "Dış Hava Sensör Hatası"
+    },
+    {
+      "kod": "F40",
+      "aciklama": "Yüksek Su Basıncı Hatası"
+    },
+    {
+      "kod": "F41",
+      "aciklama": "Su dolumu (oto) çalıştırılıyor"
+    },
+    {
+      "kod": "F42",
+      "aciklama": "Su dolumu (oto) tamamlanmadı"
+    },
+    {
+      "kod": "F43",
+      "aciklama": "Otomatik su dolumundan sonra düşük su basıncı hatası"
+    },
+    {
+      "kod": "F47",
+      "aciklama": "Su Basınç Sensörü Hatası"
+    },
+    {
+      "kod": "F49",
+      "aciklama": "Modülasyonlu oda termostatı iletişim hatası"
+    },
+    {
+      "kod": "F50",
+      "aciklama": "Boyler Sensör Hatası"
+    },
+    {
+      "kod": "F51",
+      "aciklama": "PT1000 solar sensör hatası"
+    },
+    {
+      "kod": "F52",
+      "aciklama": "Kullanım suyu sıcaklık sensörü hatası"
+    },
+    {
+      "kod": "F53",
+      "aciklama": "Baca gazı sıcaklık sensörü hatası"
+    },
+    {
+      "kod": "F81",
+      "aciklama": "Sıcaklık sensörü sapma testi beklemesi"
+    },
+    {
+      "kod": "F201",
+      "aciklama": "Anakart-arayüz kartı iletişim hatası"
+    }
+  ],
+  "ham_icerik": "E01 Ateşleme HatasıE02 Yanlış Alev SinyaliE03 Aşırı Sıcaklık UyarısıE15 Sıcaklık Sensörleri Ölçüm Sapma HatasıE16 Gidiş Suyu Sıcaklık Sensör HatasıE17 Dönüş Suyu Sıcaklık Sensör HatasıE18 Sıcaklık Sensör HatasıE33 Dönüş suyu sıcaklık sensör hatasıE35 Gidiş suyu sıcaklık sensör hatasıE38 Son su dolumundan 1 hafta sonra düşük su basıncı hatasıE44 Gaz valfi açılma hatasıE64 Donanım hatası 1E65 Donanım hatası 2E80 Swap test hatasıE82 Alev kaybı hatası (Art arda 12den fazla alev kaybı)E83 Baca gazı yüksek sıcaklık uyarısı (son bir ayda iki kez F07 hatası )E98 Donanım hatası 3E99 Donanım hatası 4F05 Fan geri bildirim hatasıF07 Aşırı Baca Gazı Sıcaklık HatasıF10 Yetersiz su sirkülasyon hatasıF13 Fazla resetleme hatasıF34 Düşük Besleme gerilimiF36 Şebeke frekansı hatasıF37 Düşük Su basıncı HatasıF39 Dış Hava Sensör HatasıF40 Yüksek Su Basıncı HatasıF41 Su dolumu (oto) çalıştırılıyorF42 Su dolumu (oto) tamamlanmadıF43 Otomatik su dolumundan sonra düşük su basıncı hatasıF47 Su Basınç Sensörü HatasıF49 Modülasyonlu oda termostatı iletişim hatasıF50 Boyler Sensör HatasıF51 PT1000 solar sensör hatasıF52 Kullanım suyu sıcaklık sensörü hatasıF53 Baca gazı sıcaklık sensörü hatasıF81 Sıcaklık sensörü sapma testi beklemesiF201 Anakart-arayüz kartı iletişim hatası KESTİRİMCİ BAKIM UYARILARI 1 Alev kaybı riski 2 Su Tahliye Riski 3 Düşük su basıncı riski",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:35Z"
+  }
 }

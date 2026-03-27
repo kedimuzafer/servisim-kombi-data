@@ -2,108 +2,129 @@
   "marka": "E.C.A.",
   "model": "Proteus Premix",
   "slug": "proteus-premix",
-  "ariza_kodu_sayisi": 25,
+  "ariza_kodu_sayisi": 29,
   "ariza_kodlari": [
     {
       "kod": "E01",
-      "aciklama": "Ateşleme"
+      "aciklama": "Ateşleme Hatası"
     },
     {
       "kod": "E02",
-      "aciklama": "Yanlış"
+      "aciklama": "Yanlış Alev Hatası"
     },
     {
       "kod": "E03",
-      "aciklama": "Aşırı"
+      "aciklama": "Aşırı Isınma Uyarısı"
+    },
+    {
+      "kod": "E05",
+      "aciklama": "Fan Hatası"
     },
     {
       "kod": "E08",
-      "aciklama": "Alev"
+      "aciklama": "Alev Devresi Problemi"
+    },
+    {
+      "kod": "E09",
+      "aciklama": "Gaz Armatörü Sorunu"
     },
     {
       "kod": "E12",
-      "aciklama": "EEPROM"
+      "aciklama": "EEPROM Kontrol Sorunu"
     },
     {
       "kod": "E15",
-      "aciklama": "Sıcaklık"
+      "aciklama": "Sıcaklık Sensörleri Ölçüm Sapması Sorunu"
     },
     {
       "kod": "E16",
-      "aciklama": "Gidiş"
+      "aciklama": "Gidiş Suyu Sıcaklık Sensör Sorunu"
     },
     {
       "kod": "E17",
-      "aciklama": "Dönüş"
+      "aciklama": "Dönüş Suyu Sıcaklık Sensör Arızası"
     },
     {
       "kod": "E18",
-      "aciklama": "Sıcaklık"
+      "aciklama": "Sıcaklık Sensör Sorunu"
     },
     {
       "kod": "E21",
-      "aciklama": "Analog-Dijital"
+      "aciklama": "Analog-Dijital Çevirici (Adc) Sorunu"
     },
     {
       "kod": "E33",
-      "aciklama": "Dönüş"
+      "aciklama": "Dönüş Suyu Sıcaklık Sensör Arızası"
     },
     {
       "kod": "E35",
-      "aciklama": "Gidiş"
+      "aciklama": "Gidiş Suyu Sıcaklık Sensör Arızası"
     },
     {
       "kod": "E54",
-      "aciklama": "Sifon"
+      "aciklama": "Sifon Tıkalı Sorunu"
     },
     {
       "kod": "E80",
-      "aciklama": "Dönüş"
+      "aciklama": "Dönüş Suyu Ve Gidiş Suyu Sıcaklık Sensörü Arasındaki Sıcaklık Farkı Sorunu"
     },
     {
       "kod": "E82",
-      "aciklama": "Alev"
+      "aciklama": "Alev Kaybı Sorunu"
     },
     {
       "kod": "F07",
-      "aciklama": "Aşırı"
+      "aciklama": "Aşırı Baca Gazı Sıcaklık Sorunu"
     },
     {
       "kod": "F13",
-      "aciklama": "Fazla"
+      "aciklama": "Fazla Resetleme Durumu"
     },
     {
       "kod": "F34",
-      "aciklama": "Düşük"
+      "aciklama": "Düşük Besleme Gerilimi Sorunu"
     },
     {
       "kod": "F37",
-      "aciklama": "Düşük"
+      "aciklama": "Düşük Su Basınç Hatası"
+    },
+    {
+      "kod": "F39",
+      "aciklama": "Dış Hava Sensörü Arızası"
     },
     {
       "kod": "F40",
-      "aciklama": "Yüksek"
+      "aciklama": "Yüksek Su Basınç Sorunu"
+    },
+    {
+      "kod": "F47",
+      "aciklama": "Su Basınç Sensör Arızası"
     },
     {
       "kod": "F50",
-      "aciklama": "Boyler"
+      "aciklama": "Boyler Sensör Sorunu"
     },
     {
       "kod": "F51",
-      "aciklama": "PT1000"
+      "aciklama": "PT1000 Solar Sensör Arızası"
     },
     {
       "kod": "F52",
-      "aciklama": "Kullanım"
+      "aciklama": "Kullanım Suyu Sıcaklık Sensörü Arızası"
     },
     {
       "kod": "F53",
-      "aciklama": "Baca"
+      "aciklama": "Baca Gazı Sıcaklık Sensörü Sorunu"
     },
     {
       "kod": "F81",
-      "aciklama": "Sıcaklık"
+      "aciklama": "Sıcaklık Sensörü Sağma Testi Beklemesi Sorunu"
     }
   ],
-  "ham_icerik": "E01 Arıza Kodu : Ateşleme Hatası E02 Arıza Kodu : Yanlış Alev Hatası E03 Arıza Kodu : Aşırı Isınma Uyarısı Tesisat vanaları kapalı veya filtre tıkalı olabilir Sistem hava yapmış olabilir Emniyet sensörü arızalı olabilir Pompa arızalı olabilir Anakart arızalı olabilir Sadece sıcak suyu açınca veriyor ise plaka eşanjör tıkalı olabilir E05 Arıza Kodu : Fan Hatası E08 Arıza Kodu : Alev Devresi Problemi E09 Arıza Kodu : Gaz Armatörü Sorunu E12 Arıza Kodu : EEPROM Kontrol Sorunu E15 Arıza Kodu : Sıcaklık Sensörleri Ölçüm Sapması Sorunu E16 Arıza Kodu : Gidiş Suyu Sıcaklık Sensör Sorunu E17 Arıza Kodu : Dönüş Suyu Sıcaklık Sensör Arızası E18 Arıza Kodu : Sıcaklık Sensör Sorunu E21 Arıza Kodu : Analog-Dijital Çevirici (Adc) Sorunu E33 Arıza Kodu : Dönüş Suyu Sıcaklık Sensör Arızası E35 Arıza Kodu : Gidiş Suyu Sıcaklık Sensör Arızası E54 Arıza Kodu : Sifon Tıkalı Sorunu E80 Arıza Kodu : Dönüş Suyu Ve Gidiş Suyu Sıcaklık Sensörü Arasındaki Sıcaklık Farkı Sorunu E82 Arıza Kodu : Alev Kaybı Sorunu F07 Arıza Kodu : Aşırı Baca Gazı Sıcaklık Sorunu F13 Arıza Kodu : Fazla Resetleme Durumu F34 Arıza Kodu : Düşük Besleme Gerilimi Sorunu F37 Arıza Kodu : Düşük Su Basınç Hatası F39 Arıza Kodu : Dış Hava Sensörü Arızası F40 Arıza Kodu : Yüksek Su Basınç Sorunu F47 Arıza Kodu : Su Basınç Sensör Arızası F50 Arıza Kodu : Boyler Sensör Sorunu F51 Arıza Kodu : PT1000 Solar Sensör Arızası F52 Arıza Kodu : Kullanım Suyu Sıcaklık Sensörü Arızası F53 Arıza Kodu : Baca Gazı Sıcaklık Sensörü Sorunu F81 Arıza Kodu : Sıcaklık Sensörü Sağma Testi Beklemesi Sorunu. Pompa arızalı olabilir Kart pompa rölesi arızalı olabilir"
+  "ham_icerik": "E01 Arıza Kodu : Ateşleme Hatası E02 Arıza Kodu : Yanlış Alev Hatası E03 Arıza Kodu : Aşırı Isınma Uyarısı Tesisat vanaları kapalı veya filtre tıkalı olabilir Sistem hava yapmış olabilir Emniyet sensörü arızalı olabilir Pompa arızalı olabilir Anakart arızalı olabilir Sadece sıcak suyu açınca veriyor ise plaka eşanjör tıkalı olabilir E05 Arıza Kodu : Fan Hatası E08 Arıza Kodu : Alev Devresi Problemi E09 Arıza Kodu : Gaz Armatörü Sorunu E12 Arıza Kodu : EEPROM Kontrol Sorunu E15 Arıza Kodu : Sıcaklık Sensörleri Ölçüm Sapması Sorunu E16 Arıza Kodu : Gidiş Suyu Sıcaklık Sensör Sorunu E17 Arıza Kodu : Dönüş Suyu Sıcaklık Sensör Arızası E18 Arıza Kodu : Sıcaklık Sensör Sorunu E21 Arıza Kodu : Analog-Dijital Çevirici (Adc) Sorunu E33 Arıza Kodu : Dönüş Suyu Sıcaklık Sensör Arızası E35 Arıza Kodu : Gidiş Suyu Sıcaklık Sensör Arızası E54 Arıza Kodu : Sifon Tıkalı Sorunu E80 Arıza Kodu : Dönüş Suyu Ve Gidiş Suyu Sıcaklık Sensörü Arasındaki Sıcaklık Farkı Sorunu E82 Arıza Kodu : Alev Kaybı Sorunu F07 Arıza Kodu : Aşırı Baca Gazı Sıcaklık Sorunu F13 Arıza Kodu : Fazla Resetleme Durumu F34 Arıza Kodu : Düşük Besleme Gerilimi Sorunu F37 Arıza Kodu : Düşük Su Basınç Hatası F39 Arıza Kodu : Dış Hava Sensörü Arızası F40 Arıza Kodu : Yüksek Su Basınç Sorunu F47 Arıza Kodu : Su Basınç Sensör Arızası F50 Arıza Kodu : Boyler Sensör Sorunu F51 Arıza Kodu : PT1000 Solar Sensör Arızası F52 Arıza Kodu : Kullanım Suyu Sıcaklık Sensörü Arızası F53 Arıza Kodu : Baca Gazı Sıcaklık Sensörü Sorunu F81 Arıza Kodu : Sıcaklık Sensörü Sağma Testi Beklemesi Sorunu. Pompa arızalı olabilir Kart pompa rölesi arızalı olabilir",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:38Z"
+  }
 }

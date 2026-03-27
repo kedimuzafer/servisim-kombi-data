@@ -2,11 +2,19 @@
   "marka": "ALARKO",
   "model": "Trendy-D",
   "slug": "trendy-d",
-  "ariza_kodu_sayisi": 4,
+  "ariza_kodu_sayisi": 6,
   "ariza_kodlari": [
     {
       "kod": "F0",
-      "aciklama": "Düşük Su Basıncı Trendy-D F1 Arızası : Aşırı Isınma Trendy-D F2 Arızası : Sıcak Su Sensör Sorunu"
+      "aciklama": "Düşük Su Basıncı"
+    },
+    {
+      "kod": "F1",
+      "aciklama": "Aşırı Isınma"
+    },
+    {
+      "kod": "F2",
+      "aciklama": "Sıcak Su Sensör Sorunu"
     },
     {
       "kod": "F3",
@@ -14,12 +22,17 @@
     },
     {
       "kod": "F4",
-      "aciklama": "Alev Yok F4 Arıza kodu ile birlikte ekranda sadece İngiliz anahtarı resmi olur ise bu sahte alev dem"
+      "aciklama": "Alev Yok"
     },
     {
       "kod": "F5",
       "aciklama": "Baca Prosestat Sorunu"
     }
   ],
-  "ham_icerik": "Trendy-D F0 Arızası : Düşük Su Basıncı Trendy-D F1 Arızası : Aşırı Isınma Trendy-D F2 Arızası : Sıcak Su Sensör Sorunu. Trendy-D F3 Arızası : Kalorifer Sensör Sorunu. Trendy-D F4 Arızası : Alev Yok F4 Arıza kodu ile birlikte ekranda sadece İngiliz anahtarı resmi olur ise bu sahte alev demektir. Trendy-D F5 Arızası : Baca Prosestat Sorunu."
+  "ham_icerik": "Trendy-D F0 Arızası : Düşük Su Basıncı Trendy-D F1 Arızası : Aşırı Isınma Trendy-D F2 Arızası : Sıcak Su Sensör Sorunu. Trendy-D F3 Arızası : Kalorifer Sensör Sorunu. Trendy-D F4 Arızası : Alev Yok F4 Arıza kodu ile birlikte ekranda sadece İngiliz anahtarı resmi olur ise bu sahte alev demektir. Trendy-D F5 Arızası : Baca Prosestat Sorunu.",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:31:59Z"
+  }
 }

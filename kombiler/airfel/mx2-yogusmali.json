@@ -2,11 +2,11 @@
   "marka": "AIRFEL",
   "model": "Mx2 Yoğuşmalı",
   "slug": "mx2-yogusmali",
-  "ariza_kodu_sayisi": 14,
+  "ariza_kodu_sayisi": 16,
   "ariza_kodlari": [
     {
       "kod": "A01",
-      "aciklama": "Aşırı"
+      "aciklama": "Aşırı Isınma"
     },
     {
       "kod": "A03",
@@ -26,15 +26,23 @@
     },
     {
       "kod": "A41",
-      "aciklama": "Atık"
+      "aciklama": "Atık Gaz Hatası"
     },
     {
       "kod": "E04",
       "aciklama": "Alev oluşmadı tekrar ateşleme deniyor"
     },
     {
+      "kod": "E05",
+      "aciklama": "Don Koruması"
+    },
+    {
+      "kod": "E06",
+      "aciklama": "Don Koruması"
+    },
+    {
       "kod": "E07",
-      "aciklama": "Düşük"
+      "aciklama": "Düşük Su Basıncı"
     },
     {
       "kod": "E08",
@@ -61,5 +69,10 @@
       "aciklama": "İyonizasyon oluşmadı gaz valfi kapandı"
     }
   ],
-  "ham_icerik": "Airfel mx2 A01 Arıza Kodu : Aşırı Isınma Airfel mx2 A03 Arıza Kodu : Güvenlik kapatması,alev oluşum zaman aşımı Airfel mx2 A37 Arıza Kodu : Ana kart hatası Airfel mx2 A39 Arıza Kodu : Ana kart hatası Airfel mx2 A40 Arıza Kodu : Ana kart hatası Airfel mx2 A41 Arıza Kodu : Atık Gaz Hatası Airfel mx2 E04 Arıza Kodu : Alev oluşmadı tekrar ateşleme deniyor Airfel mx2 E05 Arıza Kodu : Don Koruması Airfel mx2 E06 Arıza Kodu : Don Koruması Airfel mx2 E07 Arıza Kodu : Düşük Su Basıncı Airfel mx2 E08 Arıza Kodu : Kalorifer devresi sirkülasyonunda hata var Airfel mx2 E09 Arıza Kodu : Kullanım suyu sensörü hatalı Airfel mx2 E10 Arıza Kodu : Kullanım suyu sensöründe kısa devre Airfel mx2 E11 Arıza Kodu : Kalorifer gidiş suyu sensörü hatalı Airfel mx2 E12 Arıza Kodu : Kalorifer gidiş suyu sensörü hatalı Airfel mx2 E20 Arıza Kodu : İyonizasyon oluşmadı gaz valfi kapandı"
+  "ham_icerik": "Airfel mx2 A01 Arıza Kodu : Aşırı Isınma Airfel mx2 A03 Arıza Kodu : Güvenlik kapatması,alev oluşum zaman aşımı Airfel mx2 A37 Arıza Kodu : Ana kart hatası Airfel mx2 A39 Arıza Kodu : Ana kart hatası Airfel mx2 A40 Arıza Kodu : Ana kart hatası Airfel mx2 A41 Arıza Kodu : Atık Gaz Hatası Airfel mx2 E04 Arıza Kodu : Alev oluşmadı tekrar ateşleme deniyor Airfel mx2 E05 Arıza Kodu : Don Koruması Airfel mx2 E06 Arıza Kodu : Don Koruması Airfel mx2 E07 Arıza Kodu : Düşük Su Basıncı Airfel mx2 E08 Arıza Kodu : Kalorifer devresi sirkülasyonunda hata var Airfel mx2 E09 Arıza Kodu : Kullanım suyu sensörü hatalı Airfel mx2 E10 Arıza Kodu : Kullanım suyu sensöründe kısa devre Airfel mx2 E11 Arıza Kodu : Kalorifer gidiş suyu sensörü hatalı Airfel mx2 E12 Arıza Kodu : Kalorifer gidiş suyu sensörü hatalı Airfel mx2 E20 Arıza Kodu : İyonizasyon oluşmadı gaz valfi kapandı",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:31:56Z"
+  }
 }

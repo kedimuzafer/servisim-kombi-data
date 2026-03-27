@@ -2,7 +2,185 @@
   "marka": "WARMHAUS",
   "model": "Minerwa",
   "slug": "minerwa",
-  "ariza_kodu_sayisi": 0,
-  "ariza_kodlari": [],
-  "ham_icerik": "Warmhaus Minerwa E01 Hata Kodu : Atık Gaz Sensör Arızası Warmhaus Minerwa E02 Hata Kodu : Düşük Su Basıncı Uyarısı Warmhaus Minerwa E03 Hata Kodu : Yüksek Su Basıncı Uyarısı Warmhaus Minerwa E04 Hata Kodu : Sıcak Kullanım Suyu Sensör Hatası Warmhaus Minerwa E05 Hata Kodu : Kalorifer Gidiş Sensör Arızası Warmhaus Minerwa E06 Hata Kodu : Ateşleme Hatası Warmhaus Minerwa E07 Hata Kodu : Aşırı Isınma (Limit Termostat) Sorunu Warmhaus Minerwa E08 Hata Kodu : Alev Devresi Sorunu Warmhaus Minerwa E09 Hata Kodu : Sikülasyon Problemi Warmhaus Minerwa E11 Hata Kodu : Gaz Valfi Hatası Warmhaus Minerwa E13 Hata Kodu : Atık Gaz Sıcaklık Sensörü Hatası Warmhaus Minerwa E14 Hata Kodu : Atık Gaz Sıcaklık Sensörü Hatası Warmhaus Minerwa E15 Hata Kodu : Fan Hatası Warmhaus Minerwa E16 Hata Kodu : Kalorifer Dönüş Sensör Arızası Warmhaus Minerwa E17 Hata Kodu : GİDİŞ VE LİMİT NTC’si arasındaki sıcaklık farkı (Çift Isıtma sensörü) arızalı. GİDİŞ VE LİMİT Sensor (çift NTC) arızalı . GİDİŞ VE LİMİT Sensor (çift NTC) arızalı Warmhaus Minerwa E19 Hata Kodu : Su akış metresi ile su akışı seçimi girdi okuması Talep üzerine dâhili ısıtma suyu eksikliği TsP menüsünde yanlış parametreler ayarlanmış Warmhaus Minerwa E20 Hata Kodu : Kalorifer Aşırı Sıcaklık, Kalorifer Isıtma Sıcaklığı. TSP 81 değeri °C Kazan çalışmıyor, ekranda E81 hata kodu yanıp sönüyor, Sistemde su eksikliği, Pompa tıkanması, Pompa arızası, Pompa teçhizatı, Tesisat tıkanması Warmhaus Minerwa E21 Hata Kodu : Delta Sıcaklık Kalorifer Isıtma akış ve Dönüşü. TSP 82 değeri °C Kazan çalışmıyor, ekranda E21 hata kodu yanıp sönüyor. Sistemde su eksikliği, Pompa tıkanması, Pompa arızası, Pompa teçhizatı, Donanım tıkanması Warmhaus Minerwa E28 Hata Kodu : İzin verilen maksimum art arda Resetleme sayısına ulaşıldı Kullanılabilir RESETLEME sayısına erişildi. Diğer muhtemel sebepler nedeniyle çok fazla art arda kilitleme arızası (ardından sıfırlama) Warmhaus Minerwa E37 Hata Kodu : Düşük voltajda anormallik Kazan çalışmıyor, ekranda E37 hata kodu yanıp sönüyor Düşük voltaj &lt; 165 VAC Elektrik şebekesi işlem modunda +/- %5 YA DA Otomatik kalibrasyon modunda&lt; 182 VAC +/- %5 Warmhaus Minerwa E40 Hata Kodu : Yanlış şebeke frekans ölçümü Kazan çalışmıyor, ekranda E40 hata kodu yanıp sönüyor Yanlış frekans ölçümü, tolerans 50 Hz’den farklı şebekede +/- %5 Warmhaus Minerwa E41 Hata Kodu : Art arda 6 kereden fazla ateşleme kaybı Kazan çalışmıyor, ekranda E41 hata kodu yanıp sönüyor. Kısa süre içinde çok fazla dâhili ısıtma suyu talebi (1 dakika). Düşük gaz basıncı Warmhaus Minerwa E42 Hata Kodu : Buton anormalliği Kazan çalışmıyor, ekranda E42 hata kodu yanıp sönüyor TsP menüsünde yanlış parametreler ayarlanmış Warmhaus Minerwa E43 Hata Kodu : Oda termostatı (Opentherm) iletişim hatası Kazan çalışmıyor, 1 dakikalık iletişim hatasının ardından ekranda E43 hata kodu yanıp sönüyor Oda termostatı (Opentherm) hattı bağlantısı kopuk Warmhaus Minerwa E44 Hata Kodu : Fazla sayıda aralıklı ateşlemeye rağmen brülörde yanmanın gerçekleşmemesi Kazan çalışmıyor, ekranda E44 hata kodu yanıp sönüyor. Tesisat üzerindeki aralıklı kontaklar, Su hattında üzerinde çekiç etkisi, Dış Hava Sıcaklık Sensöründen birimlerinden ya da termostat köprüsü vb.den kısa süre içinde çok fazla talep. Warmhaus Minerwa E62 Hata Kodu : Kalibrasyon talebi Kazan çalışmıyor, ekranda E62 hata kodu yanıp sönüyor. Kalibrasyon yapılmadı. PCB değiştirildi ancak çıkartılan PCB’nin servis anahtarı kullanılmadı. Hizmet anahtarı hasarlı ya da bağlı değil. Yazılım güncelleniyor (muhtemel) Warmhaus Minerwa E77 Hata Kodu : Mutlak akım değerlerine ulaşıldı Kazan çalışmıyor, ekranda E77 hata kodu yanıp sönüyor. Gaz giriş basıncı, Elektrotta yıpranma ya da pas, Baca gazının taze havaya karışması, Baca ya da yanlış bacada tıkanıklık, Elektrot pozisyonu, Kablolamada kopukluklar, Yanma kalibrasyonu, Elektronik pano, Gaz vanası arızası Warmhaus Minerwa E78 Hata Kodu : Maksimum regülasyon akım değerine ulaşıldı Kazan çalışmıyor, ekranda E78 hata kodu yanıp sönüyor. Gaz giriş basıncı, Elektrotta yıpranma ya da pas, Baca gazının taze havaya karışması, Bacada tıkanıklık ya da yanlış baca uygulaması, Elektrot pozisyonu, Kablolamada kopukluklar, Yanma kalibrasyonu, Elektronik kart, Gaz vanası arızası Warmhaus Minerwa E79 Hata Kodu : Minimum regülasyon akım değerine ulaşıldı Kazan çalışmıyor, ekranda E79 hata kodu yanıp sönüyor. Gaz giriş basıncı, Elektrotta yıpranma ya da pas, Baca gazının taze havaya karışması, Bacada tıkanıklık ya da yanlış baca uygulaması, Elektrot pozisyonu, Kablolamada kopukluklar, Yanma kalibrasyonu, Elektronik kart, Gaz vanası arızası Warmhaus Minerwa E80 Hata Kodu : Elektronik gaz valfi sürücüsünde sorun Kazan çalışmıyor, ekranda E80 hata kodu yanıp sönüyor. Elektronik kart, Gaz vanası arızası Warmhaus Minerwa E81 Hata Kodu : Başlangıçta yanma kilitlenmesi/ blokaj sorunu (1) Kazan çalışmıyor, ekranda E81 hata kodu yanıp sönüyor. Aşırı baca tıkanıklığı, Yanma sorunu, Yanlış baca, Gaz giriş basıncı, Elektrotta yıpranma ya da pas, Baca gaz yolunda yeniden dolaşım, Elektrot pozisyonu, Yanma kalibrasyonu Warmhaus Minerwa E84 Hata Kodu : Tespit edilen (varsayılan) düşük gaz giriş basıncı için kapasite azaltımı Kazan çalışmıyor, ekranda E84 hata kodu yanıp sönüyor. Gaz giriş basıncı, Yanma sorunu Warmhaus Minerwa E87 Hata Kodu : Elektronik gaz valfi devresinde sorun Kazan çalışmıyor, ekranda E87 hata kodu yanıp sönüyor. Kablolamada kopukluklar, Gaz vanası arızası Warmhaus Minerwa E88 Hata Kodu : Elektronik gaz valfi devresinde arıza Kazan çalışmıyor, ekranda E88 hata kodu yanıp sönüyor. Kablolamada kopukluklar, Gaz vanası arızası Warmhaus Minerwa E89 Hata Kodu : Yanma geribildirim sinyali sorunu Kazan çalışmıyor, ekranda E89 hata kodu yanıp sönüyor. Elektrotta yıpranma ya da pas, Baca gazının taze havaya karışması, Baca ya da yanlış boruda tıkanıklık, Elektrot pozisyonu, Kablolamada kopukluklar, Yanma kalibrasyonu, Elektronik kart, Gaz vanası arızası Warmhaus Minerwa E90 Hata Kodu : Yanma düzenlenemedi Kazan çalışmıyor, ekranda E90 hata kodu yanıp sönüyor. Elektrotta yıpranma ya da pas, Baca gazının taze havaya karışması, Bacada tıkanıklık ya da yanlış baca uygulaması, Elektrot pozisyonu, Kablolamada kopukluklar, Yanma kalibrasyonu, Elektronik kart, Gaz vanası arızası Warmhaus Minerwa E92 Hata Kodu : Hava dengelemesi aktif Kazan çalışmıyor, ekranda E91 hata kodu yanıp sönüyor. Muhtemel rüzgâr varlığı, Elektrotta yıpranma ya da pas, Baca gazının taze havaya karışması, Bacada tıkanıklık ya da yanlış baca uygulaması, Elektrot pozisyonu, Yanma kalibrasyonu, Minimum güç ayarı Warmhaus Minerwa E93 Hata Kodu : Yanma düzenlenemedi (geçici) Kazan çalışmıyor, ekranda E93 hata kodu yanıp sönüyor. Elektrotta yıpranma ya da pas, Baca gazının taze havaya karışması, Bacada tıkanıklık ya da yanlış baca uygulaması, Elektrot pozisyonu, Yanma kalibrasyonu, Gaz vanası arızası, Elektronik pano Warmhaus Minerwa E94 Hata Kodu : Muhtemel düşük gaz basıncı ya da egzoz yenden dolaşımı Kazan çalışmıyor, ekranda E94 hata kodu yanıp sönüyor. Gaz giriş basıncı DÜŞÜK, Baca gazının taze havaya karışması, Bacada tıkanıklık ya da yanlış baca uygulaması, Elektrotta yıpranma ya da pas, Elektrot pozisyonu, Yanma kalibrasyonu, Gaz vanası arızası, Elektronik pano Warmhaus Minerwa E95 Hata Kodu : Aralıklı yanma değeri Kazan çalışmıyor, ekranda E95 hata kodu yanıp sönüyor. Elektrot ve topraklama donanımı, Elektrotta yıpranma ya da pas, Elektrot pozisyonu, Yanma kalibrasyonu Warmhaus Minerwa E96 Hata Kodu : Baca ya da temiz hava emiş yolu tıkanıklığı Kazan çalışmıyor, ekranda E96 hata kodu yanıp sönüyor. Bacada tıkanıklık, Temiz hava emme yolunda tıkanıklık Warmhaus Minerwa E98 Hata Kodu : Yazılım hatası, PCB başlangıç hatası arızası Kazan çalışmıyor, ekranda E98 hata kodu yanıp sönüyor. Kazan yazılım sorunu Warmhaus Minerwa E99 Hata Kodu : Genel hata Kazan çalışmıyor, ekranda E99 hata kodu yanıp sönüyor. Kazan elektronik donanım sorunu"
+  "ariza_kodu_sayisi": 43,
+  "ariza_kodlari": [
+    {
+      "kod": "E01",
+      "aciklama": "Atık Gaz Sensör Arızası"
+    },
+    {
+      "kod": "E02",
+      "aciklama": "Düşük Su Basıncı Uyarısı"
+    },
+    {
+      "kod": "E03",
+      "aciklama": "Yüksek Su Basıncı Uyarısı"
+    },
+    {
+      "kod": "E04",
+      "aciklama": "Sıcak Kullanım Suyu Sensör Hatası"
+    },
+    {
+      "kod": "E05",
+      "aciklama": "Kalorifer Gidiş Sensör Arızası"
+    },
+    {
+      "kod": "E06",
+      "aciklama": "Ateşleme Hatası"
+    },
+    {
+      "kod": "E07",
+      "aciklama": "Aşırı Isınma (Limit Termostat) Sorunu"
+    },
+    {
+      "kod": "E08",
+      "aciklama": "Alev Devresi Sorunu"
+    },
+    {
+      "kod": "E09",
+      "aciklama": "Sikülasyon Problemi"
+    },
+    {
+      "kod": "E11",
+      "aciklama": "Gaz Valfi Hatası"
+    },
+    {
+      "kod": "E13",
+      "aciklama": "Atık Gaz Sıcaklık Sensörü Hatası"
+    },
+    {
+      "kod": "E14",
+      "aciklama": "Atık Gaz Sıcaklık Sensörü Hatası"
+    },
+    {
+      "kod": "E15",
+      "aciklama": "Fan Hatası"
+    },
+    {
+      "kod": "E16",
+      "aciklama": "Kalorifer Dönüş Sensör Arızası"
+    },
+    {
+      "kod": "E17",
+      "aciklama": "GİDİŞ VE LİMİT NTC’si arasındaki sıcaklık farkı (Çift Isıtma sensörü) arızalı."
+    },
+    {
+      "kod": "E19",
+      "aciklama": "Su akış metresi ile su akışı seçimi girdi okuması Talep üzerine dâhili ısıtma suyu eksikliği TsP menüsünde yanlış parametreler ayarlanmış"
+    },
+    {
+      "kod": "E20",
+      "aciklama": "Kalorifer Aşırı Sıcaklık, Kalorifer Isıtma Sıcaklığı. TSP 81 değeri °C Kazan çalışmıyor, ekranda E81 hata kodu yanıp sönüyor, Sistemde su eksikliği, Pompa tıkanması, Pompa arızası, Pompa teçhizatı, Tesisat tıkanması"
+    },
+    {
+      "kod": "E21",
+      "aciklama": "Delta Sıcaklık Kalorifer Isıtma akış ve Dönüşü. TSP 82 değeri °C Kazan çalışmıyor, ekranda E21 hata kodu yanıp sönüyor. Sistemde su eksikliği, Pompa tıkanması, Pompa arızası, Pompa teçhizatı, Donanım tıkanması"
+    },
+    {
+      "kod": "E28",
+      "aciklama": "İzin verilen maksimum art arda Resetleme sayısına ulaşıldı Kullanılabilir RESETLEME sayısına erişildi. Diğer muhtemel sebepler nedeniyle çok fazla art arda kilitleme arızası (ardından sıfırlama)"
+    },
+    {
+      "kod": "E37",
+      "aciklama": "Düşük voltajda anormallik Kazan çalışmıyor, ekranda E37 hata kodu yanıp sönüyor Düşük voltaj < 165 VAC Elektrik şebekesi işlem modunda +/- %5 YA DA Otomatik kalibrasyon modunda< 182 VAC +/- %5"
+    },
+    {
+      "kod": "E40",
+      "aciklama": "Yanlış şebeke frekans ölçümü Kazan çalışmıyor, ekranda E40 hata kodu yanıp sönüyor Yanlış frekans ölçümü, tolerans 50 Hz’den farklı şebekede +/- %5"
+    },
+    {
+      "kod": "E41",
+      "aciklama": "Art arda 6 kereden fazla ateşleme kaybı Kazan çalışmıyor, ekranda E41 hata kodu yanıp sönüyor. Kısa süre içinde çok fazla dâhili ısıtma suyu talebi (1 dakika). Düşük gaz basıncı"
+    },
+    {
+      "kod": "E42",
+      "aciklama": "Buton anormalliği Kazan çalışmıyor, ekranda E42 hata kodu yanıp sönüyor TsP menüsünde yanlış parametreler ayarlanmış"
+    },
+    {
+      "kod": "E43",
+      "aciklama": "Oda termostatı (Opentherm) iletişim hatası Kazan çalışmıyor, 1 dakikalık iletişim hatasının ardından ekranda E43 hata kodu yanıp sönüyor Oda termostatı (Opentherm) hattı bağlantısı kopuk"
+    },
+    {
+      "kod": "E44",
+      "aciklama": "Fazla sayıda aralıklı ateşlemeye rağmen brülörde yanmanın gerçekleşmemesi Kazan çalışmıyor, ekranda E44 hata kodu yanıp sönüyor. Tesisat üzerindeki aralıklı kontaklar, Su hattında üzerinde çekiç etkisi, Dış Hava Sıcaklık Sensöründen birimlerinden ya da termostat köprüsü vb.den kısa süre içinde çok fazla talep."
+    },
+    {
+      "kod": "E62",
+      "aciklama": "Kalibrasyon talebi Kazan çalışmıyor, ekranda E62 hata kodu yanıp sönüyor. Kalibrasyon yapılmadı. PCB değiştirildi ancak çıkartılan PCB’nin servis anahtarı kullanılmadı. Hizmet anahtarı hasarlı ya da bağlı değil. Yazılım güncelleniyor (muhtemel)"
+    },
+    {
+      "kod": "E77",
+      "aciklama": "Mutlak akım değerlerine ulaşıldı Kazan çalışmıyor, ekranda E77 hata kodu yanıp sönüyor. Gaz giriş basıncı, Elektrotta yıpranma ya da pas, Baca gazının taze havaya karışması, Baca ya da yanlış bacada tıkanıklık, Elektrot pozisyonu, Kablolamada kopukluklar, Yanma kalibrasyonu, Elektronik pano, Gaz vanası arızası"
+    },
+    {
+      "kod": "E78",
+      "aciklama": "Maksimum regülasyon akım değerine ulaşıldı Kazan çalışmıyor, ekranda E78 hata kodu yanıp sönüyor. Gaz giriş basıncı, Elektrotta yıpranma ya da pas, Baca gazının taze havaya karışması, Bacada tıkanıklık ya da yanlış baca uygulaması, Elektrot pozisyonu, Kablolamada kopukluklar, Yanma kalibrasyonu, Elektronik kart, Gaz vanası arızası"
+    },
+    {
+      "kod": "E79",
+      "aciklama": "Minimum regülasyon akım değerine ulaşıldı Kazan çalışmıyor, ekranda E79 hata kodu yanıp sönüyor. Gaz giriş basıncı, Elektrotta yıpranma ya da pas, Baca gazının taze havaya karışması, Bacada tıkanıklık ya da yanlış baca uygulaması, Elektrot pozisyonu, Kablolamada kopukluklar, Yanma kalibrasyonu, Elektronik kart, Gaz vanası arızası"
+    },
+    {
+      "kod": "E80",
+      "aciklama": "Elektronik gaz valfi sürücüsünde sorun Kazan çalışmıyor, ekranda E80 hata kodu yanıp sönüyor. Elektronik kart, Gaz vanası arızası"
+    },
+    {
+      "kod": "E81",
+      "aciklama": "Başlangıçta yanma kilitlenmesi/ blokaj sorunu (1) Kazan çalışmıyor, ekranda E81 hata kodu yanıp sönüyor. Aşırı baca tıkanıklığı, Yanma sorunu, Yanlış baca, Gaz giriş basıncı, Elektrotta yıpranma ya da pas, Baca gaz yolunda yeniden dolaşım, Elektrot pozisyonu, Yanma kalibrasyonu"
+    },
+    {
+      "kod": "E84",
+      "aciklama": "Tespit edilen (varsayılan) düşük gaz giriş basıncı için kapasite azaltımı Kazan çalışmıyor, ekranda E84 hata kodu yanıp sönüyor. Gaz giriş basıncı, Yanma sorunu"
+    },
+    {
+      "kod": "E87",
+      "aciklama": "Elektronik gaz valfi devresinde sorun Kazan çalışmıyor, ekranda E87 hata kodu yanıp sönüyor. Kablolamada kopukluklar, Gaz vanası arızası"
+    },
+    {
+      "kod": "E88",
+      "aciklama": "Elektronik gaz valfi devresinde arıza Kazan çalışmıyor, ekranda E88 hata kodu yanıp sönüyor. Kablolamada kopukluklar, Gaz vanası arızası"
+    },
+    {
+      "kod": "E89",
+      "aciklama": "Yanma geribildirim sinyali sorunu Kazan çalışmıyor, ekranda E89 hata kodu yanıp sönüyor. Elektrotta yıpranma ya da pas, Baca gazının taze havaya karışması, Baca ya da yanlış boruda tıkanıklık, Elektrot pozisyonu, Kablolamada kopukluklar, Yanma kalibrasyonu, Elektronik kart, Gaz vanası arızası"
+    },
+    {
+      "kod": "E90",
+      "aciklama": "Yanma düzenlenemedi Kazan çalışmıyor, ekranda E90 hata kodu yanıp sönüyor. Elektrotta yıpranma ya da pas, Baca gazının taze havaya karışması, Bacada tıkanıklık ya da yanlış baca uygulaması, Elektrot pozisyonu, Kablolamada kopukluklar, Yanma kalibrasyonu, Elektronik kart, Gaz vanası arızası"
+    },
+    {
+      "kod": "E92",
+      "aciklama": "Hava dengelemesi aktif Kazan çalışmıyor, ekranda E91 hata kodu yanıp sönüyor. Muhtemel rüzgâr varlığı, Elektrotta yıpranma ya da pas, Baca gazının taze havaya karışması, Bacada tıkanıklık ya da yanlış baca uygulaması, Elektrot pozisyonu, Yanma kalibrasyonu, Minimum güç ayarı"
+    },
+    {
+      "kod": "E93",
+      "aciklama": "Yanma düzenlenemedi (geçici) Kazan çalışmıyor, ekranda E93 hata kodu yanıp sönüyor. Elektrotta yıpranma ya da pas, Baca gazının taze havaya karışması, Bacada tıkanıklık ya da yanlış baca uygulaması, Elektrot pozisyonu, Yanma kalibrasyonu, Gaz vanası arızası, Elektronik pano"
+    },
+    {
+      "kod": "E94",
+      "aciklama": "Muhtemel düşük gaz basıncı ya da egzoz yenden dolaşımı Kazan çalışmıyor, ekranda E94 hata kodu yanıp sönüyor. Gaz giriş basıncı DÜŞÜK, Baca gazının taze havaya karışması, Bacada tıkanıklık ya da yanlış baca uygulaması, Elektrotta yıpranma ya da pas, Elektrot pozisyonu, Yanma kalibrasyonu, Gaz vanası arızası, Elektronik pano"
+    },
+    {
+      "kod": "E95",
+      "aciklama": "Aralıklı yanma değeri Kazan çalışmıyor, ekranda E95 hata kodu yanıp sönüyor. Elektrot ve topraklama donanımı, Elektrotta yıpranma ya da pas, Elektrot pozisyonu, Yanma kalibrasyonu"
+    },
+    {
+      "kod": "E96",
+      "aciklama": "Baca ya da temiz hava emiş yolu tıkanıklığı Kazan çalışmıyor, ekranda E96 hata kodu yanıp sönüyor. Bacada tıkanıklık, Temiz hava emme yolunda tıkanıklık"
+    },
+    {
+      "kod": "E98",
+      "aciklama": "Yazılım hatası, PCB başlangıç hatası arızası Kazan çalışmıyor, ekranda E98 hata kodu yanıp sönüyor. Kazan yazılım sorunu"
+    },
+    {
+      "kod": "E99",
+      "aciklama": "Genel hata Kazan çalışmıyor, ekranda E99 hata kodu yanıp sönüyor. Kazan elektronik donanım sorunu"
+    }
+  ],
+  "ham_icerik": "Warmhaus Minerwa E01 Hata Kodu : Atık Gaz Sensör Arızası Warmhaus Minerwa E02 Hata Kodu : Düşük Su Basıncı Uyarısı Warmhaus Minerwa E03 Hata Kodu : Yüksek Su Basıncı Uyarısı Warmhaus Minerwa E04 Hata Kodu : Sıcak Kullanım Suyu Sensör Hatası Warmhaus Minerwa E05 Hata Kodu : Kalorifer Gidiş Sensör Arızası Warmhaus Minerwa E06 Hata Kodu : Ateşleme Hatası Warmhaus Minerwa E07 Hata Kodu : Aşırı Isınma (Limit Termostat) Sorunu Warmhaus Minerwa E08 Hata Kodu : Alev Devresi Sorunu Warmhaus Minerwa E09 Hata Kodu : Sikülasyon Problemi Warmhaus Minerwa E11 Hata Kodu : Gaz Valfi Hatası Warmhaus Minerwa E13 Hata Kodu : Atık Gaz Sıcaklık Sensörü Hatası Warmhaus Minerwa E14 Hata Kodu : Atık Gaz Sıcaklık Sensörü Hatası Warmhaus Minerwa E15 Hata Kodu : Fan Hatası Warmhaus Minerwa E16 Hata Kodu : Kalorifer Dönüş Sensör Arızası Warmhaus Minerwa E17 Hata Kodu : GİDİŞ VE LİMİT NTC’si arasındaki sıcaklık farkı (Çift Isıtma sensörü) arızalı. GİDİŞ VE LİMİT Sensor (çift NTC) arızalı . GİDİŞ VE LİMİT Sensor (çift NTC) arızalı Warmhaus Minerwa E19 Hata Kodu : Su akış metresi ile su akışı seçimi girdi okuması Talep üzerine dâhili ısıtma suyu eksikliği TsP menüsünde yanlış parametreler ayarlanmış Warmhaus Minerwa E20 Hata Kodu : Kalorifer Aşırı Sıcaklık, Kalorifer Isıtma Sıcaklığı. TSP 81 değeri °C Kazan çalışmıyor, ekranda E81 hata kodu yanıp sönüyor, Sistemde su eksikliği, Pompa tıkanması, Pompa arızası, Pompa teçhizatı, Tesisat tıkanması Warmhaus Minerwa E21 Hata Kodu : Delta Sıcaklık Kalorifer Isıtma akış ve Dönüşü. TSP 82 değeri °C Kazan çalışmıyor, ekranda E21 hata kodu yanıp sönüyor. Sistemde su eksikliği, Pompa tıkanması, Pompa arızası, Pompa teçhizatı, Donanım tıkanması Warmhaus Minerwa E28 Hata Kodu : İzin verilen maksimum art arda Resetleme sayısına ulaşıldı Kullanılabilir RESETLEME sayısına erişildi. Diğer muhtemel sebepler nedeniyle çok fazla art arda kilitleme arızası (ardından sıfırlama) Warmhaus Minerwa E37 Hata Kodu : Düşük voltajda anormallik Kazan çalışmıyor, ekranda E37 hata kodu yanıp sönüyor Düşük voltaj &lt; 165 VAC Elektrik şebekesi işlem modunda +/- %5 YA DA Otomatik kalibrasyon modunda&lt; 182 VAC +/- %5 Warmhaus Minerwa E40 Hata Kodu : Yanlış şebeke frekans ölçümü Kazan çalışmıyor, ekranda E40 hata kodu yanıp sönüyor Yanlış frekans ölçümü, tolerans 50 Hz’den farklı şebekede +/- %5 Warmhaus Minerwa E41 Hata Kodu : Art arda 6 kereden fazla ateşleme kaybı Kazan çalışmıyor, ekranda E41 hata kodu yanıp sönüyor. Kısa süre içinde çok fazla dâhili ısıtma suyu talebi (1 dakika). Düşük gaz basıncı Warmhaus Minerwa E42 Hata Kodu : Buton anormalliği Kazan çalışmıyor, ekranda E42 hata kodu yanıp sönüyor TsP menüsünde yanlış parametreler ayarlanmış Warmhaus Minerwa E43 Hata Kodu : Oda termostatı (Opentherm) iletişim hatası Kazan çalışmıyor, 1 dakikalık iletişim hatasının ardından ekranda E43 hata kodu yanıp sönüyor Oda termostatı (Opentherm) hattı bağlantısı kopuk Warmhaus Minerwa E44 Hata Kodu : Fazla sayıda aralıklı ateşlemeye rağmen brülörde yanmanın gerçekleşmemesi Kazan çalışmıyor, ekranda E44 hata kodu yanıp sönüyor. Tesisat üzerindeki aralıklı kontaklar, Su hattında üzerinde çekiç etkisi, Dış Hava Sıcaklık Sensöründen birimlerinden ya da termostat köprüsü vb.den kısa süre içinde çok fazla talep. Warmhaus Minerwa E62 Hata Kodu : Kalibrasyon talebi Kazan çalışmıyor, ekranda E62 hata kodu yanıp sönüyor. Kalibrasyon yapılmadı. PCB değiştirildi ancak çıkartılan PCB’nin servis anahtarı kullanılmadı. Hizmet anahtarı hasarlı ya da bağlı değil. Yazılım güncelleniyor (muhtemel) Warmhaus Minerwa E77 Hata Kodu : Mutlak akım değerlerine ulaşıldı Kazan çalışmıyor, ekranda E77 hata kodu yanıp sönüyor. Gaz giriş basıncı, Elektrotta yıpranma ya da pas, Baca gazının taze havaya karışması, Baca ya da yanlış bacada tıkanıklık, Elektrot pozisyonu, Kablolamada kopukluklar, Yanma kalibrasyonu, Elektronik pano, Gaz vanası arızası Warmhaus Minerwa E78 Hata Kodu : Maksimum regülasyon akım değerine ulaşıldı Kazan çalışmıyor, ekranda E78 hata kodu yanıp sönüyor. Gaz giriş basıncı, Elektrotta yıpranma ya da pas, Baca gazının taze havaya karışması, Bacada tıkanıklık ya da yanlış baca uygulaması, Elektrot pozisyonu, Kablolamada kopukluklar, Yanma kalibrasyonu, Elektronik kart, Gaz vanası arızası Warmhaus Minerwa E79 Hata Kodu : Minimum regülasyon akım değerine ulaşıldı Kazan çalışmıyor, ekranda E79 hata kodu yanıp sönüyor. Gaz giriş basıncı, Elektrotta yıpranma ya da pas, Baca gazının taze havaya karışması, Bacada tıkanıklık ya da yanlış baca uygulaması, Elektrot pozisyonu, Kablolamada kopukluklar, Yanma kalibrasyonu, Elektronik kart, Gaz vanası arızası Warmhaus Minerwa E80 Hata Kodu : Elektronik gaz valfi sürücüsünde sorun Kazan çalışmıyor, ekranda E80 hata kodu yanıp sönüyor. Elektronik kart, Gaz vanası arızası Warmhaus Minerwa E81 Hata Kodu : Başlangıçta yanma kilitlenmesi/ blokaj sorunu (1) Kazan çalışmıyor, ekranda E81 hata kodu yanıp sönüyor. Aşırı baca tıkanıklığı, Yanma sorunu, Yanlış baca, Gaz giriş basıncı, Elektrotta yıpranma ya da pas, Baca gaz yolunda yeniden dolaşım, Elektrot pozisyonu, Yanma kalibrasyonu Warmhaus Minerwa E84 Hata Kodu : Tespit edilen (varsayılan) düşük gaz giriş basıncı için kapasite azaltımı Kazan çalışmıyor, ekranda E84 hata kodu yanıp sönüyor. Gaz giriş basıncı, Yanma sorunu Warmhaus Minerwa E87 Hata Kodu : Elektronik gaz valfi devresinde sorun Kazan çalışmıyor, ekranda E87 hata kodu yanıp sönüyor. Kablolamada kopukluklar, Gaz vanası arızası Warmhaus Minerwa E88 Hata Kodu : Elektronik gaz valfi devresinde arıza Kazan çalışmıyor, ekranda E88 hata kodu yanıp sönüyor. Kablolamada kopukluklar, Gaz vanası arızası Warmhaus Minerwa E89 Hata Kodu : Yanma geribildirim sinyali sorunu Kazan çalışmıyor, ekranda E89 hata kodu yanıp sönüyor. Elektrotta yıpranma ya da pas, Baca gazının taze havaya karışması, Baca ya da yanlış boruda tıkanıklık, Elektrot pozisyonu, Kablolamada kopukluklar, Yanma kalibrasyonu, Elektronik kart, Gaz vanası arızası Warmhaus Minerwa E90 Hata Kodu : Yanma düzenlenemedi Kazan çalışmıyor, ekranda E90 hata kodu yanıp sönüyor. Elektrotta yıpranma ya da pas, Baca gazının taze havaya karışması, Bacada tıkanıklık ya da yanlış baca uygulaması, Elektrot pozisyonu, Kablolamada kopukluklar, Yanma kalibrasyonu, Elektronik kart, Gaz vanası arızası Warmhaus Minerwa E92 Hata Kodu : Hava dengelemesi aktif Kazan çalışmıyor, ekranda E91 hata kodu yanıp sönüyor. Muhtemel rüzgâr varlığı, Elektrotta yıpranma ya da pas, Baca gazının taze havaya karışması, Bacada tıkanıklık ya da yanlış baca uygulaması, Elektrot pozisyonu, Yanma kalibrasyonu, Minimum güç ayarı Warmhaus Minerwa E93 Hata Kodu : Yanma düzenlenemedi (geçici) Kazan çalışmıyor, ekranda E93 hata kodu yanıp sönüyor. Elektrotta yıpranma ya da pas, Baca gazının taze havaya karışması, Bacada tıkanıklık ya da yanlış baca uygulaması, Elektrot pozisyonu, Yanma kalibrasyonu, Gaz vanası arızası, Elektronik pano Warmhaus Minerwa E94 Hata Kodu : Muhtemel düşük gaz basıncı ya da egzoz yenden dolaşımı Kazan çalışmıyor, ekranda E94 hata kodu yanıp sönüyor. Gaz giriş basıncı DÜŞÜK, Baca gazının taze havaya karışması, Bacada tıkanıklık ya da yanlış baca uygulaması, Elektrotta yıpranma ya da pas, Elektrot pozisyonu, Yanma kalibrasyonu, Gaz vanası arızası, Elektronik pano Warmhaus Minerwa E95 Hata Kodu : Aralıklı yanma değeri Kazan çalışmıyor, ekranda E95 hata kodu yanıp sönüyor. Elektrot ve topraklama donanımı, Elektrotta yıpranma ya da pas, Elektrot pozisyonu, Yanma kalibrasyonu Warmhaus Minerwa E96 Hata Kodu : Baca ya da temiz hava emiş yolu tıkanıklığı Kazan çalışmıyor, ekranda E96 hata kodu yanıp sönüyor. Bacada tıkanıklık, Temiz hava emme yolunda tıkanıklık Warmhaus Minerwa E98 Hata Kodu : Yazılım hatası, PCB başlangıç hatası arızası Kazan çalışmıyor, ekranda E98 hata kodu yanıp sönüyor. Kazan yazılım sorunu Warmhaus Minerwa E99 Hata Kodu : Genel hata Kazan çalışmıyor, ekranda E99 hata kodu yanıp sönüyor. Kazan elektronik donanım sorunu",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:33:09Z"
+  }
 }

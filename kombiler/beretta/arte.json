@@ -2,7 +2,25 @@
   "marka": "BERETTA",
   "model": "Arte",
   "slug": "arte",
-  "ariza_kodu_sayisi": 0,
-  "ariza_kodlari": [],
-  "ham_icerik": "Baretta Arte kırmızı ve sarı ışık sabit yanması : Yetersiz su basıncı hatası Baretta Arte kırmızı ışık sürekli yanması : Baca sistemi Arızası Baretta Arte kırmızı ışık yanıp sönmesi : Ntc Sensör Arızası"
+  "ariza_kodu_sayisi": 3,
+  "ariza_kodlari": [
+    {
+      "kod": "kırmızı ve sarı ışık sabit yanması",
+      "aciklama": "Yetersiz su basıncı hatası"
+    },
+    {
+      "kod": "kırmızı ışık sürekli yanması",
+      "aciklama": "Baca sistemi Arızası"
+    },
+    {
+      "kod": "kırmızı ışık yanıp sönmesi",
+      "aciklama": "Ntc Sensör Arızası"
+    }
+  ],
+  "ham_icerik": "Baretta Arte kırmızı ve sarı ışık sabit yanması : Yetersiz su basıncı hatası Baretta Arte kırmızı ışık sürekli yanması : Baca sistemi Arızası Baretta Arte kırmızı ışık yanıp sönmesi : Ntc Sensör Arızası",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:13Z"
+  }
 }

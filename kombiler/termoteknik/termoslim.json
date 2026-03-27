@@ -2,12 +2,21 @@
   "marka": "TERMOTEKNİK",
   "model": "Termoslim",
   "slug": "termoslim",
-  "ariza_kodu_sayisi": 1,
+  "ariza_kodu_sayisi": 2,
   "ariza_kodlari": [
     {
       "kod": "E2",
-      "aciklama": "Ateşleme"
+      "aciklama": "Ateşleme Hatası"
+    },
+    {
+      "kod": "E5",
+      "aciklama": "Fan Prosestat Hatası"
     }
   ],
-  "ham_icerik": "E2 Arıza Kodu: Ateşleme Hatası E5 Arıza Kodu: Fan Prosestat Hatası"
+  "ham_icerik": "E2 Arıza Kodu: Ateşleme Hatası E5 Arıza Kodu: Fan Prosestat Hatası",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:53Z"
+  }
 }

@@ -2,60 +2,69 @@
   "marka": "BAYMAK",
   "model": "Brötje Star Bridge",
   "slug": "brotje-star-bridge",
-  "ariza_kodu_sayisi": 13,
+  "ariza_kodu_sayisi": 14,
   "ariza_kodlari": [
     {
       "kod": "E01",
-      "aciklama": "Başarısız"
+      "aciklama": "Başarısız Ateşleme"
     },
     {
-      "kod": "F02",
-      "aciklama": "Hatalı"
+      "kod": "E02-F02",
+      "aciklama": "Hatalı Alev Oluşumu"
     },
     {
       "kod": "E03",
-      "aciklama": "Aşırı"
+      "aciklama": "Aşırı Isınma"
     },
     {
-      "kod": "F23",
-      "aciklama": "Prosestat"
+      "kod": "E04-E05-E06-F23",
+      "aciklama": "Prosestat Arızası"
     },
     {
       "kod": "E08",
-      "aciklama": "İyonizasyon"
+      "aciklama": "İyonizasyon Yok"
     },
     {
-      "kod": "F25",
-      "aciklama": "Anakart"
+      "kod": "E09",
+      "aciklama": "Gaz Valfi Arızası"
+    },
+    {
+      "kod": "E12-E21-F25",
+      "aciklama": "Anakart Hatası"
     },
     {
       "kod": "F13",
-      "aciklama": "Reset"
+      "aciklama": "Reset Kilitlenmesi"
     },
     {
       "kod": "F22",
-      "aciklama": "Düşük"
+      "aciklama": "Düşük Voltaj"
     },
     {
       "kod": "F31",
-      "aciklama": "Kalorifer"
+      "aciklama": "Kalorifer Sensörü Problemidir"
     },
     {
       "kod": "F32",
-      "aciklama": "Dış hava sensörü problemidir. F33"
+      "aciklama": "Dış hava sensörü problemidir"
     },
     {
       "kod": "F33",
-      "aciklama": "Sıcak su sensörü problemidir. F37"
+      "aciklama": "Sıcak su sensörü problemidir"
     },
     {
       "kod": "F37",
-      "aciklama": "Düşük"
+      "aciklama": "Düşük Su Basıncı"
     },
     {
       "kod": "F59",
       "aciklama": "Gaz valfi problemidir"
     }
   ],
-  "ham_icerik": "E01 Arıza Kodu : Başarısız Ateşleme E02-F02 Arıza Kodu : Hatalı Alev Oluşumu E03 Arıza Kodu : Aşırı Isınma E04-E05-E06-F23 Arıza Kodu : Prosestat Arızası E08 Arıza Kodu : İyonizasyon Yok E09 Arıza Kodu : Gaz Valfi Arızası E12-E21-F25 Arıza Kodu : Anakart Hatası F13 Arıza Kodu : Reset Kilitlenmesi F22 Arıza Kodu : Düşük Voltaj F31 Arıza Kodu : Kalorifer Sensörü Problemidir. F32 Arıza Kodu : Dış hava sensörü problemidir. F33 Arıza Kodu : Sıcak su sensörü problemidir. F37 Arıza Kodu : Düşük Su Basıncı F59 Arıza Kodu : Gaz valfi problemidir."
+  "ham_icerik": "E01 Arıza Kodu : Başarısız Ateşleme E02-F02 Arıza Kodu : Hatalı Alev Oluşumu E03 Arıza Kodu : Aşırı Isınma E04-E05-E06-F23 Arıza Kodu : Prosestat Arızası E08 Arıza Kodu : İyonizasyon Yok E09 Arıza Kodu : Gaz Valfi Arızası E12-E21-F25 Arıza Kodu : Anakart Hatası F13 Arıza Kodu : Reset Kilitlenmesi F22 Arıza Kodu : Düşük Voltaj F31 Arıza Kodu : Kalorifer Sensörü Problemidir. F32 Arıza Kodu : Dış hava sensörü problemidir. F33 Arıza Kodu : Sıcak su sensörü problemidir. F37 Arıza Kodu : Düşük Su Basıncı F59 Arıza Kodu : Gaz valfi problemidir.",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:07Z"
+  }
 }

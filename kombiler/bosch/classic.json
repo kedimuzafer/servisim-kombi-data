@@ -2,7 +2,49 @@
   "marka": "BOSCH",
   "model": "Classic",
   "slug": "classic",
-  "ariza_kodu_sayisi": 0,
-  "ariza_kodlari": [],
-  "ham_icerik": "Bosch Classic 60 LED i Yanıp Sönüyor : Baca Prosestat Hatası Bosch Classic 70 LED i Yanıp Sönüyor : Baca Prosestat Hatası Bosch Classic 40 LED i Yanıp Sönüyor : Aşırı Isınma Hatası Bosch Classic 40 ve 50 LED i Yanıp Sönüyor : Kalorifer NTC Hatası Bosch Classic 50 LED i Yanıp Sönüyor : Alev Yok Bosch Classic 50 ve 60 LED i Yanıp Sönüyor : Seçim şalteri pozisyonunun seçim sorunu. Bosch Classic 60 ve 70 LED i Yanıp Sönüyor : Kullanım suyu NTC Hatası Bosch Classic 40-50 ve 60 LED i Yanıp Sönüyor : Isıtma devresinde ısı artış hızı çok yüksek. Bosch Classic 40-50-60 ve 70 LED i Yanıp Sönüyor : Yanma odasında atık gaz birikimi-yanma odası sıcaklık sensör sorunu."
+  "ariza_kodu_sayisi": 9,
+  "ariza_kodlari": [
+    {
+      "kod": "60 LED Yanıp Sönüyor",
+      "aciklama": "Baca Prosestat Hatası"
+    },
+    {
+      "kod": "70 LED Yanıp Sönüyor",
+      "aciklama": "Baca Prosestat Hatası"
+    },
+    {
+      "kod": "40 LED Yanıp Sönüyor",
+      "aciklama": "Aşırı Isınma Hatası"
+    },
+    {
+      "kod": "40 ve 50 LED Yanıp Sönüyor",
+      "aciklama": "Kalorifer NTC Hatası"
+    },
+    {
+      "kod": "50 LED Yanıp Sönüyor",
+      "aciklama": "Alev Yok"
+    },
+    {
+      "kod": "50 ve 60 LED Yanıp Sönüyor",
+      "aciklama": "Seçim şalteri pozisyonunun seçim sorunu"
+    },
+    {
+      "kod": "60 ve 70 LED Yanıp Sönüyor",
+      "aciklama": "Kullanım suyu NTC Hatası"
+    },
+    {
+      "kod": "40-50 ve 60 LED Yanıp Sönüyor",
+      "aciklama": "Isıtma devresinde ısı artış hızı çok yüksek"
+    },
+    {
+      "kod": "40-50-60 ve 70 LED Yanıp Sönüyor",
+      "aciklama": "Yanma odasında atık gaz birikimi, yanma odası sıcaklık sensör sorunu"
+    }
+  ],
+  "ham_icerik": "Bosch Classic 60 LED i Yanıp Sönüyor : Baca Prosestat Hatası Bosch Classic 70 LED i Yanıp Sönüyor : Baca Prosestat Hatası Bosch Classic 40 LED i Yanıp Sönüyor : Aşırı Isınma Hatası Bosch Classic 40 ve 50 LED i Yanıp Sönüyor : Kalorifer NTC Hatası Bosch Classic 50 LED i Yanıp Sönüyor : Alev Yok Bosch Classic 50 ve 60 LED i Yanıp Sönüyor : Seçim şalteri pozisyonunun seçim sorunu. Bosch Classic 60 ve 70 LED i Yanıp Sönüyor : Kullanım suyu NTC Hatası Bosch Classic 40-50 ve 60 LED i Yanıp Sönüyor : Isıtma devresinde ısı artış hızı çok yüksek. Bosch Classic 40-50-60 ve 70 LED i Yanıp Sönüyor : Yanma odasında atık gaz birikimi-yanma odası sıcaklık sensör sorunu.",
+  "parse_meta": {
+    "method": "llm+manual",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:15Z"
+  }
 }

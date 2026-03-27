@@ -2,7 +2,7 @@
   "marka": "E.C.A.",
   "model": "Calora ( Digital )",
   "slug": "calora-digital",
-  "ariza_kodu_sayisi": 5,
+  "ariza_kodu_sayisi": 14,
   "ariza_kodlari": [
     {
       "kod": "E1",
@@ -10,20 +10,61 @@
     },
     {
       "kod": "E2",
-      "aciklama": "Hatalı Alev Oluşumu E3 Arızası : Aşırı sıcaklık kilitlenmesi sorunu E4 Arızası : Diferansiyel hava b"
+      "aciklama": "Hatalı Alev Oluşumu"
+    },
+    {
+      "kod": "E3",
+      "aciklama": "Aşırı sıcaklık kilitlenmesi sorunu"
+    },
+    {
+      "kod": "E4",
+      "aciklama": "Diferansiyel hava basınç anahtarı kısa devre sorunu"
     },
     {
       "kod": "E5",
-      "aciklama": "Diferansiyel hava basınç anahtarı kapalı devre sorunu T1 Arızası : Aşırı Isınma Sorunu T3 Arızası :"
+      "aciklama": "Diferansiyel hava basınç anahtarı kapalı devre sorunu"
+    },
+    {
+      "kod": "T1",
+      "aciklama": "Aşırı Isınma Sorunu"
+    },
+    {
+      "kod": "T3",
+      "aciklama": "Kalorifer sensörü arızası"
     },
     {
       "kod": "T5",
-      "aciklama": "Sıcak Su Sensör Hatası T7 Arızası : Dış Hava Sensörü Arızası D1 Arızası : Alev Devresi Hatası C1 Arı"
+      "aciklama": "Sıcak Su Sensör Hatası"
+    },
+    {
+      "kod": "T7",
+      "aciklama": "Dış Hava Sensörü Arızası"
+    },
+    {
+      "kod": "D1",
+      "aciklama": "Alev Devresi Hatası"
+    },
+    {
+      "kod": "C1",
+      "aciklama": "Anakart ile iletişim sorunu"
     },
     {
       "kod": "A1",
-      "aciklama": "Düşük Voltaj Hatası P1 Arızası : Düşük su basıncı arızası Y1 Arızası : Gaz Valfi Hatası"
+      "aciklama": "Düşük Voltaj Hatası"
+    },
+    {
+      "kod": "P1",
+      "aciklama": "Düşük su basıncı arızası"
+    },
+    {
+      "kod": "Y1",
+      "aciklama": "Gaz Valfi Hatası"
     }
   ],
-  "ham_icerik": "E1 Arızası : Ateşleme arızası. E2 Arızası : Hatalı Alev Oluşumu E3 Arızası : Aşırı sıcaklık kilitlenmesi sorunu E4 Arızası : Diferansiyel hava basınç anahtarı kısa devre sorunu E5 Arızası : Diferansiyel hava basınç anahtarı kapalı devre sorunu T1 Arızası : Aşırı Isınma Sorunu T3 Arızası : Kalorifer sensörü arızası T5 Arızası : Sıcak Su Sensör Hatası T7 Arızası : Dış Hava Sensörü Arızası D1 Arızası : Alev Devresi Hatası C1 Arızası : Anakart ile iletişim sorunu A1 Arızası : Düşük Voltaj Hatası P1 Arızası : Düşük su basıncı arızası Y1 Arızası : Gaz Valfi Hatası"
+  "ham_icerik": "E1 Arızası : Ateşleme arızası. E2 Arızası : Hatalı Alev Oluşumu E3 Arızası : Aşırı sıcaklık kilitlenmesi sorunu E4 Arızası : Diferansiyel hava basınç anahtarı kısa devre sorunu E5 Arızası : Diferansiyel hava basınç anahtarı kapalı devre sorunu T1 Arızası : Aşırı Isınma Sorunu T3 Arızası : Kalorifer sensörü arızası T5 Arızası : Sıcak Su Sensör Hatası T7 Arızası : Dış Hava Sensörü Arızası D1 Arızası : Alev Devresi Hatası C1 Arızası : Anakart ile iletişim sorunu A1 Arızası : Düşük Voltaj Hatası P1 Arızası : Düşük su basıncı arızası Y1 Arızası : Gaz Valfi Hatası",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:32Z"
+  }
 }

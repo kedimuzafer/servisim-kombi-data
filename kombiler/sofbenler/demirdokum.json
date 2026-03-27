@@ -2,16 +2,37 @@
   "marka": "Şofbenler",
   "model": "Demirdöküm",
   "slug": "demirdokum",
-  "ariza_kodu_sayisi": 2,
+  "ariza_kodu_sayisi": 6,
   "ariza_kodlari": [
     {
       "kod": "F1",
-      "aciklama": "Aşırı Isınma Sorunu Demirdöküm Şofben F2 Arızası : NTC Arızası Demirdöküm Şofben F4 Arızası : Ateşle"
+      "aciklama": "Aşırı Isınma Sorunu"
+    },
+    {
+      "kod": "F2",
+      "aciklama": "NTC Arızası"
+    },
+    {
+      "kod": "F4",
+      "aciklama": "Ateşleme Problemi"
     },
     {
       "kod": "F7",
-      "aciklama": "Gaz Valfi Geri Besleme Hatası Demirdöküm Şofben F8 Arızası : sensör termostat kablolarının gövdeye t"
+      "aciklama": "Gaz Valfi Geri Besleme Hatası"
+    },
+    {
+      "kod": "F8",
+      "aciklama": "Sensör termostat kablolarının gövdeye temas etmesinden dolayı şase uyarısı"
+    },
+    {
+      "kod": "F5 / F9",
+      "aciklama": "Hava Akış Problemi"
     }
   ],
-  "ham_icerik": "Demirdöküm Şofben F1 Arızası : Aşırı Isınma Sorunu Demirdöküm Şofben F2 Arızası : NTC Arızası Demirdöküm Şofben F4 Arızası : Ateşleme Problemi Demirdöküm Şofben F7 Arızası : Gaz Valfi Geri Besleme Hatası Demirdöküm Şofben F8 Arızası : sensör termostat kablolarının gövdeye temas etmesinden dolayı şase uyarısı ( sizlerden gelen bildirim ) Demirdöküm Şofben F5 / F9 Arızası veriyor : Hava Akış Problemi Fan kirli olabilir, hatalı bilezik takılmış olabilir Fan arızalı olabilir Prosestat arızalı olabilir Anakart kaynaklı olabilir"
+  "ham_icerik": "Demirdöküm Şofben F1 Arızası : Aşırı Isınma Sorunu Demirdöküm Şofben F2 Arızası : NTC Arızası Demirdöküm Şofben F4 Arızası : Ateşleme Problemi Demirdöküm Şofben F7 Arızası : Gaz Valfi Geri Besleme Hatası Demirdöküm Şofben F8 Arızası : sensör termostat kablolarının gövdeye temas etmesinden dolayı şase uyarısı ( sizlerden gelen bildirim ) Demirdöküm Şofben F5 / F9 Arızası veriyor : Hava Akış Problemi Fan kirli olabilir, hatalı bilezik takılmış olabilir Fan arızalı olabilir Prosestat arızalı olabilir Anakart kaynaklı olabilir",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:50Z"
+  }
 }

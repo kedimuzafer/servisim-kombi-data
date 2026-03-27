@@ -2,7 +2,37 @@
   "marka": "Şofbenler",
   "model": "Beko B 250",
   "slug": "beko-b-250",
-  "ariza_kodu_sayisi": 0,
-  "ariza_kodlari": [],
-  "ham_icerik": "F1 Hata Kodu : Aşırı Isınma Arızası F4 Hata Kodu : Başarısız Ateşleme Arızası F5 Hata Kodu : Baca Sistemi Arızası 88 Hatası : Anakart arızası Arıza Kodu Yok Sıcak Su Akmıyor : Akış sensörü arızası Ekran Göstermiyor : Anakart arızası veya elektrik yok"
+  "ariza_kodu_sayisi": 6,
+  "ariza_kodlari": [
+    {
+      "kod": "F1",
+      "aciklama": "Aşırı Isınma Arızası"
+    },
+    {
+      "kod": "F4",
+      "aciklama": "Başarısız Ateşleme Arızası"
+    },
+    {
+      "kod": "F5",
+      "aciklama": "Baca Sistemi Arızası"
+    },
+    {
+      "kod": "88",
+      "aciklama": "Anakart arızası"
+    },
+    {
+      "kod": "Sıcak Su Akmıyor",
+      "aciklama": "Akış sensörü arızası"
+    },
+    {
+      "kod": "Ekran Göstermiyor",
+      "aciklama": "Anakart arızası veya elektrik yok"
+    }
+  ],
+  "ham_icerik": "F1 Hata Kodu : Aşırı Isınma Arızası F4 Hata Kodu : Başarısız Ateşleme Arızası F5 Hata Kodu : Baca Sistemi Arızası 88 Hatası : Anakart arızası Arıza Kodu Yok Sıcak Su Akmıyor : Akış sensörü arızası Ekran Göstermiyor : Anakart arızası veya elektrik yok",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:49Z"
+  }
 }

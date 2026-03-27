@@ -6,7 +6,7 @@
   "ariza_kodlari": [
     {
       "kod": "A01",
-      "aciklama": "Başarısız"
+      "aciklama": "Başarısız Ateşleme Arızası"
     },
     {
       "kod": "A03",
@@ -30,8 +30,13 @@
     },
     {
       "kod": "E26",
-      "aciklama": "Aşırı"
+      "aciklama": "Aşırı Isınma Arızası"
     }
   ],
-  "ham_icerik": "Vessen A01 Arıza Kodu : Başarısız Ateşleme Arızası. Vessen A03 Arıza Kodu : Emniyet termostatı arızası. Vessen E03 Arıza Kodu : Hava basınç anahtar arızası. Vessen E05 Arıza Kodu : Çıkış suyu sensör arızası. Vessen E06 Arıza Kodu : Kullanım suyu sensor arızası. Vessen E10 Arıza Kodu : Düşük su basıncı arızası. Vessen E26 Arıza Kodu : Aşırı Isınma Arızası."
+  "ham_icerik": "Vessen A01 Arıza Kodu : Başarısız Ateşleme Arızası. Vessen A03 Arıza Kodu : Emniyet termostatı arızası. Vessen E03 Arıza Kodu : Hava basınç anahtar arızası. Vessen E05 Arıza Kodu : Çıkış suyu sensör arızası. Vessen E06 Arıza Kodu : Kullanım suyu sensor arızası. Vessen E10 Arıza Kodu : Düşük su basıncı arızası. Vessen E26 Arıza Kodu : Aşırı Isınma Arızası.",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:58Z"
+  }
 }

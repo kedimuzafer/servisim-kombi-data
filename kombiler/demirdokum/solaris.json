@@ -2,7 +2,41 @@
   "marka": "DEMİRDÖKÜM",
   "model": "Solaris",
   "slug": "solaris",
-  "ariza_kodu_sayisi": 0,
-  "ariza_kodlari": [],
-  "ham_icerik": "F0 ARIZA KODU : Kombi Su Basıncı düşük F1 ARIZA KODU : Aşırı Isınma Hatası F2 ARIZA KODU : Sıcak Su Ntc Hatası F4 ARIZA KODU : Ateşleme Hatası F5-F6 ARIZA KODU : Baca Hava Akış Problemi OC ARIZA KODU : Baca Sensör Hatası CC ARIZA KODU : Baca Sensör Hatası"
+  "ariza_kodu_sayisi": 7,
+  "ariza_kodlari": [
+    {
+      "kod": "F0",
+      "aciklama": "Kombi Su Basıncı düşük"
+    },
+    {
+      "kod": "F1",
+      "aciklama": "Aşırı Isınma Hatası"
+    },
+    {
+      "kod": "F2",
+      "aciklama": "Sıcak Su Ntc Hatası"
+    },
+    {
+      "kod": "F4",
+      "aciklama": "Ateşleme Hatası"
+    },
+    {
+      "kod": "F5-F6",
+      "aciklama": "Baca Hava Akış Problemi"
+    },
+    {
+      "kod": "OC",
+      "aciklama": "Baca Sensör Hatası"
+    },
+    {
+      "kod": "CC",
+      "aciklama": "Baca Sensör Hatası"
+    }
+  ],
+  "ham_icerik": "F0 ARIZA KODU : Kombi Su Basıncı düşük F1 ARIZA KODU : Aşırı Isınma Hatası F2 ARIZA KODU : Sıcak Su Ntc Hatası F4 ARIZA KODU : Ateşleme Hatası F5-F6 ARIZA KODU : Baca Hava Akış Problemi OC ARIZA KODU : Baca Sensör Hatası CC ARIZA KODU : Baca Sensör Hatası",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:29Z"
+  }
 }

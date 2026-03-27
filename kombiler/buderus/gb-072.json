@@ -2,44 +2,57 @@
   "marka": "BUDERUS",
   "model": "GB 072",
   "slug": "gb-072",
-  "ariza_kodu_sayisi": 9,
+  "ariza_kodu_sayisi": 11,
   "ariza_kodlari": [
     {
-      "kod": "C",
-      "aciklama": "Fan sorunu"
+      "kod": "3C",
+      "aciklama": "Fan sorunu."
     },
     {
-      "kod": "L",
-      "aciklama": "Tesisat basıncı düşük"
+      "kod": "4L",
+      "aciklama": "Tesisat basıncı düşük."
     },
     {
-      "kod": "Y",
-      "aciklama": "Gidiş suyu sensör problemi"
+      "kod": "4Y",
+      "aciklama": "Gidiş suyu sensör problemi."
     },
     {
-      "kod": "A",
-      "aciklama": "Ateşleme sorunu"
+      "kod": "5L",
+      "aciklama": "BUS işetişim kesinti durumu."
     },
     {
-      "kod": "P",
-      "aciklama": "KIM algılanmadı"
+      "kod": "6A",
+      "aciklama": "Ateşleme sorunu."
+    },
+    {
+      "kod": "6C",
+      "aciklama": "Gaz kesintisi sonrası alev algılanıyor."
+    },
+    {
+      "kod": "9P",
+      "aciklama": "KIM algılanmadı."
     },
     {
       "kod": "CC",
-      "aciklama": "Dış hava sensörü sorunu"
+      "aciklama": "Dış hava sensörü sorunu."
     },
     {
       "kod": "CL",
-      "aciklama": "Kullanım suyu ntc sensör problemi"
+      "aciklama": "Kullanım suyu ntc sensör problemi."
     },
     {
       "kod": "EL",
-      "aciklama": "KIM ya da Logamatic BC20 sorunu"
+      "aciklama": "KIM ya da Logamatic BC20 sorunu."
     },
     {
       "kod": "EP",
-      "aciklama": "Reset kilitlenmesi"
+      "aciklama": "Reset kilitlenmesi."
     }
   ],
-  "ham_icerik": "3C Arızası: Fan sorunu. 4L Arızası: Tesisat basıncı düşük. 4Y Arızası: Gidiş suyu sensör problemi. 5L Arızası: BUS işetişim kesinti durumu. 6A Arızası: Ateşleme sorunu. 6C Arızası: Gaz kesintisi sonrası alev algılanıyor. 9P Arızası: KIM algılanmadı. CC Arızası: Dış hava sensörü sorunu. CL Arızası: Kullanım suyu ntc sensör problemi. EL Arızası: KIM ya da Logamatic BC20 sorunu. EP Arızası: Reset kilitlenmesi."
+  "ham_icerik": "3C Arızası: Fan sorunu. 4L Arızası: Tesisat basıncı düşük. 4Y Arızası: Gidiş suyu sensör problemi. 5L Arızası: BUS işetişim kesinti durumu. 6A Arızası: Ateşleme sorunu. 6C Arızası: Gaz kesintisi sonrası alev algılanıyor. 9P Arızası: KIM algılanmadı. CC Arızası: Dış hava sensörü sorunu. CL Arızası: Kullanım suyu ntc sensör problemi. EL Arızası: KIM ya da Logamatic BC20 sorunu. EP Arızası: Reset kilitlenmesi.",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:16Z"
+  }
 }

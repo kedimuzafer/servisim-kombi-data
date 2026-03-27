@@ -2,7 +2,149 @@
   "marka": "AIRFEL",
   "model": "Mira Green",
   "slug": "mira-green",
-  "ariza_kodu_sayisi": 0,
-  "ariza_kodlari": [],
-  "ham_icerik": "A01 AŞIRI ISI LİMİT A03 ALEV OLUŞUM GECİKMESİ A36 TANIMSIZ A37 İLETİŞİM HATASI A39 İŞLEMCİ HATASI A40 İŞLEMCİ HATASI A41 FAN HATASI E02 TANIMSIZ E04 ALEV OLUŞMAMA,TEKRAR DENEME E05 POMPA DON KORUMA E06 BRÜLÖR DON KORUNMA E07 POMPA SİRKÜLASYON HATASI E08 POMPA SİRKÜLASYON HATASI E09 SICAK SU SENSÖR E10 SICAK SU SENSÖR E11 KALORİFER GİDİŞ SENSÖRÜ E12 KALORİFER GİDİŞ SENSÖRÜ E13 KALORİFER DÖNÜŞ SENSÖRÜE14 KALORİFER DÖNÜŞ SENSÖRÜE15 HARİCİ SENSÖR HATALIE16 HARİCİ SENSÖR KISA DEVREE18 ALEV OLUŞMAMA TEKRAR DENEMEE20 İYONİZASYON ALEV KOPMASIE22 SICAK SU SENSÖRÜ (DALDIRMA TİP)E25 BOYLER SENSÖRÜE26 BOYLER SENSÖRÜE29 ODA TERMOSTADI KISA DEVREE30 ODA TERMOSTADI AÇIK DEVREE33 YERDEN ISITMA TERMOSTADI AÇIK DEVREE34 TANIMSIZE35 TANIMSIZE36 TANIMSIZE37 ANAKART İLETİŞİM HATASIE38 RESETE 15 DAKİKADA 5 DEFA BASILMASI"
+  "ariza_kodu_sayisi": 34,
+  "ariza_kodlari": [
+    {
+      "kod": "A01",
+      "aciklama": "Aşırı Isı Limit"
+    },
+    {
+      "kod": "A03",
+      "aciklama": "Alev Oluşum Gecikmesi"
+    },
+    {
+      "kod": "A36",
+      "aciklama": "Tanımsız"
+    },
+    {
+      "kod": "A37",
+      "aciklama": "İletişim Hatası"
+    },
+    {
+      "kod": "A39",
+      "aciklama": "İşlemci Hatası"
+    },
+    {
+      "kod": "A40",
+      "aciklama": "İşlemci Hatası"
+    },
+    {
+      "kod": "A41",
+      "aciklama": "Fan Hatası"
+    },
+    {
+      "kod": "E02",
+      "aciklama": "Tanımsız"
+    },
+    {
+      "kod": "E04",
+      "aciklama": "Alev Oluşmama, Tekrar Deneme"
+    },
+    {
+      "kod": "E05",
+      "aciklama": "Pompa Don Koruma"
+    },
+    {
+      "kod": "E06",
+      "aciklama": "Brülör Don Korunma"
+    },
+    {
+      "kod": "E07",
+      "aciklama": "Pompa Sirkülasyon Hatası"
+    },
+    {
+      "kod": "E08",
+      "aciklama": "Pompa Sirkülasyon Hatası"
+    },
+    {
+      "kod": "E09",
+      "aciklama": "Sıcak Su Sensör"
+    },
+    {
+      "kod": "E10",
+      "aciklama": "Sıcak Su Sensör"
+    },
+    {
+      "kod": "E11",
+      "aciklama": "Kalorifer Gidiş Sensörü"
+    },
+    {
+      "kod": "E12",
+      "aciklama": "Kalorifer Gidiş Sensörü"
+    },
+    {
+      "kod": "E13",
+      "aciklama": "Kalorifer Dönüş Sensör"
+    },
+    {
+      "kod": "E14",
+      "aciklama": "Kalorifer Dönüş Sensör"
+    },
+    {
+      "kod": "E15",
+      "aciklama": "Harici Sensör Hatası"
+    },
+    {
+      "kod": "E16",
+      "aciklama": "Harici Sensör Kısa Devre"
+    },
+    {
+      "kod": "E18",
+      "aciklama": "Alev Oluşmama Tekrar Deneme"
+    },
+    {
+      "kod": "E20",
+      "aciklama": "İyonizasyon Alev Kopması"
+    },
+    {
+      "kod": "E22",
+      "aciklama": "Sıcak Su Sensörü (Daldırma Tip)"
+    },
+    {
+      "kod": "E25",
+      "aciklama": "Böyler Sensör"
+    },
+    {
+      "kod": "E26",
+      "aciklama": "Böyler Sensör"
+    },
+    {
+      "kod": "E29",
+      "aciklama": "Oda Termostadı Kısa Devre"
+    },
+    {
+      "kod": "E30",
+      "aciklama": "Oda Termostadı Açık Devre"
+    },
+    {
+      "kod": "E33",
+      "aciklama": "Yerden Isıtma Termostadı Açık Devre"
+    },
+    {
+      "kod": "E34",
+      "aciklama": "Tanımsız"
+    },
+    {
+      "kod": "E35",
+      "aciklama": "Tanımsız"
+    },
+    {
+      "kod": "E36",
+      "aciklama": "Tanımsız"
+    },
+    {
+      "kod": "E37",
+      "aciklama": "Anakart İletişim Hatası"
+    },
+    {
+      "kod": "E38",
+      "aciklama": "Reset E 15 Dakikada 5 Defa Basılması"
+    }
+  ],
+  "ham_icerik": "A01 AŞIRI ISI LİMİT A03 ALEV OLUŞUM GECİKMESİ A36 TANIMSIZ A37 İLETİŞİM HATASI A39 İŞLEMCİ HATASI A40 İŞLEMCİ HATASI A41 FAN HATASI E02 TANIMSIZ E04 ALEV OLUŞMAMA,TEKRAR DENEME E05 POMPA DON KORUMA E06 BRÜLÖR DON KORUNMA E07 POMPA SİRKÜLASYON HATASI E08 POMPA SİRKÜLASYON HATASI E09 SICAK SU SENSÖR E10 SICAK SU SENSÖR E11 KALORİFER GİDİŞ SENSÖRÜ E12 KALORİFER GİDİŞ SENSÖRÜ E13 KALORİFER DÖNÜŞ SENSÖRÜE14 KALORİFER DÖNÜŞ SENSÖRÜE15 HARİCİ SENSÖR HATALIE16 HARİCİ SENSÖR KISA DEVREE18 ALEV OLUŞMAMA TEKRAR DENEMEE20 İYONİZASYON ALEV KOPMASIE22 SICAK SU SENSÖRÜ (DALDIRMA TİP)E25 BOYLER SENSÖRÜE26 BOYLER SENSÖRÜE29 ODA TERMOSTADI KISA DEVREE30 ODA TERMOSTADI AÇIK DEVREE33 YERDEN ISITMA TERMOSTADI AÇIK DEVREE34 TANIMSIZE35 TANIMSIZE36 TANIMSIZE37 ANAKART İLETİŞİM HATASIE38 RESETE 15 DAKİKADA 5 DEFA BASILMASI",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T09:29:37Z"
+  }
 }

@@ -5,7 +5,7 @@
   "ariza_kodu_sayisi": 7,
   "ariza_kodlari": [
     {
-      "kod": "E01",
+      "kod": "A01/E01",
       "aciklama": "Başarısız ateşleme sorunudur"
     },
     {
@@ -33,5 +33,10 @@
       "aciklama": "Aşırı ısınma – maksimum sıcaklık uyarısıdır"
     }
   ],
-  "ham_icerik": "A01/E01 Arızası: Başarısız ateşleme sorunudur. E02 Arızası: Emniyet termostatı aşırı ısınma problemidir. E03 Arızası: Hava basınç anahtarı anahtarı sorunudur. E05 Arızası: Kalorifer gidiş suyu sensör arızası. E06 Arızası: Sıcak su sensöründeki sorunu belirtir. E10 Arızası: Düşük tesisat su basıncı arızasıdır. E26 Arızası: Aşırı ısınma – maksimum sıcaklık uyarısıdır."
+  "ham_icerik": "A01/E01 Arızası: Başarısız ateşleme sorunudur. E02 Arızası: Emniyet termostatı aşırı ısınma problemidir. E03 Arızası: Hava basınç anahtarı anahtarı sorunudur. E05 Arızası: Kalorifer gidiş suyu sensör arızası. E06 Arızası: Sıcak su sensöründeki sorunu belirtir. E10 Arızası: Düşük tesisat su basıncı arızasıdır. E26 Arızası: Aşırı ısınma – maksimum sıcaklık uyarısıdır.",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:22Z"
+  }
 }

@@ -2,7 +2,57 @@
   "marka": "KİTURAMİ",
   "model": "KİTURAMİ",
   "slug": "kiturami",
-  "ariza_kodu_sayisi": 0,
-  "ariza_kodlari": [],
-  "ham_icerik": "01 / 02 / 03 Arızası : Başarısız Ateşleme uyarısıdır. 04 Arızası : Sıcak Su Sensör Arızasıdır. 05 Arızası : Kart arızasıdır. 06 Arızası : Atık gaz sorunudur. 07 Arızası : Prosestat arızası problemidir. 08 Arızası : Oda termostatı hata veriyor. 95 Arızası : Düşük su basıncı uyarısıdır. 96 Arızası : Aşırı ısınma problemidir. 97 Arızası : Gaz kaçağı arızası. Cipro Prix: Achat en Ligne Sans Ordonnance"
+  "ariza_kodu_sayisi": 11,
+  "ariza_kodlari": [
+    {
+      "kod": "01",
+      "aciklama": "Başarısız Ateşleme uyarısıdır."
+    },
+    {
+      "kod": "02",
+      "aciklama": "Başarısız Ateşleme uyarısıdır."
+    },
+    {
+      "kod": "03",
+      "aciklama": "Başarısız Ateşleme uyarısıdır."
+    },
+    {
+      "kod": "04",
+      "aciklama": "Sıcak Su Sensör Arızasıdır."
+    },
+    {
+      "kod": "05",
+      "aciklama": "Kart arızasıdır."
+    },
+    {
+      "kod": "06",
+      "aciklama": "Atık gaz sorunudur."
+    },
+    {
+      "kod": "07",
+      "aciklama": "Prosestat arızası problemidir."
+    },
+    {
+      "kod": "08",
+      "aciklama": "Oda termostatı hata veriyor."
+    },
+    {
+      "kod": "95",
+      "aciklama": "Düşük su basıncı uyarısıdır."
+    },
+    {
+      "kod": "96",
+      "aciklama": "Aşırı ısınma problemidir."
+    },
+    {
+      "kod": "97",
+      "aciklama": "Gaz kaçağı arızası."
+    }
+  ],
+  "ham_icerik": "01 / 02 / 03 Arızası : Başarısız Ateşleme uyarısıdır. 04 Arızası : Sıcak Su Sensör Arızasıdır. 05 Arızası : Kart arızasıdır. 06 Arızası : Atık gaz sorunudur. 07 Arızası : Prosestat arızası problemidir. 08 Arızası : Oda termostatı hata veriyor. 95 Arızası : Düşük su basıncı uyarısıdır. 96 Arızası : Aşırı ısınma problemidir. 97 Arızası : Gaz kaçağı arızası. Cipro Prix: Achat en Ligne Sans Ordonnance",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:43Z"
+  }
 }

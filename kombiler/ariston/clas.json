@@ -5,25 +5,30 @@
   "ariza_kodu_sayisi": 5,
   "ariza_kodlari": [
     {
-      "kod": "101",
-      "aciklama": "Aşırı"
+      "kod": "E01",
+      "aciklama": "Aşırı Isınma Sorunu"
     },
     {
-      "kod": "501",
-      "aciklama": "Ateşleme"
+      "kod": "F01",
+      "aciklama": "Ateşleme Sorunu"
     },
     {
-      "kod": "107",
-      "aciklama": "Yetersiz"
+      "kod": "F02",
+      "aciklama": "Yetersiz Su Dolaşımı"
     },
     {
-      "kod": "601",
-      "aciklama": "Atık"
+      "kod": "F03",
+      "aciklama": "Atık Gaz Tahliye Sorunu"
     },
     {
-      "kod": "307",
-      "aciklama": "Elektronik"
+      "kod": "F04",
+      "aciklama": "Elektronik Kart Sorunu"
     }
   ],
-  "ham_icerik": "Ariston Clas 101 Arıza Kodu : Aşırı Isınma Sorunu Ariston Clas 501 Arıza Kodu : Ateşleme Sorunu Ariston Clas 103/104/105/106/107 Arıza Kodu : Yetersiz Su Dolaşımı. Ariston Clas 601 Arıza Kodu : Atık Gaz Tahliye Sorunu Ariston Clas 305/306/307 Arıza Kodu : Elektronik Kart Sorunu"
+  "ham_icerik": "Ariston Clas 101 Arıza Kodu : Aşırı Isınma Sorunu Ariston Clas 501 Arıza Kodu : Ateşleme Sorunu Ariston Clas 103/104/105/106/107 Arıza Kodu : Yetersiz Su Dolaşımı. Ariston Clas 601 Arıza Kodu : Atık Gaz Tahliye Sorunu Ariston Clas 305/306/307 Arıza Kodu : Elektronik Kart Sorunu",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:03Z"
+  }
 }

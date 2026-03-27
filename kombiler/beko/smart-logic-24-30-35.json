@@ -2,7 +2,57 @@
   "marka": "BEKO",
   "model": "SMART LOGIC 24 / 30 / 35",
   "slug": "smart-logic-24-30-35",
-  "ariza_kodu_sayisi": 0,
-  "ariza_kodlari": [],
-  "ham_icerik": "E01 Hata Kodu : Alev yok veya sahte alev E02 Hata Kodu : Baca sigortası arızası E04 Hata Kodu : Düşük su basıncı uyarısı E05 Hata Kodu : Kalorifer gidiş NTC hatası E06 Hata Kodu : Kullanım suyu NTC hatası E16 Hata Kodu : Fan hatası E22 Hata Kodu : Elektronik kart işlemci hatası E31 Hata Kodu : Uzaktan kumanda hatası E98 Hata Kodu : Ana besleme hatası E99 Hata Kodu : Güvenlik hatası --- Hata Kodu : Ana güç kaynağı hatası"
+  "ariza_kodu_sayisi": 11,
+  "ariza_kodlari": [
+    {
+      "kod": "E01",
+      "aciklama": "Alev yok veya sahte alev"
+    },
+    {
+      "kod": "E02",
+      "aciklama": "Baca sigortası arızası"
+    },
+    {
+      "kod": "E04",
+      "aciklama": "Düşük su basıncı uyarısı"
+    },
+    {
+      "kod": "E05",
+      "aciklama": "Kalorifer gidiş NTC hatası"
+    },
+    {
+      "kod": "E06",
+      "aciklama": "Kullanım suyu NTC hatası"
+    },
+    {
+      "kod": "E16",
+      "aciklama": "Fan hatası"
+    },
+    {
+      "kod": "E22",
+      "aciklama": "Elektronik kart işlemci hatası"
+    },
+    {
+      "kod": "E31",
+      "aciklama": "Uzaktan kumanda hatası"
+    },
+    {
+      "kod": "E98",
+      "aciklama": "Ana besleme hatası"
+    },
+    {
+      "kod": "E99",
+      "aciklama": "Güvenlik hatası"
+    },
+    {
+      "kod": "Ana güç kaynağı hatası",
+      "aciklama": "Ana güç kaynağı hatası"
+    }
+  ],
+  "ham_icerik": "E01 Hata Kodu : Alev yok veya sahte alev E02 Hata Kodu : Baca sigortası arızası E04 Hata Kodu : Düşük su basıncı uyarısı E05 Hata Kodu : Kalorifer gidiş NTC hatası E06 Hata Kodu : Kullanım suyu NTC hatası E16 Hata Kodu : Fan hatası E22 Hata Kodu : Elektronik kart işlemci hatası E31 Hata Kodu : Uzaktan kumanda hatası E98 Hata Kodu : Ana besleme hatası E99 Hata Kodu : Güvenlik hatası --- Hata Kodu : Ana güç kaynağı hatası",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:13Z"
+  }
 }

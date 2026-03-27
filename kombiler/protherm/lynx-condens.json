@@ -2,156 +2,173 @@
   "marka": "PROTHERM",
   "model": "Lynx Condens",
   "slug": "lynx-condens",
-  "ariza_kodu_sayisi": 37,
+  "ariza_kodu_sayisi": 40,
   "ariza_kodlari": [
     {
       "kod": "F00",
-      "aciklama": "Gidiş devresi sıcaklık sensörü"
+      "aciklama": "Gidiş devresi sıcaklık sensörü HatasıNTC soketi takılı değil veya gevşek, elektronik kart üzerindeki çoklu sokettam olarak takılmamış, kablo demetinde kopukluk, NTC sensörü arızalı"
     },
     {
       "kod": "F01",
-      "aciklama": "Dönüş devresi sıcaklık sensörü"
+      "aciklama": "Dönüş devresi sıcaklık sensörü HatasıNTC soketi takılı değil veya gevşek, elektronik kart üzerindeki çoklu soket tam olarak takılmamış, kablo demetinde kopukluk, NTC sensörü arızalı"
     },
     {
       "kod": "F10",
-      "aciklama": "Kısa devre"
+      "aciklama": "Kısa devre Gidiş devresi sıcaklık sensörü NTC sensörü arızalı, kablo demetinde kısa devre, kablo/gövde"
     },
     {
       "kod": "F11",
-      "aciklama": "Kısa devre:"
+      "aciklama": "Kısa devre: Dönüş devresi sıcaklık sensörü NTC sensörü arızalı, kablo demetinde kısa devre, kablo/gövde"
+    },
+    {
+      "kod": "F.12 ve F.91",
+      "aciklama": "Kısa devre: Boyler sıcaklık sensörü NTC sensörü arızalı, kablo demetinde kısa devre, kablo/gövde"
     },
     {
       "kod": "F13",
-      "aciklama": "Kısa devre:"
+      "aciklama": "Kısa devre: Sıcak su boyleri sıcaklık sensörü NTC sensörü arızalı, kablo demetinde kısa devre, kablo/gövde"
     },
     {
       "kod": "F20",
-      "aciklama": "Emniyet kapatması:"
+      "aciklama": "Emniyet kapatması: Aşırı ısıtma sıcaklığına ulaşıldı Ürüne giden kablo demeti topraklama bağlantısı hatalı, gidiş veya dönüş suyu NTC arızalı (temassızlık), ateşleme kablosu, ateşleme soketi veya ateşleme elektrodu üzerinden kaçak nedeniyle deşarj"
     },
     {
       "kod": "F22",
-      "aciklama": "Emniyet kapatması:"
+      "aciklama": "Emniyet kapatması: Isıtma cihazında yetersiz su Üründe çok az su veya su yok, su basıncı sensörü arızalı, pompaya veya su basıncı sensörüne giden kablo gevşek/takılı değil/arızalı"
     },
     {
       "kod": "F23",
-      "aciklama": "Emniyet kapatması:"
+      "aciklama": "Emniyet kapatması: Sıcaklık yayılması çok fazla (NTC1/NTC2) Pompa bloke oluyor, pompa gücü az, üründe hava var, gidiş ve dönüş devresi NTC sensörleri karışmış"
     },
     {
       "kod": "F24",
-      "aciklama": "Emniyet kapatması:"
+      "aciklama": "Emniyet kapatması: Sıcaklık artışı çok hızlı Pompa bloke oldu, pompa gücü az, üründe hava, sistem basıncı çok düşük, çekvalf bloke olmuş/yanlış takılı"
     },
     {
       "kod": "F25",
-      "aciklama": "Emniyet kapatması:"
+      "aciklama": "Emniyet kapatması: Atık gaz sıcaklığıçok yüksek İsteğe bağlı atık gaz limit termostat (STB) soket bağlantısı kesik, kablo demetinde kesinti"
     },
     {
       "kod": "F27",
-      "aciklama": "Emniyet kapatması:"
+      "aciklama": "Emniyet kapatması: Alev algılama arızasıElektronikte nem, elektronik (alev sensörü) arızalı, gaz manyetik valfi sızdırıyor"
     },
     {
       "kod": "F28",
-      "aciklama": "Çalıştırma sırasındaki ateşleme başarısız"
+      "aciklama": "Çalıştırma sırasındaki ateşleme başarısız Gaz sayacı arızalı veya gaz basıncı sensörü devrede, gazda hava var, gaz giriş basıncı çok düşük, termik kapatma düzeneği (TAE) devrede, yanlış gaz memesi, yanlış yedek parça gaz armatürü, gaz armatüründe arıza, elektronik kart üzerindeki çoklu soket doğru olarak takılmamış, kablo demetinde kesinti, ateşleme sistemi (ateşleme trafosu, ateşleme kablosu, ateşleme soketi,ateşleme elektrodu) arızalı, iyonizasyon akımında (kablo, elektrot) kesinti, üründe hatalı topraklama, elektronik arızalı Yoğuşma suyu tahliye sifonu tıkandı"
     },
     {
       "kod": "F29",
-      "aciklama": "Alev sönmesi"
+      "aciklama": "Alev sönmesi Gaz girişi zaman zaman kesik, atık gaz resirkülasyonu, ürünün hatalı topraklaması, ateşleme trafosunda ateşleme iptali Yoğuşma suyu tahliye sifonu tıkandı"
     },
     {
       "kod": "F32",
-      "aciklama": "Fanın donmaya karşı koruma fonksiyonu aktif:"
+      "aciklama": "Fanın donmaya karşı koruma fonksiyonu aktif: Fan devir sayısı tolerans değerleri dışında Fandaki soket doğru takılmamış, elektronik kart üzerindeki çoklu soket doğru olarak takılmamış, kablo demetinde kesinti, fan bloke oldu, Hall sensörü arızalı, elektronik arızalı"
     },
     {
       "kod": "F49",
-      "aciklama": "e-Veri yolu arızası:"
+      "aciklama": "e-Veri yolu arızası: Gerilim çok düşük eBUS’ta kısa devre, eBUS aşırı yüklenme veya eBUS’ta değişik polariteyesahip iki gerilim beslemesi"
+    },
+    {
+      "kod": "F61",
+      "aciklama": "Gaz Valfi Kısa Devre"
     },
     {
       "kod": "F62",
-      "aciklama": "Artık"
+      "aciklama": "Artık Alev gaz armatürü sızdırıyor, elektronik arızalı"
     },
     {
       "kod": "F63",
-      "aciklama": "EEPROM"
+      "aciklama": "EEPROM Elektronik arızalı"
     },
     {
       "kod": "F64",
-      "aciklama": "Elektronik /"
+      "aciklama": "Elektronik / Sensör / Analog-Dijital dönüştürücü NTC gidiş suyu veya dönüş suyunda kısa devre, elektronik arızalı"
     },
     {
       "kod": "F65",
-      "aciklama": "Elektronik sıcaklığı çok yüksek"
+      "aciklama": "Elektronik sıcaklığı çok yüksek Elektronik dış müdahaleler nedeniyle çok sıcak, elektronik arızalı"
     },
     {
       "kod": "F67",
-      "aciklama": "ASIC tarafından geri gönderilen değer hatalı (alev sinyali)"
+      "aciklama": "ASIC tarafından geri gönderilen değer hatalı (alev sinyali) Normal olmayan alev sinyali, elektronik arızalı"
     },
     {
       "kod": "F68",
-      "aciklama": "Alev sabit değil (analog giriş)"
+      "aciklama": "Alev sabit değil (analog giriş) Gazda hava, gaz giriş basıncı çok düşük, yanlış hava fazlalık katsayısı, yanlış gaz memesi, iyonizasyon akımında kesinti (kablo, elektrot)"
     },
     {
       "kod": "F70",
-      "aciklama": "Ürün kodu geçersiz (DSN)"
+      "aciklama": "Ürün kodu geçersiz (DSN) Ekran ve elektronik kart aynı zamanda değiştirildi ve cihaz tipi numarası yeniden ayarlanmadı, yanlış veya eksik güç kodlama direnci"
     },
     {
       "kod": "F71",
-      "aciklama": "Gidiş/Dönüş devresi sıcaklık sensörü"
+      "aciklama": "Gidiş/Dönüş devresi sıcaklık sensörü Gidiş devresi sıcaklık sensörü sabit değer bildiriyor: Gidiş devresi sıcaklık sensörü gidiş borusuna doğru dayanmıyor, gidiş devresi sıcaklık sensörü arızalı"
     },
     {
       "kod": "F72",
-      "aciklama": "Su basıncı sensörü /"
+      "aciklama": "Su basıncı sensörü / Dönüş devresi sıcaklık sensörü sapması Gidiş/dönüş suyu NTC sıcaklık farkı çok büyük → Gidiş suyu ve/veya dönüş suyu sıcaklık sensörü arızalı"
     },
     {
       "kod": "F73",
-      "aciklama": "Su basıncı sensörü bağlı değil veya kısa devre söz konusu"
+      "aciklama": "Su basıncı sensörü bağlı değil veya kısa devre söz konusu Su basıncı sensöründe kesinti/kısa devre, su basıncı sensörünün besleme hattında kesinti/toprak kısa devresi veya su basıncı sensörü arızalı"
     },
     {
       "kod": "F74",
-      "aciklama": "Su basıncı sensöründe elektrik arızası"
+      "aciklama": "Su basıncı sensöründe elektrik arızası Su basıncı sensörüne giden hatlarda 5V/24V’a kısa devre var veya su basıncı sensöründe dahili hata"
     },
     {
       "kod": "F75",
-      "aciklama": "Basınç sensörü"
+      "aciklama": "Basınç sensörü Presostat arızalı"
     },
     {
       "kod": "F76",
-      "aciklama": "Isı eşanjöründeki emniyet termostatı arızalı"
+      "aciklama": "Isı eşanjöründeki emniyet termostatı arızalı Emniyet termostatı geri bildirimi, gaz armatürü geri bildirimine uymuyor"
     },
     {
       "kod": "F77",
-      "aciklama": "Yoğuşma veya duman"
+      "aciklama": "Yoğuşma veya duman Geri bildirim yok, atık gaz klapesi arızalı"
     },
     {
       "kod": "F78",
-      "aciklama": "Harici reglerde kullanım suyu çıkış sensörü kesintisiUK link box bağlı, fakat kullanım suyu"
+      "aciklama": "Harici reglerde kullanım suyu çıkış sensörü kesintisiUK link box bağlı, fakat kullanım suyu NTC köprülenmemiş"
     },
     {
       "kod": "F83",
-      "aciklama": "Kuru yanma"
+      "aciklama": "Kuru yanma Brülör çalıştığında, gidiş veya dönüş devresi sıcaklık sensöründe çok küçük sıcaklık değişikliği kaydediliyor veya herhangi bir değişiklik kaydedilmiyor: Üründe çok az su, gidiş veya dönüş devresi sıcaklık sensörü boruya doğru dayanmıyor"
     },
     {
       "kod": "F84",
-      "aciklama": "Gidiş/Dönüş devresi sıcaklık sensörü"
+      "aciklama": "Gidiş/Dönüş devresi sıcaklık sensörü Değerler uyumlu değil, fark < -6 K Gidiş ve dönüş devresi sıcaklık sensörü tutarsız değerler bildiriyor: Gidiş ve dönüş devresi sıcaklık sensörü birbiriyle karışmış, gidiş ve dönüş devresi sıcaklık sensörü doğru monte edilmedi"
     },
     {
       "kod": "F85",
-      "aciklama": "Sıcaklık sensörü"
+      "aciklama": "Sıcaklık sensörü Gidiş ve/veya dönüş devresi sıcaklık sensörü aynı / yanlış boruya monte edildi Sıcaklık sensörü bağlı değil veya doğru bağlanmamış"
     },
     {
       "kod": "F86",
-      "aciklama": "Yerden ısıtma kontağı"
+      "aciklama": "Yerden ısıtma kontağı Yerden ısıtma kontağı açık, sensör çözülmüş veya arızalı"
     },
     {
       "kod": "F87",
-      "aciklama": "Elektrotlar"
+      "aciklama": "Elektrotlar Elektrotlar bağlı değil veya doğru bağlanmamış, kablo demetinde kısa devre"
     },
     {
       "kod": "F88",
-      "aciklama": "Gaz armatürü"
+      "aciklama": "Gaz armatürü Gaz armatürü bağlı değil veya doğru bağlanmamış, kablo demetinde kısa devre"
     },
     {
       "kod": "F89",
-      "aciklama": "Pompa"
+      "aciklama": "Pompa Pompa bağlı değil veya doğru bağlanmamış, yanlış pompa bağlanmış, kablo demetinde kısa devre"
+    },
+    {
+      "kod": "Connection",
+      "aciklama": "Hata Kodu : Ana elektronik kartı ile kullanıcı ara birimi arasında iletişim yok Elektronik arızalı"
     }
   ],
-  "ham_icerik": "F00 Arıza Kodu : Gidiş devresi sıcaklık sensörü HatasıNTC soketi takılı değil veya gevşek, elektronik kart üzerindeki çoklu sokettam olarak takılmamış, kablo demetinde kopukluk, NTC sensörü arızalı F01 Arıza Kodu : Dönüş devresi sıcaklık sensörü HatasıNTC soketi takılı değil veya gevşek, elektronik kart üzerindeki çoklu soket tam olarak takılmamış, kablo demetinde kopukluk, NTC sensörü arızalı F10 Arıza Kodu : Kısa devre Gidiş devresi sıcaklık sensörü NTC sensörü arızalı, kablo demetinde kısa devre, kablo/gövdeF11 Arıza Kodu : Kısa devre: Dönüş devresi sıcaklık sensörü NTC sensörü arızalı, kablo demetinde kısa devre, kablo/gövdeF.12 ve F.91 Hata Kodu : Kısa devre: Boyler sıcaklık sensörü NTC sensörü arızalı, kablo demetinde kısa devre, kablo/gövdeF13 Arıza Kodu : Kısa devre: Sıcak su boyleri sıcaklık sensörü NTC sensörü arızalı, kablo demetinde kısa devre, kablo/gövdeF20 Arıza Kodu : Emniyet kapatması: Aşırı ısıtma sıcaklığına ulaşıldı Ürüne giden kablo demeti topraklama bağlantısı hatalı, gidiş veya dönüş suyu NTC arızalı (temassızlık), ateşleme kablosu, ateşleme soketi veya ateşleme elektrodu üzerinden kaçak nedeniyle deşarjF22 Arıza Kodu : Emniyet kapatması: Isıtma cihazında yetersiz su Üründe çok az su veya su yok, su basıncı sensörü arızalı, pompaya veya su basıncı sensörüne giden kablo gevşek/takılı değil/arızalıF23 Arıza Kodu : Emniyet kapatması: Sıcaklık yayılması çok fazla (NTC1/NTC2) Pompa bloke oluyor, pompa gücü az, üründe hava var, gidiş ve dönüş devresi NTC sensörleri karışmışF24 Arıza Kodu : Emniyet kapatması: Sıcaklık artışı çok hızlı Pompa bloke oldu, pompa gücü az, üründe hava, sistem basıncı çok düşük, çekvalf bloke olmuş/yanlış takılıF25 Arıza Kodu : Emniyet kapatması: Atık gaz sıcaklığıçok yüksek İsteğe bağlı atık gaz limit termostat (STB) soket bağlantısı kesik, kablo demetinde kesintiF27 Arıza Kodu : Emniyet kapatması: Alev algılama arızasıElektronikte nem, elektronik (alev sensörü) arızalı, gaz manyetik valfi sızdırıyorF28 Arıza Kodu : Çalıştırma sırasındaki ateşleme başarısız Gaz sayacı arızalı veya gaz basıncı sensörü devrede, gazda hava var, gaz giriş basıncı çok düşük, termik kapatma düzeneği (TAE) devrede, yanlış gaz memesi, yanlış yedek parça gaz armatürü, gaz armatüründe arıza, elektronik kart üzerindeki çoklu soket doğru olarak takılmamış, kablo demetinde kesinti, ateşleme sistemi (ateşleme trafosu, ateşleme kablosu, ateşleme soketi,ateşleme elektrodu) arızalı, iyonizasyon akımında (kablo, elektrot) kesinti, üründe hatalı topraklama, elektronik arızalı Yoğuşma suyu tahliye sifonu tıkandıF29 Arıza Kodu : Alev sönmesi Gaz girişi zaman zaman kesik, atık gaz resirkülasyonu, ürünün hatalı topraklaması, ateşleme trafosunda ateşleme iptali Yoğuşma suyu tahliye sifonu tıkandıF32 Arıza Kodu : Fanın donmaya karşı koruma fonksiyonu aktif: Fan devir sayısı tolerans değerleri dışında Fandaki soket doğru takılmamış, elektronik kart üzerindeki çoklu soket doğru olarak takılmamış, kablo demetinde kesinti, fan bloke oldu, Hall sensörü arızalı, elektronik arızalıF49 Arıza Kodu : e-Veri yolu arızası: Gerilim çok düşük eBUS’ta kısa devre, eBUS aşırı yüklenme veya eBUS’ta değişik polariteyesahip iki gerilim beslemesiF61 Arıza Kodu : Gaz Valfi Kısa DevreF62 Arıza Kodu : Artık Alev gaz armatürü sızdırıyor, elektronik arızalıF63 Arıza Kodu : EEPROM Elektronik arızalı F64 Arıza Kodu : Elektronik / Sensör / Analog-Dijital dönüştürücü NTC gidiş suyu veya dönüş suyunda kısa devre, elektronik arızalıF65 Arıza Kodu : Elektronik sıcaklığı çok yüksek Elektronik dış müdahaleler nedeniyle çok sıcak, elektronik arızalıF67 Arıza Kodu : ASIC tarafından geri gönderilen değer hatalı (alev sinyali) Normal olmayan alev sinyali, elektronik arızalıF68 Arıza Kodu : Alev sabit değil (analog giriş) Gazda hava, gaz giriş basıncı çok düşük, yanlış hava fazlalık katsayısı, yanlış gaz memesi, iyonizasyon akımında kesinti (kablo, elektrot)F70 Arıza Kodu : Ürün kodu geçersiz (DSN) Ekran ve elektronik kart aynı zamanda değiştirildi ve cihaz tipi numarası yeniden ayarlanmadı, yanlış veya eksik güç kodlama direnciF71 Arıza Kodu : Gidiş/Dönüş devresi sıcaklık sensörü Gidiş devresi sıcaklık sensörü sabit değer bildiriyor: Gidiş devresi sıcaklık sensörü gidiş borusuna doğru dayanmıyor, gidiş devresi sıcaklık sensörü arızalıF72 Arıza Kodu : Su basıncı sensörü / Dönüş devresi sıcaklık sensörü sapması Gidiş/dönüş suyu NTC sıcaklık farkı çok büyük → Gidiş suyu ve/veya dönüş suyu sıcaklık sensörü arızalıF73 Arıza Kodu : Su basıncı sensörü bağlı değil veya kısa devre söz konusu Su basıncı sensöründe kesinti/kısa devre, su basıncı sensörünün besleme hattında kesinti/toprak kısa devresi veya su basıncı sensörü arızalıF74 Arıza Kodu : Su basıncı sensöründe elektrik arızası Su basıncı sensörüne giden hatlarda 5V/24V’a kısa devre var veya su basıncı sensöründe dahili hataF75 Arıza Kodu : Basınç sensörü Presostat arızalıF76 Arıza Kodu : Isı eşanjöründeki emniyet termostatı arızalı Emniyet termostatı geri bildirimi, gaz armatürü geri bildirimine uymuyorF77 Arıza Kodu : Yoğuşma veya duman Geri bildirim yok, atık gaz klapesi arızalıF78 Arıza Kodu : Harici reglerde kullanım suyu çıkış sensörü kesintisiUK link box bağlı, fakat kullanım suyu NTC köprülenmemişF83 Arıza Kodu : Kuru yanma Brülör çalıştığında, gidiş veya dönüş devresi sıcaklık sensöründe çok küçük sıcaklık değişikliği kaydediliyor veya herhangi bir değişiklik kaydedilmiyor: Üründe çok az su, gidiş veya dönüş devresi sıcaklık sensörü boruya doğrudayanmıyorF84 Arıza Kodu : Gidiş/Dönüş devresi sıcaklık sensörü Değerler uyumlu değil, fark &lt; -6 K Gidiş ve dönüş devresi sıcaklık sensörü tutarsız değerler bildiriyor: Gidiş ve dönüş devresi sıcaklık sensörü birbiriyle karışmış, gidiş ve dönüş devresi sıcaklık sensörü doğru monte edilmediF85 Arıza Kodu : Sıcaklık sensörü Gidiş ve/veya dönüş devresi sıcaklık sensörü aynı / yanlış boruya monte edildi Sıcaklık sensörü bağlı değil veya doğru bağlanmamışF86 Arıza Kodu : Yerden ısıtma kontağı Yerden ısıtma kontağı açık, sensör çözülmüş veya arızalıF87 Arıza Kodu : Elektrotlar Elektrotlar bağlı değil veya doğru bağlanmamış, kablo demetinde kısa devreF88 Arıza Kodu : Gaz armatürü Gaz armatürü bağlı değil veya doğru bağlanmamış, kablo demetinde kısa devreF89 Arıza Kodu : Pompa Pompa bağlı değil veya doğru bağlanmamış, yanlış pompa bağlanmış, kablo demetinde kısa devreConnection Hata Kodu : Ana elektronik kartı ile kullanıcı ara birimi arasında iletişim yok Elektronik arızalı"
+  "ham_icerik": "F00 Arıza Kodu : Gidiş devresi sıcaklık sensörü HatasıNTC soketi takılı değil veya gevşek, elektronik kart üzerindeki çoklu sokettam olarak takılmamış, kablo demetinde kopukluk, NTC sensörü arızalı F01 Arıza Kodu : Dönüş devresi sıcaklık sensörü HatasıNTC soketi takılı değil veya gevşek, elektronik kart üzerindeki çoklu soket tam olarak takılmamış, kablo demetinde kopukluk, NTC sensörü arızalı F10 Arıza Kodu : Kısa devre Gidiş devresi sıcaklık sensörü NTC sensörü arızalı, kablo demetinde kısa devre, kablo/gövdeF11 Arıza Kodu : Kısa devre: Dönüş devresi sıcaklık sensörü NTC sensörü arızalı, kablo demetinde kısa devre, kablo/gövdeF.12 ve F.91 Hata Kodu : Kısa devre: Boyler sıcaklık sensörü NTC sensörü arızalı, kablo demetinde kısa devre, kablo/gövdeF13 Arıza Kodu : Kısa devre: Sıcak su boyleri sıcaklık sensörü NTC sensörü arızalı, kablo demetinde kısa devre, kablo/gövdeF20 Arıza Kodu : Emniyet kapatması: Aşırı ısıtma sıcaklığına ulaşıldı Ürüne giden kablo demeti topraklama bağlantısı hatalı, gidiş veya dönüş suyu NTC arızalı (temassızlık), ateşleme kablosu, ateşleme soketi veya ateşleme elektrodu üzerinden kaçak nedeniyle deşarjF22 Arıza Kodu : Emniyet kapatması: Isıtma cihazında yetersiz su Üründe çok az su veya su yok, su basıncı sensörü arızalı, pompaya veya su basıncı sensörüne giden kablo gevşek/takılı değil/arızalıF23 Arıza Kodu : Emniyet kapatması: Sıcaklık yayılması çok fazla (NTC1/NTC2) Pompa bloke oluyor, pompa gücü az, üründe hava var, gidiş ve dönüş devresi NTC sensörleri karışmışF24 Arıza Kodu : Emniyet kapatması: Sıcaklık artışı çok hızlı Pompa bloke oldu, pompa gücü az, üründe hava, sistem basıncı çok düşük, çekvalf bloke olmuş/yanlış takılıF25 Arıza Kodu : Emniyet kapatması: Atık gaz sıcaklığıçok yüksek İsteğe bağlı atık gaz limit termostat (STB) soket bağlantısı kesik, kablo demetinde kesintiF27 Arıza Kodu : Emniyet kapatması: Alev algılama arızasıElektronikte nem, elektronik (alev sensörü) arızalı, gaz manyetik valfi sızdırıyorF28 Arıza Kodu : Çalıştırma sırasındaki ateşleme başarısız Gaz sayacı arızalı veya gaz basıncı sensörü devrede, gazda hava var, gaz giriş basıncı çok düşük, termik kapatma düzeneği (TAE) devrede, yanlış gaz memesi, yanlış yedek parça gaz armatürü, gaz armatüründe arıza, elektronik kart üzerindeki çoklu soket doğru olarak takılmamış, kablo demetinde kesinti, ateşleme sistemi (ateşleme trafosu, ateşleme kablosu, ateşleme soketi,ateşleme elektrodu) arızalı, iyonizasyon akımında (kablo, elektrot) kesinti, üründe hatalı topraklama, elektronik arızalı Yoğuşma suyu tahliye sifonu tıkandıF29 Arıza Kodu : Alev sönmesi Gaz girişi zaman zaman kesik, atık gaz resirkülasyonu, ürünün hatalı topraklaması, ateşleme trafosunda ateşleme iptali Yoğuşma suyu tahliye sifonu tıkandıF32 Arıza Kodu : Fanın donmaya karşı koruma fonksiyonu aktif: Fan devir sayısı tolerans değerleri dışında Fandaki soket doğru takılmamış, elektronik kart üzerindeki çoklu soket doğru olarak takılmamış, kablo demetinde kesinti, fan bloke oldu, Hall sensörü arızalı, elektronik arızalıF49 Arıza Kodu : e-Veri yolu arızası: Gerilim çok düşük eBUS’ta kısa devre, eBUS aşırı yüklenme veya eBUS’ta değişik polariteyesahip iki gerilim beslemesiF61 Arıza Kodu : Gaz Valfi Kısa DevreF62 Arıza Kodu : Artık Alev gaz armatürü sızdırıyor, elektronik arızalıF63 Arıza Kodu : EEPROM Elektronik arızalı F64 Arıza Kodu : Elektronik / Sensör / Analog-Dijital dönüştürücü NTC gidiş suyu veya dönüş suyunda kısa devre, elektronik arızalıF65 Arıza Kodu : Elektronik sıcaklığı çok yüksek Elektronik dış müdahaleler nedeniyle çok sıcak, elektronik arızalıF67 Arıza Kodu : ASIC tarafından geri gönderilen değer hatalı (alev sinyali) Normal olmayan alev sinyali, elektronik arızalıF68 Arıza Kodu : Alev sabit değil (analog giriş) Gazda hava, gaz giriş basıncı çok düşük, yanlış hava fazlalık katsayısı, yanlış gaz memesi, iyonizasyon akımında kesinti (kablo, elektrot)F70 Arıza Kodu : Ürün kodu geçersiz (DSN) Ekran ve elektronik kart aynı zamanda değiştirildi ve cihaz tipi numarası yeniden ayarlanmadı, yanlış veya eksik güç kodlama direnciF71 Arıza Kodu : Gidiş/Dönüş devresi sıcaklık sensörü Gidiş devresi sıcaklık sensörü sabit değer bildiriyor: Gidiş devresi sıcaklık sensörü gidiş borusuna doğru dayanmıyor, gidiş devresi sıcaklık sensörü arızalıF72 Arıza Kodu : Su basıncı sensörü / Dönüş devresi sıcaklık sensörü sapması Gidiş/dönüş suyu NTC sıcaklık farkı çok büyük → Gidiş suyu ve/veya dönüş suyu sıcaklık sensörü arızalıF73 Arıza Kodu : Su basıncı sensörü bağlı değil veya kısa devre söz konusu Su basıncı sensöründe kesinti/kısa devre, su basıncı sensörünün besleme hattında kesinti/toprak kısa devresi veya su basıncı sensörü arızalıF74 Arıza Kodu : Su basıncı sensöründe elektrik arızası Su basıncı sensörüne giden hatlarda 5V/24V’a kısa devre var veya su basıncı sensöründe dahili hataF75 Arıza Kodu : Basınç sensörü Presostat arızalıF76 Arıza Kodu : Isı eşanjöründeki emniyet termostatı arızalı Emniyet termostatı geri bildirimi, gaz armatürü geri bildirimine uymuyorF77 Arıza Kodu : Yoğuşma veya duman Geri bildirim yok, atık gaz klapesi arızalıF78 Arıza Kodu : Harici reglerde kullanım suyu çıkış sensörü kesintisiUK link box bağlı, fakat kullanım suyu NTC köprülenmemişF83 Arıza Kodu : Kuru yanma Brülör çalıştığında, gidiş veya dönüş devresi sıcaklık sensöründe çok küçük sıcaklık değişikliği kaydediliyor veya herhangi bir değişiklik kaydedilmiyor: Üründe çok az su, gidiş veya dönüş devresi sıcaklık sensörü boruya doğrudayanmıyorF84 Arıza Kodu : Gidiş/Dönüş devresi sıcaklık sensörü Değerler uyumlu değil, fark &lt; -6 K Gidiş ve dönüş devresi sıcaklık sensörü tutarsız değerler bildiriyor: Gidiş ve dönüş devresi sıcaklık sensörü birbiriyle karışmış, gidiş ve dönüş devresi sıcaklık sensörü doğru monte edilmediF85 Arıza Kodu : Sıcaklık sensörü Gidiş ve/veya dönüş devresi sıcaklık sensörü aynı / yanlış boruya monte edildi Sıcaklık sensörü bağlı değil veya doğru bağlanmamışF86 Arıza Kodu : Yerden ısıtma kontağı Yerden ısıtma kontağı açık, sensör çözülmüş veya arızalıF87 Arıza Kodu : Elektrotlar Elektrotlar bağlı değil veya doğru bağlanmamış, kablo demetinde kısa devreF88 Arıza Kodu : Gaz armatürü Gaz armatürü bağlı değil veya doğru bağlanmamış, kablo demetinde kısa devreF89 Arıza Kodu : Pompa Pompa bağlı değil veya doğru bağlanmamış, yanlış pompa bağlanmış, kablo demetinde kısa devreConnection Hata Kodu : Ana elektronik kartı ile kullanıcı ara birimi arasında iletişim yok Elektronik arızalı",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:50Z"
+  }
 }

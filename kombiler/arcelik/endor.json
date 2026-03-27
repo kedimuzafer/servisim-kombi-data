@@ -2,7 +2,125 @@
   "marka": "ARÇELİK",
   "model": "Endor",
   "slug": "endor",
-  "ariza_kodu_sayisi": 0,
-  "ariza_kodlari": [],
-  "ham_icerik": "E01 Başarısız ateşlemeE02 Hatalı alev oluşumuE03 Sensör aşırı ısınma hatasıE05 Fan geri besleme hatasıE08 Ateşleme devresi hatasıE09 Gaz valfi geri besleme arızasıE12 EEPROM (yazılım) arızasıE15 Sensor sıcaklık değişim hatasıE16 Dönüş sıcaklık sensör kilitlenme hatasıE17 Çıkış sıcaklık sensör kilitlenme hatasıE18 NTC sensör çatlak test hatasıE21 Elektronik kart arızasıE33 Dönüş sıcaklık sensörü arızasıE35 Çıkış sıcaklık sensörü arızasıF13 Reset kilitlenmesi (cihaz elektrik beslemesini açıp kapatın.)F34 Düşük besleme gerilimiF37 Düşük su basıncıF39 Dış hava sensör arızasıF40 Yüksek su basıncıF41 Otomatik doldurma devredeF42 Otomatik doldurma tamamlanamadıF43 Otomatik doldurma sonrası düşük su basıncıF47 Su basınç anahtarı bağlı değilF50 Sıcak su boyler sensör arızasıF51 PT1000 sensör arızasıF52 Kullanım suyu sensör arızasıF53 Ana eşanjör ısı sigorası arızasıF81 Sensör test arızası"
+  "ariza_kodu_sayisi": 28,
+  "ariza_kodlari": [
+    {
+      "kod": "E01",
+      "aciklama": "Başarısız ateşleme"
+    },
+    {
+      "kod": "E02",
+      "aciklama": "Hatalı alev oluşumu"
+    },
+    {
+      "kod": "E03",
+      "aciklama": "Sensör aşırı ısınma hatası"
+    },
+    {
+      "kod": "E05",
+      "aciklama": "Fan geri besleme hatası"
+    },
+    {
+      "kod": "E08",
+      "aciklama": "Ateşleme devresi hatası"
+    },
+    {
+      "kod": "E09",
+      "aciklama": "Gaz valfi geri besleme arızası"
+    },
+    {
+      "kod": "E12",
+      "aciklama": "EEPROM (yazılım) arızası"
+    },
+    {
+      "kod": "E15",
+      "aciklama": "Sensor sıcaklık değişim hatası"
+    },
+    {
+      "kod": "E16",
+      "aciklama": "Dönüş sıcaklık sensör kilitlenme hatası"
+    },
+    {
+      "kod": "E17",
+      "aciklama": "Çıkış sıcaklık sensör kilitlenme hatası"
+    },
+    {
+      "kod": "E18",
+      "aciklama": "NTC sensör çatlak test hatası"
+    },
+    {
+      "kod": "E21",
+      "aciklama": "Elektronik kart arızası"
+    },
+    {
+      "kod": "E33",
+      "aciklama": "Dönüş sıcaklık sensörü arızası"
+    },
+    {
+      "kod": "E35",
+      "aciklama": "Çıkış sıcaklık sensörü arızası"
+    },
+    {
+      "kod": "F13",
+      "aciklama": "Reset kilitlenmesi (cihaz elektrik beslemesini açıp kapatın.)"
+    },
+    {
+      "kod": "F34",
+      "aciklama": "Düşük besleme gerilimi"
+    },
+    {
+      "kod": "F37",
+      "aciklama": "Düşük su basıncı"
+    },
+    {
+      "kod": "F39",
+      "aciklama": "Dış hava sensör arızası"
+    },
+    {
+      "kod": "F40",
+      "aciklama": "Yüksek su basıncı"
+    },
+    {
+      "kod": "F41",
+      "aciklama": "Otomatik doldurma devrede"
+    },
+    {
+      "kod": "F42",
+      "aciklama": "Otomatik doldurma tamamlanamadı"
+    },
+    {
+      "kod": "F43",
+      "aciklama": "Otomatik doldurma sonrası düşük su basıncı"
+    },
+    {
+      "kod": "F47",
+      "aciklama": "Su basınç anahtarı bağlı değil"
+    },
+    {
+      "kod": "F50",
+      "aciklama": "Sıcak su boyler sensör arızası"
+    },
+    {
+      "kod": "F51",
+      "aciklama": "PT1000 sensör arızası"
+    },
+    {
+      "kod": "F52",
+      "aciklama": "Kullanım suyu sensör arızası"
+    },
+    {
+      "kod": "F53",
+      "aciklama": "Ana eşanjör ısı sigorası arızası"
+    },
+    {
+      "kod": "F81",
+      "aciklama": "Sensör test arızası"
+    }
+  ],
+  "ham_icerik": "E01 Başarısız ateşlemeE02 Hatalı alev oluşumuE03 Sensör aşırı ısınma hatasıE05 Fan geri besleme hatasıE08 Ateşleme devresi hatasıE09 Gaz valfi geri besleme arızasıE12 EEPROM (yazılım) arızasıE15 Sensor sıcaklık değişim hatasıE16 Dönüş sıcaklık sensör kilitlenme hatasıE17 Çıkış sıcaklık sensör kilitlenme hatasıE18 NTC sensör çatlak test hatasıE21 Elektronik kart arızasıE33 Dönüş sıcaklık sensörü arızasıE35 Çıkış sıcaklık sensörü arızasıF13 Reset kilitlenmesi (cihaz elektrik beslemesini açıp kapatın.)F34 Düşük besleme gerilimiF37 Düşük su basıncıF39 Dış hava sensör arızasıF40 Yüksek su basıncıF41 Otomatik doldurma devredeF42 Otomatik doldurma tamamlanamadıF43 Otomatik doldurma sonrası düşük su basıncıF47 Su basınç anahtarı bağlı değilF50 Sıcak su boyler sensör arızasıF51 PT1000 sensör arızasıF52 Kullanım suyu sensör arızasıF53 Ana eşanjör ısı sigorası arızasıF81 Sensör test arızası",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:03Z"
+  }
 }

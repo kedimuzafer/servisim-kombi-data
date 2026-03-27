@@ -2,7 +2,157 @@
   "marka": "DAIKIN - DAYLUX",
   "model": "Daylux Plus",
   "slug": "daylux-plus",
-  "ariza_kodu_sayisi": 0,
-  "ariza_kodlari": [],
-  "ham_icerik": "ER 03 Hata Kodu : Baca Gazı Aşırı Isınma ER 04 Hata Kodu : Donma problemi. ER 05 Hata Kodu : Sensör konum arızası. ER 07 Hata Kodu : Aşırı ısınma ikazı. ER 08 – ER 09 Hata Kodu : Aşırı ısınma kilitlenmesi. ER 11 Hata Kodu : Yanlış alev sinyali. ER 12 – ER 14 – ER 16 Hata Kodu : Alev Kaybı Hatası ER 13 Hata Kodu : Alev Yok ER 15 Hata Kodu : Alev oluşumu yok. ER 17 Hata Kodu : Gaz valfi devresi arızası. ER 18 Hata Kodu : Gaz valfi akım arızası. ER 19 – ER 20 Hata Kodu : Fan hızı arızası. ER 21 Hata Kodu : Düşük su basınç arızası. ER 22 Hata Kodu : Yüksek su basınç arızası. ER 23 Hata Kodu : Kalorifer gidiş suyu sensör arızası. ER 24 Hata Kodu : Kalorifer dönüş suyu sensör arızası. ER 25 Hata Kodu : Baca gazı sensör arızası. ER 26 Hata Kodu : Boyler sensör arızası. ER 27 Hata Kodu : Dış hava sensör arızası. ER 28 Hata Kodu : Su basınç anahtarı sorunu. ER 30 – ER 31 Hata Kodu : CkC parametre arızası. ER 32 Hata Kodu : Şebeke Voltaj Hatası ER 34 Hata Kodu : BCC uygun değil. ER 35 Hata Kodu : BCC takılı değil. ER36 Hata Kodu : EK üretim arızası. ER37 Hata Kodu : Boiler Chip Card güncelleme hatası. ER40 Hata Kodu : Akış gradyanı sorunu. ER41 Hata Kodu : Gidiş ve dönüş sıcaklık farkı sorunu. ER 61 Hata Kodu : İyon kontrol sapması arızası. ER 62 Hata Kodu : Scot Sistem Arızası. ER 64 – ER 65 – ER 66 – ER 74 Hata Kodu : Kalibrasyon hatasıdır. ER 67 Hata Kodu : Geçersiz iyon bazı sorunu. ER 95 Hata Kodu : Programlama modu. ER 96 Hata Kodu : Reset denetim arızası. ER 97 Hata Kodu : Bilinmeyen arıza. ER 88 – ER 98 – ER 99 Hata Kodu : Diğer scot arızaları."
+  "ariza_kodu_sayisi": 36,
+  "ariza_kodlari": [
+    {
+      "kod": "ER 03",
+      "aciklama": "Baca Gazı Aşırı Isınma"
+    },
+    {
+      "kod": "ER 04",
+      "aciklama": "Donma problemi"
+    },
+    {
+      "kod": "ER 05",
+      "aciklama": "Sensör konum arızası"
+    },
+    {
+      "kod": "ER 07",
+      "aciklama": "Aşırı ısınma ikazı"
+    },
+    {
+      "kod": "ER 08 – ER 09",
+      "aciklama": "Aşırı ısınma kilitlenmesi"
+    },
+    {
+      "kod": "ER 11",
+      "aciklama": "Yanlış alev sinyali"
+    },
+    {
+      "kod": "ER 12 – ER 14 – ER 16",
+      "aciklama": "Alev Kaybı Hatası"
+    },
+    {
+      "kod": "ER 13",
+      "aciklama": "Alev Yok"
+    },
+    {
+      "kod": "ER 15",
+      "aciklama": "Alev oluşumu yok"
+    },
+    {
+      "kod": "ER 17",
+      "aciklama": "Gaz valfi devresi arızası"
+    },
+    {
+      "kod": "ER 18",
+      "aciklama": "Gaz valfi akım arızası"
+    },
+    {
+      "kod": "ER 19 – ER 20",
+      "aciklama": "Fan hızı arızası"
+    },
+    {
+      "kod": "ER 21",
+      "aciklama": "Düşük su basınç arızası"
+    },
+    {
+      "kod": "ER 22",
+      "aciklama": "Yüksek su basınç arızası"
+    },
+    {
+      "kod": "ER 23",
+      "aciklama": "Kalorifer gidiş suyu sensör arızası"
+    },
+    {
+      "kod": "ER 24",
+      "aciklama": "Kalorifer dönüş suyu sensör arızası"
+    },
+    {
+      "kod": "ER 25",
+      "aciklama": "Baca gazı sensör arızası"
+    },
+    {
+      "kod": "ER 26",
+      "aciklama": "Boyler sensör arızası"
+    },
+    {
+      "kod": "ER 27",
+      "aciklama": "Dış hava sensör arızası"
+    },
+    {
+      "kod": "ER 28",
+      "aciklama": "Su basınç anahtarı sorunu"
+    },
+    {
+      "kod": "ER 30 – ER 31",
+      "aciklama": "CkC parametre arızası"
+    },
+    {
+      "kod": "ER 32",
+      "aciklama": "Şebeke Voltaj Hatası"
+    },
+    {
+      "kod": "ER 34",
+      "aciklama": "BCC uygun değil"
+    },
+    {
+      "kod": "ER 35",
+      "aciklama": "BCC takılı değil"
+    },
+    {
+      "kod": "ER36",
+      "aciklama": "EK üretim arızası"
+    },
+    {
+      "kod": "ER37",
+      "aciklama": "Boiler Chip Card güncelleme hatası"
+    },
+    {
+      "kod": "ER40",
+      "aciklama": "Akış gradyanı sorunu"
+    },
+    {
+      "kod": "ER41",
+      "aciklama": "Gidiş ve dönüş sıcaklık farkı sorunu"
+    },
+    {
+      "kod": "ER 61",
+      "aciklama": "İyon kontrol sapması arızası"
+    },
+    {
+      "kod": "ER 62",
+      "aciklama": "Scot Sistem Arızası"
+    },
+    {
+      "kod": "ER 64 – ER 65 – ER 66 – ER 74",
+      "aciklama": "Kalibrasyon hatasıdır"
+    },
+    {
+      "kod": "ER 67",
+      "aciklama": "Geçersiz iyon bazı sorunu"
+    },
+    {
+      "kod": "ER 95",
+      "aciklama": "Programlama modu"
+    },
+    {
+      "kod": "ER 96",
+      "aciklama": "Reset denetim arızası"
+    },
+    {
+      "kod": "ER 97",
+      "aciklama": "Bilinmeyen arıza"
+    },
+    {
+      "kod": "ER 88 – ER 98 – ER 99",
+      "aciklama": "Diğer scot arızaları"
+    }
+  ],
+  "ham_icerik": "ER 03 Hata Kodu : Baca Gazı Aşırı Isınma ER 04 Hata Kodu : Donma problemi. ER 05 Hata Kodu : Sensör konum arızası. ER 07 Hata Kodu : Aşırı ısınma ikazı. ER 08 – ER 09 Hata Kodu : Aşırı ısınma kilitlenmesi. ER 11 Hata Kodu : Yanlış alev sinyali. ER 12 – ER 14 – ER 16 Hata Kodu : Alev Kaybı Hatası ER 13 Hata Kodu : Alev Yok ER 15 Hata Kodu : Alev oluşumu yok. ER 17 Hata Kodu : Gaz valfi devresi arızası. ER 18 Hata Kodu : Gaz valfi akım arızası. ER 19 – ER 20 Hata Kodu : Fan hızı arızası. ER 21 Hata Kodu : Düşük su basınç arızası. ER 22 Hata Kodu : Yüksek su basınç arızası. ER 23 Hata Kodu : Kalorifer gidiş suyu sensör arızası. ER 24 Hata Kodu : Kalorifer dönüş suyu sensör arızası. ER 25 Hata Kodu : Baca gazı sensör arızası. ER 26 Hata Kodu : Boyler sensör arızası. ER 27 Hata Kodu : Dış hava sensör arızası. ER 28 Hata Kodu : Su basınç anahtarı sorunu. ER 30 – ER 31 Hata Kodu : CkC parametre arızası. ER 32 Hata Kodu : Şebeke Voltaj Hatası ER 34 Hata Kodu : BCC uygun değil. ER 35 Hata Kodu : BCC takılı değil. ER36 Hata Kodu : EK üretim arızası. ER37 Hata Kodu : Boiler Chip Card güncelleme hatası. ER40 Hata Kodu : Akış gradyanı sorunu. ER41 Hata Kodu : Gidiş ve dönüş sıcaklık farkı sorunu. ER 61 Hata Kodu : İyon kontrol sapması arızası. ER 62 Hata Kodu : Scot Sistem Arızası. ER 64 – ER 65 – ER 66 – ER 74 Hata Kodu : Kalibrasyon hatasıdır. ER 67 Hata Kodu : Geçersiz iyon bazı sorunu. ER 95 Hata Kodu : Programlama modu. ER 96 Hata Kodu : Reset denetim arızası. ER 97 Hata Kodu : Bilinmeyen arıza. ER 88 – ER 98 – ER 99 Hata Kodu : Diğer scot arızaları.",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:30Z"
+  }
 }

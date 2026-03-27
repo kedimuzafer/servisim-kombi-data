@@ -6,32 +6,37 @@
   "ariza_kodlari": [
     {
       "kod": "A01",
-      "aciklama": "Ateşleme"
+      "aciklama": "Ateşleme Hatası"
     },
     {
       "kod": "A03",
-      "aciklama": "Emniyet"
+      "aciklama": "Emniyet Termostat Sorunu"
     },
     {
       "kod": "E03",
-      "aciklama": "Hava"
+      "aciklama": "Hava Basınç Prosestat Sorunu"
     },
     {
       "kod": "E05",
-      "aciklama": "Kalorifer"
+      "aciklama": "Kalorifer Çıkış Suyu Sensör Arızası"
     },
     {
       "kod": "E06",
-      "aciklama": "Sıcak"
+      "aciklama": "Sıcak Su Sensör Arızası"
     },
     {
       "kod": "E10",
-      "aciklama": "Düşük"
+      "aciklama": "Düşük Su Basıncı"
     },
     {
       "kod": "E26",
-      "aciklama": "Aşırı"
+      "aciklama": "Aşırı Isınma Problemi"
     }
   ],
-  "ham_icerik": "A01 Arıza Kodu : Ateşleme Hatası A03 Arıza Kodu : Emniyet Termostat Sorunu E03 Arıza Kodu : Hava Basınç Prosestat Sorunu E05 Arıza Kodu : Kalorifer Çıkış Suyu Sensör Arızası E06 Arıza Kodu : Sıcak Su Sensör Arızası E10 Arıza Kodu : Düşük Su Basıncı E26 Arıza Kodu : Aşırı Isınma Problemi"
+  "ham_icerik": "A01 Arıza Kodu : Ateşleme Hatası A03 Arıza Kodu : Emniyet Termostat Sorunu E03 Arıza Kodu : Hava Basınç Prosestat Sorunu E05 Arıza Kodu : Kalorifer Çıkış Suyu Sensör Arızası E06 Arıza Kodu : Sıcak Su Sensör Arızası E10 Arıza Kodu : Düşük Su Basıncı E26 Arıza Kodu : Aşırı Isınma Problemi",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:07Z"
+  }
 }

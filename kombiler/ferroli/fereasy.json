@@ -2,7 +2,41 @@
   "marka": "FERROLI",
   "model": "Fereasy",
   "slug": "fereasy",
-  "ariza_kodu_sayisi": 0,
-  "ariza_kodlari": [],
-  "ham_icerik": "Yeşil ve Sarı Işık Yanmıyor, Kırmızı Işık Yanıp Sönüyor ise; Ateşleme Hatası Yeşil Işık ve Sarı Işık Yanmıyor, Kırmızı Işık Yanıyor ise; Aşırı ısınma Yeşil Işık Yanıp Sönüyor, Sarı Işık ve Kırmızı Işık Yanmıyor ise; Hava akışı problemi Yeşil Işık ve Kırmızı Işık Yanmıyor, Sarı Işık Yanıp Sönüyor ise; Düşük su basıncı Yeşil Işık Yanmıyor, Sarı Işık Yanıyor ve Kırmızı Işık Yanıp Sönüyor ise; Kalorifer sensörü hatası Yeşil Işık Yanıyor, Sarı Işık Yanıp Sönüyor ve Kırmızı Işık Yanmıyor ise; Sıcak su sensörü hatası Yeşil Işık Yanmıyor, Sarı ve Kırmızı Işık Yanıp Sönüyor ise; Eşanjör koruması devreye girdi"
+  "ariza_kodu_sayisi": 7,
+  "ariza_kodlari": [
+    {
+      "kod": "Yeşil ve Sarı Işık Yanmıyor, Kırmızı Işık Yanıp Sönüyor",
+      "aciklama": "Ateşleme Hatası"
+    },
+    {
+      "kod": "Yeşil Işık ve Sarı Işık Yanmıyor, Kırmızı Işık Yanıyor",
+      "aciklama": "Aşırı ısınma"
+    },
+    {
+      "kod": "Yeşil Işık Yanıp Sönüyor, Sarı Işık ve Kırmızı Işık Yanmıyor",
+      "aciklama": "Hava akışı problemi"
+    },
+    {
+      "kod": "Yeşil Işık ve Kırmızı Işık Yanmıyor, Sarı Işık Yanıp Sönüyor",
+      "aciklama": "Düşük su basıncı"
+    },
+    {
+      "kod": "Yeşil Işık Yanmıyor, Sarı Işık Yanıyor ve Kırmızı Işık Yanıp Sönüyor",
+      "aciklama": "Kalorifer sensörü hatası"
+    },
+    {
+      "kod": "Yeşil Işık Yanıyor, Sarı Işık Yanıp Sönüyor ve Kırmızı Işık Yanmıyor",
+      "aciklama": "Sıcak su sensörü hatası"
+    },
+    {
+      "kod": "Yeşil Işık Yanmıyor, Sarı ve Kırmızı Işık Yanıp Sönüyor",
+      "aciklama": "Eşanjör koruması devreye girdi"
+    }
+  ],
+  "ham_icerik": "Yeşil ve Sarı Işık Yanmıyor, Kırmızı Işık Yanıp Sönüyor ise; Ateşleme Hatası Yeşil Işık ve Sarı Işık Yanmıyor, Kırmızı Işık Yanıyor ise; Aşırı ısınma Yeşil Işık Yanıp Sönüyor, Sarı Işık ve Kırmızı Işık Yanmıyor ise; Hava akışı problemi Yeşil Işık ve Kırmızı Işık Yanmıyor, Sarı Işık Yanıp Sönüyor ise; Düşük su basıncı Yeşil Işık Yanmıyor, Sarı Işık Yanıyor ve Kırmızı Işık Yanıp Sönüyor ise; Kalorifer sensörü hatası Yeşil Işık Yanıyor, Sarı Işık Yanıp Sönüyor ve Kırmızı Işık Yanmıyor ise; Sıcak su sensörü hatası Yeşil Işık Yanmıyor, Sarı ve Kırmızı Işık Yanıp Sönüyor ise; Eşanjör koruması devreye girdi",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:39Z"
+  }
 }

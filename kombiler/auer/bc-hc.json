@@ -2,48 +2,61 @@
   "marka": "AUER",
   "model": "BC / HC",
   "slug": "bc-hc",
-  "ariza_kodu_sayisi": 10,
+  "ariza_kodu_sayisi": 12,
   "ariza_kodlari": [
     {
       "kod": "E01",
-      "aciklama": "Ateşleme"
+      "aciklama": "Ateşleme Hatası"
     },
     {
       "kod": "E02",
-      "aciklama": "Aşırı"
+      "aciklama": "Aşırı Isınma"
     },
     {
       "kod": "E03",
-      "aciklama": "Prosestat hatası F05"
+      "aciklama": "Prosestat hatası"
     },
     {
       "kod": "F05",
-      "aciklama": "Kalorifer"
+      "aciklama": "Kalorifer NTC hatası"
     },
     {
       "kod": "F06",
-      "aciklama": "Kullanım suyu"
+      "aciklama": "Kullanım suyu NTC hatası"
     },
     {
       "kod": "E10",
-      "aciklama": "Düşük su basıncı E25"
+      "aciklama": "Düşük su basıncı"
     },
     {
       "kod": "E25",
-      "aciklama": "Yüksek sıcaklık E35"
+      "aciklama": "Yüksek sıcaklık"
     },
     {
       "kod": "E35",
-      "aciklama": "Alev kaybı E80"
+      "aciklama": "Alev kaybı"
     },
     {
       "kod": "E80",
-      "aciklama": "Anakart arızalı olabilir E97"
+      "aciklama": "Anakart arızalı olabilir"
     },
     {
       "kod": "E97",
-      "aciklama": "Düşük voltaj E98, E99"
+      "aciklama": "Düşük voltaj"
+    },
+    {
+      "kod": "E98",
+      "aciklama": "Anakart arızalı olabilir"
+    },
+    {
+      "kod": "E99",
+      "aciklama": "Anakart arızalı olabilir"
     }
   ],
-  "ham_icerik": "E01 Arıza kodu : Ateşleme Hatası E02 Arıza Kodu : Aşırı Isınma E03 Arıza Kodu : Prosestat hatası F05 Arıza Kodu : Kalorifer NTC hatası F06 Arıza Kodu : Kullanım suyu NTC hatası E10 Arıza Kodu : Düşük su basıncı E25 Arıza Kodu : Yüksek sıcaklık E35 Arıza Kodu : Alev kaybı E80 Arıza Kodu : Anakart arızalı olabilir E97 Arıza Kodu : Düşük voltaj E98, E99 Arıza Kodları : Anakart arızalı olabilir"
+  "ham_icerik": "E01 Arıza kodu : Ateşleme Hatası E02 Arıza Kodu : Aşırı Isınma E03 Arıza Kodu : Prosestat hatası F05 Arıza Kodu : Kalorifer NTC hatası F06 Arıza Kodu : Kullanım suyu NTC hatası E10 Arıza Kodu : Düşük su basıncı E25 Arıza Kodu : Yüksek sıcaklık E35 Arıza Kodu : Alev kaybı E80 Arıza Kodu : Anakart arızalı olabilir E97 Arıza Kodu : Düşük voltaj E98, E99 Arıza Kodları : Anakart arızalı olabilir",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:05Z"
+  }
 }

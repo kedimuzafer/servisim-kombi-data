@@ -2,7 +2,61 @@
   "marka": "DEMİRDÖKÜM",
   "model": "Adonis",
   "slug": "adonis",
-  "ariza_kodu_sayisi": 0,
-  "ariza_kodlari": [],
-  "ham_icerik": "F01 Hata Kodu : Aşırı Isınma F02 Hata Kodu : Sıcak su NTC Hatası F03 Hata Kodu : Tesisat gidiş suyu sensör arızası. F04 Hata Kodu : Ateşleme ve iyonizasyon hatası F05 Hata Kodu : Baca Emniyeti Devrede F06 Hata Kodu : Tesisat dönüş suyu sensör arızası. F07 Hata Kodu : Kombi gaz valfi arızası F08 Hata Kodu : Kalorifer gidiş sensöründe aşırı ısınma hatası. F10 Hata Kodu : Tesisat su basınç problemi. F11 Hata Kodu : Sirkülasyon problemi. F12 Hata Kodu : Şebeke voltajı düşük F13 Hata Kodu : Tesisat devresi sensörlerinde sıcaklık farkı."
+  "ariza_kodu_sayisi": 12,
+  "ariza_kodlari": [
+    {
+      "kod": "F01",
+      "aciklama": "Aşırı Isınma"
+    },
+    {
+      "kod": "F02",
+      "aciklama": "Sıcak su NTC Hatası"
+    },
+    {
+      "kod": "F03",
+      "aciklama": "Tesisat gidiş suyu sensör arızası"
+    },
+    {
+      "kod": "F04",
+      "aciklama": "Ateşleme ve iyonizasyon hatası"
+    },
+    {
+      "kod": "F05",
+      "aciklama": "Baca Emniyeti Devrede"
+    },
+    {
+      "kod": "F06",
+      "aciklama": "Tesisat dönüş suyu sensör arızası"
+    },
+    {
+      "kod": "F07",
+      "aciklama": "Kombi gaz valfi arızası"
+    },
+    {
+      "kod": "F08",
+      "aciklama": "Kalorifer gidiş sensöründe aşırı ısınma hatası"
+    },
+    {
+      "kod": "F10",
+      "aciklama": "Tesisat su basınç problemi"
+    },
+    {
+      "kod": "F11",
+      "aciklama": "Sirkülasyon problemi"
+    },
+    {
+      "kod": "F12",
+      "aciklama": "Şebeke voltajı düşük"
+    },
+    {
+      "kod": "F13",
+      "aciklama": "Tesisat devresi sensörlerinde sıcaklık farkı"
+    }
+  ],
+  "ham_icerik": "F01 Hata Kodu : Aşırı Isınma F02 Hata Kodu : Sıcak su NTC Hatası F03 Hata Kodu : Tesisat gidiş suyu sensör arızası. F04 Hata Kodu : Ateşleme ve iyonizasyon hatası F05 Hata Kodu : Baca Emniyeti Devrede F06 Hata Kodu : Tesisat dönüş suyu sensör arızası. F07 Hata Kodu : Kombi gaz valfi arızası F08 Hata Kodu : Kalorifer gidiş sensöründe aşırı ısınma hatası. F10 Hata Kodu : Tesisat su basınç problemi. F11 Hata Kodu : Sirkülasyon problemi. F12 Hata Kodu : Şebeke voltajı düşük F13 Hata Kodu : Tesisat devresi sensörlerinde sıcaklık farkı.",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:24Z"
+  }
 }

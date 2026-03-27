@@ -2,7 +2,29 @@
   "marka": "Şofbenler",
   "model": "Daxom",
   "slug": "daxom",
-  "ariza_kodu_sayisi": 0,
-  "ariza_kodlari": [],
-  "ham_icerik": "DAXOM Şofben E0 Hatası : Su giriş sensör Arızası DAXOM Şofben E1 Hatası : Ateşleme Arızası DAXOM Şofben E4 Hatası : Fan yada Prosestad Arızası DAXOM Şofben E6 Hatası : NTC Arızası"
+  "ariza_kodu_sayisi": 4,
+  "ariza_kodlari": [
+    {
+      "kod": "E0",
+      "aciklama": "Su giriş sensör Arızası"
+    },
+    {
+      "kod": "E1",
+      "aciklama": "Ateşleme Arızası"
+    },
+    {
+      "kod": "E4",
+      "aciklama": "Fan yada Prosestad Arızası"
+    },
+    {
+      "kod": "E6",
+      "aciklama": "NTC Arızası"
+    }
+  ],
+  "ham_icerik": "DAXOM Şofben E0 Hatası : Su giriş sensör Arızası DAXOM Şofben E1 Hatası : Ateşleme Arızası DAXOM Şofben E4 Hatası : Fan yada Prosestad Arızası DAXOM Şofben E6 Hatası : NTC Arızası",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:50Z"
+  }
 }

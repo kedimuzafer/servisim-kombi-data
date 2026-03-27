@@ -2,7 +2,41 @@
   "marka": "PROTHERM",
   "model": "Panther",
   "slug": "panther",
-  "ariza_kodu_sayisi": 0,
-  "ariza_kodlari": [],
-  "ham_icerik": "F0 Hata Kodu : Düşük su basınç problemi F1 Hata Kodu : Ateşleme arızası. F2 Hata Kodu : Kalorifer gidiş suyu sensör arızası. F3 Hata Kodu : Aşırı ısınma problemi. F4 Hata Kodu : Sıcak su sensör arızası. F5 Hata Kodu : Dış hava sensör arızası. F7 Hata Kodu : Kart Hatası yada Su Basınç Hatası"
+  "ariza_kodu_sayisi": 7,
+  "ariza_kodlari": [
+    {
+      "kod": "F0",
+      "aciklama": "Düşük su basınç problemi"
+    },
+    {
+      "kod": "F1",
+      "aciklama": "Ateşleme arızası"
+    },
+    {
+      "kod": "F2",
+      "aciklama": "Kalorifer gidiş suyu sensör arızası"
+    },
+    {
+      "kod": "F3",
+      "aciklama": "Aşırı ısınma problemi"
+    },
+    {
+      "kod": "F4",
+      "aciklama": "Sıcak su sensör arızası"
+    },
+    {
+      "kod": "F5",
+      "aciklama": "Dış hava sensör arızası"
+    },
+    {
+      "kod": "F7",
+      "aciklama": "Kart Hatası yada Su Basınç Hatası"
+    }
+  ],
+  "ham_icerik": "F0 Hata Kodu : Düşük su basınç problemi F1 Hata Kodu : Ateşleme arızası. F2 Hata Kodu : Kalorifer gidiş suyu sensör arızası. F3 Hata Kodu : Aşırı ısınma problemi. F4 Hata Kodu : Sıcak su sensör arızası. F5 Hata Kodu : Dış hava sensör arızası. F7 Hata Kodu : Kart Hatası yada Su Basınç Hatası",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:46Z"
+  }
 }

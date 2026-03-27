@@ -6,32 +6,37 @@
   "ariza_kodlari": [
     {
       "kod": "A01",
-      "aciklama": "Başarısız"
+      "aciklama": "Başarısız Ateşleme Problemi"
     },
     {
       "kod": "A02",
-      "aciklama": "Aşırı"
+      "aciklama": "Aşırı Isınma Sorunu"
     },
     {
       "kod": "A03",
-      "aciklama": "Baca"
+      "aciklama": "Baca Sensör Sorunu"
     },
     {
       "kod": "A05",
-      "aciklama": "Kalorifer"
+      "aciklama": "Kalorifer Sensörü Arızası"
     },
     {
       "kod": "A06",
-      "aciklama": "Sıcak"
+      "aciklama": "Sıcak Su Sensör Arızası"
     },
     {
       "kod": "E10",
-      "aciklama": "Düşük"
+      "aciklama": "Düşük Basınç Uyarısı"
     },
     {
       "kod": "E26",
-      "aciklama": "Aşırı"
+      "aciklama": "Aşırı Isınma Problemi"
     }
   ],
-  "ham_icerik": "Altus A01 Arıza Kodu : Başarısız Ateşleme Problemi Altus A02 Arıza Kodu : Aşırı Isınma Sorunu Altus A03 Arıza Kodu : Baca Sensör Sorunu Altus A05 Arıza Kodu : Kalorifer Sensörü Arızası Altus A06 Arıza Kodu : Sıcak Su Sensör Arızası Altus E10 Arıza Kodu : Düşük Basınç Uyarısı Altus E26 Arıza Kodu : Aşırı Isınma Problemi"
+  "ham_icerik": "Altus A01 Arıza Kodu : Başarısız Ateşleme Problemi Altus A02 Arıza Kodu : Aşırı Isınma Sorunu Altus A03 Arıza Kodu : Baca Sensör Sorunu Altus A05 Arıza Kodu : Kalorifer Sensörü Arızası Altus A06 Arıza Kodu : Sıcak Su Sensör Arızası Altus E10 Arıza Kodu : Düşük Basınç Uyarısı Altus E26 Arıza Kodu : Aşırı Isınma Problemi",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:01Z"
+  }
 }

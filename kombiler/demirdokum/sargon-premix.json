@@ -2,7 +2,61 @@
   "marka": "DEMİRDÖKÜM",
   "model": "Sargon Premix",
   "slug": "sargon-premix",
-  "ariza_kodu_sayisi": 0,
-  "ariza_kodlari": [],
-  "ham_icerik": "Sargon Premix F0 Hata Kodu : Su Basıncı Hatası Sargon Premix F1 Hata Kodu : Aşırı Isınma Sargon Premix F2 Hata Kodu : Kullanım Suyu Sensör Hatası Sargon Premix F3 Hata Kodu : Kalorifer Sensör Hatası Sargon Premix F4 Hata Kodu : Ateşleme Hatası Sargon Premix F5 Hata Kodu : Hava Akış Hatası Sargon Premix F6 Hata Kodu : Dış Hava Sensör Hatası Sargon Premix F7 Hata Kodu : Fan geri besleme problemi. Sargon Premix F8 Hata Kodu : Fan dönüş hızında problem. Sargon Premix F9 Hata Kodu : Fan durması gerekirken durmuyor. Sargon Premix OC Hata Kodu : Hata Kodu Değildir Sargon Premix CC Hata Kodu : Hata Kodu Değildir"
+  "ariza_kodu_sayisi": 12,
+  "ariza_kodlari": [
+    {
+      "kod": "F0",
+      "aciklama": "Su Basıncı Hatası"
+    },
+    {
+      "kod": "F1",
+      "aciklama": "Aşırı Isınma"
+    },
+    {
+      "kod": "F2",
+      "aciklama": "Kullanım Suyu Sensör Hatası"
+    },
+    {
+      "kod": "F3",
+      "aciklama": "Kalorifer Sensör Hatası"
+    },
+    {
+      "kod": "F4",
+      "aciklama": "Ateşleme Hatası"
+    },
+    {
+      "kod": "F5",
+      "aciklama": "Hava Akış Hatası"
+    },
+    {
+      "kod": "F6",
+      "aciklama": "Dış Hava Sensör Hatası"
+    },
+    {
+      "kod": "F7",
+      "aciklama": "Fan geri besleme problemi"
+    },
+    {
+      "kod": "F8",
+      "aciklama": "Fan dönüş hızında problem"
+    },
+    {
+      "kod": "F9",
+      "aciklama": "Fan durması gerekirken durmuyor"
+    },
+    {
+      "kod": "OC",
+      "aciklama": "Hata Kodu Değildir"
+    },
+    {
+      "kod": "CC",
+      "aciklama": "Hata Kodu Değildir"
+    }
+  ],
+  "ham_icerik": "Sargon Premix F0 Hata Kodu : Su Basıncı Hatası Sargon Premix F1 Hata Kodu : Aşırı Isınma Sargon Premix F2 Hata Kodu : Kullanım Suyu Sensör Hatası Sargon Premix F3 Hata Kodu : Kalorifer Sensör Hatası Sargon Premix F4 Hata Kodu : Ateşleme Hatası Sargon Premix F5 Hata Kodu : Hava Akış Hatası Sargon Premix F6 Hata Kodu : Dış Hava Sensör Hatası Sargon Premix F7 Hata Kodu : Fan geri besleme problemi. Sargon Premix F8 Hata Kodu : Fan dönüş hızında problem. Sargon Premix F9 Hata Kodu : Fan durması gerekirken durmuyor. Sargon Premix OC Hata Kodu : Hata Kodu Değildir Sargon Premix CC Hata Kodu : Hata Kodu Değildir",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:29Z"
+  }
 }

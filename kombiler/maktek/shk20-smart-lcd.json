@@ -2,7 +2,33 @@
   "marka": "MAKTEK",
   "model": "SHK20 SMART LCD",
   "slug": "shk20-smart-lcd",
-  "ariza_kodu_sayisi": 0,
-  "ariza_kodlari": [],
-  "ham_icerik": "E01 Hata Kodu : Alev oluşmaması, yanıltıcı alev E02 Hata Kodu : Limit Termostat hatası E04 Hata Kodu : Düşük su basıncı E06 / E12 Hata Kodu : Kullanım suyu sensör hatası E05 Hata Kodu : Kalorifer sensör hatası"
+  "ariza_kodu_sayisi": 5,
+  "ariza_kodlari": [
+    {
+      "kod": "E01",
+      "aciklama": "Alev oluşmaması, yanıltıcı alev"
+    },
+    {
+      "kod": "E02",
+      "aciklama": "Limit Termostat hatası"
+    },
+    {
+      "kod": "E04",
+      "aciklama": "Düşük su basıncı"
+    },
+    {
+      "kod": "E06 / E12",
+      "aciklama": "Kullanım suyu sensör hatası"
+    },
+    {
+      "kod": "E05",
+      "aciklama": "Kalorifer sensör hatası"
+    }
+  ],
+  "ham_icerik": "E01 Hata Kodu : Alev oluşmaması, yanıltıcı alev E02 Hata Kodu : Limit Termostat hatası E04 Hata Kodu : Düşük su basıncı E06 / E12 Hata Kodu : Kullanım suyu sensör hatası E05 Hata Kodu : Kalorifer sensör hatası",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:44Z"
+  }
 }

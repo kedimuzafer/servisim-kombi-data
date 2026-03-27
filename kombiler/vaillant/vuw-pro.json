@@ -2,7 +2,73 @@
   "marka": "VAILLANT",
   "model": "Vuw Pro",
   "slug": "vuw-pro",
-  "ariza_kodu_sayisi": 0,
-  "ariza_kodlari": [],
-  "ham_icerik": "1 Nolu LED Yanıp Sönüyor ise : Bu durumda aşırı ısınmaya karşı kombi kendini kapatmış demektir. Bu durumda kombinin altında bulunan kalorifer tesisat vanalarına bakın. Vanalar kapalı şekilde ise mutlaka açın. Kalorifer vanaları kapalı ise mutlaka açın. Düzelmiyor ise kombi eşanjöründe hava sıkışmış olabilir. Emniyet NTC sensörü, anakart veya pompada sorun olabilir. 1 Nolu LED Yanmıyor ise : Bu durumda şalterleri kontrol ediniz. Ana şalter ve kombi yanında bulunan şalter açık olmalıdır. Kablo bağlantısında, anakartta, trafo bağlantılarında sorun olabilir. 2 Nolu LED Yanıyor ise : Bu durumda kombi sıcak su talebinde çalışıyordur. Kombide sorun yok demektir. Ancak bazı durumlarda sıcak su musluğunu açtığınızda led yanıyor ve sıcak su gelmiyor olabilir. Muhtemelen kombi 3 yollu vana sisteminde arıza vardır. 2 Nolu LED Yanmıyor ise :Sıcak su musluğunu açtığınızda 2 nolu led yanmıyorsa, ve sıcak su alamıyorsanız, muhtemelen su akış türbini arızalıdır. 3 Nolu LED Yanıyor ise : Bu durumda kombi kış konumunda çalışıyordur. Kombide sorun yok demektir. Ancak bazı durumlarda 3 nolu led yanmasına rağmen kalorifer petekleriniz ısınmayabilir. Kombi 3 yollu vana sisteminde arıza olabilir. Ayrıca tesisat tıkanıklığıda meydana gelmiş olabilir. 3 Nolu LED Yanmıyor ise :Cihazın kış konumunda olup olmadığını kontrol ediniz. Oda termostatı takılıysa oda termostatından cihaza istek var mı kontrol ediniz. Sorun devam etmekte ise bu durumda elektronik kartta sorun olabilmektedir. 4 Nolu LED Yanıp Sönüyor ise :Bu arıza durumunda cihaz atık gaz denemesi yapıyordur. Bacalı kombilerde baca çekişi olmayabilir, hermetik kombilerde prosestat kapanmıyor olabilir. Anakart, Fan veya prosestat arızalı olabilir. Fan aşırı kirli olabilir. 4 Nolu LED Yanmıyor ise :Bu arıza durumu cihazın çeşidine bağlı değişir. Bacalı kombilerde; baca tıkalı olabilir veya çekmiyor olabilir ya da baca sensöründe sorun olabilir. Hermetik kombilerde ise; fan, anakart ya da prosestat arızalı olabilir. Hava akım borusu yerinden çıkmış olabilir. 5 Nolu LED Yanıp Sönüyor ise :Kombide bulunan primer eşanjörde hava olabilir, gaz ayarları düşük olabilir, kombinin su basınç seviyesi düşük olabilir, kontrol ediniz. Sensörlerde sorun oluşmuş, pislik tutucu filtre tıkanmış ya da pompa devir düşürüyor veya yanmış olabilir. 5 Nolu LED Yanmıyor ise :Gaz valfi kumanda edilemiyor ve bu sebeple anakart arızası mevcut. 6 Nolu LED Yanıp Sönüyor ise :Tesisat gidiş-dönüş sensöründe sorun olabilir, bağlantılarda kopma veya kısa devre olabilir. 6 Nolu LED Yanmıyor ise :Cihaz ateşleme yapmıyor olabilir. Daireye ve kombiye gaz geldiğinden emin olun. Gaz valfi, iyonizasyon-ateşleme elektrodunda, elektronik kartta sorun olabilir. 7 Nolu LED Yanıp Sönüyor ise :Cihazda bulunan mikro işlemcide sorun oluştuğunu bildirmektedir. Elektronik kart arızası olabilir. 7 Nolu LED Yanıyor ise :Kombi 3 ateşleme denemesi yapmasına karşın alev almıyor demektir. Bu durumda gaz valfinde ya da elektronik kartta sorun olabilir. 7 Nolu Led Yanmıyor ise : Ateşleme sorunu olarak bilinir."
+  "ariza_kodu_sayisi": 15,
+  "ariza_kodlari": [
+    {
+      "kod": "1 Nolu LED Yanıp Sönüyor",
+      "aciklama": "Aşırı ısınmaya karşı kombi kendini kapatmış demektir. Kalorifer tesisat vanaları kapalı ise mutlaka açın. Düzelmiyor ise kombi eşanjöründe hava sıkışmış olabilir. Emniyet NTC sensörü, anakart veya pompada sorun olabilir."
+    },
+    {
+      "kod": "1 Nolu LED Yanmıyor",
+      "aciklama": "Şalterleri kontrol ediniz. Ana şalter ve kombi yanında bulunan şalter açık olmalıdır. Kablo bağlantısında, anakartta, trafo bağlantılarında sorun olabilir."
+    },
+    {
+      "kod": "2 Nolu LED Yanıyor",
+      "aciklama": "Kombi sıcak su talebinde çalışıyordur. Kombide sorun yok demektir. Ancak bazı durumlarda sıcak su musluğunu açtığınızda led yanıyor ve sıcak su gelmiyor olabilir. Muhtemelen kombi 3 yollu vana sisteminde arıza vardır."
+    },
+    {
+      "kod": "2 Nolu LED Yanmıyor",
+      "aciklama": "Sıcak su musluğunu açtığınızda 2 nolu led yanmıyorsa, ve sıcak su alamıyorsanız, muhtemelen su akış türbini arızalıdır."
+    },
+    {
+      "kod": "3 Nolu LED Yanıyor",
+      "aciklama": "Kombi kış konumunda çalışıyordur. Kombide sorun yok demektir. Ancak bazı durumlarda 3 nolu led yanmasına rağmen kalorifer petekleriniz ısınmayabilir. Kombi 3 yollu vana sisteminde arıza olabilir. Ayrıca tesisat tıkanıklığıda meydana gelmiş olabilir."
+    },
+    {
+      "kod": "3 Nolu LED Yanmıyor",
+      "aciklama": "Cihazın kış konumunda olup olmadığını kontrol ediniz. Oda termostatı takılıysa oda termostatından cihaza istek var mı kontrol ediniz. Sorun devam etmekte ise bu durumda elektronik kartta sorun olabilmektedir."
+    },
+    {
+      "kod": "4 Nolu LED Yanıp Sönüyor",
+      "aciklama": "Bu arıza durumunda cihaz atık gaz denemesi yapıyordur. Bacalı kombilerde baca çekişi olmayabilir, hermetik kombilerde prosestat kapanmıyor olabilir. Anakart, Fan veya prosestat arızalı olabilir. Fan aşırı kirli olabilir."
+    },
+    {
+      "kod": "4 Nolu LED Yanmıyor",
+      "aciklama": "Bu arıza durumu cihazın çeşidine bağlı değişir. Bacalı kombilerde; baca tıkalı olabilir veya çekmiyor olabilir ya da baca sensöründe sorun olabilir. Hermetik kombilerde ise; fan, anakart ya da prosestat arızalı olabilir. Hava akım borusu yerinden çıkmış olabilir."
+    },
+    {
+      "kod": "5 Nolu LED Yanıp Sönüyor",
+      "aciklama": "Kombide bulunan primer eşanjörde hava olabilir, gaz ayarları düşük olabilir, kombinin su basınç seviyesi düşük olabilir, kontrol ediniz. Sensörlerde sorun oluşmuş, pislik tutucu filtre tıkanmış ya da pompa devir düşürüyor veya yanmış olabilir."
+    },
+    {
+      "kod": "5 Nolu LED Yanmıyor",
+      "aciklama": "Gaz valfi kumanda edilemiyor ve bu sebeple anakart arızası mevcut."
+    },
+    {
+      "kod": "6 Nolu LED Yanıp Sönüyor",
+      "aciklama": "Tesisat gidiş-dönüş sensöründe sorun olabilir, bağlantılarda kopma veya kısa devre olabilir."
+    },
+    {
+      "kod": "6 Nolu LED Yanmıyor",
+      "aciklama": "Cihaz ateşleme yapmıyor olabilir. Daireye ve kombiye gaz geldiğinden emin olun. Gaz valfi, iyonizasyon-ateşleme elektrodunda, elektronik kartta sorun olabilir."
+    },
+    {
+      "kod": "7 Nolu LED Yanıp Sönüyor",
+      "aciklama": "Cihazda bulunan mikro işlemcide sorun oluştuğunu bildirmektedir. Elektronik kart arızası olabilir."
+    },
+    {
+      "kod": "7 Nolu LED Yanıyor",
+      "aciklama": "Kombi 3 ateşleme denemesi yapmasına karşın alev almıyor demektir. Bu durumda gaz valfinde ya da elektronik kartta sorun olabilir."
+    },
+    {
+      "kod": "7 Nolu Led Yanmıyor",
+      "aciklama": "Ateşleme sorunu olarak bilinir."
+    }
+  ],
+  "ham_icerik": "1 Nolu LED Yanıp Sönüyor ise : Bu durumda aşırı ısınmaya karşı kombi kendini kapatmış demektir. Bu durumda kombinin altında bulunan kalorifer tesisat vanalarına bakın. Vanalar kapalı şekilde ise mutlaka açın. Kalorifer vanaları kapalı ise mutlaka açın. Düzelmiyor ise kombi eşanjöründe hava sıkışmış olabilir. Emniyet NTC sensörü, anakart veya pompada sorun olabilir. 1 Nolu LED Yanmıyor ise : Bu durumda şalterleri kontrol ediniz. Ana şalter ve kombi yanında bulunan şalter açık olmalıdır. Kablo bağlantısında, anakartta, trafo bağlantılarında sorun olabilir. 2 Nolu LED Yanıyor ise : Bu durumda kombi sıcak su talebinde çalışıyordur. Kombide sorun yok demektir. Ancak bazı durumlarda sıcak su musluğunu açtığınızda led yanıyor ve sıcak su gelmiyor olabilir. Muhtemelen kombi 3 yollu vana sisteminde arıza vardır. 2 Nolu LED Yanmıyor ise :Sıcak su musluğunu açtığınızda 2 nolu led yanmıyorsa, ve sıcak su alamıyorsanız, muhtemelen su akış türbini arızalıdır. 3 Nolu LED Yanıyor ise : Bu durumda kombi kış konumunda çalışıyordur. Kombide sorun yok demektir. Ancak bazı durumlarda 3 nolu led yanmasına rağmen kalorifer petekleriniz ısınmayabilir. Kombi 3 yollu vana sisteminde arıza olabilir. Ayrıca tesisat tıkanıklığıda meydana gelmiş olabilir. 3 Nolu LED Yanmıyor ise :Cihazın kış konumunda olup olmadığını kontrol ediniz. Oda termostatı takılıysa oda termostatından cihaza istek var mı kontrol ediniz. Sorun devam etmekte ise bu durumda elektronik kartta sorun olabilmektedir. 4 Nolu LED Yanıp Sönüyor ise :Bu arıza durumunda cihaz atık gaz denemesi yapıyordur. Bacalı kombilerde baca çekişi olmayabilir, hermetik kombilerde prosestat kapanmıyor olabilir. Anakart, Fan veya prosestat arızalı olabilir. Fan aşırı kirli olabilir. 4 Nolu LED Yanmıyor ise :Bu arıza durumu cihazın çeşidine bağlı değişir. Bacalı kombilerde; baca tıkalı olabilir veya çekmiyor olabilir ya da baca sensöründe sorun olabilir. Hermetik kombilerde ise; fan, anakart ya da prosestat arızalı olabilir. Hava akım borusu yerinden çıkmış olabilir. 5 Nolu LED Yanıp Sönüyor ise :Kombide bulunan primer eşanjörde hava olabilir, gaz ayarları düşük olabilir, kombinin su basınç seviyesi düşük olabilir, kontrol ediniz. Sensörlerde sorun oluşmuş, pislik tutucu filtre tıkanmış ya da pompa devir düşürüyor veya yanmış olabilir. 5 Nolu LED Yanmıyor ise :Gaz valfi kumanda edilemiyor ve bu sebeple anakart arızası mevcut. 6 Nolu LED Yanıp Sönüyor ise :Tesisat gidiş-dönüş sensöründe sorun olabilir, bağlantılarda kopma veya kısa devre olabilir. 6 Nolu LED Yanmıyor ise :Cihaz ateşleme yapmıyor olabilir. Daireye ve kombiye gaz geldiğinden emin olun. Gaz valfi, iyonizasyon-ateşleme elektrodunda, elektronik kartta sorun olabilir. 7 Nolu LED Yanıp Sönüyor ise :Cihazda bulunan mikro işlemcide sorun oluştuğunu bildirmektedir. Elektronik kart arızası olabilir. 7 Nolu LED Yanıyor ise :Kombi 3 ateşleme denemesi yapmasına karşın alev almıyor demektir. Bu durumda gaz valfinde ya da elektronik kartta sorun olabilir. 7 Nolu Led Yanmıyor ise : Ateşleme sorunu olarak bilinir.",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:59Z"
+  }
 }

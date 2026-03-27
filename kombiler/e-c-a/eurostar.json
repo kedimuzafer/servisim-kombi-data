@@ -2,7 +2,61 @@
   "marka": "E.C.A.",
   "model": "Eurostar",
   "slug": "eurostar",
-  "ariza_kodu_sayisi": 0,
-  "ariza_kodlari": [],
-  "ham_icerik": "A3 Hata Kodu : Bacalı model Baca Sensör Arızası A4 Hata Kodu : Bacalı model Baca Sensör Uyarısı A7 Hata Kodu : Kullanım Suyu NTC Sensör Sorunu E9 Hata Kodu : Aşırı Isınma Uyarısı AC Hata Kodu : Dış Hava Sensör Hatası C1 Hata Kodu : Hava Prosestat Hatası. Kontak açık C4 Hata Kodu : Hava Prosestat Hatası. Kontak açılmadı. C6 Hata Kodu : Hava Prosestat Hatası. Kontak kapatmadı. CC Hata Kodu : Dış hava sıcaklık sensöründe (NTC) kesinti EA Hata Kodu : Ateşleme Sorunu E0 Hata Kodu : Anakart Arızası F7 – FA Hata Kodu : Yanlış iyonizasyon sinyali sorunu"
+  "ariza_kodu_sayisi": 12,
+  "ariza_kodlari": [
+    {
+      "kod": "A3",
+      "aciklama": "Bacalı model Baca Sensör Arızası"
+    },
+    {
+      "kod": "A4",
+      "aciklama": "Bacalı model Baca Sensör Uyarısı"
+    },
+    {
+      "kod": "A7",
+      "aciklama": "Kullanım Suyu NTC Sensör Sorunu"
+    },
+    {
+      "kod": "E9",
+      "aciklama": "Aşırı Isınma Uyarısı"
+    },
+    {
+      "kod": "AC",
+      "aciklama": "Dış Hava Sensör Hatası"
+    },
+    {
+      "kod": "C1",
+      "aciklama": "Hava Prosestat Hatası. Kontak açık"
+    },
+    {
+      "kod": "C4",
+      "aciklama": "Hava Prosestat Hatası. Kontak açılmadı."
+    },
+    {
+      "kod": "C6",
+      "aciklama": "Hava Prosestat Hatası. Kontak kapatmadı."
+    },
+    {
+      "kod": "CC",
+      "aciklama": "Dış hava sıcaklık sensöründe (NTC) kesinti"
+    },
+    {
+      "kod": "EA",
+      "aciklama": "Ateşleme Sorunu"
+    },
+    {
+      "kod": "E0",
+      "aciklama": "Anakart Arızası"
+    },
+    {
+      "kod": "F7 – FA",
+      "aciklama": "Yanlış iyonizasyon sinyali sorunu"
+    }
+  ],
+  "ham_icerik": "A3 Hata Kodu : Bacalı model Baca Sensör Arızası A4 Hata Kodu : Bacalı model Baca Sensör Uyarısı A7 Hata Kodu : Kullanım Suyu NTC Sensör Sorunu E9 Hata Kodu : Aşırı Isınma Uyarısı AC Hata Kodu : Dış Hava Sensör Hatası C1 Hata Kodu : Hava Prosestat Hatası. Kontak açık C4 Hata Kodu : Hava Prosestat Hatası. Kontak açılmadı. C6 Hata Kodu : Hava Prosestat Hatası. Kontak kapatmadı. CC Hata Kodu : Dış hava sıcaklık sensöründe (NTC) kesinti EA Hata Kodu : Ateşleme Sorunu E0 Hata Kodu : Anakart Arızası F7 – FA Hata Kodu : Yanlış iyonizasyon sinyali sorunu",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:34Z"
+  }
 }

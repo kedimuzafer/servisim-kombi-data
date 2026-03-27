@@ -2,36 +2,73 @@
   "marka": "VAILLANT",
   "model": "EcoFIT Start",
   "slug": "ecofit-start",
-  "ariza_kodu_sayisi": 7,
+  "ariza_kodu_sayisi": 15,
   "ariza_kodlari": [
     {
       "kod": "F01",
-      "aciklama": "Aşırı"
+      "aciklama": "Aşırı Isınma Limit termostat veya aşırı ısınma termostatı, sirkülasyonu kesintiye uğratıyor. Isı eşanjöründeki atık gaz sıcaklık sensörü arızalı."
+    },
+    {
+      "kod": "F02",
+      "aciklama": "NTC arızası (sıcak su) Sıcak su sıcaklığı izin verilen aralığın dışında."
+    },
+    {
+      "kod": "F03",
+      "aciklama": "NTC arızası (gidiş devresi) Kablo bağlantıları arızalı/hatalı."
+    },
+    {
+      "kod": "F04",
+      "aciklama": "Ateşleme arızası Gaz ayarları hatalı. Yoğuşma gideri tıkalı olabilir."
+    },
+    {
+      "kod": "F05",
+      "aciklama": "Presostat hatalı 25 saniye boyunca hava sirkülasyonu gerçekleşmiyor."
+    },
+    {
+      "kod": "F06",
+      "aciklama": "NTC arızası (dönüş devresi) Kablo bağlantıları arızalı/hatalı."
+    },
+    {
+      "kod": "F07",
+      "aciklama": "Gaz vanası hatalı Kumanda arızası."
     },
     {
       "kod": "F08",
-      "aciklama": "NTC sensörü (dönüş devresi) aşırı ısınmışDönüş devresi sıcaklığı çok yüksek"
+      "aciklama": "NTC sensörü (dönüş devresi) aşırı ısınmış Dönüş devresi sıcaklığı çok yüksek."
     },
     {
       "kod": "F09",
-      "aciklama": "Hava"
+      "aciklama": "Hava Prosastat Hatası Presostat hatalı Presostat 15 saniye boyunca kapalı kaldığında (işletimde olmadığında), fandurur. Presostat yeniden açıldığında (işletimde olduğunda), normal çalışma konumu otomatik olarak başlatılır."
+    },
+    {
+      "kod": "F10",
+      "aciklama": "Tesisat basıncı doğru değil Isıtma devresi pompası bloke oluyor, ısıtma devresi pompası gücü az, üründe hava var, gidiş ve dönüş NTC karışmış."
     },
     {
       "kod": "F11",
-      "aciklama": "Aşırı"
+      "aciklama": "Aşırı Isınma Sıcak su sıcaklık genliği çok yüksek(ısıtma konumu) Isıtma devresi pompası bloke oldu, ısıtma devresi pompası gücü az, üründehava, tesisat basıncı çok düşük, çekvalf bloke olmuş/yanlış takılı."
     },
     {
       "kod": "F12",
-      "aciklama": "Düşük"
+      "aciklama": "Düşük Voltaj"
+    },
+    {
+      "kod": "F13",
+      "aciklama": "NTC sensörleri yanlış bağlanmış veya hiç bağlanmamış Gaz armatürü adım motoru bağlı değil, elektronik kart üzerindeki çoklu soket doğru olarak takılmamış, kablo demetinde kesinti, gaz armatürü adım motoru arızalı, elektronik arızalı."
     },
     {
       "kod": "F14",
-      "aciklama": "Yanlış"
+      "aciklama": "Yanlış Alev Ateşleme bloke oluyor Ateşleme sinyali önceden tanımlanan zaman aralığının 5 saniye dışında."
     },
     {
       "kod": "F15",
-      "aciklama": "Alev"
+      "aciklama": "Alev Yok Alev devre dışı, ateşleme bloke oluyor"
     }
   ],
-  "ham_icerik": "EcoFIT Start F01 Arıza Kodu : Aşırı Isınma F01 Aşırı ısınma Limit termostat veya aşırı ısınma termostatı, sirkülasyonu kesintiye uğratıyor.(RESET)Isı eşanjöründeki atık gaz sıcaklık sensörü arızalı. EcoFIT Start F02 Arıza Kodu : F02 NTC arızası (sıcak su) Sıcak su sıcaklığı izin verilen aralığın dışında. EcoFIT Start F03 Arıza Kodu : F03 NTC arızası (gidiş devresi) Kablo bağlantıları arızalı/hatalı. EcoFIT Start F04 Arıza Kodu : F04 Ateşleme arızası Gaz ayarları hatalı. (RESET) Yoğuşma gideri tıkalı olabilir EcoFIT Start F05 Arıza Kodu : F05 Presostat hatalı 25 saniye boyunca hava sirkülasyonu gerçekleşmiyor. EcoFIT Start F06 Arıza Kodu : F06 NTC arızası (dönüş devresi) Kablo bağlantıları arızalı/hatalı. EcoFIT Start F07 Arıza Kodu : F07 Gaz vanası hatalı Kumanda arızası (RESET) EcoFIT Start F08 Arıza Kodu : NTC sensörü (dönüş devresi) aşırı ısınmışDönüş devresi sıcaklığı çok yüksek. EcoFIT Start F09 Arıza Kodu : Hava Prosastat HatasıPresostat hatalı Presostat 15 saniye boyunca kapalı kaldığında (işletimde olmadığında), fandurur (arıza mesajı oluşturulur.). Presostat yeniden açıldığında (işletimdeolduğunda), normal çalışma konumu otomatik olarak başlatılır. EcoFIT Start F010 Arıza Kodu : F10 Tesisat basıncı doğru değil Isıtma devresi pompası bloke oluyor, ısıtma devresi pompası gücü az,üründe hava var, gidiş ve dönüş NTC karışmış. EcoFIT Start F11 Arıza Kodu : Aşırı IsınmaF11 Sıcak su sıcaklık genliği çok yüksek(ısıtma konumu)Isıtma devresi pompası bloke oldu, ısıtma devresi pompası gücü az, üründehava, tesisat basıncı çok düşük, çekvalf bloke olmuş/yanlış takılı. EcoFIT Start F12 Arıza Kodu : Düşük Voltaj EcoFIT Start F13 Arıza Kodu : NTC sensörleri yanlış bağlanmış veyahiç bağlanmamışGaz armatürü adım motoru bağlı değil, elektronik kart üzerindeki çoklu soketdoğru olarak takılmamış, kablo demetinde kesinti, gaz armatürü adım motoruarızalı, elektronik arızalı. EcoFIT Start F14 Arıza Kodu : Yanlış AlevF14 Ateşleme bloke oluyor Ateşleme sinyali önceden tanımlanan zaman aralığının 5 saniye dışında.(RESET) EcoFIT Start F15 Arıza Kodu : Alev YokF15 Alev devre dışı, ateşleme bloke oluyor"
+  "ham_icerik": "EcoFIT Start F01 Arıza Kodu : Aşırı Isınma F01 Aşırı ısınma Limit termostat veya aşırı ısınma termostatı, sirkülasyonu kesintiye uğratıyor.(RESET)Isı eşanjöründeki atık gaz sıcaklık sensörü arızalı. EcoFIT Start F02 Arıza Kodu : F02 NTC arızası (sıcak su) Sıcak su sıcaklığı izin verilen aralığın dışında. EcoFIT Start F03 Arıza Kodu : F03 NTC arızası (gidiş devresi) Kablo bağlantıları arızalı/hatalı. EcoFIT Start F04 Arıza Kodu : F04 Ateşleme arızası Gaz ayarları hatalı. (RESET) Yoğuşma gideri tıkalı olabilir EcoFIT Start F05 Arıza Kodu : F05 Presostat hatalı 25 saniye boyunca hava sirkülasyonu gerçekleşmiyor. EcoFIT Start F06 Arıza Kodu : F06 NTC arızası (dönüş devresi) Kablo bağlantıları arızalı/hatalı. EcoFIT Start F07 Arıza Kodu : F07 Gaz vanası hatalı Kumanda arızası (RESET) EcoFIT Start F08 Arıza Kodu : NTC sensörü (dönüş devresi) aşırı ısınmışDönüş devresi sıcaklığı çok yüksek. EcoFIT Start F09 Arıza Kodu : Hava Prosastat HatasıPresostat hatalı Presostat 15 saniye boyunca kapalı kaldığında (işletimde olmadığında), fandurur (arıza mesajı oluşturulur.). Presostat yeniden açıldığında (işletimdeolduğunda), normal çalışma konumu otomatik olarak başlatılır. EcoFIT Start F010 Arıza Kodu : F10 Tesisat basıncı doğru değil Isıtma devresi pompası bloke oluyor, ısıtma devresi pompası gücü az,üründe hava var, gidiş ve dönüş NTC karışmış. EcoFIT Start F11 Arıza Kodu : Aşırı IsınmaF11 Sıcak su sıcaklık genliği çok yüksek(ısıtma konumu)Isıtma devresi pompası bloke oldu, ısıtma devresi pompası gücü az, üründehava, tesisat basıncı çok düşük, çekvalf bloke olmuş/yanlış takılı. EcoFIT Start F12 Arıza Kodu : Düşük Voltaj EcoFIT Start F13 Arıza Kodu : NTC sensörleri yanlış bağlanmış veyahiç bağlanmamışGaz armatürü adım motoru bağlı değil, elektronik kart üzerindeki çoklu soketdoğru olarak takılmamış, kablo demetinde kesinti, gaz armatürü adım motoruarızalı, elektronik arızalı. EcoFIT Start F14 Arıza Kodu : Yanlış AlevF14 Ateşleme bloke oluyor Ateşleme sinyali önceden tanımlanan zaman aralığının 5 saniye dışında.(RESET) EcoFIT Start F15 Arıza Kodu : Alev YokF15 Alev devre dışı, ateşleme bloke oluyor",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:56Z"
+  }
 }

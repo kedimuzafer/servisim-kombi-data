@@ -2,7 +2,57 @@
   "marka": "E.C.A.",
   "model": "Confeo Plus",
   "slug": "confeo-plus",
-  "ariza_kodu_sayisi": 0,
-  "ariza_kodlari": [],
-  "ham_icerik": "01 Arızası : Aşırı Sıcaklık 04 Arızası : Alev Oluşamıyor 05 Arızası : Alev Kaybı Hatası 06 Arızası : Aşırı Isınma 11 Arızası : Yanlış Alev Sinyali 12 Arızası : Kalorifer Gidiş Suyu Sensör Hatası 14 Arızası : Kullanım Suyu Sensörü Hatası 20 Arızası : Gaz Valfi Devresi Arızası 24 Arızası : Atık Gaz Fan Hatası 32 Arızası : Voltaj Hatası 40 Arızası : Düşük Su Basıncı"
+  "ariza_kodu_sayisi": 11,
+  "ariza_kodlari": [
+    {
+      "kod": "01",
+      "aciklama": "Aşırı Sıcaklık"
+    },
+    {
+      "kod": "04",
+      "aciklama": "Alev Oluşamıyor"
+    },
+    {
+      "kod": "05",
+      "aciklama": "Alev Kaybı Hatası"
+    },
+    {
+      "kod": "06",
+      "aciklama": "Aşırı Isınma"
+    },
+    {
+      "kod": "11",
+      "aciklama": "Yanlış Alev Sinyali"
+    },
+    {
+      "kod": "12",
+      "aciklama": "Kalorifer Gidiş Suyu Sensör Hatası"
+    },
+    {
+      "kod": "14",
+      "aciklama": "Kullanım Suyu Sensörü Hatası"
+    },
+    {
+      "kod": "20",
+      "aciklama": "Gaz Valfi Devresi Arızası"
+    },
+    {
+      "kod": "24",
+      "aciklama": "Atık Gaz Fan Hatası"
+    },
+    {
+      "kod": "32",
+      "aciklama": "Voltaj Hatası"
+    },
+    {
+      "kod": "40",
+      "aciklama": "Düşük Su Basıncı"
+    }
+  ],
+  "ham_icerik": "01 Arızası : Aşırı Sıcaklık 04 Arızası : Alev Oluşamıyor 05 Arızası : Alev Kaybı Hatası 06 Arızası : Aşırı Isınma 11 Arızası : Yanlış Alev Sinyali 12 Arızası : Kalorifer Gidiş Suyu Sensör Hatası 14 Arızası : Kullanım Suyu Sensörü Hatası 20 Arızası : Gaz Valfi Devresi Arızası 24 Arızası : Atık Gaz Fan Hatası 32 Arızası : Voltaj Hatası 40 Arızası : Düşük Su Basıncı",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:33Z"
+  }
 }

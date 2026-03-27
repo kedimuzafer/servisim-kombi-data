@@ -2,16 +2,33 @@
   "marka": "Şofbenler",
   "model": "Süsler",
   "slug": "susler",
-  "ariza_kodu_sayisi": 2,
+  "ariza_kodu_sayisi": 5,
   "ariza_kodlari": [
     {
       "kod": "E0",
-      "aciklama": "Sistem Hatası Süsler Şofben E2 Arızası : Ateşleme Hatası Süsler Şofben E3 Arızası : NTC Hatası Süsle"
+      "aciklama": "Sistem Hatası"
+    },
+    {
+      "kod": "E2",
+      "aciklama": "Ateşleme Hatası"
+    },
+    {
+      "kod": "E3",
+      "aciklama": "NTC Hatası"
     },
     {
       "kod": "E6",
-      "aciklama": "Fan / Prosestat Hatası Süsler Şofben E7 Arızası : Aşırı Isınma Uyarısı"
+      "aciklama": "Fan / Prosestat Hatası"
+    },
+    {
+      "kod": "E7",
+      "aciklama": "Aşırı Isınma Uyarısı"
     }
   ],
-  "ham_icerik": "Süsler Şofben E0 Arızası : Sistem Hatası Süsler Şofben E2 Arızası : Ateşleme Hatası Süsler Şofben E3 Arızası : NTC Hatası Süsler Şofben E6 Arızası : Fan / Prosestat Hatası Süsler Şofben E7 Arızası : Aşırı Isınma Uyarısı"
+  "ham_icerik": "Süsler Şofben E0 Arızası : Sistem Hatası Süsler Şofben E2 Arızası : Ateşleme Hatası Süsler Şofben E3 Arızası : NTC Hatası Süsler Şofben E6 Arızası : Fan / Prosestat Hatası Süsler Şofben E7 Arızası : Aşırı Isınma Uyarısı",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:51Z"
+  }
 }

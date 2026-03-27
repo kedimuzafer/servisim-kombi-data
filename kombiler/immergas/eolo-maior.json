@@ -2,12 +2,41 @@
   "marka": "IMMERGAS",
   "model": "Eolo Maior",
   "slug": "eolo-maior",
-  "ariza_kodu_sayisi": 1,
+  "ariza_kodu_sayisi": 7,
   "ariza_kodlari": [
     {
-      "kod": "C",
-      "aciklama": "Ateşleme Hatası anakart, gaz valfi, ateşleme iyon çubukları, prosestat, baca borusu hatalı montajı İ"
+      "kod": "30°C",
+      "aciklama": "Ateşleme Hatası anakart, gaz valfi, ateşleme iyon çubukları, prosestat, baca borusu hatalı montajı"
+    },
+    {
+      "kod": "40°C",
+      "aciklama": "Hava Akış Sorunu anakart, fan, prosestat"
+    },
+    {
+      "kod": "50°C",
+      "aciklama": "Düşük Su Basıncı su basınç sondası"
+    },
+    {
+      "kod": "60°C",
+      "aciklama": "Sirkülasyon Hatası pompa, filtre, ntc, eşanjör kireçlenmesi"
+    },
+    {
+      "kod": "70°C",
+      "aciklama": "Kalorifer NTC Hatası"
+    },
+    {
+      "kod": "80°C",
+      "aciklama": "Kullanım Suyu NTC Hatası"
+    },
+    {
+      "kod": "90°C",
+      "aciklama": "Aşırı Isınma Sorunu pompa, filtre, ntc, eşanjör kireçlenmesi"
     }
   ],
-  "ham_icerik": "İmmergas Kombi 30°C Arızası : Ateşleme Hatası anakart, gaz valfi, ateşleme iyon çubukları, prosestat, baca borusu hatalı montajı İmmergas Kombi 40°C Arızası : Hava Akış Sorunu anakart, fan, prosestat İmmergas Kombi 50°C Arızası : Düşük Su Basıncı su basınç sondası İmmergas Kombi 60°C Arızası : Sirkülasyon Hatası pompa, filtre, ntc, eşanjör kireçlenmesi İmmergas Kombi 70°C Arızası : Kalorifer NTC Hatası İmmergas Kombi 80°C Arızası : Kullanım Suyu NTC Hatası İmmergas Kombi 90°C Arızası : Aşırı Isınma Sorunu pompa, filtre, ntc, eşanjör kireçlenmesi"
+  "ham_icerik": "İmmergas Kombi 30°C Arızası : Ateşleme Hatası anakart, gaz valfi, ateşleme iyon çubukları, prosestat, baca borusu hatalı montajı İmmergas Kombi 40°C Arızası : Hava Akış Sorunu anakart, fan, prosestat İmmergas Kombi 50°C Arızası : Düşük Su Basıncı su basınç sondası İmmergas Kombi 60°C Arızası : Sirkülasyon Hatası pompa, filtre, ntc, eşanjör kireçlenmesi İmmergas Kombi 70°C Arızası : Kalorifer NTC Hatası İmmergas Kombi 80°C Arızası : Kullanım Suyu NTC Hatası İmmergas Kombi 90°C Arızası : Aşırı Isınma Sorunu pompa, filtre, ntc, eşanjör kireçlenmesi",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:41Z"
+  }
 }

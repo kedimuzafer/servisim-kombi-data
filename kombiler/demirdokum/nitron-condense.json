@@ -2,35 +2,39 @@
   "marka": "DEMİRDÖKÜM",
   "model": "Nitron Condense",
   "slug": "nitron-condense",
-  "ariza_kodu_sayisi": 13,
+  "ariza_kodu_sayisi": 15,
   "ariza_kodlari": [
     {
       "kod": "F01",
-      "aciklama": "Aşırı"
+      "aciklama": "Aşırı Isınma Uyarısı"
     },
     {
       "kod": "F02",
-      "aciklama": "Kullanım"
+      "aciklama": "Kullanım Suyu Ntc hatası"
     },
     {
       "kod": "F03",
-      "aciklama": "Kalorifer"
+      "aciklama": "Kalorifer Gidiş Ntc hatası"
     },
     {
       "kod": "F04",
-      "aciklama": "Ateşleme"
+      "aciklama": "Ateşleme Sorunu"
     },
     {
       "kod": "F05",
-      "aciklama": "Baca"
+      "aciklama": "Baca Atık Gaz Sistem Sorunu"
     },
     {
       "kod": "F06",
-      "aciklama": "Kalorifer"
+      "aciklama": "Kalorifer Dönüş Ntc hatası"
+    },
+    {
+      "kod": "F07",
+      "aciklama": "Gaz Valfi hatası"
     },
     {
       "kod": "F08",
-      "aciklama": "Kalorifer"
+      "aciklama": "Kalorifer Dönüş Ntc Aşırı Isınma Hatası"
     },
     {
       "kod": "F09",
@@ -38,24 +42,33 @@
     },
     {
       "kod": "F10",
-      "aciklama": "Kalorifer"
+      "aciklama": "Kalorifer Tesisatı Su Basıncı Düşük"
     },
     {
       "kod": "F11",
-      "aciklama": "Kalorifer"
+      "aciklama": "Kalorifer Gidiş-dönüş Farkı Çok Yüksek"
     },
     {
       "kod": "F12",
-      "aciklama": "Düşük"
+      "aciklama": "Düşük Voltaj"
+    },
+    {
+      "kod": "F13",
+      "aciklama": "Ntc Sensör Hatası"
     },
     {
       "kod": "F14",
-      "aciklama": "Ateşleme"
+      "aciklama": "Ateşleme Bloke"
     },
     {
       "kod": "F15",
-      "aciklama": "Alev"
+      "aciklama": "Alev Kesintisi"
     }
   ],
-  "ham_icerik": "Nitron Condense F01 Arıza Kodu :Aşırı Isınma Uyarısı Nitron Condense F02 Arıza Kodu : Kullanım Suyu Ntc hatası Nitron Condense F03 Arıza Kodu : Kalorifer Gidiş Ntc hatası Nitron Condense F04 Arıza Kodu : Ateşleme Sorunu. Nitron Condense F05 Arıza Kodu : Baca Atık Gaz Sistem Sorunu Nitron Condense F06 Arıza Kodu : Kalorifer Dönüş Ntc hatası Nitron Condense F07 Arıza Kodu : Gaz Valfi hatası Nitron Condense F08 Arıza Kodu : Kalorifer Dönüş Ntc Aşırı Isınma Hatası Nitron Condense F09 Arıza Kodu : Baca sistemi sorunu Nitron Condense F10 Arıza Kodu : Kalorifer Tesisatı Su Basıncı Düşük Nitron Condense F11 Arıza Kodu : Kalorifer Gidiş-dönüş Farkı Çok Yüksek Nitron Condense F12 Arıza Kodu : Düşük Voltaj Nitron Condense F13 Arıza Kodu : Ntc Sensör Hatası Nitron Condense F14 Arıza Kodu : Ateşleme Bloke Nitron Condense F15 Arıza Kodu : Alev Kesintisi"
+  "ham_icerik": "Nitron Condense F01 Arıza Kodu :Aşırı Isınma Uyarısı Nitron Condense F02 Arıza Kodu : Kullanım Suyu Ntc hatası Nitron Condense F03 Arıza Kodu : Kalorifer Gidiş Ntc hatası Nitron Condense F04 Arıza Kodu : Ateşleme Sorunu. Nitron Condense F05 Arıza Kodu : Baca Atık Gaz Sistem Sorunu Nitron Condense F06 Arıza Kodu : Kalorifer Dönüş Ntc hatası Nitron Condense F07 Arıza Kodu : Gaz Valfi hatası Nitron Condense F08 Arıza Kodu : Kalorifer Dönüş Ntc Aşırı Isınma Hatası Nitron Condense F09 Arıza Kodu : Baca sistemi sorunu Nitron Condense F10 Arıza Kodu : Kalorifer Tesisatı Su Basıncı Düşük Nitron Condense F11 Arıza Kodu : Kalorifer Gidiş-dönüş Farkı Çok Yüksek Nitron Condense F12 Arıza Kodu : Düşük Voltaj Nitron Condense F13 Arıza Kodu : Ntc Sensör Hatası Nitron Condense F14 Arıza Kodu : Ateşleme Bloke Nitron Condense F15 Arıza Kodu : Alev Kesintisi",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:28Z"
+  }
 }

@@ -2,7 +2,45 @@
   "marka": "FONDİTAL",
   "model": "Panarea",
   "slug": "panarea",
-  "ariza_kodu_sayisi": 0,
-  "ariza_kodlari": [],
-  "ham_icerik": "2 Numaralı Işık Kırmızı Yanıyor : Ateşleme Hatası 1 Numaralı Işık Sarı Yanıyor : Baca Hatası 1 Numaralı Işık Kırmızı Yanıyor : Aşırı Isınma, Limit termostat 1 Numaralı Işık Kırmızı Yanıp Sönüyor : Aşırı Isınma, 95 C aşıldı 1 Numaralı Işık Sarı Yanıp Sönüyor : Su Basıncı Düşük 1 Numaralı Işık Sarı Kırmızı Yanıp Sönüyor : Kalorifer Sensör Hatası 1 Numaralı Işık Yeşil Kırmızı Yanıp Sönüyor : Kullanım Suyu Sensör Hatası 1 Numaralı Işık Yeşil Yanıp Sönüyor : Gaz Valfi Arızası"
+  "ariza_kodu_sayisi": 8,
+  "ariza_kodlari": [
+    {
+      "kod": "2 Numaralı Işık Kırmızı Yanıyor",
+      "aciklama": "Ateşleme Hatası"
+    },
+    {
+      "kod": "1 Numaralı Işık Sarı Yanıyor",
+      "aciklama": "Baca Hatası"
+    },
+    {
+      "kod": "1 Numaralı Işık Kırmızı Yanıyor",
+      "aciklama": "Aşırı Isınma, Limit termostat"
+    },
+    {
+      "kod": "1 Numaralı Işık Kırmızı Yanıp Sönüyor",
+      "aciklama": "Aşırı Isınma, 95 C aşıldı"
+    },
+    {
+      "kod": "1 Numaralı Işık Sarı Yanıp Sönüyor",
+      "aciklama": "Su Basıncı Düşük"
+    },
+    {
+      "kod": "1 Numaralı Işık Sarı Kırmızı Yanıp Sönüyor",
+      "aciklama": "Kalorifer Sensör Hatası"
+    },
+    {
+      "kod": "1 Numaralı Işık Yeşil Kırmızı Yanıp Sönüyor",
+      "aciklama": "Kullanım Suyu Sensör Hatası"
+    },
+    {
+      "kod": "1 Numaralı Işık Yeşil Yanıp Sönüyor",
+      "aciklama": "Gaz Valfi Arızası"
+    }
+  ],
+  "ham_icerik": "2 Numaralı Işık Kırmızı Yanıyor : Ateşleme Hatası 1 Numaralı Işık Sarı Yanıyor : Baca Hatası 1 Numaralı Işık Kırmızı Yanıyor : Aşırı Isınma, Limit termostat 1 Numaralı Işık Kırmızı Yanıp Sönüyor : Aşırı Isınma, 95 C aşıldı 1 Numaralı Işık Sarı Yanıp Sönüyor : Su Basıncı Düşük 1 Numaralı Işık Sarı Kırmızı Yanıp Sönüyor : Kalorifer Sensör Hatası 1 Numaralı Işık Yeşil Kırmızı Yanıp Sönüyor : Kullanım Suyu Sensör Hatası 1 Numaralı Işık Yeşil Yanıp Sönüyor : Gaz Valfi Arızası",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:40Z"
+  }
 }

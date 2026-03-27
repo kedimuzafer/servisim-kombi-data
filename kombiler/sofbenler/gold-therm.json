@@ -2,7 +2,41 @@
   "marka": "Şofbenler",
   "model": "Gold Therm",
   "slug": "gold-therm",
-  "ariza_kodu_sayisi": 0,
-  "ariza_kodlari": [],
-  "ham_icerik": "Gold Therm Şofben E0 Hatası : Yanlış ( Artık ) Alev Arızası Gold Therm Şofben E1 Hatası : Ateşleme Arızası Gold Therm Şofben E2 Hatası : Fan/Prosestat Arızası Gold Therm Şofben E3 Hatası : Aşırı Isınma Arızası Gold Therm Şofben E4 Hatası : NTC Arızası Gold Therm Şofben E5 Hatası : Aşırı Yüksek Su Sıcaklığı Gold Therm Şofben E6 Hatası : İyonizasyon Arızası"
+  "ariza_kodu_sayisi": 7,
+  "ariza_kodlari": [
+    {
+      "kod": "E0",
+      "aciklama": "Yanlış ( Artık ) Alev Arızası"
+    },
+    {
+      "kod": "E1",
+      "aciklama": "Ateşleme Arızası"
+    },
+    {
+      "kod": "E2",
+      "aciklama": "Fan/Prosestat Arızası"
+    },
+    {
+      "kod": "E3",
+      "aciklama": "Aşırı Isınma Arızası"
+    },
+    {
+      "kod": "E4",
+      "aciklama": "NTC Arızası"
+    },
+    {
+      "kod": "E5",
+      "aciklama": "Aşırı Yüksek Su Sıcaklığı"
+    },
+    {
+      "kod": "E6",
+      "aciklama": "İyonizasyon Arızası"
+    }
+  ],
+  "ham_icerik": "Gold Therm Şofben E0 Hatası : Yanlış ( Artık ) Alev Arızası Gold Therm Şofben E1 Hatası : Ateşleme Arızası Gold Therm Şofben E2 Hatası : Fan/Prosestat Arızası Gold Therm Şofben E3 Hatası : Aşırı Isınma Arızası Gold Therm Şofben E4 Hatası : NTC Arızası Gold Therm Şofben E5 Hatası : Aşırı Yüksek Su Sıcaklığı Gold Therm Şofben E6 Hatası : İyonizasyon Arızası",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:51Z"
+  }
 }

@@ -2,7 +2,49 @@
   "marka": "PROTHERM",
   "model": "Leon",
   "slug": "leon",
-  "ariza_kodu_sayisi": 0,
-  "ariza_kodlari": [],
-  "ham_icerik": "F0 Hata Kodu : Düşük tesisat su basınç sorunu. F1 Hata Kodu : Aşırı ısınma sorunu. F2 Hata Kodu : Sıcak su sensör sorunu. F3 Hata Kodu : Kalorifer sensör sorunu. F4 Hata Kodu : Ateşleme arızası. F5 Hata Kodu : Hava akış prosestat arızası. F6 Hata Kodu : Dış hava sensör arızası. OC Hata Kodu : Kombiye dış hava sensörü takıldıysa eğer. Dış hava sensörünün devreye girdiğini belirtmektedir. Bir süre sonra ekrandan silinir. Bu bir arıza durumu değildir. CC Hata Kodu : Kombiye dış hava sensörü takıldıysa eğer. Dış hava sensörünün devreye girmediğini belirtmektedir. Bu bir hata kodu değildir. Cihazın enerjisi kesildiğinde ve tekrardan enerji geldiğinde ekranda kısa süreliğine belirir."
+  "ariza_kodu_sayisi": 9,
+  "ariza_kodlari": [
+    {
+      "kod": "F0",
+      "aciklama": "Düşük tesisat su basınç sorunu."
+    },
+    {
+      "kod": "F1",
+      "aciklama": "Aşırı ısınma sorunu."
+    },
+    {
+      "kod": "F2",
+      "aciklama": "Sıcak su sensör sorunu."
+    },
+    {
+      "kod": "F3",
+      "aciklama": "Kalorifer sensör sorunu."
+    },
+    {
+      "kod": "F4",
+      "aciklama": "Ateşleme arızası."
+    },
+    {
+      "kod": "F5",
+      "aciklama": "Hava akış prosestat arızası."
+    },
+    {
+      "kod": "F6",
+      "aciklama": "Dış hava sensör arızası."
+    },
+    {
+      "kod": "OC",
+      "aciklama": "Kombiye dış hava sensörü takıldıysa eğer dış hava sensörünün devreye girdiğini belirtmektedir. Bir süre sonra ekrandan silinir. Bu bir arıza durumu değildir."
+    },
+    {
+      "kod": "CC",
+      "aciklama": "Kombiye dış hava sensörü takıldıysa eğer dış hava sensörünün devreye girmediğini belirtmektedir. Bu bir hata kodu değildir. Cihazın enerjisi kesildiğinde ve tekrardan enerji geldiğinde ekranda kısa süreliğine belirir."
+    }
+  ],
+  "ham_icerik": "F0 Hata Kodu : Düşük tesisat su basınç sorunu. F1 Hata Kodu : Aşırı ısınma sorunu. F2 Hata Kodu : Sıcak su sensör sorunu. F3 Hata Kodu : Kalorifer sensör sorunu. F4 Hata Kodu : Ateşleme arızası. F5 Hata Kodu : Hava akış prosestat arızası. F6 Hata Kodu : Dış hava sensör arızası. OC Hata Kodu : Kombiye dış hava sensörü takıldıysa eğer. Dış hava sensörünün devreye girdiğini belirtmektedir. Bir süre sonra ekrandan silinir. Bu bir arıza durumu değildir. CC Hata Kodu : Kombiye dış hava sensörü takıldıysa eğer. Dış hava sensörünün devreye girmediğini belirtmektedir. Bu bir hata kodu değildir. Cihazın enerjisi kesildiğinde ve tekrardan enerji geldiğinde ekranda kısa süreliğine belirir.",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:45Z"
+  }
 }

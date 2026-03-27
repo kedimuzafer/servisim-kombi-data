@@ -2,15 +2,23 @@
   "marka": "BOSCH",
   "model": "Classic Plus",
   "slug": "classic-plus",
-  "ariza_kodu_sayisi": 7,
+  "ariza_kodu_sayisi": 16,
   "ariza_kodlari": [
     {
       "kod": "A7",
-      "aciklama": "Sıcak"
+      "aciklama": "Sıcak Suyu Kullanım Sensörü Arızası"
     },
     {
       "kod": "A8",
-      "aciklama": "BUS iletişiminde kesinti hatası b1"
+      "aciklama": "BUS iletişiminde kesinti hatası"
+    },
+    {
+      "kod": "b1",
+      "aciklama": "Kod anahtarı algılanmıyor. Kod anahtarı yerine doğru takın, numarasını kontrol edin, gerekirse değiştirin."
+    },
+    {
+      "kod": "b3-b2",
+      "aciklama": "Dahili hata. İlgili hata bulma kitabına bakın."
     },
     {
       "kod": "C6",
@@ -21,17 +29,50 @@
       "aciklama": "Dış hava sensörü hatası"
     },
     {
-      "kod": "3",
-      "aciklama": "8 9 köprüsü eksik veya harici sıcaklık limitörü devreye girmiş"
+      "kod": "d3",
+      "aciklama": "8 9 köprüsü eksik veya harici sıcaklık limitörü devreye girmiş. Soket yerine oturmamış, köprü eksik, yerden ısıtma sıcaklık sınırlayıcısı devreye girmiş."
     },
     {
-      "kod": "5",
-      "aciklama": "Harici (extern) sıcaklık sensörünü ve kablolarını kontrol edin"
+      "kod": "d5",
+      "aciklama": "Harici (extern) sıcaklık sensörünü ve kablolarını kontrol edin."
     },
     {
       "kod": "E2",
-      "aciklama": "Gidiş suyu sıcaklık sensörü arızalı"
+      "aciklama": "Gidiş suyu sıcaklık sensörü arızalı. Sıcaklık sensörünü ve bağlantı kablosunu kontrol edin."
+    },
+    {
+      "kod": "E9",
+      "aciklama": "Isı bloğundaki emniyet termostatı (STB), atık gaz emniyet sensörü veya düşük basınç emniyet şalteri devreye girmiş. Tesisat basıncını, sıcaklık sensörünü, pompayı, elektronik kart sigortasını ve düşük basınç emniyet şalterini ve bağl. kablolarını kontrol edin, cihazın havasını alın. Isı bloğunun içerisinde bulunan yönlendirmelerinin olup olmadığını kontrol edin."
+    },
+    {
+      "kod": "EA",
+      "aciklama": "Alev algılanmıyor"
+    },
+    {
+      "kod": "F0",
+      "aciklama": "Dahili hata"
+    },
+    {
+      "kod": "F1",
+      "aciklama": "Dahili hata"
+    },
+    {
+      "kod": "F7",
+      "aciklama": "Cihaz kapandığı halde alev algılanmaya devam ediyor."
+    },
+    {
+      "kod": "FA",
+      "aciklama": "Gaz kesildiği halde alev algılanmaya devam ediyor."
+    },
+    {
+      "kod": "Fd",
+      "aciklama": "Yanlışlıkla vede uzun süreli olarak reset butonuna basılmış."
     }
   ],
-  "ham_icerik": "Bosch Classic Plus A7 Arıza Kodu : Sıcak Suyu Kullanım Sensörü Arızası Bosch Classic Plus A8 Arıza Kodu : BUS iletişiminde kesinti hatası b1 Kod anahtarı algılanmıyor. Kod anahtarını yerine doğru takın, numarasınıkontrol edin, gerekirse değiştirin. b3-b2 Dahili hata. İlgili hata bulma kitabına bakın. Bosch Classic Plus C6 Arıza Kodu : Fan arızası Bosch Classic Plus CC Arıza Kodu : Dış hava sensörü hatası Bosch Classic Plus d3 Arıza Kodu : 8 9 köprüsü eksik veya harici sıcaklık limitörü devreye girmiş. Soket yerine oturmamış, köprü eksik, yerden ısıtma sıcaklık sınırlayıcısı devreye girmiş. Bosch Classic Plus d5 Arıza Kodu : Harici (extern) sıcaklık sensörünü ve kablolarını kontrol edin. Bosch Classic Plus E2 Arıza Kodu : Gidiş suyu sıcaklık sensörü arızalı. Sıcaklık sensörünü ve bağlantı kablosunu kontrol edin. Bosch Classic Plus E9 Arıza Kodu : Isı bloğundaki emniyet termostatı (STB), atık gaz eniyet sensörü veya düşük basınç emniyet şalteri devreye girmiş.Tesisat basıncını, sıcaklık sensörünü, pompayı, elektronik kart sigortasını ve düşük basınç emniyet şalterini ve bağl. kablolarını kontrol edin, cihazın havasını alın. Isı bloğunun içerisinde bulunan yönlendirmelerinin olup olmadığını kontrol edin. EA Alev algılanmıyor F0 Dahili hata F1 Dahili hata F7 Cihaz kapandığı halde alev algılanmaya devam ediyor. FA Gaz kesildiği halde alev algılanmaya devam ediyor. Fd Yanlışlıkla vede uzun süreli olarak reset butonuna basılmış."
+  "ham_icerik": "Bosch Classic Plus A7 Arıza Kodu : Sıcak Suyu Kullanım Sensörü Arızası Bosch Classic Plus A8 Arıza Kodu : BUS iletişiminde kesinti hatası b1 Kod anahtarı algılanmıyor. Kod anahtarını yerine doğru takın, numarasınıkontrol edin, gerekirse değiştirin. b3-b2 Dahili hata. İlgili hata bulma kitabına bakın. Bosch Classic Plus C6 Arıza Kodu : Fan arızası Bosch Classic Plus CC Arıza Kodu : Dış hava sensörü hatası Bosch Classic Plus d3 Arıza Kodu : 8 9 köprüsü eksik veya harici sıcaklık limitörü devreye girmiş. Soket yerine oturmamış, köprü eksik, yerden ısıtma sıcaklık sınırlayıcısı devreye girmiş. Bosch Classic Plus d5 Arıza Kodu : Harici (extern) sıcaklık sensörünü ve kablolarını kontrol edin. Bosch Classic Plus E2 Arıza Kodu : Gidiş suyu sıcaklık sensörü arızalı. Sıcaklık sensörünü ve bağlantı kablosunu kontrol edin. Bosch Classic Plus E9 Arıza Kodu : Isı bloğundaki emniyet termostatı (STB), atık gaz eniyet sensörü veya düşük basınç emniyet şalteri devreye girmiş.Tesisat basıncını, sıcaklık sensörünü, pompayı, elektronik kart sigortasını ve düşük basınç emniyet şalterini ve bağl. kablolarını kontrol edin, cihazın havasını alın. Isı bloğunun içerisinde bulunan yönlendirmelerinin olup olmadığını kontrol edin. EA Alev algılanmıyor F0 Dahili hata F1 Dahili hata F7 Cihaz kapandığı halde alev algılanmaya devam ediyor. FA Gaz kesildiği halde alev algılanmaya devam ediyor. Fd Yanlışlıkla vede uzun süreli olarak reset butonuna basılmış.",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:14Z"
+  }
 }

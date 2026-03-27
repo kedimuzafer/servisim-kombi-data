@@ -2,7 +2,29 @@
   "marka": "BAYMAK",
   "model": "Idee",
   "slug": "idee",
-  "ariza_kodu_sayisi": 0,
-  "ariza_kodlari": [],
-  "ham_icerik": "Baymak idee kombide Bakım yapıldıktan sonra merdiven resimli turuncu ışığın birdaha yanıp sönmemesi bu uyarıyı vermemesi için : Şalteri kapatın 20 sn. Bekleyin. Şalteri açarken aynı anda Reset düğmesine basılı tutun yaklaşık 40 sn 1 dakika arası merdiven resmindeki ışık yeşile döndüğü zaman Reset i bırak ın ( Sizlerden gelen ) Aralıklı Yeşil Sinyal: Arıza göstergesi değildir. Cihazın sağlıklı çalıştığını, kullanım suyunda veya merkezi ısıtma devresinde olduğunu gösterir. Yanıp Sönen Turuncu Sinyal: Bakım mesajıdır. Cihazın bakım zamanının geldiğini belirtir. Bakım yaptırmanız kombinin ömrü ve verimli çalışması açısından iyi olur Yanıp Sönen Yeşil Sinyal : Sıcaklık koruması, kapatma girdisi, alev kaybı sorunu, iletişim hattı sorunu, parametre sorunu veya farklı sorunlar olabilir. Yanıp Sönen Kırmızı Sinyal : Aşırı ısınma hatası arızasıdır. sensör arızası, fan arızası, ateşleme sorunu, parametre hatası, veya farklı sorunlar olabilir. Aralıklı Turuncu Sinyal : Baca Süpürme Pozisyonunda. Kısmi yük, merkezi ısıtma tam yük, kullanım suyu tam yük sorunu olabilir. PC programlama modu aktif olabilir."
+  "ariza_kodu_sayisi": 4,
+  "ariza_kodlari": [
+    {
+      "kod": "Yanıp Sönen Turuncu Sinyal",
+      "aciklama": "Bakım mesajıdır. Cihazın bakım zamanının geldiğini belirtir. Bakım yaptırmanız kombinin ömrü ve verimli çalışması açısından iyi olur"
+    },
+    {
+      "kod": "Yanıp Sönen Yeşil Sinyal",
+      "aciklama": "Sıcaklık koruması, kapatma girdisi, alev kaybı sorunu, iletişim hattı sorunu, parametre sorunu veya farklı sorunlar olabilir."
+    },
+    {
+      "kod": "Yanıp Sönen Kırmızı Sinyal",
+      "aciklama": "Aşırı ısınma hatası arızasıdır. sensör arızası, fan arızası, ateşleme sorunu, parametre hatası, veya farklı sorunlar olabilir."
+    },
+    {
+      "kod": "Aralıklı Turuncu Sinyal",
+      "aciklama": "Baca Süpürme Pozisyonunda. Kısmi yük, merkezi ısıtma tam yük, kullanım suyu tam yük sorunu olabilir. PC programlama modu aktif olabilir."
+    }
+  ],
+  "ham_icerik": "Baymak idee kombide Bakım yapıldıktan sonra merdiven resimli turuncu ışığın birdaha yanıp sönmemesi bu uyarıyı vermemesi için : Şalteri kapatın 20 sn. Bekleyin. Şalteri açarken aynı anda Reset düğmesine basılı tutun yaklaşık 40 sn 1 dakika arası merdiven resmindeki ışık yeşile döndüğü zaman Reset i bırak ın ( Sizlerden gelen ) Aralıklı Yeşil Sinyal: Arıza göstergesi değildir. Cihazın sağlıklı çalıştığını, kullanım suyunda veya merkezi ısıtma devresinde olduğunu gösterir. Yanıp Sönen Turuncu Sinyal: Bakım mesajıdır. Cihazın bakım zamanının geldiğini belirtir. Bakım yaptırmanız kombinin ömrü ve verimli çalışması açısından iyi olur Yanıp Sönen Yeşil Sinyal : Sıcaklık koruması, kapatma girdisi, alev kaybı sorunu, iletişim hattı sorunu, parametre sorunu veya farklı sorunlar olabilir. Yanıp Sönen Kırmızı Sinyal : Aşırı ısınma hatası arızasıdır. sensör arızası, fan arızası, ateşleme sorunu, parametre hatası, veya farklı sorunlar olabilir. Aralıklı Turuncu Sinyal : Baca Süpürme Pozisyonunda. Kısmi yük, merkezi ısıtma tam yük, kullanım suyu tam yük sorunu olabilir. PC programlama modu aktif olabilir.",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:09Z"
+  }
 }

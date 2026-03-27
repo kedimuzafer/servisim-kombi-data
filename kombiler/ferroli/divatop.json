@@ -2,7 +2,97 @@
   "marka": "FERROLI",
   "model": "DIVAtop",
   "slug": "divatop",
-  "ariza_kodu_sayisi": 0,
-  "ariza_kodlari": [],
-  "ham_icerik": "A01 Hata Kodu : Ateşleme Hatası A02 Hata Kodu : Yanlış Alev A03 Hata Kodu : Aşırı Isınma A05 Hata Kodu : Hava Prosestat Sorunu A06 Hata Kodu : Alev Oluşmuyor F07 Hata Kodu : Kablo tesisat bağlantı problemi F10 Hata Kodu : Kalorifer Sensör Sorunu F11 Hata Kodu : Sıcak Su NTC Hatası F12 Hata Kodu : Kazan bölmesi sensör sorunu F14 Hata Kodu : Kalorifer Sensör Sorunu A15 Hata Kodu : Hava Akış Koruma F34 Hata Kodu : Düşük Voltaj F35 Hata Kodu : Şebeke Frekansı Anormal F37 Hata Kodu : Düşük Su Basıncı F39 Hata Kodu : Harici Sensör Hatası F40 Hata Kodu : Yüksek Su Basıncı A41 Hata Kodu : Sensör Konumlandırma Hatası F42 Hata Kodu : Isıtma Sensöründe Hata F43 Hata Kodu : Eşanjör Koruma Devrede F47 Hata Kodu : Basınç Sensör Hatası F50 Hata Kodu : Modureg arızası"
+  "ariza_kodu_sayisi": 21,
+  "ariza_kodlari": [
+    {
+      "kod": "A01",
+      "aciklama": "Ateşleme Hatası"
+    },
+    {
+      "kod": "A02",
+      "aciklama": "Yanlış Alev"
+    },
+    {
+      "kod": "A03",
+      "aciklama": "Aşırı Isınma"
+    },
+    {
+      "kod": "A05",
+      "aciklama": "Hava Prosestat Sorunu"
+    },
+    {
+      "kod": "A06",
+      "aciklama": "Alev Oluşmuyor"
+    },
+    {
+      "kod": "F07",
+      "aciklama": "Kablo tesisat bağlantı problemi"
+    },
+    {
+      "kod": "F10",
+      "aciklama": "Kalorifer Sensör Sorunu"
+    },
+    {
+      "kod": "F11",
+      "aciklama": "Sıcak Su NTC Hatası"
+    },
+    {
+      "kod": "F12",
+      "aciklama": "Kazan bölmesi sensör sorunu"
+    },
+    {
+      "kod": "F14",
+      "aciklama": "Kalorifer Sensör Sorunu"
+    },
+    {
+      "kod": "A15",
+      "aciklama": "Hava Akış Koruma"
+    },
+    {
+      "kod": "F34",
+      "aciklama": "Düşük Voltaj"
+    },
+    {
+      "kod": "F35",
+      "aciklama": "Şebeke Frekansı Anormal"
+    },
+    {
+      "kod": "F37",
+      "aciklama": "Düşük Su Basıncı"
+    },
+    {
+      "kod": "F39",
+      "aciklama": "Harici Sensör Hatası"
+    },
+    {
+      "kod": "F40",
+      "aciklama": "Yüksek Su Basıncı"
+    },
+    {
+      "kod": "A41",
+      "aciklama": "Sensör Konumlandırma Hatası"
+    },
+    {
+      "kod": "F42",
+      "aciklama": "Isıtma Sensöründe Hata"
+    },
+    {
+      "kod": "F43",
+      "aciklama": "Eşanjör Koruma Devrede"
+    },
+    {
+      "kod": "F47",
+      "aciklama": "Basınç Sensör Hatası"
+    },
+    {
+      "kod": "F50",
+      "aciklama": "Modureg arızası"
+    }
+  ],
+  "ham_icerik": "A01 Hata Kodu : Ateşleme Hatası A02 Hata Kodu : Yanlış Alev A03 Hata Kodu : Aşırı Isınma A05 Hata Kodu : Hava Prosestat Sorunu A06 Hata Kodu : Alev Oluşmuyor F07 Hata Kodu : Kablo tesisat bağlantı problemi F10 Hata Kodu : Kalorifer Sensör Sorunu F11 Hata Kodu : Sıcak Su NTC Hatası F12 Hata Kodu : Kazan bölmesi sensör sorunu F14 Hata Kodu : Kalorifer Sensör Sorunu A15 Hata Kodu : Hava Akış Koruma F34 Hata Kodu : Düşük Voltaj F35 Hata Kodu : Şebeke Frekansı Anormal F37 Hata Kodu : Düşük Su Basıncı F39 Hata Kodu : Harici Sensör Hatası F40 Hata Kodu : Yüksek Su Basıncı A41 Hata Kodu : Sensör Konumlandırma Hatası F42 Hata Kodu : Isıtma Sensöründe Hata F43 Hata Kodu : Eşanjör Koruma Devrede F47 Hata Kodu : Basınç Sensör Hatası F50 Hata Kodu : Modureg arızası",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:38Z"
+  }
 }

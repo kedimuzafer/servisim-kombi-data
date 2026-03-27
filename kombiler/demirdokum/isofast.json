@@ -2,60 +2,77 @@
   "marka": "DEMİRDÖKÜM",
   "model": "İsofast",
   "slug": "isofast",
-  "ariza_kodu_sayisi": 13,
+  "ariza_kodu_sayisi": 16,
   "ariza_kodlari": [
     {
       "kod": "F02",
-      "aciklama": "Hava"
+      "aciklama": "Hava Akış Sorunu"
     },
     {
       "kod": "F03",
-      "aciklama": "Hava"
+      "aciklama": "Hava Akış Sorunu Tekrarı"
+    },
+    {
+      "kod": "F04",
+      "aciklama": "Gaz Veya Alev Hissedilemiyor"
     },
     {
       "kod": "F05",
-      "aciklama": "Aşırı"
+      "aciklama": "Aşırı Isınma Sorunu"
     },
     {
       "kod": "F06",
-      "aciklama": "Kalorifer"
+      "aciklama": "Kalorifer Devresi Sensörü Arızası"
     },
     {
       "kod": "F07",
-      "aciklama": "Sıcak"
+      "aciklama": "Sıcak Su Devresi Sensörü Arızası"
     },
     {
       "kod": "F08",
-      "aciklama": "Kalorifer"
+      "aciklama": "Kalorifer Sensörü Arızası"
+    },
+    {
+      "kod": "F09",
+      "aciklama": "Su Basınç Sensörü Arızası"
     },
     {
       "kod": "F12",
-      "aciklama": "Gösterge"
+      "aciklama": "Gösterge Kartı Veya Uzaktan Kumanda Panelinde Sorun"
     },
     {
       "kod": "F13",
-      "aciklama": "Anakart"
+      "aciklama": "Anakart Arızası"
     },
     {
       "kod": "F14",
-      "aciklama": "Kalorifer"
+      "aciklama": "Kalorifer Çıkış Sıcaklığı Maksimum Limit Üzerinde"
     },
     {
       "kod": "F15",
-      "aciklama": "3 yollu vana motoru"
+      "aciklama": "3 yollu vana motoru Arızası"
+    },
+    {
+      "kod": "F16",
+      "aciklama": "Gaz Emniyet Valfi Sorunu"
     },
     {
       "kod": "F17",
-      "aciklama": "Gerilimin 170 V"
+      "aciklama": "Gerilimin 170 V Değerinden Az Olduğunu Belirtir"
     },
     {
       "kod": "F20",
-      "aciklama": "İletişim"
+      "aciklama": "İletişim Sorunudur"
     },
     {
       "kod": "F21",
-      "aciklama": "Düşük"
+      "aciklama": "Düşük Su Basınç Problemi"
     }
   ],
-  "ham_icerik": "F02 Arıza Kodu : Hava Akış Sorunu. F03 Arıza Kodu : Hava Akış Sorunu Tekrarı. F04 Arıza Kodu : Gaz Veya Alev Hissedilemiyor. F05 Arıza Kodu : Aşırı Isınma Sorunu F06 Arıza Kodu : Kalorifer Devresi Sensörü Arızası. F07 Arıza Kodu : Sıcak Su Devresi Sensörü Arızası. F08 Arıza Kodu : Kalorifer Sensörü Arızası. F09 Arıza Kodu : Su Basınç Sensörü Arızası. F12 Arıza Kodu : Gösterge Kartı Veya Uzaktan Kumanda Panelinde Sorun. F13 Arıza Kodu : Anakart Arızası. F14 Arıza Kodu : Kalorifer Çıkış Sıcaklığı Maksimum Limit Üzerinde. F15 Arıza Kodu : 3 yollu vana motoru Arızası F16 Arıza Kodu : Gaz Emniyet Valfi Sorunu. F17 Arıza Kodu : Gerilimin 170 V Değerinden Az Olduğunu Belirtir. F20 Arıza Kodu : İletişim Sorunudur. F21 Arıza Kodu : Düşük Su Basınç Problemi."
+  "ham_icerik": "F02 Arıza Kodu : Hava Akış Sorunu. F03 Arıza Kodu : Hava Akış Sorunu Tekrarı. F04 Arıza Kodu : Gaz Veya Alev Hissedilemiyor. F05 Arıza Kodu : Aşırı Isınma Sorunu F06 Arıza Kodu : Kalorifer Devresi Sensörü Arızası. F07 Arıza Kodu : Sıcak Su Devresi Sensörü Arızası. F08 Arıza Kodu : Kalorifer Sensörü Arızası. F09 Arıza Kodu : Su Basınç Sensörü Arızası. F12 Arıza Kodu : Gösterge Kartı Veya Uzaktan Kumanda Panelinde Sorun. F13 Arıza Kodu : Anakart Arızası. F14 Arıza Kodu : Kalorifer Çıkış Sıcaklığı Maksimum Limit Üzerinde. F15 Arıza Kodu : 3 yollu vana motoru Arızası F16 Arıza Kodu : Gaz Emniyet Valfi Sorunu. F17 Arıza Kodu : Gerilimin 170 V Değerinden Az Olduğunu Belirtir. F20 Arıza Kodu : İletişim Sorunudur. F21 Arıza Kodu : Düşük Su Basınç Problemi.",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:26Z"
+  }
 }

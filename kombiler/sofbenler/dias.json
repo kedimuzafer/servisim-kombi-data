@@ -2,7 +2,45 @@
   "marka": "Şofbenler",
   "model": "Dias",
   "slug": "dias",
-  "ariza_kodu_sayisi": 0,
-  "ariza_kodlari": [],
-  "ham_icerik": "Dias şofben E0 Hata Kodu : Baca Sistem Hatası Dias şofben E1 Hata Kodu : NTC Sensör Hatası Dias şofben E2 Hata Kodu : Ateşleme Hatası Dias şofben E4 Hata Kodu : Aşırı Isınma 75C Dias şofben E5 Hata Kodu : Aşırı Isınma Dias şofben E6 Hata Kodu : Gaz Valfi Arızası Dias şofben E8 Hata Kodu : Baca Sistem Hatası Dias şofben E0 Hata Kodu : Su 40 Dakikadır açık uyarısı"
+  "ariza_kodu_sayisi": 8,
+  "ariza_kodlari": [
+    {
+      "kod": "E0",
+      "aciklama": "Baca Sistem Hatası"
+    },
+    {
+      "kod": "E1",
+      "aciklama": "NTC Sensör Hatası"
+    },
+    {
+      "kod": "E2",
+      "aciklama": "Ateşleme Hatası"
+    },
+    {
+      "kod": "E4",
+      "aciklama": "Aşırı Isınma 75C"
+    },
+    {
+      "kod": "E5",
+      "aciklama": "Aşırı Isınma"
+    },
+    {
+      "kod": "E6",
+      "aciklama": "Gaz Valfi Arızası"
+    },
+    {
+      "kod": "E8",
+      "aciklama": "Baca Sistem Hatası"
+    },
+    {
+      "kod": "E0",
+      "aciklama": "Su 40 Dakikadır açık uyarısı"
+    }
+  ],
+  "ham_icerik": "Dias şofben E0 Hata Kodu : Baca Sistem Hatası Dias şofben E1 Hata Kodu : NTC Sensör Hatası Dias şofben E2 Hata Kodu : Ateşleme Hatası Dias şofben E4 Hata Kodu : Aşırı Isınma 75C Dias şofben E5 Hata Kodu : Aşırı Isınma Dias şofben E6 Hata Kodu : Gaz Valfi Arızası Dias şofben E8 Hata Kodu : Baca Sistem Hatası Dias şofben E0 Hata Kodu : Su 40 Dakikadır açık uyarısı",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:50Z"
+  }
 }

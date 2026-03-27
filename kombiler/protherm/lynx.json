@@ -2,7 +2,7 @@
   "marka": "PROTHERM",
   "model": "Lynx",
   "slug": "lynx",
-  "ariza_kodu_sayisi": 6,
+  "ariza_kodu_sayisi": 13,
   "ariza_kodlari": [
     {
       "kod": "F01",
@@ -10,24 +10,57 @@
     },
     {
       "kod": "F02",
-      "aciklama": "Kullanım Sıcak Suyu Sensör Hatası Protherm Lynx F03 Arızası : Kalorifer Gidiş Sensör Hatası Protherm"
+      "aciklama": "Kullanım Sıcak Suyu Sensör Hatası"
+    },
+    {
+      "kod": "F03",
+      "aciklama": "Kalorifer Gidiş Sensör Hatası"
     },
     {
       "kod": "F04",
-      "aciklama": "Ateşleme Hatası Protherm Lynx F05 Arızası : Baca Sistemi Hatası Protherm Lynx F06 Arızası : Kalorife"
+      "aciklama": "Ateşleme Hatası"
+    },
+    {
+      "kod": "F05",
+      "aciklama": "Baca Sistemi Hatası"
+    },
+    {
+      "kod": "F06",
+      "aciklama": "Kalorifer Dönüş Sensör Hatası"
     },
     {
       "kod": "F07",
-      "aciklama": "Gaz Valfi Geri Besleme Hatası Protherm Lynx F08 Arızası : CH out NTC Sensör Aşırı Isınma Hatası Prot"
+      "aciklama": "Gaz Valfi Geri Besleme Hatası"
+    },
+    {
+      "kod": "F08",
+      "aciklama": "CH out NTC Sensör Aşırı Isınma Hatası"
     },
     {
       "kod": "F09",
-      "aciklama": "Baca Sistemi Hatası Protherm Lynx F10 Arızası : Düşük veya Yüksek Su Basıncı Protherm Lynx F11 Arıza"
+      "aciklama": "Baca Sistemi Hatası"
+    },
+    {
+      "kod": "F10",
+      "aciklama": "Düşük veya Yüksek Su Basıncı"
+    },
+    {
+      "kod": "F11",
+      "aciklama": "Sirkülasyon problemi"
     },
     {
       "kod": "F12",
-      "aciklama": "Düşük Voltaj Protherm Lynx F13 Arızası : Tesisat Devresi Takılmamış veya Ters"
+      "aciklama": "Düşük Voltaj"
+    },
+    {
+      "kod": "F13",
+      "aciklama": "Tesisat Devresi Takılmamış veya Ters"
     }
   ],
-  "ham_icerik": "Protherm Lynx F01 Arızası : Emniyet Termostat Aşırı Isınma Problemidir. Protherm Lynx F02 Arızası : Kullanım Sıcak Suyu Sensör Hatası Protherm Lynx F03 Arızası : Kalorifer Gidiş Sensör Hatası Protherm Lynx F04 Arızası : Ateşleme Hatası Protherm Lynx F05 Arızası : Baca Sistemi Hatası Protherm Lynx F06 Arızası : Kalorifer Dönüş Sensör Hatası Protherm Lynx F07 Arızası : Gaz Valfi Geri Besleme Hatası Protherm Lynx F08 Arızası : CH out NTC Sensör Aşırı Isınma Hatası Protherm Lynx F09 Arızası : Baca Sistemi Hatası Protherm Lynx F10 Arızası : Düşük veya Yüksek Su Basıncı Protherm Lynx F11 Arızası : Sirkülasyon problemi Protherm Lynx F12 Arızası : Düşük Voltaj Protherm Lynx F13 Arızası : Tesisat Devresi Takılmamış veya Ters"
+  "ham_icerik": "Protherm Lynx F01 Arızası : Emniyet Termostat Aşırı Isınma Problemidir. Protherm Lynx F02 Arızası : Kullanım Sıcak Suyu Sensör Hatası Protherm Lynx F03 Arızası : Kalorifer Gidiş Sensör Hatası Protherm Lynx F04 Arızası : Ateşleme Hatası Protherm Lynx F05 Arızası : Baca Sistemi Hatası Protherm Lynx F06 Arızası : Kalorifer Dönüş Sensör Hatası Protherm Lynx F07 Arızası : Gaz Valfi Geri Besleme Hatası Protherm Lynx F08 Arızası : CH out NTC Sensör Aşırı Isınma Hatası Protherm Lynx F09 Arızası : Baca Sistemi Hatası Protherm Lynx F10 Arızası : Düşük veya Yüksek Su Basıncı Protherm Lynx F11 Arızası : Sirkülasyon problemi Protherm Lynx F12 Arızası : Düşük Voltaj Protherm Lynx F13 Arızası : Tesisat Devresi Takılmamış veya Ters",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:46Z"
+  }
 }

@@ -2,52 +2,69 @@
   "marka": "AIRFEL",
   "model": "İntegrity Plus",
   "slug": "integrity-plus",
-  "ariza_kodu_sayisi": 11,
+  "ariza_kodu_sayisi": 14,
   "ariza_kodlari": [
     {
-      "kod": "03",
+      "kod": "Er 01-02-03",
       "aciklama": "Gaz valfi sürme ya da geri besleme kontrol devresi sorunu"
     },
     {
-      "kod": "04",
-      "aciklama": "Baca"
+      "kod": "Er 04",
+      "aciklama": "Baca Sistem Arızası"
     },
     {
-      "kod": "07",
-      "aciklama": "Düşük"
+      "kod": "Er 05",
+      "aciklama": "Prosestat Kontağı Kapalı-kararsızlık sorunu"
     },
     {
-      "kod": "08",
-      "aciklama": "Aşırı"
+      "kod": "Er 06",
+      "aciklama": "Kalorifer sensörü aşırı ısı yüklemesi sorunu"
     },
     {
-      "kod": "09",
-      "aciklama": "Kullanım"
+      "kod": "Er 07",
+      "aciklama": "Düşük Su Basıncı Hatası"
     },
     {
-      "kod": "10",
-      "aciklama": "Kalorifer"
+      "kod": "Er 08",
+      "aciklama": "Aşırı Isınma Hatası"
     },
     {
-      "kod": "11",
-      "aciklama": "İyonizasyon"
+      "kod": "Er 09",
+      "aciklama": "Kullanım Suyu Sensör Sorunu"
     },
     {
-      "kod": "12",
-      "aciklama": "Düşük"
+      "kod": "Er 10",
+      "aciklama": "Kalorifer Sensör Sorunu"
     },
     {
-      "kod": "14",
-      "aciklama": "Donma"
+      "kod": "Er 11",
+      "aciklama": "İyonizasyon Sorunu"
     },
     {
-      "kod": "15",
+      "kod": "Er 12",
+      "aciklama": "Düşük Voltaj Sorunu"
+    },
+    {
+      "kod": "Er 13",
+      "aciklama": "Gaz valfi modülasyon problemi"
+    },
+    {
+      "kod": "Er 14",
+      "aciklama": "Donma Sorunu"
+    },
+    {
+      "kod": "Er 15",
       "aciklama": "İyonizasyon algılama akımının oluşmaması sorunu"
     },
     {
-      "kod": "17",
-      "aciklama": "Yüksek"
+      "kod": "Er 17",
+      "aciklama": "Yüksek Su Basıncı Hatası"
     }
   ],
-  "ham_icerik": "Airfel İntegrity Plus Er 01-02-03 Arıza Kodu : Gaz valfi sürme ya da geri besleme kontrol devresi sorunu Airfel İntegrity Plus Er 04 Arıza Kodu : Baca Sistem Arızası Airfel İntegrity Plus Er 05 Arıza Kodu Prosestat Kontağı Kapalı-kararsızlık sorunu Airfel İntegrity Plus Er 06 Arıza Kodu Kalorifer sensörü aşırı ısı yüklemesi sorunu Airfel İntegrity Plus Er 07 Arıza Kodu : Düşük Su Basıncı Hatası Airfel İntegrity Plus Er 08 Arıza Kodu : Aşırı Isınma Hatası Airfel İntegrity Plus Er 09 Arıza Kodu : Kullanım Suyu Sensör Sorunu Airfel İntegrity Plus Er 10 Arıza Kodu : Kalorifer Sensör Sorunu Airfel İntegrity Plus Er 11 Arıza Kodu : İyonizasyon Sorunu Airfel İntegrity Plus Er 12 Arıza Kodu : Düşük Voltaj Sorunu Airfel İntegrity Plus Er 13 Arıza Kodu Gaz valfi modülasyon problemi Airfel İntegrity Plus Er 14 Arıza Kodu : Donma Sorunu Airfel İntegrity Plus Er 15 Arıza Kodu : İyonizasyon algılama akımının oluşmaması sorunu Airfel İntegrity Plus Er 17 Arıza Kodu : Yüksek Su Basıncı Hatası"
+  "ham_icerik": "Airfel İntegrity Plus Er 01-02-03 Arıza Kodu : Gaz valfi sürme ya da geri besleme kontrol devresi sorunu Airfel İntegrity Plus Er 04 Arıza Kodu : Baca Sistem Arızası Airfel İntegrity Plus Er 05 Arıza Kodu Prosestat Kontağı Kapalı-kararsızlık sorunu Airfel İntegrity Plus Er 06 Arıza Kodu Kalorifer sensörü aşırı ısı yüklemesi sorunu Airfel İntegrity Plus Er 07 Arıza Kodu : Düşük Su Basıncı Hatası Airfel İntegrity Plus Er 08 Arıza Kodu : Aşırı Isınma Hatası Airfel İntegrity Plus Er 09 Arıza Kodu : Kullanım Suyu Sensör Sorunu Airfel İntegrity Plus Er 10 Arıza Kodu : Kalorifer Sensör Sorunu Airfel İntegrity Plus Er 11 Arıza Kodu : İyonizasyon Sorunu Airfel İntegrity Plus Er 12 Arıza Kodu : Düşük Voltaj Sorunu Airfel İntegrity Plus Er 13 Arıza Kodu Gaz valfi modülasyon problemi Airfel İntegrity Plus Er 14 Arıza Kodu : Donma Sorunu Airfel İntegrity Plus Er 15 Arıza Kodu : İyonizasyon algılama akımının oluşmaması sorunu Airfel İntegrity Plus Er 17 Arıza Kodu : Yüksek Su Basıncı Hatası",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:31:54Z"
+  }
 }

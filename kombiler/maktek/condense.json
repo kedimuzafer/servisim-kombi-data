@@ -2,60 +2,69 @@
   "marka": "MAKTEK",
   "model": "Condense",
   "slug": "condense",
-  "ariza_kodu_sayisi": 13,
+  "ariza_kodu_sayisi": 14,
   "ariza_kodlari": [
     {
       "kod": "E1",
-      "aciklama": "Baca sorunu"
+      "aciklama": "Baca sorunu."
     },
     {
       "kod": "E2",
-      "aciklama": "Isıtma suyu NTC sensör sorunu"
+      "aciklama": "Isıtma suyu NTC sensör sorunu."
     },
     {
       "kod": "E3",
-      "aciklama": "Sıcak su NTC sensör sorunu"
+      "aciklama": "Sıcak su NTC sensör sorunu."
     },
     {
       "kod": "E4",
-      "aciklama": "Yüksek sıcaklık sorunu"
+      "aciklama": "Yüksek sıcaklık sorunu."
     },
     {
       "kod": "E5",
-      "aciklama": "Gaz valfi problemi"
+      "aciklama": "Gaz valfi problemi."
     },
     {
       "kod": "E6",
-      "aciklama": "Ateşleme sorunu"
+      "aciklama": "Ateşleme sorunu."
     },
     {
       "kod": "E7",
-      "aciklama": "Yanıltıcı alev"
+      "aciklama": "Yanıltıcı alev."
     },
     {
       "kod": "E8",
-      "aciklama": "Sirkülasyon dönüş NTC sensör sorunu"
+      "aciklama": "Sirkülasyon dönüş NTC sensör sorunu."
     },
     {
       "kod": "E9",
-      "aciklama": "Baca gazı sıcaklık sensörü sorunu"
+      "aciklama": "Baca gazı sıcaklık sensörü sorunu."
     },
     {
       "kod": "EA",
-      "aciklama": "Dış hava sensörü sorunu"
+      "aciklama": "Dış hava sensörü sorunu."
+    },
+    {
+      "kod": "Eb",
+      "aciklama": "Kesik yanma sorunu."
     },
     {
       "kod": "EC",
-      "aciklama": "İletişim sorunu"
+      "aciklama": "İletişim sorunu."
     },
     {
       "kod": "EP",
-      "aciklama": "Kapalı devre basınç şalteri sorunu"
+      "aciklama": "Kapalı devre basınç şalteri sorunu."
     },
     {
       "kod": "EE",
-      "aciklama": "EEPROM arızası"
+      "aciklama": "EEPROM arızası."
     }
   ],
-  "ham_icerik": "E1 Arızası : Baca sorunu. E2 Arızası : Isıtma suyu NTC sensör sorunu. E3 Arızası : Sıcak su NTC sensör sorunu. E4 Arızası : Yüksek sıcaklık sorunu. E5 Arızası : Gaz valfi problemi. E6 Arızası : Ateşleme sorunu. E7 Arızası : Yanıltıcı alev. E8 Arızası : Sirkülasyon dönüş NTC sensör sorunu. E9 Arızası : Baca gazı sıcaklık sensörü sorunu. EA Arızası : Dış hava sensörü sorunu. Eb Arızası : Kesik yanma sorunu. EC Arızası : İletişim sorunu. EP Arızası : Kapalı devre basınç şalteri sorunu. EE Arızası : EEPROM arızası."
+  "ham_icerik": "E1 Arızası : Baca sorunu. E2 Arızası : Isıtma suyu NTC sensör sorunu. E3 Arızası : Sıcak su NTC sensör sorunu. E4 Arızası : Yüksek sıcaklık sorunu. E5 Arızası : Gaz valfi problemi. E6 Arızası : Ateşleme sorunu. E7 Arızası : Yanıltıcı alev. E8 Arızası : Sirkülasyon dönüş NTC sensör sorunu. E9 Arızası : Baca gazı sıcaklık sensörü sorunu. EA Arızası : Dış hava sensörü sorunu. Eb Arızası : Kesik yanma sorunu. EC Arızası : İletişim sorunu. EP Arızası : Kapalı devre basınç şalteri sorunu. EE Arızası : EEPROM arızası.",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:44Z"
+  }
 }

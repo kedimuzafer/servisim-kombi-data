@@ -2,7 +2,49 @@
   "marka": "DEMİRDÖKÜM",
   "model": "Aden",
   "slug": "aden",
-  "ariza_kodu_sayisi": 0,
-  "ariza_kodlari": [],
-  "ham_icerik": "1.Led (Yeşil) : Kombi Açık Olduğu Ve Kombide Elektrik Olduğunu Gösterir. 2.Led 30 °C : Tesisat Suyu Sensörü Arızası. 3.Led 40 °C :Kullanım Suyu Sensörü Arızası. 4.Led 50 °C : Dış Hava Sensörü Yada Fan Motoru Arızası Muhtemel. 5.Led 60 °C : Tesisat Suyu Basıncı Düşüktür.Kombinizin Altında Bulunan Doldurma Musluğunu Açarak Suyunu Tamamlayınız. 6.Led 70 °C : Prosestat Yada Baca Sensörü Arızası. Fanın kanatlarının temiz olduğundan veya bacanın çekişini emin olun Prosestatı veya baca sensörünü kontrol edin Anakartı kontrol edin 7.Led 80 °C : Aşırı Isı Sensörü Arızası. Tesisat ve radyatör vanalarının açık olduğundan emin olun Tesisat filtresinin temiz olduğundan emin olun Emniyet sensörünü resetleyin ve kontrol edin Pompayı kontrol edin Anakartı kontrol edin 8.Led 90 °C : Gaz Beslemesinde Yada İyonizasyonda Arıza Vardır. Tüm Işıklar yanıyor : Muhtemelen anakart arızası"
+  "ariza_kodu_sayisi": 9,
+  "ariza_kodlari": [
+    {
+      "kod": "Led (Yeşil)",
+      "aciklama": "Kombi açık olduğu ve kombide elektrik olduğunu gösterir."
+    },
+    {
+      "kod": "Led 30 °C",
+      "aciklama": "Tesisat suyu sensörü arızası."
+    },
+    {
+      "kod": "Led 40 °C",
+      "aciklama": "Kullanım suyu sensörü arızası."
+    },
+    {
+      "kod": "Led 50 °C",
+      "aciklama": "Dış hava sensörü yada fan motoru arızası muhtemel."
+    },
+    {
+      "kod": "Led 60 °C",
+      "aciklama": "Tesisat suyu basıncı düşüktür. Kombinizin altında bulunan doldurma musluğunu açarak suyunu tamamlayınız."
+    },
+    {
+      "kod": "Led 70 °C",
+      "aciklama": "Prosestat yada baca sensörü arızası. Fanın kanatlarının temiz olduğundan veya bacanın çekişini emin olun prosestatı veya baca sensörünü kontrol edin anakartı kontrol edin."
+    },
+    {
+      "kod": "Led 80 °C",
+      "aciklama": "Aşırı ısı sensörü arızası. Tesisat ve radyatör vanalarının açık olduğundan emin olun tesisat filtresinin temiz olduğundan emin olun emniyet sensörünü resetleyin ve kontrol edin pompayı kontrol edin anakartı kontrol edin."
+    },
+    {
+      "kod": "Led 90 °C",
+      "aciklama": "Gaz beslemesinde yada iyonizasyonda arıza vardır."
+    },
+    {
+      "kod": "Tüm Işıklar yanıyor",
+      "aciklama": "Muhtemelen anakart arızası."
+    }
+  ],
+  "ham_icerik": "1.Led (Yeşil) : Kombi Açık Olduğu Ve Kombide Elektrik Olduğunu Gösterir. 2.Led 30 °C : Tesisat Suyu Sensörü Arızası. 3.Led 40 °C :Kullanım Suyu Sensörü Arızası. 4.Led 50 °C : Dış Hava Sensörü Yada Fan Motoru Arızası Muhtemel. 5.Led 60 °C : Tesisat Suyu Basıncı Düşüktür.Kombinizin Altında Bulunan Doldurma Musluğunu Açarak Suyunu Tamamlayınız. 6.Led 70 °C : Prosestat Yada Baca Sensörü Arızası. Fanın kanatlarının temiz olduğundan veya bacanın çekişini emin olun Prosestatı veya baca sensörünü kontrol edin Anakartı kontrol edin 7.Led 80 °C : Aşırı Isı Sensörü Arızası. Tesisat ve radyatör vanalarının açık olduğundan emin olun Tesisat filtresinin temiz olduğundan emin olun Emniyet sensörünü resetleyin ve kontrol edin Pompayı kontrol edin Anakartı kontrol edin 8.Led 90 °C : Gaz Beslemesinde Yada İyonizasyonda Arıza Vardır. Tüm Işıklar yanıyor : Muhtemelen anakart arızası",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:24Z"
+  }
 }

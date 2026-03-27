@@ -6,15 +6,15 @@
   "ariza_kodlari": [
     {
       "kod": "E1",
-      "aciklama": "Alev kesintisi sorunu"
+      "aciklama": "Alev kesintisi sorunu."
     },
     {
       "kod": "E2",
-      "aciklama": "Aşırı sıcaklık sorunu"
+      "aciklama": "Aşırı sıcaklık sorunu."
     },
     {
       "kod": "E3",
-      "aciklama": "Atık gaz sorunu"
+      "aciklama": "Atık gaz sorunu."
     },
     {
       "kod": "E4",
@@ -22,12 +22,17 @@
     },
     {
       "kod": "E6",
-      "aciklama": "Kullanım suyu sensör sorunu"
+      "aciklama": "Kullanım suyu sensör sorunu."
     },
     {
       "kod": "E7",
-      "aciklama": "Kalorifer sensör sorunu"
+      "aciklama": "Kalorifer sensör sorunu."
     }
   ],
-  "ham_icerik": "Airfel Minimax E1 Arıza Kodu : Alev kesintisi sorunu. Airfel Minimax E2 Arıza Kodu : Aşırı sıcaklık sorunu. Airfel Minimax E3 Arıza Kodu : Atık gaz sorunu. Airfel Minimax E4 Arıza Kodu : Düşük su basıncı Airfel Minimax E6 Arıza Kodu : Kullanım suyu sensör sorunu. Airfel Minimax E7 Arıza Kodu : Kalorifer sensör sorunu."
+  "ham_icerik": "Airfel Minimax E1 Arıza Kodu : Alev kesintisi sorunu. Airfel Minimax E2 Arıza Kodu : Aşırı sıcaklık sorunu. Airfel Minimax E3 Arıza Kodu : Atık gaz sorunu. Airfel Minimax E4 Arıza Kodu : Düşük su basıncı Airfel Minimax E6 Arıza Kodu : Kullanım suyu sensör sorunu. Airfel Minimax E7 Arıza Kodu : Kalorifer sensör sorunu.",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:31:55Z"
+  }
 }

@@ -2,20 +2,61 @@
   "marka": "ARISTON",
   "model": "Cares Premium",
   "slug": "cares-premium",
-  "ariza_kodu_sayisi": 3,
+  "ariza_kodu_sayisi": 12,
   "ariza_kodlari": [
     {
       "kod": "101",
-      "aciklama": "Aşırı ısınma sorunudur. 103 / 104 / 105 / 106 / 107 / 108"
+      "aciklama": "Aşırı ısınma sorunudur."
+    },
+    {
+      "kod": "103",
+      "aciklama": "Yetersiz dolaşım sorunudur."
+    },
+    {
+      "kod": "104",
+      "aciklama": "Yetersiz dolaşım sorunudur."
+    },
+    {
+      "kod": "105",
+      "aciklama": "Yetersiz dolaşım sorunudur."
+    },
+    {
+      "kod": "106",
+      "aciklama": "Yetersiz dolaşım sorunudur."
+    },
+    {
+      "kod": "107",
+      "aciklama": "Yetersiz dolaşım sorunudur."
     },
     {
       "kod": "108",
-      "aciklama": "Yetersiz dolaşım sorunudur. 305 / 306 / 307"
+      "aciklama": "Yetersiz dolaşım sorunudur."
+    },
+    {
+      "kod": "305",
+      "aciklama": "P.C.B. hatası demektir."
+    },
+    {
+      "kod": "306",
+      "aciklama": "P.C.B. hatası demektir."
     },
     {
       "kod": "307",
-      "aciklama": "P.C.B. hatası demektir. 501"
+      "aciklama": "P.C.B. hatası demektir."
+    },
+    {
+      "kod": "501",
+      "aciklama": "Ateşleme Sorunu"
+    },
+    {
+      "kod": "3p9",
+      "aciklama": "Bakım uyarısı"
     }
   ],
-  "ham_icerik": "101 Arıza Kodu : Aşırı ısınma sorunudur. 103 / 104 / 105 / 106 / 107 / 108 Arıza Kodu : Yetersiz dolaşım sorunudur. 305 / 306 / 307 Arıza Kodu : P.C.B. hatası demektir. 501 Arızası Ateşleme Sorunu 3p9 Hata Kodu : bakım uyarısı Kaldırmak için menü tuşu ok işareti tuşu ile aynı anda basılacak ekrana 3 lu kod geliyor oraya servis kodu 234 yapıp ok diyoruz 851 kodunu bulup orda 1 yazanı 0 yaptığımızda bakım uyarısı kalkıyor ( SİZLERDEN GELEN )"
+  "ham_icerik": "101 Arıza Kodu : Aşırı ısınma sorunudur. 103 / 104 / 105 / 106 / 107 / 108 Arıza Kodu : Yetersiz dolaşım sorunudur. 305 / 306 / 307 Arıza Kodu : P.C.B. hatası demektir. 501 Arızası Ateşleme Sorunu 3p9 Hata Kodu : bakım uyarısı Kaldırmak için menü tuşu ok işareti tuşu ile aynı anda basılacak ekrana 3 lu kod geliyor oraya servis kodu 234 yapıp ok diyoruz 851 kodunu bulup orda 1 yazanı 0 yaptığımızda bakım uyarısı kalkıyor ( SİZLERDEN GELEN )",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:02Z"
+  }
 }

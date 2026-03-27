@@ -2,7 +2,25 @@
   "marka": "Şofbenler",
   "model": "Eca HGW 11",
   "slug": "eca-hgw-11",
-  "ariza_kodu_sayisi": 0,
-  "ariza_kodlari": [],
-  "ham_icerik": "ECA Şofben F1 Arızası veriyor : Aşırı ısınma ECA Şofben F4 Arızası veriyor : Ateşme hatası ECA Şofben F5 Arızası veriyor : Atık gaz, fan hatası"
+  "ariza_kodu_sayisi": 3,
+  "ariza_kodlari": [
+    {
+      "kod": "F1",
+      "aciklama": "Aşırı ısınma"
+    },
+    {
+      "kod": "F4",
+      "aciklama": "Ateşme hatası"
+    },
+    {
+      "kod": "F5",
+      "aciklama": "Atık gaz, fan hatası"
+    }
+  ],
+  "ham_icerik": "ECA Şofben F1 Arızası veriyor : Aşırı ısınma ECA Şofben F4 Arızası veriyor : Ateşme hatası ECA Şofben F5 Arızası veriyor : Atık gaz, fan hatası",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:50Z"
+  }
 }

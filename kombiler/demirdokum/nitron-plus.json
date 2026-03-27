@@ -2,52 +2,65 @@
   "marka": "DEMİRDÖKÜM",
   "model": "Nitron Plus",
   "slug": "nitron-plus",
-  "ariza_kodu_sayisi": 11,
+  "ariza_kodu_sayisi": 13,
   "ariza_kodlari": [
     {
       "kod": "F1",
-      "aciklama": "Aşırı"
+      "aciklama": "Aşırı Isınma Uyarısı Nitron Plus kombide sıcaklığının normalden fazla yükselmesi sebebi ile limit termostatın devreye girdiğini ve kombiyi emniyete aldığını belirtir. Bu arıza durumunda kombinin altındaki vanaları ve petek vanalarını kontrol edin. Vanalar kapalı ise mutlaka açın. Resetleme sonrasında da arıza durumu devam etmekte ise Ana eşanjörde kireçlenme yada tıkanma olabilir. Üç yollu vana arızalı olabilir, sirkülasyon pompası sıkışmış veya arızalı olabilir, kalorifer tesisatının tıkandığı veya kalorifer filtresinin tıkalı olduğu durumlarda bu sorun yaşanabilir. sensörde veya bağlantılarında problem olabilir."
     },
     {
       "kod": "F2",
-      "aciklama": "Kullanım"
+      "aciklama": "Kullanım Suyu Ntc hatası Sıcak su ntc sensörü bozulmuş olabilir, sensör bağlantılarında kopukluk veya kısa devre olabilir."
     },
     {
       "kod": "F3",
-      "aciklama": "Kalorifer"
+      "aciklama": "Kalorifer Suyu Ntc hatası Kalorifer suyu ntc sensörü bozulmuş olabilir, sensör bağlantılarında kopukluk veya kısa devre olabilir."
     },
     {
       "kod": "F4",
-      "aciklama": "Ateşleme"
+      "aciklama": "Ateşleme Sorunu Ekranda “RESET” ve anahtar sembolü de belirir. Cihazın ateşleme yapmadığını belirten bir arıza kodudur. Bu durumda önce konutta gaz olduğundan ve kombiye gaz geldiğinden emin olunmalıdır. Ateşleme sorununun yaşanmasındaki muhtemel sebepler; elektronik kart, gaz valfi, iyonizasyon ateşleme elektrodu arızasıdır."
     },
     {
       "kod": "F5",
-      "aciklama": "Baca"
+      "aciklama": "Baca Atık Gaz Sistem Sorunu Hava akışında problem olduğunu belirten hata kodudur. Nitron model kombiler hermetik olduğu için atık gaz ve temiz hava alışverişini fan ve dışarı uzanan hava akım borusu ile sağlar. Fan, prosestat ve elektronik kart arızalı olduğunda bu sorun yaşanır."
+    },
+    {
+      "kod": "F6",
+      "aciklama": "Dış Hava Sensör Arızası Nitron Plus kombilerin hepsinde dış hava sensörü bulunmamaktadır. Dış hava sensörü dışarıya monte edilen ve dış ortamın ısısına göre kombiyi çalıştırmakta olan bir sensördür. Nitron model kombinizde var ise arızalı olduğunu belirtir, yoksa da elektrik aksamında sorun olabilmektedir."
     },
     {
       "kod": "F7",
-      "aciklama": "Hava"
+      "aciklama": "Hava Akış Sensörü Bağlantı Sorunu Nitron Plus kombilerde hava akış sensörü prosestat arızalanmış yahut bağlantılarında bir sorun olduğunda ekranda bu hata kodunu verir."
+    },
+    {
+      "kod": "F8",
+      "aciklama": "Fan Arızası Demirdöküm Nitron Plus kombilerde hava akışı fan ile sağlanmaktadır. Fanın çalışmadığı durumlarda ekranda bu kodu verir. Bu durum fan ile veya elektronik kart ile alakalı olabilir."
     },
     {
       "kod": "F9",
-      "aciklama": "Hava"
+      "aciklama": "Hava Akış Anahtarı Kısa Devre Sorunu Demirdöküm Nitron Plus kombinin çalışmaya başlamasından sonra hava akış anahtarının kapalı olması veya anakart ile hava akış anahtarı arasındaki kablolarda kısa devre durumu olması halinde ekranda bu hata kodu yer alır."
     },
     {
       "kod": "F10",
-      "aciklama": "Kalorifer"
+      "aciklama": "Kalorifer Tesisatı Su Basını Düşük yada Yüksek Demirdöküm Nitron Plus kombi su basıncının düşük olduğunu belirten arıza kodudur. Ekranda F10 arıza kodu ile birlikte anahtar sembolü belirir ise bu basıncın düşük olduğunu, ekranda F10 arıza kodu ile birlikte anahtar sembolü yanıp söndüğünde basıncın yüksek olduğunu anlayabilirsiniz. Basınç düşük ise Nitron kombinin sol alt tarafında bulunan siyah doldurma musluğunu sola çevirerek su basmalısınız Ekrandaki değer 1,5 olana kadar su basın, sonrasında doldurma musluğunu sağa çevirerek kapatmayı unutmayın."
     },
     {
       "kod": "F11",
-      "aciklama": "Sirkülasyon"
+      "aciklama": "Sirkülasyon Problemi Nitron Plus model kombilerde sirkülasyon sağlama görevinde olan pompada arıza olduğunu belirtir. Su sikülasyonu olmadığı için bu arıza durumu yaşanır. Cihaz petek konumunda ise petek vanalarının ve kombinin altındaki kalorifer vanalarının açık olduğundan emin olun. Kapalı ise mutlaka açın. Petek vanaları açık veya kombi yaz konumunda iken bu sorun yaşandı ise pompa arızalı olabilir."
     },
     {
       "kod": "F12",
-      "aciklama": "Düşük"
+      "aciklama": "Düşük Voltaj Problemi Şebeke voltajının 165 V altında olduğu durumlarda kombi ekranında bu hata kodu belirir. Bu durumda bir süre kadar bekleyin. Kombi kendi kendini resetler. Uzun süre bekleme sonucunda sorun devam ediyorsa eğer elektronik kart yanmış veya arızalı olabilir."
     },
     {
       "kod": "F14",
-      "aciklama": "Ateşleme"
+      "aciklama": "Ateşleme Bloke Kombi de ateşleme sinyali önceden tanımlanan zaman aralığının 5 saniye kadar dışında olursa bu sorun yaşanır. Dairede gaz kesintisi olmadığından emin olun. Böyle bir durum söz konusu değilse “reset” butonuna basarak cihazı resetleyin. Birkaç resetleme işlemine rağmen sorun düzelmez ise gaz valfi, elektrotlar veya anakart arızalı olabilir."
     }
   ],
-  "ham_icerik": "F1 Arıza Kodu : Aşırı Isınma Uyarısı Nitron Plus kombide sıcaklığının normalden fazla yükselmesi sebebi ile limit termostatın devreye girdiğini ve kombiyi emniyete aldığını belirtir. Bu arıza durumunda Bu arıza durumunda kombinin altındaki vanaları ve petek vanalarını kontrol edin. Vanalar kapalı ise mutlaka açın. Resetleme sonrasında da arıza durumu devam etmekte ise Ana eşanjörde kireçlenme yada tıkanma olabilir. Üç yollu vana arızalı olabilir, sirkülasyon pompası sıkışmış veya arızalı olabilir, kalorifer tesisatının tıkandığı veya kalorifer filtresinin tıkalı olduğu durumlarda bu sorun yaşanabilir. sensörde veya bağlantılarında problem olabilir. F2 Arıza Kodu : Kullanım Suyu Ntc hatası Sıcak su ntc sensörü bozulmuş olabilir, sensör bağlantılarında kopukluk veya kısa devre olabilir. F3 Arıza Kodu : Kalorifer Suyu Ntc hatası Kalorifer suyu ntc sensörü bozulmuş olabilir, sensör bağlantılarında kopukluk veya kısa devre olabilir. F4 Arıza Kodu : Ateşleme Sorunu Karşımıza sıkça çıkan bu arıza durumunda ekranda “RESET” ve anahtar sembolü de belirir. Cihazın ateşleme yapmadığını belirten bir arıza kodudur. Bu durumda önce konutta gaz olduğundan ve kombiye gaz geldiğinden emin olunmalıdır. Ateşleme sorununun yaşanmasındaki muhtemel sebepler; elektronik kart, gaz valfi, iyonizasyon ateşleme elektrodu arızasıdır. F5 Arıza Kodu : Baca Atık Gaz Sistem Sorunu Hava akışında problem olduğunu belirten hata kodudur. Nitron model kombiler hermetik olduğu için atık gaz ve temiz hava alışverişini fan ve dışarı uzanan hava akım borusu ile sağlar. Fan, prosestat ve elektronik kart arızalı olduğunda bu sorun yaşanır. F6 Arıza Kodu : Dış Hava Sensör Arızası Nitron Plus kombilerin hepsinde dış hava sensörü bulunmamaktadır. Dış hava sensörü dışarıya monte edilen ve dış ortamın ısısına göre kombiyi çalıştırmakta olan bir sensördür. Nitron model kombinizde var ise arızalı olduğunu belirtir, yoksa da elektrik aksamında sorun olabilmektedir. F7 Arıza Kodu : Hava Akış Sensörü Bağlantı Sorunu Nitron Plus kombilerde hava akış sensörü prosestat arızalanmış yahut bağlantılarında bir sorun olduğunda ekranda bu hata kodunu verir. F8 Arıza Kodu : Fan Arızası Demirdöküm Nitron Plus kombilerde hava akışı fan ile sağlanmaktadır. Fanın çalışmadığı durumlarda ekranda bu kodu verir. Bu durum fan ile veya elektronik kart ile alakalı olabilir. F9 Arıza Kodu : Hava Akış Anahtarı Kısa Devre Sorunu Demirdöküm Nitron Plus kombinin çalışmaya başlamasından sonra hava akış anahtarının kapalı olması veya anakart ile hava akış anahtarı arasındaki kablolarda kısa devre durumu olması halinde ekranda bu hata kodu yer alır. F10 Arıza Kodu : Kalorifer Tesisatı Su Basını Düşük yada Yüksek Demirdöküm Nitron Plus kombi su basıncının düşük olduğunu belirten arıza kodudur. Ekranda F10 arıza kodu ile birlikte anahtar sembolü belirir ise bu basıncın düşük olduğunu, ekranda F10 arıza kodu ile birlikte anahtar sembolü yanıp söndüğünde basıncın yüksek olduğunu anlayabilirsiniz. Basınç düşük ise Nitron kombinin sol alt tarafında bulunan siyah doldurma musluğunu sola çevirerek su basmalısınız Ekrandaki değer 1,5 olana kadar su basın, sonrasında doldurma musluğunu sağa çevirerek kapatmayı unutmayın. F11 Arıza Kodu : Sirkülasyon Problemi Nitron Plus model kombilerde sirkülasyon sağlama görevinde olan pompada arıza olduğunu belirtir. Su sikülasyonu olmadığı için bu arıza durumu yaşanır. Cihaz petek konumunda ise petek vanalarının ve kombinin altındaki kalorifer vanalarının açık olduğundan emin olun. Kapalı ise mutlaka açın. Petek vanaları açık veya kombi yaz konumunda iken bu sorun yaşandı ise pompa arızalı olabilir. F12 Arıza Kodu : Düşük Voltaj Problemi Şebeke voltajının 165 V altında olduğu durumlarda kombi ekranında bu hata kodu belirir. Bu durumda bir süre kadar bekleyin. Kombi kendi kendini resetler. Uzun süre bekleme sonucunda sorun devam ediyorsa eğer elektronik kart yanmış veya arızalı olabilir. F14 Arıza Kodu : Ateşleme Bloke Kombi de ateşleme sinyali önceden tanımlanan zaman aralığının 5 saniye kadar dışında olursa bu sorun yaşanır. Dairede gaz kesintisi olmadığından emin olun. Böyle bir durum söz konusu değilse “reset” butonuna basarak cihazı resetleyin. Birkaç resetleme işlemine rağmen sorun düzelmez ise gaz valfi, elektrotlar veya anakart arızalı olabilir."
+  "ham_icerik": "F1 Arıza Kodu : Aşırı Isınma Uyarısı Nitron Plus kombide sıcaklığının normalden fazla yükselmesi sebebi ile limit termostatın devreye girdiğini ve kombiyi emniyete aldığını belirtir. Bu arıza durumunda Bu arıza durumunda kombinin altındaki vanaları ve petek vanalarını kontrol edin. Vanalar kapalı ise mutlaka açın. Resetleme sonrasında da arıza durumu devam etmekte ise Ana eşanjörde kireçlenme yada tıkanma olabilir. Üç yollu vana arızalı olabilir, sirkülasyon pompası sıkışmış veya arızalı olabilir, kalorifer tesisatının tıkandığı veya kalorifer filtresinin tıkalı olduğu durumlarda bu sorun yaşanabilir. sensörde veya bağlantılarında problem olabilir. F2 Arıza Kodu : Kullanım Suyu Ntc hatası Sıcak su ntc sensörü bozulmuş olabilir, sensör bağlantılarında kopukluk veya kısa devre olabilir. F3 Arıza Kodu : Kalorifer Suyu Ntc hatası Kalorifer suyu ntc sensörü bozulmuş olabilir, sensör bağlantılarında kopukluk veya kısa devre olabilir. F4 Arıza Kodu : Ateşleme Sorunu Karşımıza sıkça çıkan bu arıza durumunda ekranda “RESET” ve anahtar sembolü de belirir. Cihazın ateşleme yapmadığını belirten bir arıza kodudur. Bu durumda önce konutta gaz olduğundan ve kombiye gaz geldiğinden emin olunmalıdır. Ateşleme sorununun yaşanmasındaki muhtemel sebepler; elektronik kart, gaz valfi, iyonizasyon ateşleme elektrodu arızasıdır. F5 Arıza Kodu : Baca Atık Gaz Sistem Sorunu Hava akışında problem olduğunu belirten hata kodudur. Nitron model kombiler hermetik olduğu için atık gaz ve temiz hava alışverişini fan ve dışarı uzanan hava akım borusu ile sağlar. Fan, prosestat ve elektronik kart arızalı olduğunda bu sorun yaşanır. F6 Arıza Kodu : Dış Hava Sensör Arızası Nitron Plus kombilerin hepsinde dış hava sensörü bulunmamaktadır. Dış hava sensörü dışarıya monte edilen ve dış ortamın ısısına göre kombiyi çalıştırmakta olan bir sensördür. Nitron model kombinizde var ise arızalı olduğunu belirtir, yoksa da elektrik aksamında sorun olabilmektedir. F7 Arıza Kodu : Hava Akış Sensörü Bağlantı Sorunu Nitron Plus kombilerde hava akış sensörü prosestat arızalanmış yahut bağlantılarında bir sorun olduğunda ekranda bu hata kodunu verir. F8 Arıza Kodu : Fan Arızası Demirdöküm Nitron Plus kombilerde hava akışı fan ile sağlanmaktadır. Fanın çalışmadığı durumlarda ekranda bu kodu verir. Bu durum fan ile veya elektronik kart ile alakalı olabilir. F9 Arıza Kodu : Hava Akış Anahtarı Kısa Devre Sorunu Demirdöküm Nitron Plus kombinin çalışmaya başlamasından sonra hava akış anahtarının kapalı olması veya anakart ile hava akış anahtarı arasındaki kablolarda kısa devre durumu olması halinde ekranda bu hata kodu yer alır. F10 Arıza Kodu : Kalorifer Tesisatı Su Basını Düşük yada Yüksek Demirdöküm Nitron Plus kombi su basıncının düşük olduğunu belirten arıza kodudur. Ekranda F10 arıza kodu ile birlikte anahtar sembolü belirir ise bu basıncın düşük olduğunu, ekranda F10 arıza kodu ile birlikte anahtar sembolü yanıp söndüğünde basıncın yüksek olduğunu anlayabilirsiniz. Basınç düşük ise Nitron kombinin sol alt tarafında bulunan siyah doldurma musluğunu sola çevirerek su basmalısınız Ekrandaki değer 1,5 olana kadar su basın, sonrasında doldurma musluğunu sağa çevirerek kapatmayı unutmayın. F11 Arıza Kodu : Sirkülasyon Problemi Nitron Plus model kombilerde sirkülasyon sağlama görevinde olan pompada arıza olduğunu belirtir. Su sikülasyonu olmadığı için bu arıza durumu yaşanır. Cihaz petek konumunda ise petek vanalarının ve kombinin altındaki kalorifer vanalarının açık olduğundan emin olun. Kapalı ise mutlaka açın. Petek vanaları açık veya kombi yaz konumunda iken bu sorun yaşandı ise pompa arızalı olabilir. F12 Arıza Kodu : Düşük Voltaj Problemi Şebeke voltajının 165 V altında olduğu durumlarda kombi ekranında bu hata kodu belirir. Bu durumda bir süre kadar bekleyin. Kombi kendi kendini resetler. Uzun süre bekleme sonucunda sorun devam ediyorsa eğer elektronik kart yanmış veya arızalı olabilir. F14 Arıza Kodu : Ateşleme Bloke Kombi de ateşleme sinyali önceden tanımlanan zaman aralığının 5 saniye kadar dışında olursa bu sorun yaşanır. Dairede gaz kesintisi olmadığından emin olun. Böyle bir durum söz konusu değilse “reset” butonuna basarak cihazı resetleyin. Birkaç resetleme işlemine rağmen sorun düzelmez ise gaz valfi, elektrotlar veya anakart arızalı olabilir.",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:32Z"
+  }
 }

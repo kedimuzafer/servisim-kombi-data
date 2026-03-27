@@ -5,85 +5,90 @@
   "ariza_kodu_sayisi": 20,
   "ariza_kodlari": [
     {
-      "kod": "E",
-      "aciklama": "Dış ortam sıcaklık sensörü arızası 20 E"
+      "kod": "10 E",
+      "aciklama": "Dış ortam sıcaklık sensörü arızası"
     },
     {
-      "kod": "E",
-      "aciklama": "Kalorifer gidiş hattı"
+      "kod": "20 E",
+      "aciklama": "Kalorifer gidiş hattı NTC sensörü arızası"
     },
     {
-      "kod": "E",
-      "aciklama": "Baca"
+      "kod": "28 E",
+      "aciklama": "Baca NTC sensörü arızası"
     },
     {
-      "kod": "E",
-      "aciklama": "Kullanım suyu devresi"
+      "kod": "50 E",
+      "aciklama": "Kullanım suyu devresi NTC sensör arızası"
     },
     {
-      "kod": "E",
-      "aciklama": "Oda termostatı sensör arızası .Oda termostatının değişmesi gerekebilir. 62 E"
+      "kod": "60 E",
+      "aciklama": "Oda termostatı sensör arızası"
     },
     {
-      "kod": "E",
+      "kod": "62 E",
       "aciklama": "Elektronik kart yazılım versiyonu arızası"
     },
     {
-      "kod": "E",
-      "aciklama": "Elektronik kart ile"
+      "kod": "88 E",
+      "aciklama": "Elektronik kart ile AVS 77 kontrol ünitesi arasında haberleşme arızası"
     },
     {
-      "kod": "E",
-      "aciklama": "AVS 77 kontrol ünitesi saati arızası.Kombiyi resetleyin . 110 E"
+      "kod": "95 E",
+      "aciklama": "AVS 77 kontrol ünitesi saati arızası"
     },
     {
-      "kod": "E",
-      "aciklama": "Emniyet termostatı arızası .Kombinin panelinde bulunan"
+      "kod": "110 E",
+      "aciklama": "Emniyet termostatı arızası"
     },
     {
-      "kod": "E",
+      "kod": "119 E",
       "aciklama": "Kombinin su basıncı yetersiz"
     },
     {
-      "kod": "E",
-      "aciklama": "Sistemde su olmaması veya olması .Kombinin panelinde"
+      "kod": "125 E",
+      "aciklama": "Sistemde su olmaması veya olması"
     },
     {
-      "kod": "E",
+      "kod": "127 E",
       "aciklama": "Anti-leyjoner devrede"
     },
     {
-      "kod": "E",
-      "aciklama": "Baca"
+      "kod": "130 E",
+      "aciklama": "Baca NTC sensörü aşırı ısınması"
     },
     {
-      "kod": "E",
-      "aciklama": "arızaları sonrasında kombi elektriğinin kesilmesi .Kombinin panelinde bulunan"
+      "kod": "131 E",
+      "aciklama": "125 E veya 130 E arızaları sonrasında kombi elektriğinin kesilmesi"
     },
     {
-      "kod": "E",
-      "aciklama": "Gaz yetersiz uyarısı.Kombinizin yanında buluna gaz vanasının açık olduğundan emin olun.Kombinin panelinde bulunan"
+      "kod": "133 E",
+      "aciklama": "Gaz yetersiz uyarısı"
     },
     {
-      "kod": "E",
-      "aciklama": "Kombi kontrol kartı arızası.Ateşleme elektrodunun pozisyonu kontrol ediniz. 155 E"
+      "kod": "151 E",
+      "aciklama": "Kombi kontrol kartı arızası"
     },
     {
-      "kod": "E",
-      "aciklama": "Maksimum reset denemesinin aşılması .Kombi üzerindeki"
+      "kod": "155 E",
+      "aciklama": "Maksimum reset denemesinin aşılması"
     },
     {
-      "kod": "E",
+      "kod": "156 E",
       "aciklama": "Düşük veya yüksek voltaj uyarısı"
     },
     {
-      "kod": "E",
-      "aciklama": "Fan arızası .Kombinizin fan motoru arızalı 193 E"
+      "kod": "160 E",
+      "aciklama": "Fan arızası"
     },
     {
-      "kod": "E",
-      "aciklama": "Sistemin hava yapması.Bu sinaya geçicidir ve bu fonksiyon sona erdiğinde otomatik olarak kaybolur"
+      "kod": "193 E",
+      "aciklama": "Sistemin hava yapması"
     }
   ],
-  "ham_icerik": "10 E Arıza Kodu : Dış ortam sıcaklık sensörü arızası 20 E Arıza Kodu : Kalorifer gidiş hattı NTC sensörü arızası . Kalorifer NTC sinin değişmesi gerekebilir yahut bağlantılarında bir sorun vardır. 28 E arıza Kodu: Baca NTC sensörü arızası .Emniyet NTC sinin değişmesi gerekebilir yahut bağlantılarında bir sorun vardır. 50 E Arıza Kodu : Kullanım suyu devresi NTC sensör arızası .Sıcak su NTC sinin değişmesi gerekebilir yahut bağlantılarında bir sorun vardır. 60 E Arıza Kodu : Oda termostatı sensör arızası .Oda termostatının değişmesi gerekebilir. 62 E Arıza Kodu : Elektronik kart yazılım versiyonu arızası. Elektronik kart elektrik voltajından sistemde hata oluşmuştur. Tekrar yazılım yüklenmesi gerekebilir. 88 E Arıza Kodu : Elektronik kart ile AVS 77 kontrol ünitesi arasında haberleşme arızası .Kombiyi resetleyin. Max. 5 defa 95 E Arıza Kodu : AVS 77 kontrol ünitesi saati arızası.Kombiyi resetleyin . 110 E Arıza Kodu: Emniyet termostatı arızası .Kombinin panelinde bulunan OK tuşuna 2 defa basınız sorun devam edersı, kombiye 30 dk.bekleyin resetleyin.Tkrarlarsa bizimle irtibata geçiniz. 119 E Arıza Kodu : Kombinin su basıncı yetersiz. Tavsıye ettiğimiz değer 1,5 İle 2,0 arasında olmalıdir. Sisteme su ekleyiniz. 125 E Arıza Kodu : Sistemde su olmaması veya olması .Kombinin panelinde OK tuşuna 2 defa basın sorun çözülür. 127 E Arıza Kodu: Anti-leyjoner devrede. Bu sinyal geçicidir ve bu fonksiyon sona erdiğinde otomatik olarak kaybolur. 130 E Arıza Kodu : Baca NTC sensörü aşırı ısınması.Kombinin panelinde bulunan OK tuşuna 2 defa basın sorun çözülür. 131 E - 125 E veya 130 E Arıza Kodu : arızaları sonrasında kombi elektriğinin kesilmesi .Kombinin panelinde bulunan OK tuşuna 2 defa basın sorun çözülür. 133 E Arıza Kodu : Gaz yetersiz uyarısı.Kombinizin yanında buluna gaz vanasının açık olduğundan emin olun.Kombinin panelinde bulunan OK tuşuna 2 defa basın sorun çözülür. 151 E Arıza Kodu : Kombi kontrol kartı arızası.Ateşleme elektrodunun pozisyonu kontrol ediniz. 155 E Arıza Kodu : Maksimum reset denemesinin aşılması .Kombi üzerindeki RESET düğmesine basınız. 156 E Arıza Kodu : Düşük veya yüksek voltaj uyarısı. Enerji beslemesi voltaj değeri normal değere dönünceye kadar bekleyiniz.Resetleme işlemi cihaz tarafından otomatik olarak yapılacaktır.Tavsiyemiz kombinize regülator takınız. 160 E Arıza Kodu : Fan arızası .Kombinizin fan motoru arızalı 193 E Arıza Kodu : Sistemin hava yapması.Bu sinaya geçicidir ve bu fonksiyon sona erdiğinde otomatik olarak kaybolur."
+  "ham_icerik": "10 E Arıza Kodu : Dış ortam sıcaklık sensörü arızası 20 E Arıza Kodu : Kalorifer gidiş hattı NTC sensörü arızası . Kalorifer NTC sinin değişmesi gerekebilir yahut bağlantılarında bir sorun vardır. 28 E arıza Kodu: Baca NTC sensörü arızası .Emniyet NTC sinin değişmesi gerekebilir yahut bağlantılarında bir sorun vardır. 50 E Arıza Kodu : Kullanım suyu devresi NTC sensör arızası .Sıcak su NTC sinin değişmesi gerekebilir yahut bağlantılarında bir sorun vardır. 60 E Arıza Kodu : Oda termostatı sensör arızası .Oda termostatının değişmesi gerekebilir. 62 E Arıza Kodu : Elektronik kart yazılım versiyonu arızası. Elektronik kart elektrik voltajından sistemde hata oluşmuştur. Tekrar yazılım yüklenmesi gerekebilir. 88 E Arıza Kodu : Elektronik kart ile AVS 77 kontrol ünitesi arasında haberleşme arızası .Kombiyi resetleyin. Max. 5 defa 95 E Arıza Kodu : AVS 77 kontrol ünitesi saati arızası.Kombiyi resetleyin . 110 E Arıza Kodu: Emniyet termostatı arızası .Kombinin panelinde bulunan OK tuşuna 2 defa basınız sorun devam edersı, kombiye 30 dk.bekleyin resetleyin.Tkrarlarsa bizimle irtibata geçiniz. 119 E Arıza Kodu : Kombinin su basıncı yetersiz. Tavsıye ettiğimiz değer 1,5 İle 2,0 arasında olmalıdir. Sisteme su ekleyiniz. 125 E Arıza Kodu : Sistemde su olmaması veya olması .Kombinin panelinde OK tuşuna 2 defa basın sorun çözülür. 127 E Arıza Kodu: Anti-leyjoner devrede. Bu sinyal geçicidir ve bu fonksiyon sona erdiğinde otomatik olarak kaybolur. 130 E Arıza Kodu : Baca NTC sensörü aşırı ısınması.Kombinin panelinde bulunan OK tuşuna 2 defa basın sorun çözülür. 131 E - 125 E veya 130 E Arıza Kodu : arızaları sonrasında kombi elektriğinin kesilmesi .Kombinin panelinde bulunan OK tuşuna 2 defa basın sorun çözülür. 133 E Arıza Kodu : Gaz yetersiz uyarısı.Kombinizin yanında buluna gaz vanasının açık olduğundan emin olun.Kombinin panelinde bulunan OK tuşuna 2 defa basın sorun çözülür. 151 E Arıza Kodu : Kombi kontrol kartı arızası.Ateşleme elektrodunun pozisyonu kontrol ediniz. 155 E Arıza Kodu : Maksimum reset denemesinin aşılması .Kombi üzerindeki RESET düğmesine basınız. 156 E Arıza Kodu : Düşük veya yüksek voltaj uyarısı. Enerji beslemesi voltaj değeri normal değere dönünceye kadar bekleyiniz.Resetleme işlemi cihaz tarafından otomatik olarak yapılacaktır.Tavsiyemiz kombinize regülator takınız. 160 E Arıza Kodu : Fan arızası .Kombinizin fan motoru arızalı 193 E Arıza Kodu : Sistemin hava yapması.Bu sinaya geçicidir ve bu fonksiyon sona erdiğinde otomatik olarak kaybolur.",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:12Z"
+  }
 }

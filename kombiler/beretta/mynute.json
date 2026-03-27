@@ -6,28 +6,33 @@
   "ariza_kodlari": [
     {
       "kod": "A01",
-      "aciklama": "Alev"
+      "aciklama": "Alev Yok"
     },
     {
       "kod": "A02",
-      "aciklama": "Aşırı"
+      "aciklama": "Aşırı Isınma"
     },
     {
       "kod": "A03",
-      "aciklama": "Baca"
+      "aciklama": "Baca Sistem Hatası"
     },
     {
       "kod": "A04",
-      "aciklama": "Düşük"
+      "aciklama": "Düşük Su Basıncı"
     },
     {
       "kod": "A06",
-      "aciklama": "Sıcak"
+      "aciklama": "Sıcak Su NTC Hatası"
     },
     {
       "kod": "A07",
-      "aciklama": "Kalorifer"
+      "aciklama": "Kalorifer NTC Hatası"
     }
   ],
-  "ham_icerik": "Beretta Mynute A01 Arıza Kodu: Alev Yok Beretta Mynute A02 Arıza Kodu: Aşırı Isınma Beretta Mynute A03 Arıza Kodu: Baca Sistem Hatası Beretta Mynute A04 Arıza Kodu: Düşük Su Basıncı Beretta Mynute A06 Arıza kodu: Sıcak Su NTC Hatası Beretta Mynute A07 Arıza Kodu: Kalorifer NTC Hatası"
+  "ham_icerik": "Beretta Mynute A01 Arıza Kodu: Alev Yok Beretta Mynute A02 Arıza Kodu: Aşırı Isınma Beretta Mynute A03 Arıza Kodu: Baca Sistem Hatası Beretta Mynute A04 Arıza Kodu: Düşük Su Basıncı Beretta Mynute A06 Arıza kodu: Sıcak Su NTC Hatası Beretta Mynute A07 Arıza Kodu: Kalorifer NTC Hatası",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:13Z"
+  }
 }

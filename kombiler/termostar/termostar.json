@@ -2,7 +2,45 @@
   "marka": "TERMOSTAR",
   "model": "TERMOSTAR",
   "slug": "termostar",
-  "ariza_kodu_sayisi": 0,
-  "ariza_kodlari": [],
-  "ham_icerik": "Termostar Comfort Tüm ışıklar Yanıyor : Büyük ihtimal ile fan rölesi takılı kalmış. Fan durmadan çalışıyor. Termostar Comfort 30 Ledi Yanıp Sönüyor : Kalorifer Ntc Sensörü Problemi. Termostar Comfort 40 Ledi Yanıp Sönüyor : Kullanım Suyu Sensörü Problemi. Termostar Comfort 50 Ledi Yanıp Sönüyor : Dış Hava Sensörü Arızası. Termostar Comfort Aden 60 Ledi Yanıp Sönüyor : Düşük Su Basıncı Problemi. Termostar Comfort 70 Ledi Yanıp Sönüyor : Hava Akışı Sorunu. Termostar Comfort 80 Ledi Yanıp Sönüyor : Aşırı Isınma Problemi. Termostar Comfort 90 Ledi Yanıp Sönüyor : Başarısız Ateşleme Sorunu."
+  "ariza_kodu_sayisi": 8,
+  "ariza_kodlari": [
+    {
+      "kod": "Tüm ışıklar Yanıyor",
+      "aciklama": "Büyük ihtimal ile fan rölesi takılı kalmış. Fan durmadan çalışıyor."
+    },
+    {
+      "kod": "30 Ledi Yanıp Sönüyor",
+      "aciklama": "Kalorifer Ntc Sensörü Problemi."
+    },
+    {
+      "kod": "40 Ledi Yanıp Sönüyor",
+      "aciklama": "Kullanım Suyu Sensörü Problemi."
+    },
+    {
+      "kod": "50 Ledi Yanıp Sönüyor",
+      "aciklama": "Dış Hava Sensörü Arızası."
+    },
+    {
+      "kod": "60 Ledi Yanıp Sönüyor",
+      "aciklama": "Düşük Su Basıncı Problemi."
+    },
+    {
+      "kod": "70 Ledi Yanıp Sönüyor",
+      "aciklama": "Hava Akışı Sorunu."
+    },
+    {
+      "kod": "80 Ledi Yanıp Sönüyor",
+      "aciklama": "Aşırı Isınma Problemi."
+    },
+    {
+      "kod": "90 Ledi Yanıp Sönüyor",
+      "aciklama": "Başarısız Ateşleme Sorunu."
+    }
+  ],
+  "ham_icerik": "Termostar Comfort Tüm ışıklar Yanıyor : Büyük ihtimal ile fan rölesi takılı kalmış. Fan durmadan çalışıyor. Termostar Comfort 30 Ledi Yanıp Sönüyor : Kalorifer Ntc Sensörü Problemi. Termostar Comfort 40 Ledi Yanıp Sönüyor : Kullanım Suyu Sensörü Problemi. Termostar Comfort 50 Ledi Yanıp Sönüyor : Dış Hava Sensörü Arızası. Termostar Comfort Aden 60 Ledi Yanıp Sönüyor : Düşük Su Basıncı Problemi. Termostar Comfort 70 Ledi Yanıp Sönüyor : Hava Akışı Sorunu. Termostar Comfort 80 Ledi Yanıp Sönüyor : Aşırı Isınma Problemi. Termostar Comfort 90 Ledi Yanıp Sönüyor : Başarısız Ateşleme Sorunu.",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:54Z"
+  }
 }

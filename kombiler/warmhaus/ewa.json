@@ -2,7 +2,197 @@
   "marka": "WARMHAUS",
   "model": "Ewa",
   "slug": "ewa",
-  "ariza_kodu_sayisi": 0,
-  "ariza_kodlari": [],
-  "ham_icerik": "E 01 &gt; Atık gaz sensörü arızası E 02 &gt; Kombide su basıncı yeterli değil &gt; TsP parametresi yanlış ayarlanmış E 03 &gt; Sistemde yüksek su basıncı 3,8 bardan yüksek E 04 &gt; Sıcak Kullanım Suyu sıcaklık sensörü arızalı E 05 &gt; Kalorifer ısıtma Gidiş Sıcaklık Sensörü hatalı E 06 &gt; Gaz besleme arızası E 07 &gt; Sistemde su eksikliği &gt; Pompa tıkanması &gt; Pompa arızası &gt; Pompa teçhizatı &gt; Donanım tıkanması E 08 &gt; Elektrotta yıpranma ya da pas &gt; Elektrot pozisyonu &gt; Kablolamada kopukluklar &gt; Sıvı akış borusunda su tıkanması &gt; Elektronik kart E 09 &gt; Sistemde su eksikliği &gt; Pompa tıkanması &gt; Pompa arızası &gt; Pompa teçhizatı &gt; Tesisat tıkanması E 11 &gt; Gaz vanası hattı E 13 &gt; Bacadaki aşırı gaz sıcaklık çıkış değeri &gt; 105 °C E 14 &gt; Kalorifer ısıtma Atık Gaz Sıcaklık Sensörü arızalı E 15 &gt; Fan tesisatı E 16 &gt; Kalorifer ısıtma DÖNÜŞ sıcaklığı sensörü arızalı E 17 &gt; GİDİŞ VE LİMİT Sensor (çift NTC) arızalı E 19 TsP menüsünde yanlış parametreler ayarlanmış E 20 &gt; Sistemde su eksikliği &gt; Pompa tıkanması &gt; Pompa arızası &gt; Pompa teçhizatı &gt; Tesisat tıkanması E 21 &gt; Sistemde su eksikliği &gt; Pompa tıkanması &gt; Pompa arızası &gt; Pompa teçhizatı &gt; Donanım tıkanması E 28 Diğer muhtemel sebepler nedeniyle çok fazla art arda kilitleme arızası (ardından sıfırlama) E 37 Düşük voltaj &lt; 165 VAC Elektrik şebekesi işlem modunda +/- %5 YA DA Otomatik kalibrasyon modunda &lt; 182 VAC +/- %5 E 40 Yanlış frekans ölçümü, tolerans 50 Hz’den farklı şebekede +/- %5 E 41 &gt; Kısa süre içinde çok fazla dâhili ısıtma suyu talebi (1 dakika ) &gt; Düşük gaz basıncı E 42 TsP menüsünde yanlış parametreler ayarlanmış E 43 Oda termostatı (Opentherm) hattı bağlantısı kopuk E 44 &gt; Kalibrasyon yapılmadı &gt; PCB değiştirildi ancak çıkartılan PCB’nin servis anahtarı kullanılmadı &gt; Hizmet anahtarı hasarlı ya da bağlı değil &gt; Yazılım güncelleniyor (muhtemel) E 62 &gt; Kalibrasyon yapılmadı &gt; PCB değiştirildi ancak çıkartılan PCB’nin servis anahtarı kullanılmadı &gt; Hizmet anahtarı hasarlı ya da bağlı değil &gt; Yazılım güncelleniyor (muhtemel) E 72 &gt; GİDİŞ VEYA GERİ DONUŞ Sensörleri kontrol edilmeli E 74 &gt; GİDİŞ VE LİMİT Sensor (çift NTC) arızalı E 77 &gt; Gaz giriş basıncı &gt; Elektrotta yıpranma ya da pas &gt; Baca gazının taze havaya karışması &gt; Baca ya da yanlış bacada tıkanıklık &gt; Elektrot pozisyonu &gt; Kablolamada kopukluklar &gt; Yanma kalibrasyonu &gt; Elektronik pano &gt; Gaz vanası arızası E 78 &gt; Gaz giriş basıncı &gt; Elektrotta yıpranma ya da pas &gt; Baca gazının taze havaya karışması &gt; Bacada tıkanıklık ya da yanlış baca uygulaması &gt; Elektrot pozisyonu &gt; Kablolamada kopukluklar &gt; Yanma kalibrasyonu &gt; Elektronik kart &gt; Gaz vanası arızası E 79 &gt; Gaz giriş basıncı &gt; Elektrotta yıpranma ya da pas &gt; Baca gazının taze havaya karışması &gt; Bacada tıkanıklık ya da yanlış baca uygulaması &gt; Elektrot pozisyonu &gt; Kablolamada kopukluklar &gt; Yanma kalibrasyonu &gt; Elektronik kart &gt; Gaz vanası arızası E 80 &gt; Elektronik kart &gt; Gaz vanası arızası E 81 &gt; Aşırı baca tıkanıklığı &gt; Yanma sorunu &gt; Yanlış baca &gt; Gaz giriş basıncı &gt; Elektrotta yıpranma ya da pas &gt; Baca gaz yolunda yeniden dolaşım &gt; Elektrot pozisyonu &gt; Yanma kalibrasyonu E 84 &gt; Gaz giriş basıncı &gt; Yanma sorunu E 87 &gt; Kablolamada kopukluklar &gt; Gaz vanası arızası E 88 &gt; Kablolamada kopukluklar &gt; Gaz vanası arızası E 89 &gt; Elektrotta yıpranma ya da pas &gt; Baca gazının taze havaya karışması &gt; Baca yanlış ya da boruda tıkanıklık &gt; Elektrot pozisyonu &gt; Kablolamada kopukluklar &gt; Yanma kalibrasyonu &gt; Elektronik kart &gt; Gaz vanası arızası E 90 &gt; Elektrotta yıpranma ya da pas &gt; Baca gazının taze havaya karışması &gt; Bacada tıkanıklık ya da yanlış baca uygulaması &gt; Elektrot pozisyonu &gt; Kablolamada kopukluklar &gt; Yanma kalibrasyonu &gt; Elektronik kart &gt; Gaz vanası arızası E 92 &gt; Muhtemel rüzgâr varlığı &gt; Elektrotta yıpranma ya da pas &gt; Baca gazının taze havaya karışması &gt; Bacada tıkanıklık ya da yanlış baca uygulaması &gt; Elektrot pozisyonu &gt; Yanma kalibrasyonu &gt; Minimum güç ayarı E 93 &gt; Elektrotta yıpranma ya da pas &gt; Baca gazının taze havaya karışması &gt; Bacada tıkanıklık ya da yanlış baca uygulaması &gt; Elektrot pozisyonu &gt; Yanma kalibrasyonu &gt; Gaz vanası arızası &gt; Elektronik pano E 94 &gt; Gaz giriş basıncı DÜŞÜK &gt; Baca gazının taze havaya karışması &gt; Bacada tıkanıklık ya da yanlış baca uygulaması &gt; Elektrotta yıpranma ya da pas &gt; Elektrot pozisyonu &gt; Yanma kalibrasyonu &gt; Gaz vanası arızası &gt; Elektronik pano E 95 &gt; Elektrot ve topraklama donanımı &gt; Elektrotta yıpranma ya da pas &gt; Elektrot pozisyonu &gt; Yanma kalibrasyonu E 96 &gt; Bacada tıkanıklık &gt; Temiz hava emme yolunda tıkanıklık E 98 &gt; Kombi yazılım sorunu E 99 &gt; Kombi elektronik donanım sorunu"
+  "ariza_kodu_sayisi": 46,
+  "ariza_kodlari": [
+    {
+      "kod": "E 01",
+      "aciklama": "Atık gaz sensörü arızası"
+    },
+    {
+      "kod": "E 02",
+      "aciklama": "Kombide su basıncı yeterli değil"
+    },
+    {
+      "kod": "TsP",
+      "aciklama": "Parametresi yanlış ayarlanmış"
+    },
+    {
+      "kod": "E 03",
+      "aciklama": "Sistemde yüksek su basıncı 3,8 bardan yüksek"
+    },
+    {
+      "kod": "E 04",
+      "aciklama": "Sıcak Kullanım Suyu sıcaklık sensörü arızalı"
+    },
+    {
+      "kod": "E 05",
+      "aciklama": "Kalorifer ısıtma Gidiş Sıcaklık Sensörü hatalı"
+    },
+    {
+      "kod": "E 06",
+      "aciklama": "Gaz besleme arızası"
+    },
+    {
+      "kod": "E 07",
+      "aciklama": "Sistemde su eksikliği"
+    },
+    {
+      "kod": "E 08",
+      "aciklama": "Elektrotta yıpranma ya da pas"
+    },
+    {
+      "kod": "E 09",
+      "aciklama": "Sistemde su eksikliği"
+    },
+    {
+      "kod": "E 11",
+      "aciklama": "Gaz vanası hattı"
+    },
+    {
+      "kod": "E 13",
+      "aciklama": "Bacadaki aşırı gaz sıcaklık çıkış değeri 105 °C"
+    },
+    {
+      "kod": "E 14",
+      "aciklama": "Kalorifer ısıtma Atık Gaz Sıcaklık Sensörü arızalı"
+    },
+    {
+      "kod": "E 15",
+      "aciklama": "Fan tesisatı"
+    },
+    {
+      "kod": "E 16",
+      "aciklama": "Kalorifer ısıtma DÖNÜŞ sıcaklığı sensörü arızalı"
+    },
+    {
+      "kod": "E 17",
+      "aciklama": "GİDİŞ VE LİMİT Sensor (çift NTC) arızalı"
+    },
+    {
+      "kod": "E 19",
+      "aciklama": "TsP menüsünde yanlış parametreler ayarlanmış"
+    },
+    {
+      "kod": "E 20",
+      "aciklama": "Sistemde su eksikliği"
+    },
+    {
+      "kod": "E 21",
+      "aciklama": "Sistemde su eksikliği"
+    },
+    {
+      "kod": "E 28",
+      "aciklama": "Diğer muhtemel sebepler nedeniyle çok fazla art arda kilitleme arızası (ardından sıfırlama)"
+    },
+    {
+      "kod": "E 37",
+      "aciklama": "Düşük voltaj < 165 VAC Elektrik şebekesi işlem modunda +/- %5 YA DA Otomatik kalibrasyon modunda < 182 VAC +/- %5"
+    },
+    {
+      "kod": "E 40",
+      "aciklama": "Yanlış frekans ölçümü, tolerans 50 Hz’den farklı şebekede +/- %5"
+    },
+    {
+      "kod": "E 41",
+      "aciklama": "Kısa süre içinde çok fazla dâhili ısıtma suyu talebi (1 dakika ) Düşük gaz basıncı"
+    },
+    {
+      "kod": "E 42",
+      "aciklama": "TsP menüsünde yanlış parametreler ayarlanmış"
+    },
+    {
+      "kod": "E 43",
+      "aciklama": "Oda termostatı (Opentherm) hattı bağlantısı kopuk"
+    },
+    {
+      "kod": "E 44",
+      "aciklama": "Kalibrasyon yapılmadı PCB değiştirildi ancak çıkartılan PCB’nin servis anahtarı kullanılmadı Hizmet anahtarı hasarlı ya da bağlı değil Yazılım güncelleniyor (muhtemel)"
+    },
+    {
+      "kod": "E 62",
+      "aciklama": "Kalibrasyon yapılmadı PCB değiştirildi ancak çıkartılan PCB’nin servis anahtarı kullanılmadı Hizmet anahtarı hasarlı ya da bağlı değil Yazılım güncelleniyor (muhtemel)"
+    },
+    {
+      "kod": "E 72",
+      "aciklama": "GİDİŞ VEYA GERİ DONUŞ Sensörleri kontrol edilmeli"
+    },
+    {
+      "kod": "E 74",
+      "aciklama": "GİDİŞ VE LİMİT Sensor (çift NTC) arızalı"
+    },
+    {
+      "kod": "E 77",
+      "aciklama": "Gaz giriş basıncı Elektrotta yıpranma ya da pas Baca gazının taze havaya karışması Baca ya da yanlış bacada tıkanıklık Elektrot pozisyonu Kablolamada kopukluklar Yanma kalibrasyonu Elektronik pano Gaz vanası arızası"
+    },
+    {
+      "kod": "E 78",
+      "aciklama": "Gaz giriş basıncı Elektrotta yıpranma ya da pas Baca gazının taze havaya karışması Bacada tıkanıklık ya da yanlış baca uygulaması Elektrot pozisyonu Kablolamada kopukluklar Yanma kalibrasyonu Elektronik kart Gaz vanası arızası"
+    },
+    {
+      "kod": "E 79",
+      "aciklama": "Gaz giriş basıncı Elektrotta yıpranma ya da pas Baca gazının taze havaya karışması Bacada tıkanıklık ya da yanlış baca uygulaması Elektrot pozisyonu Kablolamada kopukluklar Yanma kalibrasyonu Elektronik kart Gaz vanası arızası"
+    },
+    {
+      "kod": "E 80",
+      "aciklama": "Elektronik kart Gaz vanası arızası"
+    },
+    {
+      "kod": "E 81",
+      "aciklama": "Aşırı baca tıkanıklığı Yanma sorunu Yanlış baca Gaz giriş basıncı Elektrotta yıpranma ya da pas Baca gaz yolunda yeniden dolaşım Elektrot pozisyonu Yanma kalibrasyonu"
+    },
+    {
+      "kod": "E 84",
+      "aciklama": "Gaz giriş basıncı Yanma sorunu"
+    },
+    {
+      "kod": "E 87",
+      "aciklama": "Kablolamada kopukluklar Gaz vanası arızası"
+    },
+    {
+      "kod": "E 88",
+      "aciklama": "Kablolamada kopukluklar Gaz vanası arızası"
+    },
+    {
+      "kod": "E 89",
+      "aciklama": "Elektrotta yıpranma ya da pas Baca gazının taze havaya karışması Baca yanlış ya da boruda tıkanıklık Elektrot pozisyonu Kablolamada kopukluklar Yanma kalibrasyonu Elektronik kart Gaz vanası arızası"
+    },
+    {
+      "kod": "E 90",
+      "aciklama": "Elektrotta yıpranma ya da pas Baca gazının taze havaya karışması Bacada tıkanıklık ya da yanlış baca uygulaması Elektrot pozisyonu Kablolamada kopukluklar Yanma kalibrasyonu Elektronik kart Gaz vanası arızası"
+    },
+    {
+      "kod": "E 92",
+      "aciklama": "Muhtemel rüzgâr varlığı Elektrotta yıpranma ya da pas Baca gazının taze havaya karışması Bacada tıkanıklık ya da yanlış baca uygulaması Elektrot pozisyonu Yanma kalibrasyonu Minimum güç ayarı"
+    },
+    {
+      "kod": "E 93",
+      "aciklama": "Elektrotta yıpranma ya da pas Baca gazının taze havaya karışması Bacada tıkanıklık ya da yanlış baca uygulaması Elektrot pozisyonu Yanma kalibrasyonu Gaz vanası arızası Elektronik pano"
+    },
+    {
+      "kod": "E 94",
+      "aciklama": "Gaz giriş basıncı DÜŞÜK Baca gazının taze havaya karışması Bacada tıkanıklık ya da yanlış baca uygulaması Elektrotta yıpranma ya da pas Elektrot pozisyonu Yanma kalibrasyonu Gaz vanası arızası Elektronik pano"
+    },
+    {
+      "kod": "E 95",
+      "aciklama": "Elektrot ve topraklama donanımı Elektrotta yıpranma ya da pas Elektrot pozisyonu Yanma kalibrasyonu"
+    },
+    {
+      "kod": "E 96",
+      "aciklama": "Bacada tıkanıklık Temiz hava emme yolunda tıkanıklık"
+    },
+    {
+      "kod": "E 98",
+      "aciklama": "Kombi yazılım sorunu"
+    },
+    {
+      "kod": "E 99",
+      "aciklama": "Kombi elektronik donanım sorunu"
+    }
+  ],
+  "ham_icerik": "E 01 &gt; Atık gaz sensörü arızası E 02 &gt; Kombide su basıncı yeterli değil &gt; TsP parametresi yanlış ayarlanmış E 03 &gt; Sistemde yüksek su basıncı 3,8 bardan yüksek E 04 &gt; Sıcak Kullanım Suyu sıcaklık sensörü arızalı E 05 &gt; Kalorifer ısıtma Gidiş Sıcaklık Sensörü hatalı E 06 &gt; Gaz besleme arızası E 07 &gt; Sistemde su eksikliği &gt; Pompa tıkanması &gt; Pompa arızası &gt; Pompa teçhizatı &gt; Donanım tıkanması E 08 &gt; Elektrotta yıpranma ya da pas &gt; Elektrot pozisyonu &gt; Kablolamada kopukluklar &gt; Sıvı akış borusunda su tıkanması &gt; Elektronik kart E 09 &gt; Sistemde su eksikliği &gt; Pompa tıkanması &gt; Pompa arızası &gt; Pompa teçhizatı &gt; Tesisat tıkanması E 11 &gt; Gaz vanası hattı E 13 &gt; Bacadaki aşırı gaz sıcaklık çıkış değeri &gt; 105 °C E 14 &gt; Kalorifer ısıtma Atık Gaz Sıcaklık Sensörü arızalı E 15 &gt; Fan tesisatı E 16 &gt; Kalorifer ısıtma DÖNÜŞ sıcaklığı sensörü arızalı E 17 &gt; GİDİŞ VE LİMİT Sensor (çift NTC) arızalı E 19 TsP menüsünde yanlış parametreler ayarlanmış E 20 &gt; Sistemde su eksikliği &gt; Pompa tıkanması &gt; Pompa arızası &gt; Pompa teçhizatı &gt; Tesisat tıkanması E 21 &gt; Sistemde su eksikliği &gt; Pompa tıkanması &gt; Pompa arızası &gt; Pompa teçhizatı &gt; Donanım tıkanması E 28 Diğer muhtemel sebepler nedeniyle çok fazla art arda kilitleme arızası (ardından sıfırlama) E 37 Düşük voltaj &lt; 165 VAC Elektrik şebekesi işlem modunda +/- %5 YA DA Otomatik kalibrasyon modunda &lt; 182 VAC +/- %5 E 40 Yanlış frekans ölçümü, tolerans 50 Hz’den farklı şebekede +/- %5 E 41 &gt; Kısa süre içinde çok fazla dâhili ısıtma suyu talebi (1 dakika ) &gt; Düşük gaz basıncı E 42 TsP menüsünde yanlış parametreler ayarlanmış E 43 Oda termostatı (Opentherm) hattı bağlantısı kopuk E 44 &gt; Kalibrasyon yapılmadı &gt; PCB değiştirildi ancak çıkartılan PCB’nin servis anahtarı kullanılmadı &gt; Hizmet anahtarı hasarlı ya da bağlı değil &gt; Yazılım güncelleniyor (muhtemel) E 62 &gt; Kalibrasyon yapılmadı &gt; PCB değiştirildi ancak çıkartılan PCB’nin servis anahtarı kullanılmadı &gt; Hizmet anahtarı hasarlı ya da bağlı değil &gt; Yazılım güncelleniyor (muhtemel) E 72 &gt; GİDİŞ VEYA GERİ DONUŞ Sensörleri kontrol edilmeli E 74 &gt; GİDİŞ VE LİMİT Sensor (çift NTC) arızalı E 77 &gt; Gaz giriş basıncı &gt; Elektrotta yıpranma ya da pas &gt; Baca gazının taze havaya karışması &gt; Baca ya da yanlış bacada tıkanıklık &gt; Elektrot pozisyonu &gt; Kablolamada kopukluklar &gt; Yanma kalibrasyonu &gt; Elektronik pano &gt; Gaz vanası arızası E 78 &gt; Gaz giriş basıncı &gt; Elektrotta yıpranma ya da pas &gt; Baca gazının taze havaya karışması &gt; Bacada tıkanıklık ya da yanlış baca uygulaması &gt; Elektrot pozisyonu &gt; Kablolamada kopukluklar &gt; Yanma kalibrasyonu &gt; Elektronik kart &gt; Gaz vanası arızası E 79 &gt; Gaz giriş basıncı &gt; Elektrotta yıpranma ya da pas &gt; Baca gazının taze havaya karışması &gt; Bacada tıkanıklık ya da yanlış baca uygulaması &gt; Elektrot pozisyonu &gt; Kablolamada kopukluklar &gt; Yanma kalibrasyonu &gt; Elektronik kart &gt; Gaz vanası arızası E 80 &gt; Elektronik kart &gt; Gaz vanası arızası E 81 &gt; Aşırı baca tıkanıklığı &gt; Yanma sorunu &gt; Yanlış baca &gt; Gaz giriş basıncı &gt; Elektrotta yıpranma ya da pas &gt; Baca gaz yolunda yeniden dolaşım &gt; Elektrot pozisyonu &gt; Yanma kalibrasyonu E 84 &gt; Gaz giriş basıncı &gt; Yanma sorunu E 87 &gt; Kablolamada kopukluklar &gt; Gaz vanası arızası E 88 &gt; Kablolamada kopukluklar &gt; Gaz vanası arızası E 89 &gt; Elektrotta yıpranma ya da pas &gt; Baca gazının taze havaya karışması &gt; Baca yanlış ya da boruda tıkanıklık &gt; Elektrot pozisyonu &gt; Kablolamada kopukluklar &gt; Yanma kalibrasyonu &gt; Elektronik kart &gt; Gaz vanası arızası E 90 &gt; Elektrotta yıpranma ya da pas &gt; Baca gazının taze havaya karışması &gt; Bacada tıkanıklık ya da yanlış baca uygulaması &gt; Elektrot pozisyonu &gt; Kablolamada kopukluklar &gt; Yanma kalibrasyonu &gt; Elektronik kart &gt; Gaz vanası arızası E 92 &gt; Muhtemel rüzgâr varlığı &gt; Elektrotta yıpranma ya da pas &gt; Baca gazının taze havaya karışması &gt; Bacada tıkanıklık ya da yanlış baca uygulaması &gt; Elektrot pozisyonu &gt; Yanma kalibrasyonu &gt; Minimum güç ayarı E 93 &gt; Elektrotta yıpranma ya da pas &gt; Baca gazının taze havaya karışması &gt; Bacada tıkanıklık ya da yanlış baca uygulaması &gt; Elektrot pozisyonu &gt; Yanma kalibrasyonu &gt; Gaz vanası arızası &gt; Elektronik pano E 94 &gt; Gaz giriş basıncı DÜŞÜK &gt; Baca gazının taze havaya karışması &gt; Bacada tıkanıklık ya da yanlış baca uygulaması &gt; Elektrotta yıpranma ya da pas &gt; Elektrot pozisyonu &gt; Yanma kalibrasyonu &gt; Gaz vanası arızası &gt; Elektronik pano E 95 &gt; Elektrot ve topraklama donanımı &gt; Elektrotta yıpranma ya da pas &gt; Elektrot pozisyonu &gt; Yanma kalibrasyonu E 96 &gt; Bacada tıkanıklık &gt; Temiz hava emme yolunda tıkanıklık E 98 &gt; Kombi yazılım sorunu E 99 &gt; Kombi elektronik donanım sorunu",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:33:06Z"
+  }
 }

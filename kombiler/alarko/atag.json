@@ -2,7 +2,89 @@
   "marka": "ALARKO",
   "model": "ATAG",
   "slug": "atag",
-  "ariza_kodu_sayisi": 0,
-  "ariza_kodlari": [],
-  "ham_icerik": "Alarko ATAG serisi kombi kazanlarda meydana gelen arıza durumlarında ekranda E ile veya bL ile başlayan hata kodları belirir. Hata kodlarının anlamlarını ve servis çağırmadan önce kullanıcı olarak yapabilecekleriniz hakkındaki yazımız bilgilerinize sunulmuştur. BL 01 Hata Kodu : Harici emniyet kontağı kesmesiBL 60 Hata Kodu : Asgari veya azami gücün hatalı parametre ayarıBL 67 Hata Kodu : Gidiş ve dönüş sensörü arasında bir DT algılanmış halbuki yakıcı faal değil. DT kaybolduktan sonra blokaj kaybolacaktır.BL 80 Hata Kodu : Azami baca gazı sıcaklığı aşıldı. (varsa). Baca gazı sıcaklığı düşene kadar blokaj iptal edilmeyecektir.BL 81 Hata Kodu : Baca gazı sensörü kontrol sistemine bağlı olmasına rağmen bağlı değil. Yakıcı, baca gazı sensörü yeniden bağlanana kadar bloke olur.BL 82 Hata Kodu : Baca gazı sensörü kısa devre yapmış,Isı talebi bloke olmuş ve pompa kapasitesi minimumda.BL 85 Hata Kodu : Kontrol sistemi, bir su akışı algılamamış. Hava alma çevrimi başlatılır. Bu çevrim sırasında su akışı tespit edilirse, Hava alma çevrimi sonlandırılır ve yakıcı serbest kalır.BL 86 Hata Kodu : Güç kaynağı frekansı 2,5Hz’ten daha fazla sapma gösteriyor (&lt;47,5Hz, &gt;52,5HE 00 Hata Kodu : Yetersiz alev oluşumuE 01 Hata Kodu : 24 volt devrenin kısa devresiE 02 Hata Kodu : Alev YokE 04 Hata Kodu : Voltaj kesintisi için ayar veya hataE 05 Hata Kodu :E 12 Hata Kodu : Sigorta 24 volt/3AT hatalıE 18 Hata Kodu : Aşırı ısınmaE 19 Hata Kodu : Azami dönüş sıcaklığı aşıldıE 28 Hata Kodu : Fan ArızasıE 69 Hata Kodu : Ekran yok veya hatalıE 80 Hata Kodu : Azami baca gazı sensör sıcaklığı aşıldı."
+  "ariza_kodu_sayisi": 19,
+  "ariza_kodlari": [
+    {
+      "kod": "BL 01",
+      "aciklama": "Harici emniyet kontağı kesmesi"
+    },
+    {
+      "kod": "BL 60",
+      "aciklama": "Asgari veya azami gücün hatalı parametre ayarı"
+    },
+    {
+      "kod": "BL 67",
+      "aciklama": "Gidiş ve dönüş sensörü arasında bir DT algılanmış halbuki yakıcı faal değil. DT kaybolduktan sonra blokaj kaybolacaktır."
+    },
+    {
+      "kod": "BL 80",
+      "aciklama": "Azami baca gazı sıcaklığı aşıldı. (varsa). Baca gazı sıcaklığı düşene kadar blokaj iptal edilmeyecektir."
+    },
+    {
+      "kod": "BL 81",
+      "aciklama": "Baca gazı sensörü kontrol sistemine bağlı olmasına rağmen bağlı değil. Yakıcı, baca gazı sensörü yeniden bağlanana kadar bloke olur."
+    },
+    {
+      "kod": "BL 82",
+      "aciklama": "Baca gazı sensörü kısa devre yapmış,Isı talebi bloke olmuş ve pompa kapasitesi minimumda."
+    },
+    {
+      "kod": "BL 85",
+      "aciklama": "Kontrol sistemi, bir su akışı algılamamış. Hava alma çevrimi başlatılır. Bu çevrim sırasında su akışı tespit edilirse, Hava alma çevrimi sonlandırılır ve yakıcı serbest kalır."
+    },
+    {
+      "kod": "BL 86",
+      "aciklama": "Güç kaynağı frekansı 2,5Hz’ten daha fazla sapma gösteriyor"
+    },
+    {
+      "kod": "HE 00",
+      "aciklama": "Yetersiz alev oluşumu"
+    },
+    {
+      "kod": "E 01",
+      "aciklama": "24 volt devrenin kısa devresi"
+    },
+    {
+      "kod": "E 02",
+      "aciklama": "Alev Yok"
+    },
+    {
+      "kod": "E 04",
+      "aciklama": "Voltaj kesintisi için ayar veya hata"
+    },
+    {
+      "kod": "E 05",
+      "aciklama": ""
+    },
+    {
+      "kod": "E 12",
+      "aciklama": "Sigorta 24 volt/3AT hatalı"
+    },
+    {
+      "kod": "E 18",
+      "aciklama": "Aşırı ısınma"
+    },
+    {
+      "kod": "E 19",
+      "aciklama": "Azami dönüş sıcaklığı aşıldı"
+    },
+    {
+      "kod": "E 28",
+      "aciklama": "Fan Arızası"
+    },
+    {
+      "kod": "E 69",
+      "aciklama": "Ekran yok veya hatalı"
+    },
+    {
+      "kod": "E 80",
+      "aciklama": "Azami baca gazı sensör sıcaklığı aşıldı."
+    }
+  ],
+  "ham_icerik": "Alarko ATAG serisi kombi kazanlarda meydana gelen arıza durumlarında ekranda E ile veya bL ile başlayan hata kodları belirir. Hata kodlarının anlamlarını ve servis çağırmadan önce kullanıcı olarak yapabilecekleriniz hakkındaki yazımız bilgilerinize sunulmuştur. BL 01 Hata Kodu : Harici emniyet kontağı kesmesiBL 60 Hata Kodu : Asgari veya azami gücün hatalı parametre ayarıBL 67 Hata Kodu : Gidiş ve dönüş sensörü arasında bir DT algılanmış halbuki yakıcı faal değil. DT kaybolduktan sonra blokaj kaybolacaktır.BL 80 Hata Kodu : Azami baca gazı sıcaklığı aşıldı. (varsa). Baca gazı sıcaklığı düşene kadar blokaj iptal edilmeyecektir.BL 81 Hata Kodu : Baca gazı sensörü kontrol sistemine bağlı olmasına rağmen bağlı değil. Yakıcı, baca gazı sensörü yeniden bağlanana kadar bloke olur.BL 82 Hata Kodu : Baca gazı sensörü kısa devre yapmış,Isı talebi bloke olmuş ve pompa kapasitesi minimumda.BL 85 Hata Kodu : Kontrol sistemi, bir su akışı algılamamış. Hava alma çevrimi başlatılır. Bu çevrim sırasında su akışı tespit edilirse, Hava alma çevrimi sonlandırılır ve yakıcı serbest kalır.BL 86 Hata Kodu : Güç kaynağı frekansı 2,5Hz’ten daha fazla sapma gösteriyor (&lt;47,5Hz, &gt;52,5HE 00 Hata Kodu : Yetersiz alev oluşumuE 01 Hata Kodu : 24 volt devrenin kısa devresiE 02 Hata Kodu : Alev YokE 04 Hata Kodu : Voltaj kesintisi için ayar veya hataE 05 Hata Kodu :E 12 Hata Kodu : Sigorta 24 volt/3AT hatalıE 18 Hata Kodu : Aşırı ısınmaE 19 Hata Kodu : Azami dönüş sıcaklığı aşıldıE 28 Hata Kodu : Fan ArızasıE 69 Hata Kodu : Ekran yok veya hatalıE 80 Hata Kodu : Azami baca gazı sensör sıcaklığı aşıldı.",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:31:57Z"
+  }
 }

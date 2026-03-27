@@ -2,7 +2,133 @@
   "marka": "FONDİTAL",
   "model": "Formentera Yoğuşmalı",
   "slug": "formentera-yogusmali",
-  "ariza_kodu_sayisi": 0,
-  "ariza_kodlari": [],
-  "ham_icerik": "E01 Hata Kodu : Ateşleme Arızası E02 Hata Kodu : Aşırı Isınma / Sirkülasyon Hatası E03 Hata Kodu : Baca Sistem Arızası E04 Hata Kodu : Düşük Su Basıncı E05 Hata Kodu : NTC Arızası. Gidiş dönüş arası dengesizlik E06 Hata Kodu : Sıcak Su sensörü çalışmıyor E07 Hata Kodu : Atık Gaz Sensörü Arızalı E08 Hata Kodu : Otomatik Dolum Hatası E09 Hata Kodu : Basınç Çok Yüksek E15 Hata Kodu : Dönüş Sensör Hatası E23 Hata Kodu : Dış Hava Sensör Arızası E24 Hata Kodu : Solar kolektör sensörü SCS’de arıza (kombi kartına bağlı) E27 Hata Kodu : Solar valf sensörü SVS’de arıza (ek solar kartına takılı) E28 Hata Kodu : Solar tank ısıtıcı sensörü SBS’de arıza (kombi kartına takılı) E31 Hata Kodu : Kombi, Uzaktan Kontrolle iletişim kuramıyor E35 Hata Kodu : Aşırı Isınma E41 Hata Kodu : Ana kartla ek kartlar arasında iletişim yok E42 Hata Kodu : Hidrolik konfigürasyona izin verilmiyor E46 Hata Kodu : Basınç Dönüştürücü Arızası E49 Hata Kodu : İletişim Hatası E51 / E52 / E53 Hata Kodu : Anakart Arızası E73 Hata Kodu : Kart Uyumsuzluğu E76 Hata Kodu : Gaz Valfi Arızası E88 Hata Kodu : Eşanjör Verimi Düşük E89 Hata Kodu : Baca Gazı Sıcaklığı Okunamıyor E90 / E91 Hata Kodu : Baca Gazı Sıcaklığı Yüksek E99 Hata Kodu : Sıfırlanamayan Arıza"
+  "ariza_kodu_sayisi": 30,
+  "ariza_kodlari": [
+    {
+      "kod": "E01",
+      "aciklama": "Ateşleme Arızası"
+    },
+    {
+      "kod": "E02",
+      "aciklama": "Aşırı Isınma / Sirkülasyon Hatası"
+    },
+    {
+      "kod": "E03",
+      "aciklama": "Baca Sistem Arızası"
+    },
+    {
+      "kod": "E04",
+      "aciklama": "Düşük Su Basıncı"
+    },
+    {
+      "kod": "E05",
+      "aciklama": "NTC Arızası. Gidiş dönüş arası dengesizlik"
+    },
+    {
+      "kod": "E06",
+      "aciklama": "Sıcak Su sensörü çalışmıyor"
+    },
+    {
+      "kod": "E07",
+      "aciklama": "Atık Gaz Sensörü Arızalı"
+    },
+    {
+      "kod": "E08",
+      "aciklama": "Otomatik Dolum Hatası"
+    },
+    {
+      "kod": "E09",
+      "aciklama": "Basınç Çok Yüksek"
+    },
+    {
+      "kod": "E15",
+      "aciklama": "Dönüş Sensör Hatası"
+    },
+    {
+      "kod": "E23",
+      "aciklama": "Dış Hava Sensör Arızası"
+    },
+    {
+      "kod": "E24",
+      "aciklama": "Solar kolektör sensörü SCS’de arıza (kombi kartına bağlı)"
+    },
+    {
+      "kod": "E27",
+      "aciklama": "Solar valf sensörü SVS’de arıza (ek solar kartına takılı)"
+    },
+    {
+      "kod": "E28",
+      "aciklama": "Solar tank ısıtıcı sensörü SBS’de arıza (kombi kartına takılı)"
+    },
+    {
+      "kod": "E31",
+      "aciklama": "Kombi, Uzaktan Kontrole iletişim kuramıyor"
+    },
+    {
+      "kod": "E35",
+      "aciklama": "Aşırı Isınma"
+    },
+    {
+      "kod": "E41",
+      "aciklama": "Ana kartla ek kartlar arasında iletişim yok"
+    },
+    {
+      "kod": "E42",
+      "aciklama": "Hidrolik konfigürasyona izin verilmiyor"
+    },
+    {
+      "kod": "E46",
+      "aciklama": "Basınç Dönüştürücü Arızası"
+    },
+    {
+      "kod": "E49",
+      "aciklama": "İletişim Hatası"
+    },
+    {
+      "kod": "E51",
+      "aciklama": "Anakart Arızası"
+    },
+    {
+      "kod": "E52",
+      "aciklama": "Anakart Arızası"
+    },
+    {
+      "kod": "E53",
+      "aciklama": "Anakart Arızası"
+    },
+    {
+      "kod": "E73",
+      "aciklama": "Kart Uyumsuzluğu"
+    },
+    {
+      "kod": "E76",
+      "aciklama": "Gaz Valfi Arızası"
+    },
+    {
+      "kod": "E88",
+      "aciklama": "Eşanjör Verimi Düşük"
+    },
+    {
+      "kod": "E89",
+      "aciklama": "Baca Gazı Sıcaklığı Okunamıyor"
+    },
+    {
+      "kod": "E90",
+      "aciklama": "Baca Gazı Sıcaklığı Yüksek"
+    },
+    {
+      "kod": "E91",
+      "aciklama": "Baca Gazı Sıcaklığı Yüksek"
+    },
+    {
+      "kod": "E99",
+      "aciklama": "Sıfırlanamayan Arıza"
+    }
+  ],
+  "ham_icerik": "E01 Hata Kodu : Ateşleme Arızası E02 Hata Kodu : Aşırı Isınma / Sirkülasyon Hatası E03 Hata Kodu : Baca Sistem Arızası E04 Hata Kodu : Düşük Su Basıncı E05 Hata Kodu : NTC Arızası. Gidiş dönüş arası dengesizlik E06 Hata Kodu : Sıcak Su sensörü çalışmıyor E07 Hata Kodu : Atık Gaz Sensörü Arızalı E08 Hata Kodu : Otomatik Dolum Hatası E09 Hata Kodu : Basınç Çok Yüksek E15 Hata Kodu : Dönüş Sensör Hatası E23 Hata Kodu : Dış Hava Sensör Arızası E24 Hata Kodu : Solar kolektör sensörü SCS’de arıza (kombi kartına bağlı) E27 Hata Kodu : Solar valf sensörü SVS’de arıza (ek solar kartına takılı) E28 Hata Kodu : Solar tank ısıtıcı sensörü SBS’de arıza (kombi kartına takılı) E31 Hata Kodu : Kombi, Uzaktan Kontrolle iletişim kuramıyor E35 Hata Kodu : Aşırı Isınma E41 Hata Kodu : Ana kartla ek kartlar arasında iletişim yok E42 Hata Kodu : Hidrolik konfigürasyona izin verilmiyor E46 Hata Kodu : Basınç Dönüştürücü Arızası E49 Hata Kodu : İletişim Hatası E51 / E52 / E53 Hata Kodu : Anakart Arızası E73 Hata Kodu : Kart Uyumsuzluğu E76 Hata Kodu : Gaz Valfi Arızası E88 Hata Kodu : Eşanjör Verimi Düşük E89 Hata Kodu : Baca Gazı Sıcaklığı Okunamıyor E90 / E91 Hata Kodu : Baca Gazı Sıcaklığı Yüksek E99 Hata Kodu : Sıfırlanamayan Arıza",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:42Z"
+  }
 }

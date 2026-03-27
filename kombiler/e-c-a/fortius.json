@@ -2,7 +2,77 @@
   "marka": "E.C.A.",
   "model": "Fortius",
   "slug": "fortius",
-  "ariza_kodu_sayisi": 0,
-  "ariza_kodlari": [],
-  "ham_icerik": "A1 Hata Kodu : Düşük voltaj problemi E1 Hata Kodu : Alev oluşmuyor E2 Hata Kodu : Yanlış alev sinyali E3 Hata Kodu : Aşırı sıcaklık kilitlenmesi E4 Hata Kodu : Hava basınç anahtarı uyarısı (kısa devre) E5 Hata Kodu : Hava basınç anahtarı uyarısı (açık devre) T1 Hata Kodu : Aşırı sıcaklık uyarısı T2 Hata Kodu : Baca gazı aşırı ısınma sorunu T3 Hata Kodu : Kalorifer NTC sensörü sorunu T5 Hata Kodu : Kullanım suyu NTC sensörü sorunu T6 Hata Kodu : Baca gazı sensöründe açık-kısa devre sorunu T7 Hata Kodu : Dış hava sıcaklık sensörü sorunu D1 Hata Kodu : Alev devresi sorunu C1 Hata Kodu : Elektronik kart ile iletişim kesintisi P1 Hata Kodu : Düşük su basınç uyarısı Y1 Hata Kodu : Gaz valfi devresi sorunu"
+  "ariza_kodu_sayisi": 16,
+  "ariza_kodlari": [
+    {
+      "kod": "A1",
+      "aciklama": "Düşük voltaj problemi"
+    },
+    {
+      "kod": "E1",
+      "aciklama": "Alev oluşmuyor"
+    },
+    {
+      "kod": "E2",
+      "aciklama": "Yanlış alev sinyali"
+    },
+    {
+      "kod": "E3",
+      "aciklama": "Aşırı sıcaklık kilitlenmesi"
+    },
+    {
+      "kod": "E4",
+      "aciklama": "Hava basınç anahtarı uyarısı (kısa devre)"
+    },
+    {
+      "kod": "E5",
+      "aciklama": "Hava basınç anahtarı uyarısı (açık devre)"
+    },
+    {
+      "kod": "T1",
+      "aciklama": "Aşırı sıcaklık uyarısı"
+    },
+    {
+      "kod": "T2",
+      "aciklama": "Baca gazı aşırı ısınma sorunu"
+    },
+    {
+      "kod": "T3",
+      "aciklama": "Kalorifer NTC sensörü sorunu"
+    },
+    {
+      "kod": "T5",
+      "aciklama": "Kullanım suyu NTC sensörü sorunu"
+    },
+    {
+      "kod": "T6",
+      "aciklama": "Baca gazı sensöründe açık-kısa devre sorunu"
+    },
+    {
+      "kod": "T7",
+      "aciklama": "Dış hava sıcaklık sensörü sorunu"
+    },
+    {
+      "kod": "D1",
+      "aciklama": "Alev devresi sorunu"
+    },
+    {
+      "kod": "C1",
+      "aciklama": "Elektronik kart ile iletişim kesintisi"
+    },
+    {
+      "kod": "P1",
+      "aciklama": "Düşük su basınç uyarısı"
+    },
+    {
+      "kod": "Y1",
+      "aciklama": "Gaz valfi devresi sorunu"
+    }
+  ],
+  "ham_icerik": "A1 Hata Kodu : Düşük voltaj problemi E1 Hata Kodu : Alev oluşmuyor E2 Hata Kodu : Yanlış alev sinyali E3 Hata Kodu : Aşırı sıcaklık kilitlenmesi E4 Hata Kodu : Hava basınç anahtarı uyarısı (kısa devre) E5 Hata Kodu : Hava basınç anahtarı uyarısı (açık devre) T1 Hata Kodu : Aşırı sıcaklık uyarısı T2 Hata Kodu : Baca gazı aşırı ısınma sorunu T3 Hata Kodu : Kalorifer NTC sensörü sorunu T5 Hata Kodu : Kullanım suyu NTC sensörü sorunu T6 Hata Kodu : Baca gazı sensöründe açık-kısa devre sorunu T7 Hata Kodu : Dış hava sıcaklık sensörü sorunu D1 Hata Kodu : Alev devresi sorunu C1 Hata Kodu : Elektronik kart ile iletişim kesintisi P1 Hata Kodu : Düşük su basınç uyarısı Y1 Hata Kodu : Gaz valfi devresi sorunu",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:35Z"
+  }
 }

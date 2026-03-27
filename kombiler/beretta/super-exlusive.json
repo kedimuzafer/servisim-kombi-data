@@ -6,32 +6,37 @@
   "ariza_kodlari": [
     {
       "kod": "01",
-      "aciklama": "Ateşleme"
+      "aciklama": "Ateşleme Hatası"
     },
     {
       "kod": "02",
-      "aciklama": "Limit"
+      "aciklama": "Limit Termostat Uyarısı"
     },
     {
       "kod": "03",
-      "aciklama": "Baca"
+      "aciklama": "Baca Sistemi Arızası"
     },
     {
       "kod": "04",
-      "aciklama": "Düşük"
+      "aciklama": "Düşük Su Basıncı Uyarısı"
     },
     {
       "kod": "05",
-      "aciklama": "Uzaktan"
+      "aciklama": "Uzaktan Kumanda Hatası"
     },
     {
       "kod": "06",
-      "aciklama": "Kullanım"
+      "aciklama": "Kullanım Suyu NTC Arızası"
     },
     {
       "kod": "07",
-      "aciklama": "Kalorifer"
+      "aciklama": "Kalorifer NTC Hatası"
     }
   ],
-  "ham_icerik": "01 Arıza Kodu : Ateşleme Hatası 02 Arıza Kodu : Limit Termostat Uyarısı 03 Arıza Kodu : Baca Sistemi Arızası. 04 Arıza Kodu : Düşük Su Basıncı Uyarısı 05 Arıza Kodu : Uzaktan Kumanda Hatası 06 Arıza Kodu : Kullanım Suyu NTC Arızası 07 Arıza Kodu : Kalorifer NTC Hatası."
+  "ham_icerik": "01 Arıza Kodu : Ateşleme Hatası 02 Arıza Kodu : Limit Termostat Uyarısı 03 Arıza Kodu : Baca Sistemi Arızası. 04 Arıza Kodu : Düşük Su Basıncı Uyarısı 05 Arıza Kodu : Uzaktan Kumanda Hatası 06 Arıza Kodu : Kullanım Suyu NTC Arızası 07 Arıza Kodu : Kalorifer NTC Hatası.",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:13Z"
+  }
 }

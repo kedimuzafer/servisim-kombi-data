@@ -2,36 +2,45 @@
   "marka": "E.C.A.",
   "model": "Proteus Plus Blue",
   "slug": "proteus-plus-blue",
-  "ariza_kodu_sayisi": 7,
+  "ariza_kodu_sayisi": 8,
   "ariza_kodlari": [
     {
       "kod": "F1",
-      "aciklama": "Aşırı"
+      "aciklama": "Aşırı Isınma Hatası"
     },
     {
       "kod": "F2",
-      "aciklama": "Sıcak"
+      "aciklama": "Sıcak Su Sensörü Hatası"
     },
     {
       "kod": "F3",
-      "aciklama": "Kalorifer"
+      "aciklama": "Kalorifer Sensörü Hatası"
     },
     {
       "kod": "F4",
-      "aciklama": "Alev"
+      "aciklama": "Alev Yok Uyarısı"
     },
     {
       "kod": "F5",
-      "aciklama": "Baca"
+      "aciklama": "Baca Sistem Hatası"
+    },
+    {
+      "kod": "F6",
+      "aciklama": "Dış Hava Sensör Hatası"
     },
     {
       "kod": "F7",
-      "aciklama": "Düşük"
+      "aciklama": "Düşük Su Basıncı Uyarısı"
     },
     {
       "kod": "F8",
-      "aciklama": "Düşük"
+      "aciklama": "Düşük Voltaj Hatası"
     }
   ],
-  "ham_icerik": "F1 Arıza Kodu : Aşırı Isınma Hatası F2 Arıza Kodu : Sıcak Su Sensörü Hatası F3 Arıza Kodu : Kalorifer Sensörü Hatası F4 Arıza Kodu : Alev Yok Uyarısı F5 Arıza Kodu : Baca Sistem Hatası F6 Arıza Kodu : Dış Hava Sensör Hatası F7 Arıza Kodu : Düşük Su Basıncı Uyarısı F8 Arıza Kodu : Düşük Voltaj Hatası"
+  "ham_icerik": "F1 Arıza Kodu : Aşırı Isınma Hatası F2 Arıza Kodu : Sıcak Su Sensörü Hatası F3 Arıza Kodu : Kalorifer Sensörü Hatası F4 Arıza Kodu : Alev Yok Uyarısı F5 Arıza Kodu : Baca Sistem Hatası F6 Arıza Kodu : Dış Hava Sensör Hatası F7 Arıza Kodu : Düşük Su Basıncı Uyarısı F8 Arıza Kodu : Düşük Voltaj Hatası",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:35Z"
+  }
 }

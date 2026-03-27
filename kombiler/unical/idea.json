@@ -2,7 +2,45 @@
   "marka": "UNICAL",
   "model": "Idea",
   "slug": "idea",
-  "ariza_kodu_sayisi": 0,
-  "ariza_kodlari": [],
-  "ham_icerik": "01 Hata Kodu : Kilitlenme RS Hata Kodu : Fan Prosestat Arızası HT Hata Kodu : Yüksek sıcaklık RF Hata Kodu : Engellenen baca gazları. Baca veya baca gazı termostatta itme hatası LP Hata Kodu : Düşük Su Basıncı RF Hata Kodu : Donma Tehlikesi HL Hata Kodu : Aşırı Isınma E6 Hata Kodu : Reset Kilitlenmesi"
+  "ariza_kodu_sayisi": 8,
+  "ariza_kodlari": [
+    {
+      "kod": "01",
+      "aciklama": "Cihaz Kilitlenme Arızası"
+    },
+    {
+      "kod": "RS",
+      "aciklama": "Fan Prosestat Arızası"
+    },
+    {
+      "kod": "HT",
+      "aciklama": "Yüksek sıcaklık"
+    },
+    {
+      "kod": "RF",
+      "aciklama": "Engellenen baca gazları. Baca veya baca gazı termostatta itme hatası"
+    },
+    {
+      "kod": "LP",
+      "aciklama": "Düşük Su Basıncı"
+    },
+    {
+      "kod": "RF",
+      "aciklama": "Donma Tehlikesi"
+    },
+    {
+      "kod": "HL",
+      "aciklama": "Aşırı Isınma"
+    },
+    {
+      "kod": "E6",
+      "aciklama": "Reset Kilitlenmesi"
+    }
+  ],
+  "ham_icerik": "01 Hata Kodu : Kilitlenme RS Hata Kodu : Fan Prosestat Arızası HT Hata Kodu : Yüksek sıcaklık RF Hata Kodu : Engellenen baca gazları. Baca veya baca gazı termostatta itme hatası LP Hata Kodu : Düşük Su Basıncı RF Hata Kodu : Donma Tehlikesi HL Hata Kodu : Aşırı Isınma E6 Hata Kodu : Reset Kilitlenmesi",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:55Z"
+  }
 }

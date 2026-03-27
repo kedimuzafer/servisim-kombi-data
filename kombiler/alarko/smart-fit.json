@@ -2,40 +2,61 @@
   "marka": "ALARKO",
   "model": "Smart FIT",
   "slug": "smart-fit",
-  "ariza_kodu_sayisi": 8,
+  "ariza_kodu_sayisi": 12,
   "ariza_kodlari": [
     {
       "kod": "E01",
-      "aciklama": "Ateşleme"
+      "aciklama": "Ateşleme Yok veya Sahte Alev"
     },
     {
       "kod": "E02",
-      "aciklama": "Aşırı"
+      "aciklama": "Aşırı Isınma Uyarısı"
     },
     {
       "kod": "E03",
-      "aciklama": "Baca emniyet termostatı arızalı E04"
+      "aciklama": "Baca emniyet termostatı arızalı"
+    },
+    {
+      "kod": "E04",
+      "aciklama": "Su Basıncı Düşük"
     },
     {
       "kod": "E05",
-      "aciklama": "Isıtma"
+      "aciklama": "Isıtma NTC Hatası"
     },
     {
       "kod": "E06",
-      "aciklama": "Kullanım"
-    },
-    {
-      "kod": "E22",
-      "aciklama": "Elektronik"
-    },
-    {
-      "kod": "E99",
-      "aciklama": "Güvenlik"
+      "aciklama": "Kullanım Suyu NTC Hatası"
     },
     {
       "kod": "E16",
-      "aciklama": "Fan Sorunu E22 Arıza Kodu : Elektronik Kart Mikro İşlemci Arızası E31 Arı Kodu : Uzaktan Kumanda Sor"
+      "aciklama": "Fan Sorunu"
+    },
+    {
+      "kod": "E22",
+      "aciklama": "Elektronik Kart Mikro İşlemci Arızası"
+    },
+    {
+      "kod": "E31",
+      "aciklama": "Uzaktan Kumanda Sorunu"
+    },
+    {
+      "kod": "E98",
+      "aciklama": "Ana Besleme Sorunu"
+    },
+    {
+      "kod": "E99",
+      "aciklama": "Güvenlik Sorunu"
+    },
+    {
+      "kod": "-",
+      "aciklama": "Ana Güç Kaynağı Sorunu"
     }
   ],
-  "ham_icerik": "E01 Arıza Kodu : Ateşleme Yok veya Sahte Alev E02 Arıza Kodu : Aşırı Isınma Uyarısı E03 Arıza Kodu : Baca emniyet termostatı arızalı E04 Arıza Kodu : Su Basıncı Düşük E05 Arıza Kodu : Isıtma NTC Hatası E06 Arıza Kodu : Kullanım Suyu NTC Hatası E16 Arızası : Fan Sorunu E22 Arıza Kodu : Elektronik Kart Mikro İşlemci Arızası E31 Arı Kodu : Uzaktan Kumanda Sorunu E98 Arıza Kodu : Ana Besleme Sorunu E99 Arıza Kodu : Güvenlik Sorunu - - - Arıza Kodu : Ana Güç Kaynağı Sorunu"
+  "ham_icerik": "E01 Arıza Kodu : Ateşleme Yok veya Sahte Alev E02 Arıza Kodu : Aşırı Isınma Uyarısı E03 Arıza Kodu : Baca emniyet termostatı arızalı E04 Arıza Kodu : Su Basıncı Düşük E05 Arıza Kodu : Isıtma NTC Hatası E06 Arıza Kodu : Kullanım Suyu NTC Hatası E16 Arızası : Fan Sorunu E22 Arıza Kodu : Elektronik Kart Mikro İşlemci Arızası E31 Arı Kodu : Uzaktan Kumanda Sorunu E98 Arıza Kodu : Ana Besleme Sorunu E99 Arıza Kodu : Güvenlik Sorunu - - - Arıza Kodu : Ana Güç Kaynağı Sorunu",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:31:58Z"
+  }
 }

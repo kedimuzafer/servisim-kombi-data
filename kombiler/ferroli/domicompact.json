@@ -6,32 +6,37 @@
   "ariza_kodlari": [
     {
       "kod": "F1",
-      "aciklama": "Ateşleme"
+      "aciklama": "Ateşleme Hatası"
     },
     {
       "kod": "F2",
-      "aciklama": "Yanlış"
+      "aciklama": "Yanlış Alev"
     },
     {
       "kod": "F3",
-      "aciklama": "Aşırı"
+      "aciklama": "Aşırı Isınma"
     },
     {
       "kod": "F5",
-      "aciklama": "Prosestat"
+      "aciklama": "Prosestat Hatası"
     },
     {
       "kod": "F7",
-      "aciklama": "Kalorifer"
+      "aciklama": "Kalorifer Sensör Hatası"
     },
     {
       "kod": "F9",
-      "aciklama": "Sıcak"
+      "aciklama": "Sıcak Su Sensör Hatası"
     },
     {
       "kod": "F37",
-      "aciklama": "Düşük"
+      "aciklama": "Düşük Su Basıncı"
     }
   ],
-  "ham_icerik": "F1 Arıza Kodu : Ateşleme Hatası F2 Arıza Kodu : Yanlış Alev F3 Arıza Kodu : Aşırı Isınma F5 Arıza Kodu : Prosestat Hatası F7 Arıza Kodu : Kalorifer Sensör Hatası F9 Arıza Kodu : Sıcak Su Sensör Hatası F37 Arıza Kodu : Düşük Su Basıncı"
+  "ham_icerik": "F1 Arıza Kodu : Ateşleme Hatası F2 Arıza Kodu : Yanlış Alev F3 Arıza Kodu : Aşırı Isınma F5 Arıza Kodu : Prosestat Hatası F7 Arıza Kodu : Kalorifer Sensör Hatası F9 Arıza Kodu : Sıcak Su Sensör Hatası F37 Arıza Kodu : Düşük Su Basıncı",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:38Z"
+  }
 }

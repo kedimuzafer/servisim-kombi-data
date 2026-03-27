@@ -5,61 +5,66 @@
   "ariza_kodu_sayisi": 14,
   "ariza_kodlari": [
     {
-      "kod": "E",
-      "aciklama": "Isıtma tesisatının doldurma basıncı cok duşuk"
+      "kod": "2E",
+      "aciklama": "Isıtma tesisatının doldurma basıncı cok duşuk. Isıtma tesisatına Su ilave edin"
     },
     {
-      "kod": "C",
-      "aciklama": "Fan çalışmıyor"
+      "kod": "3C",
+      "aciklama": "Fan çalışmıyor Fişli fan kablosunu ve fanı kontrol edin, gerekirse değiştirin."
     },
     {
-      "kod": "Y",
-      "aciklama": "Diferansiyel basınc şalteri fan kapalı durumdayken acılmıyor"
+      "kod": "3Y",
+      "aciklama": "Diferansiyel basınc şalteri fan kapalı durumdayken acılmıyor. Diferansiyel basınc şalterini ve kablo bağlantılarını kontrol edin, bağlantı hortumlarını kontrol edin. Atık gaz sistemini kontrol edin, gerekirse temizleyin veya onarın."
     },
     {
-      "kod": "Y",
-      "aciklama": "Gidiş suyu sıcaklık sensoru hatalı"
+      "kod": "4Y",
+      "aciklama": "Gidiş suyu sıcaklık sensoru hatalı. Sıcaklık sensorunu ve bağlantı kablosunu kopukluk ve kısa devre bakımından kontrol edin Gerekirse değiştirin."
     },
     {
-      "kod": "C",
-      "aciklama": "Yanma govdesi sıcaklık sınırlayıcısı veya atık gaz sınırlayıcısı devreye girdi"
+      "kod": "4C",
+      "aciklama": "Yanma govdesi sıcaklık sınırlayıcısı veya atık gaz sınırlayıcısı devreye girdi. Isı bloğu sıcaklık sınırlayıcısını ve bağlantı kablosunu kopukluk bakımından kontrol edin, gerekirse değiştirin. Atık gaz sıcaklık sınırlayıcısını ve bağlantı kablosunu kopukluk bakımından kontrol edin, gerekirse değiştirin. Isıtma tesisatının calışma basıncını kontrol edin. Sıcaklık sınırlayıcısını kontrol edin, gerekirse değiştirin. Pompanın calışmasını kontrol edin, gerekirse pompayı değiştirin. Sigortayı kontrol edin, gerekirse değiştirin. Cihazın havasını alın. Isı bloğunun su tarafını kontrol edin, gerekirse değiştirin. Yanma govdesinin atık gaz yonlendiricisi bulunan cihazlarda: Atık gaz yonlendiricisinin takılı olup olmadığını kontrol edin. Diferansiyel basınc şalterini ve kablo bağlantılarını kontrol edin, bağlantı hortumlarını kontrol edin."
     },
     {
-      "kod": "L",
-      "aciklama": "İletişimi kesildi"
+      "kod": "5L",
+      "aciklama": "İletişimi kesildi. BUS katılımcılarının bağlantı kablosunu kontrol edin, gerekirse değiştirin. Kontrol elemanını kontrol edin ve gerekiyorsa değiştirin."
     },
     {
-      "kod": "A",
-      "aciklama": "Alev algılanmıyor"
+      "kod": "6A",
+      "aciklama": "Alev algılanmıyor. Koruyucu toprak iletkeninin duzgun bir şekilde bağlanmış olup olmadığını kontrol edin. Gaz vanasının acık olup olmadığını kontrol edin. Gaz bağlantı basıncını kontrol edin, gerekirse duzeltin. Şebeke bağlantısını kontrol edin. Elektrotları kabloları ile birlikte kontrol edin, gerekirse değiştirin. Atık gaz sistemini kontrol edin, gerekirse temizleyin veya onarın. Gaz-hava oranını kontrol edin, gerektiğinde duzeltin. Doğalgazda: Harici gaz akış denetleyicisini kontrol edin, gerekirse değiştirin. Oda havasına bağlı calışma şeklinde, yanma havası grubunu veya havalandırma deliklerini kontrol edin. Kondens suyu sifonunun tahliyesini temizleyin. Fanın karıştırma unitesindeki membranı sokun ve catlama veya kirlenme bakımından kontrol edin. Isı bloğunu temizleyin. Gaz armaturunu kontrol edin, gerektiğinde değiştirin. 2 fazlı şebeke (IT): Devre kartının şebeke bağlantısındaki PE ve N arasına 2 M direnc takın."
     },
     {
-      "kod": "C",
-      "aciklama": "Brulor kapalı olmasına rağmen alev algılanıyor"
+      "kod": "6C",
+      "aciklama": "Brulor kapalı olmasına rağmen alev algılanıyor. Gaz kesildikten sonra: Alev algılanıyor. Elektrotları kirlenme acısından kontrol edin, gerekirse değiştirin. Atık gaz sistemini kontrol edin, gerekirse temizleyin veya onarın. Elektronik devre kartını ıslaklığa yonelik kontrol edin, gerektiğinde kurutun. Gaz armaturunu kontrol edin, gerektiğinde değiştirin. Yoğuşma suyu sifonunu temizleyin. Elektrotları ve bağlantı kablosunu kontrol edin, gerektiğinde değiştirin. Atık gaz sistemini kontrol edin, gerekirse temizleyin veya onarın."
     },
     {
-      "kod": "Y",
-      "aciklama": "Harici şalt kontağı tetiklendi"
+      "kod": "8Y",
+      "aciklama": "Harici şalt kontağı tetiklendi. Köprü eksik. Harici şalt kontağını ve bağlantı kablosunu kopukluk ve kısa devre bakımından kontrol edin, gerekirse değiştirin. Kopruyu monte edin."
     },
     {
       "kod": "CL",
-      "aciklama": "Sıcak kullanım suyu sıcaklık sensoru bozuk"
+      "aciklama": "Sıcak kullanım suyu sıcaklık sensoru bozuk. Sıcaklık sensorunu ve bağlantı kablosunu kopukluk ve kısa devre bakımından kontrol edin Gerekirse değiştirin."
     },
     {
       "kod": "CP",
-      "aciklama": "Boyler sıcaklık sensoru tanınmadı.(Sadece harici boylerli cihazlarda.)"
+      "aciklama": "Boyler sıcaklık sensoru tanınmadı.(Sadece harici boylerli cihazlarda.) Boyler sıcaklık sensorunu ve bağlantı kablosunu kontrol edin Gerekirse değiştirin."
     },
     {
       "kod": "EC",
-      "aciklama": "Dahili veri arızası"
+      "aciklama": "Dahili veri arızası. Dış hava sıcaklık sensoru algılanmadı. Elektronik sistemi temel ayara geri getirin (8.E servis fonksiyonu). Dış hava sıcaklık sensorunu ve bağlantı kablosunu kopukluk bakımından kontrol edin, gerekirse değiştirin. Dış hava sıcaklık sensorunu A ve F bağlantı klemenslerine doğru bağlayın. Reset tuşunu en az 5 saniye basılı tutun (= sıfırlama) ve ardından serbest bırakın. Tuş serbest bırakıldıktan sonra cihaz yeniden calışmaya başlar. Gecmeli elektrik kontaklarını ve ateşleme kablolarını kontrol edin, gerektiğinde devre kartını değiştirin. Gaz-hava oranını kontrol edin, gerektiğinde duzeltin."
     },
     {
       "kod": "EP",
-      "aciklama": "Tuşa yanlışlıkla uzun sure basılmış (30 saniyeden uzun)"
+      "aciklama": "Tuşa yanlışlıkla uzun sure basılmış (30 saniyeden uzun). Kalorifer tuşunu 3 saniye basılı tutun. STB ve gaz armaturunun kablo demetini topraklama hatasına yonelik kontrol edin."
     },
     {
-      "kod": "5",
-      "aciklama": "Yoğuşma gideri ssensör arızası ( sizlerden gelen )"
+      "kod": "d5",
+      "aciklama": "Yoğuşma gideri ssensör arızası ( sizlerden gelen ) Sensör arkasında birikinti varsa temizleyin Sensörü değiştirin Sensörü iptal edin"
     }
   ],
-  "ham_icerik": "2E Arıza Kodu: Isıtma tesisatının doldurma basıncı cok duşuk. Isıtma tesisatına Su ilave edin 3C Arıza Kodu: Fan çalışmıyor Fişli fan kablosunu ve fanı kontrol edin, gerekirse değiştirin. 3Y Arıza Kodu: Diferansiyel basınc şalteri fan kapalı durumdayken acılmıyor. Diferansiyel basınc şalterini ve kablo bağlantılarını kontrol edin, bağlantı hortumlarını kontrol edin. Atık gaz sistemini kontrol edin, gerekirse temizleyin veya onarın. 4Y Arıza Kodu: Gidiş suyu sıcaklık sensoru hatalı. Sıcaklık sensorunu ve bağlantı kablosunu kopukluk ve kısa devre bakımından kontrol edin Gerekirse değiştirin. 4C Arıza Kodu: Yanma govdesi sıcaklık sınırlayıcısı veya atık gaz sınırlayıcısı devreye girdi. Isı bloğu sıcaklık sınırlayıcısını ve bağlantı kablosunu kopukluk bakımından kontrol edin, gerekirse değiştirin. Atık gaz sıcaklık sınırlayıcısını ve bağlantı kablosunu kopukluk bakımından kontrol edin, gerekirse değiştirin. Isıtma tesisatının calışma basıncını kontrol edin. Sıcaklık sınırlayıcısını kontrol edin, gerekirse değiştirin. Pompanın calışmasını kontrol edin, gerekirse pompayı değiştirin. Sigortayı kontrol edin, gerekirse değiştirin. Cihazın havasını alın. Isı bloğunun su tarafını kontrol edin, gerekirse değiştirin. Yanma govdesinin atık gaz yonlendiricisi bulunan cihazlarda: Atık gaz yonlendiricisinin takılı olup olmadığını kontrol edin. Diferansiyel basınc şalterini ve kablo bağlantılarını kontrol edin, bağlantı hortumlarını kontrol edin. 5L Arıza Kodu: İletişimi kesildi. BUS katılımcılarının bağlantı kablosunu kontrol edin, gerekirse değiştirin. Kontrol elemanını kontrol edin ve gerekiyorsa değiştirin. 6A Arıza Kodu: Alev algılanmıyor. Koruyucu toprak iletkeninin duzgun bir şekilde bağlanmış olup olmadığını kontrol edin. Gaz vanasının acık olup olmadığını kontrol edin. Gaz bağlantı basıncını kontrol edin, gerekirse duzeltin. Şebeke bağlantısını kontrol edin. Elektrotları kabloları ile birlikte kontrol edin, gerekirse değiştirin. Atık gaz sistemini kontrol edin, gerekirse temizleyin veya onarın. Gaz-hava oranını kontrol edin, gerektiğinde duzeltin. Doğalgazda: Harici gaz akış denetleyicisini kontrol edin, gerekirse değiştirin. Oda havasına bağlı calışma şeklinde, yanma havası grubunu veya havalandırma deliklerini kontrol edin. Kondens suyu sifonunun tahliyesini temizleyin. Fanın karıştırma unitesindeki membranı sokun ve catlama veya kirlenme bakımından kontrol edin. Isı bloğunu temizleyin. Gaz armaturunu kontrol edin, gerektiğinde değiştirin. 2 fazlı şebeke (IT): Devre kartının şebeke bağlantısındaki PE ve N arasına 2 M direnc takın. 6C Arıza Kodu: Brulor kapalı olmasına rağmen alev algılanıyor. Gaz kesildikten sonra: Alev algılanıyor. Elektrotları kirlenme acısından kontrol edin, gerekirse değiştirin. Atık gaz sistemini kontrol edin, gerekirse temizleyin veya onarın. Elektronik devre kartını ıslaklığa yonelik kontrol edin, gerektiğinde kurutun. Gaz armaturunu kontrol edin, gerektiğinde değiştirin. Yoğuşma suyu sifonunu temizleyin. Elektrotları ve bağlantı kablosunu kontrol edin, gerektiğinde değiştirin. Atık gaz sistemini kontrol edin, gerekirse temizleyin veya onarın. 8Y Arıza Kodu: Harici şalt kontağı tetiklendi. Köprü eksik. Harici şalt kontağını ve bağlantı kablosunu kopukluk ve kısa devre bakımından kontrol edin, gerekirse değiştirin. Kopruyu monte edin. CL Arıza Kodu: Sıcak kullanım suyu sıcaklık sensoru bozuk. Sıcaklık sensorunu ve bağlantı kablosunu kopukluk ve kısa devre bakımından kontrol edin Gerekirse değiştirin. CP Arıza Kodu: Boyler sıcaklık sensoru tanınmadı.(Sadece harici boylerli cihazlarda.) Boyler sıcaklık sensorunu ve bağlantı kablosunu kontrol edin Gerekirse değiştirin. EC Arıza Kodu: Dahili veri arızası. Dış hava sıcaklık sensoru algılanmadı. Elektronik sistemi temel ayara geri getirin (8.E servis fonksiyonu). Dış hava sıcaklık sensorunu ve bağlantı kablosunu kopukluk bakımından kontrol edin, gerekirse değiştirin. Dış hava sıcaklık sensorunu A ve F bağlantı klemenslerine doğru bağlayın. Reset tuşunu en az 5 saniye basılı tutun (= sıfırlama) ve ardından serbest bırakın. Tuş serbest bırakıldıktan sonra cihaz yeniden calışmaya başlar. Gecmeli elektrik kontaklarını ve ateşleme kablolarını kontrol edin, gerektiğinde devre kartını değiştirin. Gaz-hava oranını kontrol edin, gerektiğinde duzeltin. EP Arıza Kodu: Tuşa yanlışlıkla uzun sure basılmış (30 saniyeden uzun). Kalorifer tuşunu 3 saniye basılı tutun. STB ve gaz armaturunun kablo demetini topraklama hatasına yonelik kontrol edin. d5 Arıza Kodu: Yoğuşma gideri ssensör arızası ( sizlerden gelen ) Sensör arkasında birikinti varsa temizleyin Sensörü değiştirin Sensörü iptal edin"
+  "ham_icerik": "2E Arıza Kodu: Isıtma tesisatının doldurma basıncı cok duşuk. Isıtma tesisatına Su ilave edin 3C Arıza Kodu: Fan çalışmıyor Fişli fan kablosunu ve fanı kontrol edin, gerekirse değiştirin. 3Y Arıza Kodu: Diferansiyel basınc şalteri fan kapalı durumdayken acılmıyor. Diferansiyel basınc şalterini ve kablo bağlantılarını kontrol edin, bağlantı hortumlarını kontrol edin. Atık gaz sistemini kontrol edin, gerekirse temizleyin veya onarın. 4Y Arıza Kodu: Gidiş suyu sıcaklık sensoru hatalı. Sıcaklık sensorunu ve bağlantı kablosunu kopukluk ve kısa devre bakımından kontrol edin Gerekirse değiştirin. 4C Arıza Kodu: Yanma govdesi sıcaklık sınırlayıcısı veya atık gaz sınırlayıcısı devreye girdi. Isı bloğu sıcaklık sınırlayıcısını ve bağlantı kablosunu kopukluk bakımından kontrol edin, gerekirse değiştirin. Atık gaz sıcaklık sınırlayıcısını ve bağlantı kablosunu kopukluk bakımından kontrol edin, gerekirse değiştirin. Isıtma tesisatının calışma basıncını kontrol edin. Sıcaklık sınırlayıcısını kontrol edin, gerekirse değiştirin. Pompanın calışmasını kontrol edin, gerekirse pompayı değiştirin. Sigortayı kontrol edin, gerekirse değiştirin. Cihazın havasını alın. Isı bloğunun su tarafını kontrol edin, gerekirse değiştirin. Yanma govdesinin atık gaz yonlendiricisi bulunan cihazlarda: Atık gaz yonlendiricisinin takılı olup olmadığını kontrol edin. Diferansiyel basınc şalterini ve kablo bağlantılarını kontrol edin, bağlantı hortumlarını kontrol edin. 5L Arıza Kodu: İletişimi kesildi. BUS katılımcılarının bağlantı kablosunu kontrol edin, gerekirse değiştirin. Kontrol elemanını kontrol edin ve gerekiyorsa değiştirin. 6A Arıza Kodu: Alev algılanmıyor. Koruyucu toprak iletkeninin duzgun bir şekilde bağlanmış olup olmadığını kontrol edin. Gaz vanasının acık olup olmadığını kontrol edin. Gaz bağlantı basıncını kontrol edin, gerekirse duzeltin. Şebeke bağlantısını kontrol edin. Elektrotları kabloları ile birlikte kontrol edin, gerekirse değiştirin. Atık gaz sistemini kontrol edin, gerekirse temizleyin veya onarın. Gaz-hava oranını kontrol edin, gerektiğinde duzeltin. Doğalgazda: Harici gaz akış denetleyicisini kontrol edin, gerekirse değiştirin. Oda havasına bağlı calışma şeklinde, yanma havası grubunu veya havalandırma deliklerini kontrol edin. Kondens suyu sifonunun tahliyesini temizleyin. Fanın karıştırma unitesindeki membranı sokun ve catlama veya kirlenme bakımından kontrol edin. Isı bloğunu temizleyin. Gaz armaturunu kontrol edin, gerektiğinde değiştirin. 2 fazlı şebeke (IT): Devre kartının şebeke bağlantısındaki PE ve N arasına 2 M direnc takın. 6C Arıza Kodu: Brulor kapalı olmasına rağmen alev algılanıyor. Gaz kesildikten sonra: Alev algılanıyor. Elektrotları kirlenme acısından kontrol edin, gerekirse değiştirin. Atık gaz sistemini kontrol edin, gerekirse temizleyin veya onarın. Elektronik devre kartını ıslaklığa yonelik kontrol edin, gerektiğinde kurutun. Gaz armaturunu kontrol edin, gerektiğinde değiştirin. Yoğuşma suyu sifonunu temizleyin. Elektrotları ve bağlantı kablosunu kontrol edin, gerektiğinde değiştirin. Atık gaz sistemini kontrol edin, gerekirse temizleyin veya onarın. 8Y Arıza Kodu: Harici şalt kontağı tetiklendi. Köprü eksik. Harici şalt kontağını ve bağlantı kablosunu kopukluk ve kısa devre bakımından kontrol edin, gerekirse değiştirin. Kopruyu monte edin. CL Arıza Kodu: Sıcak kullanım suyu sıcaklık sensoru bozuk. Sıcaklık sensorunu ve bağlantı kablosunu kopukluk ve kısa devre bakımından kontrol edin Gerekirse değiştirin. CP Arıza Kodu: Boyler sıcaklık sensoru tanınmadı.(Sadece harici boylerli cihazlarda.) Boyler sıcaklık sensorunu ve bağlantı kablosunu kontrol edin Gerekirse değiştirin. EC Arıza Kodu: Dahili veri arızası. Dış hava sıcaklık sensoru algılanmadı. Elektronik sistemi temel ayara geri getirin (8.E servis fonksiyonu). Dış hava sıcaklık sensorunu ve bağlantı kablosunu kopukluk bakımından kontrol edin, gerekirse değiştirin. Dış hava sıcaklık sensorunu A ve F bağlantı klemenslerine doğru bağlayın. Reset tuşunu en az 5 saniye basılı tutun (= sıfırlama) ve ardından serbest bırakın. Tuş serbest bırakıldıktan sonra cihaz yeniden calışmaya başlar. Gecmeli elektrik kontaklarını ve ateşleme kablolarını kontrol edin, gerektiğinde devre kartını değiştirin. Gaz-hava oranını kontrol edin, gerektiğinde duzeltin. EP Arıza Kodu: Tuşa yanlışlıkla uzun sure basılmış (30 saniyeden uzun). Kalorifer tuşunu 3 saniye basılı tutun. STB ve gaz armaturunun kablo demetini topraklama hatasına yonelik kontrol edin. d5 Arıza Kodu: Yoğuşma gideri ssensör arızası ( sizlerden gelen ) Sensör arkasında birikinti varsa temizleyin Sensörü değiştirin Sensörü iptal edin",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:22Z"
+  }
 }

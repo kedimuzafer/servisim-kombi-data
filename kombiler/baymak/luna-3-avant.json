@@ -6,56 +6,61 @@
   "ariza_kodlari": [
     {
       "kod": "E01",
-      "aciklama": "Gaz beslemesi - kombi blokaj arızası. E02"
+      "aciklama": "Gaz beslemesi - kombi blokaj arızası"
     },
     {
       "kod": "E02",
-      "aciklama": "Emniyet termostat sensörü arızası. E03"
+      "aciklama": "Emniyet termostat sensörü arızası"
     },
     {
       "kod": "E03",
-      "aciklama": "Baca sensörü arızası. E04"
+      "aciklama": "Baca sensörü arızası"
     },
     {
       "kod": "E04",
-      "aciklama": "Geçici alev kaybı güvenlik arızası. E05"
+      "aciklama": "Geçici alev kaybı güvenlik arızası"
     },
     {
       "kod": "E05",
-      "aciklama": "Isıtma devresi"
+      "aciklama": "Isıtma devresi NTC sensör arızası"
     },
     {
       "kod": "E06",
-      "aciklama": "Kullanım suyu devresi"
+      "aciklama": "Kullanım suyu devresi NTC sensör arızası"
     },
     {
       "kod": "E10",
-      "aciklama": "Düşük su basıncı emniyet arızası. E25"
+      "aciklama": "Düşük su basıncı emniyet arızası"
     },
     {
       "kod": "E25",
-      "aciklama": "Maximum sıcaklık uyarısı. E35"
+      "aciklama": "Maximum sıcaklık uyarısı"
     },
     {
       "kod": "E35",
-      "aciklama": "Alev oluşumu arızası. E80"
+      "aciklama": "Alev oluşumu arızası"
     },
     {
       "kod": "E80",
-      "aciklama": "Devresel kontrol sistemi arızası. E97"
+      "aciklama": "Devresel kontrol sistemi arızası"
     },
     {
       "kod": "E97",
-      "aciklama": "Voltaj"
+      "aciklama": "Voltaj Hatası"
     },
     {
       "kod": "E98",
-      "aciklama": "Ana kart sorunu. E99"
+      "aciklama": "Ana kart sorunu"
     },
     {
       "kod": "E99",
       "aciklama": "Ana kart sorunu"
     }
   ],
-  "ham_icerik": "E01 Arıza Kodu: Gaz beslemesi - kombi blokaj arızası. E02 Arıza Kodu: Emniyet termostat sensörü arızası. E03 Arıza Kodu: Baca sensörü arızası. E04 Arıza Kodu: Geçici alev kaybı güvenlik arızası. E05 Arıza Kodu: Isıtma devresi NTC sensör arızası. E06 Arıza Kodu: Kullanım suyu devresi NTC sensör arızası. E10 Arıza Kodu: Düşük su basıncı emniyet arızası. E25 Arıza Kodu: Maximum sıcaklık uyarısı. E35 Arıza Kodu: Alev oluşumu arızası. E80 Arıza Kodu: Devresel kontrol sistemi arızası. E97 Arıza Kodu: Voltaj Hatası E98 Arıza Kodu: Ana kart sorunu. E99 Arıza Kodu: Ana kart sorunu."
+  "ham_icerik": "E01 Arıza Kodu: Gaz beslemesi - kombi blokaj arızası. E02 Arıza Kodu: Emniyet termostat sensörü arızası. E03 Arıza Kodu: Baca sensörü arızası. E04 Arıza Kodu: Geçici alev kaybı güvenlik arızası. E05 Arıza Kodu: Isıtma devresi NTC sensör arızası. E06 Arıza Kodu: Kullanım suyu devresi NTC sensör arızası. E10 Arıza Kodu: Düşük su basıncı emniyet arızası. E25 Arıza Kodu: Maximum sıcaklık uyarısı. E35 Arıza Kodu: Alev oluşumu arızası. E80 Arıza Kodu: Devresel kontrol sistemi arızası. E97 Arıza Kodu: Voltaj Hatası E98 Arıza Kodu: Ana kart sorunu. E99 Arıza Kodu: Ana kart sorunu.",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:09Z"
+  }
 }

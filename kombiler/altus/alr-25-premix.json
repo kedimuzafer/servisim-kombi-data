@@ -2,20 +2,53 @@
   "marka": "ALTUS",
   "model": "ALR 25 Premix",
   "slug": "alr-25-premix",
-  "ariza_kodu_sayisi": 3,
+  "ariza_kodu_sayisi": 10,
   "ariza_kodlari": [
     {
       "kod": "A01",
-      "aciklama": "Ateşleme Hatası A02 Arızası : Aşırı Isınma Sorunu A03 Arızası : Fan Hatası A04 Arızası : Düşük Su Ba"
+      "aciklama": "Ateşleme Hatası"
+    },
+    {
+      "kod": "A02",
+      "aciklama": "Aşırı Isınma Sorunu"
+    },
+    {
+      "kod": "A03",
+      "aciklama": "Fan Hatası"
+    },
+    {
+      "kod": "A04",
+      "aciklama": "Düşük Su Basıncı"
     },
     {
       "kod": "A06",
-      "aciklama": "Sıcak Su Sensör Hatası A07 Arızası : Kalorifer Gidiş Sensör Hatası A08 Arızası : Kalorifer Dönüş Sen"
+      "aciklama": "Sıcak Su Sensör Hatası"
+    },
+    {
+      "kod": "A07",
+      "aciklama": "Kalorifer Gidiş Sensör Hatası"
+    },
+    {
+      "kod": "A08",
+      "aciklama": "Kalorifer Dönüş Sensör Hatası"
     },
     {
       "kod": "A09",
-      "aciklama": "Baca Aşırı Isınma Hatası A11 Arızası : Yanlış Alev A77 Arızası : Düşük Sıcaklık Termostat Hatası"
+      "aciklama": "Baca Aşırı Isınma Hatası"
+    },
+    {
+      "kod": "A11",
+      "aciklama": "Yanlış Alev"
+    },
+    {
+      "kod": "A77",
+      "aciklama": "Düşük Sıcaklık Termostat Hatası"
     }
   ],
-  "ham_icerik": "A01 Arızası : Ateşleme Hatası A02 Arızası : Aşırı Isınma Sorunu A03 Arızası : Fan Hatası A04 Arızası : Düşük Su Basıncı A06 Arızası : Sıcak Su Sensör Hatası A07 Arızası : Kalorifer Gidiş Sensör Hatası A08 Arızası : Kalorifer Dönüş Sensör Hatası A09 Arızası : Baca Aşırı Isınma Hatası A11 Arızası : Yanlış Alev A77 Arızası : Düşük Sıcaklık Termostat Hatası"
+  "ham_icerik": "A01 Arızası : Ateşleme Hatası A02 Arızası : Aşırı Isınma Sorunu A03 Arızası : Fan Hatası A04 Arızası : Düşük Su Basıncı A06 Arızası : Sıcak Su Sensör Hatası A07 Arızası : Kalorifer Gidiş Sensör Hatası A08 Arızası : Kalorifer Dönüş Sensör Hatası A09 Arızası : Baca Aşırı Isınma Hatası A11 Arızası : Yanlış Alev A77 Arızası : Düşük Sıcaklık Termostat Hatası",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:01Z"
+  }
 }

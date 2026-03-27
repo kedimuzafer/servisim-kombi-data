@@ -2,7 +2,29 @@
   "marka": "Şofbenler",
   "model": "Airfel",
   "slug": "airfel",
-  "ariza_kodu_sayisi": 0,
-  "ariza_kodlari": [],
-  "ham_icerik": "Airfel Şofben E1 Hatası : Ateşleme Arızası Airfel Şofben E2 Hatası : Fan/Prosestat Arızası Airfel Şofben E3 Hatası : Aşırı Isınma Arızası Airfel Şofben E4 Hatası : NTC Arızası"
+  "ariza_kodu_sayisi": 4,
+  "ariza_kodlari": [
+    {
+      "kod": "E1",
+      "aciklama": "Ateşleme Arızası"
+    },
+    {
+      "kod": "E2",
+      "aciklama": "Fan/Prosestat Arızası"
+    },
+    {
+      "kod": "E3",
+      "aciklama": "Aşırı Isınma Arızası"
+    },
+    {
+      "kod": "E4",
+      "aciklama": "NTC Arızası"
+    }
+  ],
+  "ham_icerik": "Airfel Şofben E1 Hatası : Ateşleme Arızası Airfel Şofben E2 Hatası : Fan/Prosestat Arızası Airfel Şofben E3 Hatası : Aşırı Isınma Arızası Airfel Şofben E4 Hatası : NTC Arızası",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:47Z"
+  }
 }

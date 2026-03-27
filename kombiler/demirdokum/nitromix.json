@@ -2,72 +2,105 @@
   "marka": "DEMİRDÖKÜM",
   "model": "Nitromix",
   "slug": "nitromix",
-  "ariza_kodu_sayisi": 16,
+  "ariza_kodu_sayisi": 23,
   "ariza_kodlari": [
     {
-      "kod": "F10",
-      "aciklama": "Gidiş"
+      "kod": "F00/F10",
+      "aciklama": "Gidiş Suyu Sensör Hatası"
     },
     {
-      "kod": "F11",
-      "aciklama": "Dönüş"
+      "kod": "F01/F11",
+      "aciklama": "Dönüş Suyu Sensör Hatası"
     },
     {
       "kod": "F20",
-      "aciklama": "Aşırı"
+      "aciklama": "Aşırı Isınma Hatası"
     },
     {
       "kod": "F22",
-      "aciklama": "Tesisat"
+      "aciklama": "Tesisat Su Basınç Hatası"
     },
     {
       "kod": "F23",
-      "aciklama": "Maksimum"
+      "aciklama": "Maksimum Sıcaklık Farkı Hatası"
     },
     {
       "kod": "F24",
-      "aciklama": "Anakart"
+      "aciklama": "Anakart İşlemci Hatası"
+    },
+    {
+      "kod": "F26",
+      "aciklama": "Gaz Valfi Hatası"
     },
     {
       "kod": "F27",
-      "aciklama": "Alev"
+      "aciklama": "Alev Oluşmuyor Hatası"
+    },
+    {
+      "kod": "F28",
+      "aciklama": "Gaz Besleme (Gaz Yokluğu) Sorunu"
     },
     {
       "kod": "F29",
-      "aciklama": "İyonizasyon"
+      "aciklama": "İyonizasyon Hatası"
     },
     {
       "kod": "F32",
-      "aciklama": "Hatalı"
+      "aciklama": "Hatalı Hava Akışı Sorunu"
     },
     {
       "kod": "F49",
-      "aciklama": "Voltaj"
+      "aciklama": "Voltaj Hatası"
+    },
+    {
+      "kod": "F61 - F62 - F63 - F64 - F65 - F67",
+      "aciklama": "Ana Kart Hatası"
     },
     {
       "kod": "F68",
-      "aciklama": "Alev"
+      "aciklama": "Alev Sinyali Dalgalanması"
     },
     {
       "kod": "F70",
-      "aciklama": "Kartlar"
+      "aciklama": "Kartlar Arasında Uyumsuzluk Hatası"
     },
     {
-      "kod": "F74",
-      "aciklama": "Basınç"
+      "kod": "F71",
+      "aciklama": "Su Akış Sensör Hatası"
+    },
+    {
+      "kod": "F72 - F84 - F85",
+      "aciklama": "Kalıcı Maksimum Sıcaklık Farkı Hatası"
+    },
+    {
+      "kod": "F73/F74",
+      "aciklama": "Basınç Sensör Hatası"
     },
     {
       "kod": "F76",
-      "aciklama": "Termal"
+      "aciklama": "Termal Sigorta Hatası"
+    },
+    {
+      "kod": "F77",
+      "aciklama": "Gaz Valfi Motor Hatası"
     },
     {
       "kod": "F83",
-      "aciklama": "Brülör"
+      "aciklama": "Brülör Devreye Girdiği Halde Sıcaklık Yükselmiyor"
     },
     {
       "kod": "F86",
-      "aciklama": "Yerden"
+      "aciklama": "Yerden Isıtma Kontak Hatası"
+    },
+    {
+      "kod": "Err",
+      "aciklama": "Kullanıcı Ara Yüz Hatası"
     }
   ],
-  "ham_icerik": "F00/F10 Arıza Kodu : Gidiş Suyu Sensör Hatası F01/F11 Arıza Kodu : Dönüş Suyu Sensör Hatası F20 Arıza Kodu : Aşırı Isınma Hatası F22 Arıza Kodu : Tesisat Su Basınç Hatası F23 Arıza Kodu : Maksimum Sıcaklık Farkı Hatası F24 Arıza Kodu : Anakart İşlemci Hatası ( Sizlerden gelen bilgi ) F26 Arıza Kodu : Gaz Valfi Hatası F27 Arıza Kodu : Alev Oluşmuyor Hatası F28 Arıza Kodu : Gaz Besleme (Gaz Yokluğu) Sorunu F29 Arıza Kodu : İyonizasyon Hatası F32 Arıza Kodu : Hatalı Hava Akışı Sorunu F49 Arıza Kodu : Voltaj Hatası F61 - F62 - F63 - F64 - F65 - F67 Arıza Kodu : Ana Kart Hatası F68 Arıza Kodu : Alev Sinyali Dalgalanması F70 Arıza Kodu : Kartlar Arasında Uyumsuzluk Hatası F71 Arıza Kodu : Su Akış Sensör Hatası F72 - F84 - F85 Arıza Kodu Kalıcı Maksimum Sıcaklık Farkı Hatası F73/F74 Arıza Kodu : Basınç Sensör Hatası F76 Arıza Kodu : Termal Sigorta Hatası F77 Arıza Kodu : Gaz Valfi Motor Hatası F83 Arıza Kodu : Brülör Devreye Girdiği Halde Sıcaklık Yükselmiyor F86 Arıza Kodu : Yerden Isıtma Kontak Hatası Err Arıza Kodu Kullanıcı Ara Yüz Hatası"
+  "ham_icerik": "F00/F10 Arıza Kodu : Gidiş Suyu Sensör Hatası F01/F11 Arıza Kodu : Dönüş Suyu Sensör Hatası F20 Arıza Kodu : Aşırı Isınma Hatası F22 Arıza Kodu : Tesisat Su Basınç Hatası F23 Arıza Kodu : Maksimum Sıcaklık Farkı Hatası F24 Arıza Kodu : Anakart İşlemci Hatası ( Sizlerden gelen bilgi ) F26 Arıza Kodu : Gaz Valfi Hatası F27 Arıza Kodu : Alev Oluşmuyor Hatası F28 Arıza Kodu : Gaz Besleme (Gaz Yokluğu) Sorunu F29 Arıza Kodu : İyonizasyon Hatası F32 Arıza Kodu : Hatalı Hava Akışı Sorunu F49 Arıza Kodu : Voltaj Hatası F61 - F62 - F63 - F64 - F65 - F67 Arıza Kodu : Ana Kart Hatası F68 Arıza Kodu : Alev Sinyali Dalgalanması F70 Arıza Kodu : Kartlar Arasında Uyumsuzluk Hatası F71 Arıza Kodu : Su Akış Sensör Hatası F72 - F84 - F85 Arıza Kodu Kalıcı Maksimum Sıcaklık Farkı Hatası F73/F74 Arıza Kodu : Basınç Sensör Hatası F76 Arıza Kodu : Termal Sigorta Hatası F77 Arıza Kodu : Gaz Valfi Motor Hatası F83 Arıza Kodu : Brülör Devreye Girdiği Halde Sıcaklık Yükselmiyor F86 Arıza Kodu : Yerden Isıtma Kontak Hatası Err Arıza Kodu Kullanıcı Ara Yüz Hatası",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:28Z"
+  }
 }

@@ -2,20 +2,57 @@
   "marka": "ARISTON",
   "model": "Cares",
   "slug": "cares",
-  "ariza_kodu_sayisi": 3,
+  "ariza_kodu_sayisi": 11,
   "ariza_kodlari": [
     {
       "kod": "101",
       "aciklama": "Aşırı ısınma sorunudur"
     },
     {
+      "kod": "103",
+      "aciklama": "Sirkülasyon Sorunu"
+    },
+    {
+      "kod": "104",
+      "aciklama": "Sirkülasyon Sorunu"
+    },
+    {
+      "kod": "105",
+      "aciklama": "Sirkülasyon Sorunu"
+    },
+    {
+      "kod": "106",
+      "aciklama": "Sirkülasyon Sorunu"
+    },
+    {
+      "kod": "107",
+      "aciklama": "Sirkülasyon Sorunu"
+    },
+    {
       "kod": "108",
-      "aciklama": "Sirkülasyon"
+      "aciklama": "Sirkülasyon Sorunu"
+    },
+    {
+      "kod": "305",
+      "aciklama": "Kart Hatası"
+    },
+    {
+      "kod": "306",
+      "aciklama": "Kart Hatası"
     },
     {
       "kod": "307",
-      "aciklama": "Kart"
+      "aciklama": "Kart Hatası"
+    },
+    {
+      "kod": "501",
+      "aciklama": "Alev Yok"
     }
   ],
-  "ham_icerik": "Ariston Cares 101 Arıza Kodu : Aşırı ısınma sorunudur. Ariston Cares 103 104 105 106 107 108 Arıza Kodu : Sirkülasyon Sorunu Ariston Cares 305 306 307 Arıza Kodu : Kart Hatası Ariston Cares 501 Arızası : Alev Yok"
+  "ham_icerik": "Ariston Cares 101 Arıza Kodu : Aşırı ısınma sorunudur. Ariston Cares 103 104 105 106 107 108 Arıza Kodu : Sirkülasyon Sorunu Ariston Cares 305 306 307 Arıza Kodu : Kart Hatası Ariston Cares 501 Arızası : Alev Yok",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:09Z"
+  }
 }

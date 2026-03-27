@@ -2,7 +2,277 @@
   "marka": "BAYMAK",
   "model": "Brötje Startec Premix",
   "slug": "brotje-startec-premix",
-  "ariza_kodu_sayisi": 0,
-  "ariza_kodlari": [],
-  "ham_icerik": "A ile başlayan kodlar; her zaman için uyarıdır. Cihaz çalışmaya devam eder ancak bu duruma yol açan sebep ortadan kaldırıldığında ekrandan kod silinir. H ile başlayan kodlar; engelleme durumudur. Cihaz çalışmaz. Hata durumuna engel olan sorunlar ortadan kaldırıldığında ekrandan kod silinir ve cihaz çalışmaya devam eder. Bazı durumlarda cihaz 10 dakika sonra da çalışabilir. E ile başlayan kodlar; kalıcı kilitli sorunlardır. Cihazı sıfırlamak yani resetlemek gerekir. Düzelmezse servis müdahalesi gerekir. A.00.34 Arızası : Harici sıcaklık sensörü algılanmamış.Dış sıcaklık sensörü tespit edilemediği (öngörülüp algılanmadığı) zaman bu kod ekrana yansır. Harici sıcaklık sensörü bağlı olmayabilir. Sensörün kontrol edilerek, bağlı değilse bağlanması gerekir. Sensör doğru şekilde bağlanamadığı için de bu uyarı ekrana yansıyabilir. A.02.06 Arızası : Düşük basınç uyarısı.Sistem basıncı düşük olduğu zaman bu uyarı kodu ekrana yansır. Sistem basıncını yükseltmek gerekir. Kombinin sağ alt kısmında monteli durumda olan açık mavi renkteki doldurma musluğunu sola çevirerek basıncı 1.5 bar değerine kadar yükseltmeli işlem sonrası doldurma musluğunu kapatmalısınız. İşlem sonrası sorun düzelmezse reset düğmesine 1 kez basarak cihazı resetleyebilirsiniz. A.02.18 Arızası : OBD sorunu.Kombi yapılandırma hatası veriyor. Ürün etiketini kontrol ederek doğru CN1 ve CN2 değerlerini girmeli, yanlış girmediğinizden emin olmalısınız. A.02.36 Arızası : Fonksiyonel cihaz bağlantısı kesildi.Kombiye farklı bir cihaz takıldıysa (oda termostatı, dış hava sensörü gibi) bağlantısı doğru yapışmamış olabilir. Bağlantıları ve kolektörleri kontrol etmek gerekir. Montajı ve bağlantıda hata yoksa eğer takılan cihazda sorun olabilir. A.02.37 Arızası : Pasif fonksiyonel cihaz bağlantısı kesildi.Kombiye farklı bir cihaz takıldıysa bağlantılarda sorun olabilir. Yanlış bir montaj işlemi uygulanmış olabilir veya takılan cihazda-üründe sorun olabilir. A.02.45 Arızası : Bağlantı problemi.Çözüm Servis ekiplerine hitap eden bir uyarıdır. Fonksiyonel cihazın bulunamadığını yani algılanamadığını belirtir. Otomatik algılama parametresini devreye almak gerekir. A.02.46 Arızası : Cihaz önceliklerinde sorun.Fonksiyonel cihazın bulunamadığını-tanınmadığını belirtir. Otomatik algılama (auto detect) parametresini devreye almak gerekir. A.02.48 Arızası : Cihaz işlev yapılandırma sorunu.Fonksiyonel cihazın bulunamadığını-tanınmadığını belirtir. Otomatik algılama parametresini devreye almanız gerekir. A.02.49 Arızası : Döngü başlatma başarısız oldu.Kombiye yeni bir cihaz takıldıysa eğer cihazın algılanmadığını veya bulunamadığını belirtir. Otomatik algılama parametresini devreye almanız gerekir. A.02.54 Arızası : Opentherm veri yolu güç kaynağı sorunu.CU-GH kartının değiştirmesi gerekebilir. A.02.55 Arızası : Eksik veya hatalı seri numarasıCU-GH kartının değişmesi gerekir. A.02.76 Arızası : Dahili bellek dolu, başka değişiklik mümkün değil.Yapılandırma hatası denilebilir. Parametre kişiselleştirmesine ayrılmış dahili bellek dolu olabilir. Başka değişikliğin de mümkün olmadığını belirtir. Servis ekiplerinin CN1 ve CN2 yi yeniden girmesi gerekir. Akabinde CU-GH kartının da değişimi gerekir. H.00.42 Arızası : Basınç sensörü sorunu.Basınç sensörü takılı olmayabilir veya arızalı olabilir. H.01.00 Arızası : Gaz vanası-kart arasında geçici iletişim sorunu.CN1/CN2 nin konfigüre edilmesi gerekir. Anakart tamiri veya değişiminin yapılması gerekir. H.01.05 Arızası : Yetersiz sirkülasyon sorunu.Besleme ve geri dönüş arasından maksimum sıcaklık farkı olduğu zaman bu sorun yaşanır. Öncelikle kombi tesisat basıncının kontrol edilmesi gerekir. Düşük ise su basma işlemi uygulamak gerekir. Basınç ideal değerdeyse; eşanjör, pompa, üç yollu vana, kart, sensör arızası olabilir. Tesisatta ya da filtrede tıkanıklık olabilir. H.01.08 Arızası : Isıtma modunda sıcaklık artışı çok hızlı.Cihaz bu arıza durumunda bir müddet geçici bloke konumuna geçer. Yetersiz devir daim sorunu olarak adlandırılabilir. Kombi basıncı düşükse su basma işlemi uygulamalı, tesisat vanalarının ve kalorifer vanalarının açık olduğundan emin olmalısınız. Cihazı birkaç kez resetlemenize karşın düzelme olmazsa; eşanjör, pompa, sensör, üç yollu vana, kart arızası olabilir. Tesisatta ya da filtrede tıkanıklık olabilir. H.01.14 Arızası : Maksimum besleme sıcaklığı değerine ulaşmış.Bu sorun da yine yetersiz devir daim olarak adlandırılabilir. Sistem basıncı düşükse su basma işlemi uygulamalısınız. Basınç ideal değerdeyse tesisat ve kalorifer vanalarını kontrol ederek vanaların açık olduğundan emin olmalısınız. Cihazı birkaç kez resetlemelisiniz. Yine de sorun düzelmiyorsa; pompa, üç yollu vana, eşanjör, kart, sensör gibi parçaları kontrol etmek gerekir. Filtre veya tesisatta tıkanıklık da olabilir. Her ihtimale karşı kontrolü gerekmektedir. H.01.18 Arızası : Su sirkülasyon eksikliği.Geçici süreliğine su sirkülasyon eksikliği yaşandığını belirtir. Bir nevi devir daim-sirkülasyon sorunu denilebilir. Sistem basıncı ideal seviyedeyse, petek ve tesisat vanaları açıksa, kombiyi resetlemeyi deneyin. Düzelme olmazsa; pompa, sensör, eşanjör, üç yollu vana, anakart arızası olabilir. Tesisat veya filtrede tıkanma olabilir. H.01.21 Arızası : Kullanım suyu besleme sıcaklık artışı çok hızlı.Cihaz geçici olarak 10 dakikalığına bloke konuma geçer. Bu bir devir daim sorunudur. Yetersiz sirkülasyon hatasıdır. Kombi basıncı ideal değerdeyse, petek ve tesisat vanaları açıksa kombiyi resetlemelisiniz. Bu işlemlere rağmen sorun devam ederse; pompa, eşanjör, sensör, kart, üç yollu vana gibi parçaları kontrol etmek gerekir. Aynı zamanda tesisata ve filtreye de bakmak gerekir. H.02.00 Arızası : Cihaz sıfırlanıyor.Cihaz ayarlarında değişiklik yapılırsa ekrana bu kod yansır. Ayarlar sıfırlanana dek beklenmelidir. H.02.02 Arızası : Konfigürasyon parametreleri girişi bekleme.Çözüm Servis ekiplerince müdahale gerektiren bir arızadır. CN1/CN2 konfigürasyonu eksik olabilir, konfigüre edilmesi gerekir. H.02.03 Arızası : Konfigürasyon parametreleri doğru girilmemiş.Servis ekiplerince müdahale gerektirir. CN1/CN2 konfigürasyonu kontrol edilmeli, doğru konfigüre edilmelidir. H.02.05 Arızası : Parametre belleği kombi kart tipiyle uyumlu değil.Cihaza yeni kart takıldıysa eğer, cihaza uygun olmayabilir. Cihaza parametre ayarı girildiyse yanlış girilmiş olabilir. Değerlerin yeniden kontrol edilmesi gerekiyor. H.02.07 Arızası : Isıtma devresinde düşük basınç sorunu.Cihaz önce düşük basınç uyarısı vermiş ancak fark edilip su basma işlemi uygulanmayınca kalıcı olarak arızaya geçmiş. H.02.09 Arızası : Cihaz kısmi bloke algılaması.H.02.10 Arızası : Cihaz komple bloke algılaması.H.03.00 Arızası : Kombi güvenlik kısmı belirlenememiş.Bu bir kart arızası olabilir. Kart kontrol edilerek tamiri veya değişimi yapılmalıdır. H.03.01 Arızası : Konfor devresi iletişim eksikliği.Anakart sorunu. Kartın tamiri veya değişimi gerekir. H.03.02 Arızası : Geçici alev kaybı.Öncelikle gaz kontrolü yapmalısınız. Dairenizde gaz kesintisi olmadığından, kombiye gaz geldiğinden emin olmalıdır. Kombiye gaz geldiğinden ve gaz kesintisi olmadığından eminseniz kombiyi birkaç kez resetlemelisiniz. Resetleme işlemine rağmen düzelme olmuyorsa; gaz valfi, kart, elektrotlar bozuk olabilir. Ayrıca hava akışını da kontrol etmek gerekir. H.03.05 Arızası : Giriş gerilimi çok düşük.Elektrik besleme geriliminin kontrol edilmesi gerekir. Kombiye veya daireye gelen şebeke elektriği düşük olduğunda bu sorun yaşanır. Bir süre kadar gerilimin düzelmesini beklemek gerekir. Uzun süre bekleme neticesinde sorun devam ederse bir kart arızası olabilir. Bu sorunu yaşamamak için mutlaka kombi regülatörü kullanmalısınız. H.03.17 Arızası : Periyodik güvenlik kontrolü yapılıyor.E.00.04 Arızası : Dönüş sıcaklık sensörü bağlı değil.Sensörde veya bağlantılarda sorun olabilir. E.00.05 Arızası : Dönüş sıcaklık sensörü kısa devre sorunu.Dönüş sıcaklık sensörünün çalışması kontrol edilmelidir. Sensör kart bağlantıları kontrol edilmelidir. E.00.06 Arızası : Geri dönüş sensörü algılanmamış.Geri dönüş sensörü öngörülüp algılanmadıysa cihaz bu hatayı verir. Yeni bir sensör montajı yapıldıysa bağlantılar yanlış olabilir veya sensör uygun olmayabilir. E.00.07 Arızası : Geri dönüş sıcaklık farkı çok büyük.Çözüm Bu durum birçok sebebe bağlı olabilir. Hem tesisatın hem de kombinin yerinde kontrol edilmesi gerekir. E.00.16 : Arızası Kullanım sıcak suyu boyleri sensörü bağlı değil.Cihaza yeni sensör takıldıysa sensör uygun olmayabilir, sensör bağlantıları veya kart bağlantılarında sorun olabilir. Bağlantıların kontrol edilmesi gerekiyor. Sensör arızası olabilme ihtimali de var. E.00.17 Arızası : Kullanım sıcak suyu boyleri sensöründe kısa devre sorunu.Sensör ve bağlantılarının ayrıca kart bağlantısının kontrol edilmesi gerekir. Kısa süre önce sensör montajı yapıldıysa, montaj hatası olabilir veya takılan sensör kombiye uyumlu olmayabilir. Sensör arızası görülürse parçanın değişimi gerekir. E.00.20 Arızası : Baca gazı sensöründe kısa devre veya sapma durumu.Baca gazı sensöründe kısa devre olduğunda ya da baca gazı sensörü değer aralığının altında bir sıcaklık ölçtüğünde bu sorun yaşanır. Sensör bağlantılarını kontrol etmek gerekir. Bağlantı sorunu varsa düzeltilmesi gerekir. Sensör arızası görülürse parça değişimi gerekir. E.00.21 Arızası : Baca gazı sensöründe kısa devre veya sapma durumu.Baca gazı sensöründe kısa devre olduğu zaman veya baca gazı sensörü değer aralığının üstünde bir sıcaklık ölçtüğü zaman bu sorun yaşanır. Sensör bağlantılarında sorun olabilir. Sensör arızalı olabilir. E.01.04 Arızası : Kombi 24 saat içerisinde brülör açıkken 5 kez alev kaybı algılamış.Brülör açık olmasına karşın kombi 1 günde, 5 kez alev kaybı algıladığı zaman bu arızayı verir. Gaz vanalarının açık olduğundan ve kombiye gaz geldiğinden emin olun. Kombiye gaz geldiğinden ve kesinti olmadığından eminseniz cihazı resetlemeyi deneyin. Arıza çok sık tekrar eder veya resetleme işlemine rağmen düzelme olmazsa; gaz valfi, iyon elektrodu, kart ayrıca hava emişi kontrol edilmelidir. E.01.12 Arızası : Geri dönüş sensörü tarafından algılanan ısı besleme ısısından yüksek.Bu durum sensörlere veya bağlantılara bağlı olabilir. Sensörlerinin pozisyonunun ters çevrilmesi kontrol edilmelidir. Besleme sensörünün pozisyonunun doğru olup olmadığı kontrol edilmelidir. Sorun görülmezse eğer geri dönüş sıcaklığı ile sensörlerin çalışması kontrol edilmelidir. E.01.17 Arızası : Su sirkülasyon eksikliği (kalıcı hata)Yetersiz sirkülasyon sorunudur. Kombi su basıncını kontrol etmelisiniz. Basınç düşükse cihaza su basmanız, basıncı 1.5 bara çıkarmanız gerekir. Basınç normalse veya yükseltmenize rağmen sorun düzelmiyorsa; petek ve tesisat vanalarını kontrol etmeli, kapalıysa vanaları açmalısınız. Son işlem olarak kombiyi resetlemelisiniz. E.01.20 Arızası : Baca gazı sıcaklığı maksimum değere ulaşmış.Bu arıza durumunda cihaza müdahale etmeden servis yardımı almalısınız. Baca gazı tarafı ısı eşanjörü tıkalı olabilir. Eşanjör temizliği gerekebilir. E.02.13 Arızası : Harici kontrol ünitesinin giriş blokajı.E.02.15 Arızası : Harici kart iletişim zaman aşırımı.Harici karttan haber alınamadığını belirtir. Cihazı birkaç kez resetlemeyi deneyin. E.02.17 Arızası : Gaz vanası-kart arasında kalıcı iletişim sorunu.Olası elektromanyetik parazitlerin ve kombi kartının kontrol edilmesi gerekiyor. Kart tamiri veya değişimi gerekebilir. E.02.35 Arızası : Kritik güvenlik cihazının bağlantısı kesilmiş.E.02.47 Arızası : Harici cihaz ile bağlantı uygun değil.Kombiye takılan harici cihazda veya bağlantılarda sorun olabilir. Otomatik algılama (auto detect) parametresinin/fonksiyonunun devreye alınması gerekir. Takılan ürün bozuk veya kombiye uygun olmayabilir. E.04.00 Arızası : Seviye 5 güvenlik parametreleri sorunu.Kombi kartında arıza olma ihtimali yüksek. Kartın teste alınması gerekir. E.04.01 Arızası : Besleme sıcaklık sensörü kısa devrede.Sensör/kart bağlantılarının kontrol edilmesi gerekir. Sensör arızalı olabilir. E.04.02 Arızası : Besleme sıcaklık sensörü bağlı değil.Kısa süre önce sensör montajı yapıldıysa eğer bağlantılarda sorun olabilir, sensör bozuk veya kombiye kullanım açısından uygun olmayabilir. Gereken kontrollerin yapılması gerekir. E.04.03 Arızası : Besleme maksimum sıcaklık aşımı.Yetersiz sirkülasyon hatası diyebiliriz. Kombi basıncını kontrol edin, basınç düşükse su basma işlemi uygulamalısınız. Kalorifer ve tesisat vanalarının açık olduğundan emin olmalısınız. Cihazı son işlem olarak birkaç kez resetlemelisiniz. E.04.07 Arızası : Besleme sensörleri tarafından algılanan sıcaklık ısı değerleri arasında fark var. Kombi içerisinde yer alan besleme sensörleri 1 ve 2 tarafından algılanan ısı değerleri arasında fark olduğunda bu sorun yaşanır. E.04.08 Arızası : Maksimum güvenlik sıcaklığı değerine ulaşılmış.Öncelikle kombi basıncını kontrol etmelisiniz. Basınç düşükse basıncı 1.5 bara kadar çıkarmalısınız. Petek ve tesisat vanaları kapalıysa açmalısınız. Kombiyi son işlem olarak resetlemeniz gerekir. Sorun düzelmiyorsa servis yardımı almanız gerekir. Tesisatta veya filtrede tıkanıklık olabilir, pompa, eşanjör, sensör, kart, üç yollu vana arızalı olabilir. Güvenlik termostatında veya termostat bağlantılarında sorun olabilir. E.04.09 Arızası : Baca gazı sensörleri tarafından algılanan ısı değerleri arasında fark var.E.04.10 Arızası : Brülör ateşlemesi 4 deneme sonrası başarısız.Dairenizde gaz kesintisi olmadığından, kombiye gaz geldiğinden emin olmalısınız. Gaz vanaları açık, kombiye gaz geliyorsa kombiyi resetlemeniz gerekir. Kombi maksimum 3 resetleme işlemine rağmen düzelmiyorsa; gaz valfi, elektronik kart, elektrotları kontrol etmek gerekir. Bu parçalarda sorun görülmezse fanın çalışması ayrıca baca gazı tahliye durumunu da kontrol etmek gerekir. Bir tıkanıklık durumu söz konusu olabilir. E.04.11 Arızası : VPS gaz vanası testi başarısız.Servis müdahalesi gerekmektedir. E.04.12 Arızası : Parazit alev tespiti nedeniyle ateşleme başarısız.Topraklama ile elektrik besleme gerilimini kontrol etmek gerekir. Değerler normal çıkarsa kart arızası olabilir. Bu konuda servis yardımı almalısınız. E.04.13 Arızası : Fan bloke durumda.Bu durumda cihazı resetlemeyi deneyin. Düzelme olmazsa servis yardımı almanız gerekir. Kart veya fan arızası olabilir. Parçalarla birlikte bağlantıların da kontrol edilmesi gerekir. E.04.14 Arızası : Ayar noktasıyla brülör arasında sıcaklık farkı var.Ayrıca GVC konfigürasyonuna kıyasla 60 saniyeden fazla farklılık gösterdiği zaman bu sorun yaşanır. E.04.17 Arızası : Gaz vanası kumanda devresi sorunu.Kart arızalı olabilir E.04.18 Arızası : Besleme ısısı GVC parametresi tarafından tanımlanan minimum ısıdan düşük.Besleme sıcaklığı, GVC parametresi tarafından tanımlanan en düşük sıcaklıktan daha düşük olursa bu sorun yaşanır. E.04.19 Arızası : Akış sensörü iletişim sorunu.E.04.20 Arızası : Akış sensörü maksimum sapması.E.04.23 Arızası : Gaz kontrol vanasının iç blokajı.E.04.54 Arızası : Gaz vanası kontrol devresi sorunu.Gaz vanası kablo bağlantılarının kontrol edilmesi gerekir. Gaz vanasında veya kombi kartında sorun olabilir."
+  "ariza_kodu_sayisi": 66,
+  "ariza_kodlari": [
+    {
+      "kod": "A.00.34",
+      "aciklama": "Harici sıcaklık sensörü algılanmamış. Dış sıcaklık sensörü tespit edilemediği (öngörülüp algılanmadığı) zaman bu kod ekrana yansır. Harici sıcaklık sensörü bağlı olmayabilir. Sensörün kontrol edilerek, bağlı değilse bağlanması gerekir. Sensör doğru şekilde bağlanamadığı için de bu uyarı ekrana yansıyabilir."
+    },
+    {
+      "kod": "A.02.06",
+      "aciklama": "Düşük basınç uyarısı. Sistem basıncı düşük olduğu zaman bu uyarı kodu ekrana yansır. Sistem basıncını yükseltmek gerekir. Kombinin sağ alt kısmında monteli durumda olan açık mavi renkteki doldurma musluğunu sola çevirerek basıncı 1.5 bar değerine kadar yükseltmeli işlem sonrası doldurma musluğunu kapatmalısınız. İşlem sonrası sorun düzelmezse reset düğmesine 1 kez basarak cihazı resetleyebilirsiniz."
+    },
+    {
+      "kod": "A.02.18",
+      "aciklama": "OBD sorunu. Kombi yapılandırma hatası veriyor. Ürün etiketini kontrol ederek doğru CN1 ve CN2 değerlerini girmeli, yanlış girmediğinizden emin olmalısınız."
+    },
+    {
+      "kod": "A.02.36",
+      "aciklama": "Fonksiyonel cihaz bağlantısı kesildi. Kombiye farklı bir cihaz takıldıysa (oda termostatı, dış hava sensörü gibi) bağlantısı doğru yapışmamış olabilir. Bağlantıları ve kolektörleri kontrol etmek gerekir. Montajı ve bağlantıda hata yoksa eğer takılan cihazda sorun olabilir."
+    },
+    {
+      "kod": "A.02.37",
+      "aciklama": "Pasif fonksiyonel cihaz bağlantısı kesildi. Kombiye farklı bir cihaz takıldıysa bağlantılarda sorun olabilir. Yanlış bir montaj işlemi uygulanmış olabilir veya takılan cihazda-üründe sorun olabilir."
+    },
+    {
+      "kod": "A.02.45",
+      "aciklama": "Bağlantı problemi. Fonksiyonel cihazın bulunamadığını yani algılanamadığını belirtir. Otomatik algılama parametresini devreye almak gerekir."
+    },
+    {
+      "kod": "A.02.46",
+      "aciklama": "Cihaz önceliklerinde sorun. Fonksiyonel cihazın bulunamadığını-tanınmadığını belirtir. Otomatik algılama (auto detect) parametresini devreye almak gerekir."
+    },
+    {
+      "kod": "A.02.48",
+      "aciklama": "Cihaz işlev yapılandırma sorunu. Fonksiyonel cihazın bulunamadığını-tanınmadığını belirtir. Otomatik algılama parametresini devreye almanız gerekir."
+    },
+    {
+      "kod": "A.02.49",
+      "aciklama": "Döngü başlatma başarısız oldu. Kombiye yeni bir cihaz takıldıysa eğer cihazın algılanmadığını veya bulunamadığını belirtir. Otomatik algılama parametresini devreye almanız gerekir."
+    },
+    {
+      "kod": "A.02.54",
+      "aciklama": "Opentherm veri yolu güç kaynağı sorunu. CU-GH kartının değiştirmesi gerekebilir."
+    },
+    {
+      "kod": "A.02.55",
+      "aciklama": "Eksik veya hatalı seri numarası. CU-GH kartının değişmesi gerekir."
+    },
+    {
+      "kod": "A.02.76",
+      "aciklama": "Dahili bellek dolu, başka değişiklik mümkün değil. Yapılandırma hatası denilebilir. Parametre kişiselleştirmesine ayrılmış dahili bellek dolu olabilir. Başka değişikliğin de mümkün olmadığını belirtir. Servis ekiplerinin CN1 ve CN2 yi yeniden girmesi gerekir. Akabinde CU-GH kartının da değişimi gerekir."
+    },
+    {
+      "kod": "H.00.42",
+      "aciklama": "Basınç sensörü sorunu. Basınç sensörü takılı olmayabilir veya arızalı olabilir."
+    },
+    {
+      "kod": "H.01.00",
+      "aciklama": "Gaz vanası-kart arasında geçici iletişim sorunu. CN1/CN2 nin konfigüre edilmesi gerekir. Anakart tamiri veya değişiminin yapılması gerekir."
+    },
+    {
+      "kod": "H.01.05",
+      "aciklama": "Yetersiz sirkülasyon sorunu. Besleme ve geri dönüş arasından maksimum sıcaklık farkı olduğu zaman bu sorun yaşanır. Öncelikle kombi tesisat basıncının kontrol edilmesi gerekir. Düşük ise su basma işlemi uygulamak gerekir. Basınç ideal değerdeyse; eşanjör, pompa, üç yollu vana, kart, sensör arızası olabilir. Tesisatta ya da filtrede tıkanıklık olabilir."
+    },
+    {
+      "kod": "H.01.08",
+      "aciklama": "Isıtma modunda sıcaklık artışı çok hızlı. Cihaz bu arıza durumunda bir müddet geçici bloke konumuna geçer. Yetersiz devir daim sorunu olarak adlandırılabilir. Kombi basıncı düşükse su basma işlemi uygulamalı, tesisat vanalarının ve kalorifer vanalarının açık olduğundan emin olmalısınız. Cihazı birkaç kez resetlemenize karşın düzelme olmazsa; eşanjör, pompa, sensör, üç yollu vana, kart arızası olabilir. Tesisatta ya da filtrede tıkanıklık olabilir."
+    },
+    {
+      "kod": "H.01.14",
+      "aciklama": "Maksimum besleme sıcaklığı değerine ulaşmış. Bu sorun da yine yetersiz devir daim olarak adlandırılabilir. Sistem basıncı düşükse su basma işlemi uygulamalısınız. Basınç ideal değerdeyse tesisat ve kalorifer vanalarını kontrol ederek vanaların açık olduğundan emin olmalısınız. Cihazı birkaç kez resetlemelisiniz. Yine de sorun düzelmiyorsa; pompa, üç yollu vana, eşanjör, kart, sensör gibi parçaları kontrol etmek gerekir. Filtre veya tesisatta tıkanıklık da olabilir. Her ihtimale karşı kontrolü gerekmektedir."
+    },
+    {
+      "kod": "H.01.18",
+      "aciklama": "Su sirkülasyon eksikliği. Geçici süreliğine su sirkülasyon eksikliği yaşandığını belirtir. Bir nevi devir daim-sirkülasyon sorunu denilebilir. Sistem basıncı ideal seviyedeyse, petek ve tesisat vanaları açıksa, kombiyi resetlemeyi deneyin. Düzelme olmazsa; pompa, sensör, eşanjör, üç yollu vana, anakart arızası olabilir. Tesisat veya filtrede tıkanma olabilir."
+    },
+    {
+      "kod": "H.01.21",
+      "aciklama": "Kullanım suyu besleme sıcaklık artışı çok hızlı. Cihaz geçici olarak 10 dakikalığına bloke konuma geçer. Bu bir devir daim sorunudur. Yetersiz sirkülasyon hatasıdır. Kombi basıncı ideal değerdeyse, petek ve tesisat vanaları açıksa kombiyi resetlemelisiniz. Bu işlemlere rağmen sorun devam ederse; pompa, eşanjör, sensör, kart, üç yollu vana gibi parçaları kontrol etmek gerekir. Aynı zamanda tesisata ve filtreye de bakmak gerekir."
+    },
+    {
+      "kod": "H.02.00",
+      "aciklama": "Cihaz sıfırlanıyor. Cihaz ayarlarında değişiklik yapılırsa ekrana bu kod yansır. Ayarlar sıfırlanana dek beklenmelidir."
+    },
+    {
+      "kod": "H.02.02",
+      "aciklama": "Konfigürasyon parametreleri girişi bekleme. Servis ekiplerince müdahale gerektiren bir arızadır. CN1/CN2 konfigürasyonu eksik olabilir, konfigüre edilmesi gerekir."
+    },
+    {
+      "kod": "H.02.03",
+      "aciklama": "Konfigürasyon parametreleri doğru girilmemiş. Servis ekiplerince müdahale gerektirir. CN1/CN2 konfigürasyonu kontrol edilmeli, doğru konfigüre edilmelidir."
+    },
+    {
+      "kod": "H.02.05",
+      "aciklama": "Parametre belleği kombi kart tipiyle uyumlu değil. Cihaza yeni kart takıldıysa eğer, cihaza uygun olmayabilir. Cihaza parametre ayarı girildiyse yanlış girilmiş olabilir. Değerlerin yeniden kontrol edilmesi gerekiyor."
+    },
+    {
+      "kod": "H.02.07",
+      "aciklama": "Isıtma devresinde düşük basınç sorunu. Cihaz önce düşük basınç uyarısı vermiş ancak fark edilip su basma işlemi uygulanmayınca kalıcı olarak arızaya geçmiş."
+    },
+    {
+      "kod": "H.02.09",
+      "aciklama": "Cihaz kısmi bloke algılaması."
+    },
+    {
+      "kod": "H.02.10",
+      "aciklama": "Cihaz komple bloke algılaması."
+    },
+    {
+      "kod": "H.03.00",
+      "aciklama": "Kombi güvenlik kısmı belirlenememiş. Bu bir kart arızası olabilir. Kart kontrol edilerek tamiri veya değişimi yapılmalıdır."
+    },
+    {
+      "kod": "H.03.01",
+      "aciklama": "Konfor devresi iletişim eksikliği. Anakart sorunu. Kartın tamiri veya değişimi gerekir."
+    },
+    {
+      "kod": "H.03.02",
+      "aciklama": "Geçici alev kaybı. Öncelikle gaz kontrolü yapmalısınız. Dairenizde gaz kesintisi olmadığından, kombiye gaz geldiğinden emin olmalıdır. Kombiye gaz geldiğinden ve gaz kesintisi olmadığından eminseniz kombiyi birkaç kez resetlemelisiniz. Resetleme işlemine rağmen düzelme olmuyorsa; gaz valfi, kart, elektrotlar bozuk olabilir. Ayrıca hava akışını da kontrol etmek gerekir."
+    },
+    {
+      "kod": "H.03.05",
+      "aciklama": "Giriş gerilimi çok düşük. Elektrik besleme geriliminin kontrol edilmesi gerekir. Kombiye veya daireye gelen şebeke elektriği düşük olduğunda bu sorun yaşanır. Bir süre kadar gerilimin düzelmesini beklemek gerekir. Uzun süre bekleme neticesinde sorun devam ederse bir kart arızası olabilir. Bu sorunu yaşamamak için mutlaka kombi regülatörü kullanmalısınız."
+    },
+    {
+      "kod": "H.03.17",
+      "aciklama": "Periyodik güvenlik kontrolü yapılıyor."
+    },
+    {
+      "kod": "E.00.04",
+      "aciklama": "Dönüş sıcaklık sensörü bağlı değil. Sensörde veya bağlantılarda sorun olabilir."
+    },
+    {
+      "kod": "E.00.05",
+      "aciklama": "Dönüş sıcaklık sensörü kısa devre sorunu. Dönüş sıcaklık sensörünün çalışması kontrol edilmelidir. Sensör kart bağlantıları kontrol edilmelidir."
+    },
+    {
+      "kod": "E.00.06",
+      "aciklama": "Geri dönüş sensörü algılanmamış. Geri dönüş sensörü öngörülüp algılanmadıysa cihaz bu hatayı verir. Yeni bir sensör montajı yapıldıysa bağlantılar yanlış olabilir veya sensör uygun olmayabilir."
+    },
+    {
+      "kod": "E.00.07",
+      "aciklama": "Geri dönüş sıcaklık farkı çok büyük. Bu durum birçok sebebe bağlı olabilir. Hem tesisatın hem de kombinin yerinde kontrol edilmesi gerekir."
+    },
+    {
+      "kod": "E.00.16",
+      "aciklama": "Kullanım sıcak suyu boyleri sensörü bağlı değil. Cihaza yeni sensör takıldıysa sensör uygun olmayabilir, sensör bağlantıları veya kart bağlantılarında sorun olabilir. Bağlantıların kontrol edilmesi gerekiyor. Sensör arızası olabilme ihtimali de var."
+    },
+    {
+      "kod": "E.00.17",
+      "aciklama": "Kullanım sıcak suyu boyleri sensöründe kısa devre sorunu. Sensör ve bağlantılarının ayrıca kart bağlantısının kontrol edilmesi gerekir. Kısa süre önce sensör montajı yapıldıysa, montaj hatası olabilir veya takılan sensör kombiye uyumlu olmayabilir. Sensör arızası görülürse parçanın değişimi gerekir."
+    },
+    {
+      "kod": "E.00.20",
+      "aciklama": "Baca gazı sensöründe kısa devre veya sapma durumu. Baca gazı sensöründe kısa devre olduğunda ya da baca gazı sensörü değer aralığının altında bir sıcaklık ölçtüğünde bu sorun yaşanır. Sensör bağlantılarını kontrol etmek gerekir. Bağlantı sorunu varsa düzeltilmesi gerekir. Sensör arızası görülürse parça değişimi gerekir."
+    },
+    {
+      "kod": "E.00.21",
+      "aciklama": "Baca gazı sensöründe kısa devre veya sapma durumu. Baca gazı sensöründe kısa devre olduğu zaman veya baca gazı sensörü değer aralığının üstünde bir sıcaklık ölçtüğü zaman bu sorun yaşanır. Sensör bağlantılarında sorun olabilir. Sensör arızalı olabilir."
+    },
+    {
+      "kod": "E.01.04",
+      "aciklama": "Kombi 24 saat içerisinde brülör açıkken 5 kez alev kaybı algılamış. Brülör açık olmasına karşın kombi 1 günde, 5 kez alev kaybı algıladığı zaman bu arızayı verir. Gaz vanalarının açık olduğundan ve kombiye gaz geldiğinden emin olun. Kombiye gaz geldiğinden ve kesinti olmadığından eminseniz cihazı resetlemeyi deneyin. Arıza çok sık tekrar eder veya resetleme işlemine rağmen düzelme olmazsa; gaz valfi, iyon elektrodu, kart ayrıca hava emişi kontrol edilmelidir."
+    },
+    {
+      "kod": "E.01.12",
+      "aciklama": "Geri dönüş sensörü tarafından algılanan ısı besleme ısısından yüksek. Bu durum sensörlere veya bağlantılara bağlı olabilir. Sensörlerinin pozisyonunun ters çevrilmesi kontrol edilmelidir. Besleme sensörünün pozisyonunun doğru olup olmadığı kontrol edilmelidir. Sorun görülmezse eğer geri dönüş sıcaklığı ile sensörlerin çalışması kontrol edilmelidir."
+    },
+    {
+      "kod": "E.01.17",
+      "aciklama": "Su sirkülasyon eksikliği (kalıcı hata). Yetersiz sirkülasyon sorunudur. Kombi su basıncını kontrol etmelisiniz. Basınç düşükse cihaza su basmanız, basıncı 1.5 bara çıkarmanız gerekir. Basınç normalse veya yükseltmenize rağmen sorun düzelmiyorsa; petek ve tesisat vanalarını kontrol etmeli, kapalıysa vanaları açmalısınız. Son işlem olarak kombiyi resetlemelisiniz."
+    },
+    {
+      "kod": "E.01.20",
+      "aciklama": "Baca gazı sıcaklığı maksimum değere ulaşmış. Bu arıza durumunda cihaza müdahale etmeden servis yardımı almalısınız. Baca gazı tarafı ısı eşanjörü tıkalı olabilir. Eşanjör temizliği gerekebilir."
+    },
+    {
+      "kod": "E.02.13",
+      "aciklama": "Harici kontrol ünitesinin giriş blokajı."
+    },
+    {
+      "kod": "E.02.15",
+      "aciklama": "Harici kart iletişim zaman aşırımı. Harici karttan haber alınamadığını belirtir. Cihazı birkaç kez resetlemeyi deneyin."
+    },
+    {
+      "kod": "E.02.17",
+      "aciklama": "Gaz vanası-kart arasında kalıcı iletişim sorunu. Olası elektromanyetik parazitlerin ve kombi kartının kontrol edilmesi gerekiyor. Kart tamiri veya değişimi gerekebilir."
+    },
+    {
+      "kod": "E.02.35",
+      "aciklama": "Kritik güvenlik cihazının bağlantısı kesilmiş."
+    },
+    {
+      "kod": "E.02.47",
+      "aciklama": "Harici cihaz ile bağlantı uygun değil. Kombiye takılan harici cihazda veya bağlantılarda sorun olabilir. Otomatik algılama (auto detect) parametresinin/fonksiyonunun devreye alınması gerekir. Takılan ürün bozuk veya kombiye uygun olmayabilir."
+    },
+    {
+      "kod": "E.04.00",
+      "aciklama": "Seviye 5 güvenlik parametreleri sorunu. Kombi kartında arıza olma ihtimali yüksek. Kartın teste alınması gerekir."
+    },
+    {
+      "kod": "E.04.01",
+      "aciklama": "Besleme sıcaklık sensörü kısa devrede. Sensör/kart bağlantılarının kontrol edilmesi gerekir. Sensör arızalı olabilir."
+    },
+    {
+      "kod": "E.04.02",
+      "aciklama": "Besleme sıcaklık sensörü bağlı değil. Kısa süre önce sensör montajı yapıldıysa eğer bağlantılarda sorun olabilir, sensör bozuk veya kombiye kullanım açısından uygun olmayabilir. Gereken kontrollerin yapılması gerekir."
+    },
+    {
+      "kod": "E.04.03",
+      "aciklama": "Besleme maksimum sıcaklık aşımı. Yetersiz sirkülasyon hatası diyebiliriz. Kombi basıncını kontrol edin, basınç düşükse su basma işlemi uygulamalısınız. Kalorifer ve tesisat vanalarının açık olduğundan emin olmalısınız. Cihazı son işlem olarak birkaç kez resetlemelisiniz."
+    },
+    {
+      "kod": "E.04.07",
+      "aciklama": "Besleme sensörleri tarafından algılanan sıcaklık ısı değerleri arasında fark var. Kombi içerisinde yer alan besleme sensörleri 1 ve 2 tarafından algılanan ısı değerleri arasında fark olduğunda bu sorun yaşanır."
+    },
+    {
+      "kod": "E.04.08",
+      "aciklama": "Maksimum güvenlik sıcaklığı değerine ulaşılmış. Öncelikle kombi basıncını kontrol etmelisiniz. Basınç düşükse basıncı 1.5 bara kadar çıkarmalısınız. Petek ve tesisat vanaları kapalıysa açmalısınız. Kombiyi son işlem olarak resetlemeniz gerekir. Sorun düzelmiyorsa servis yardımı almanız gerekir. Tesisatta veya filtrede tıkanıklık olabilir, pompa, eşanjör, sensör, kart, üç yollu vana arızalı olabilir. Güvenlik termostatında veya termostat bağlantılarında sorun olabilir."
+    },
+    {
+      "kod": "E.04.09",
+      "aciklama": "Baca gazı sensörleri tarafından algılanan ısı değerleri arasında fark var."
+    },
+    {
+      "kod": "E.04.10",
+      "aciklama": "Brülör ateşlemesi 4 deneme sonrası başarısız. Dairenizde gaz kesintisi olmadığından, kombiye gaz geldiğinden emin olmalısınız. Gaz vanaları açık, kombiye gaz geliyorsa kombiyi resetlemeniz gerekir. Kombi maksimum 3 resetleme işlemine rağmen düzelmiyorsa; gaz valfi, elektronik kart, elektrotları kontrol etmek gerekir. Bu parçalarda sorun görülmezse fanın çalışması ayrıca baca gazı tahliye durumunu da kontrol etmek gerekir. Bir tıkanıklık durumu söz konusu olabilir."
+    },
+    {
+      "kod": "E.04.11",
+      "aciklama": "VPS gaz vanası testi başarısız. Servis müdahalesi gerekmektedir."
+    },
+    {
+      "kod": "E.04.12",
+      "aciklama": "Parazit alev tespiti nedeniyle ateşleme başarısız. Topraklama ile elektrik besleme gerilimini kontrol etmek gerekir. Değerler normal çıkarsa kart arızası olabilir. Bu konuda servis yardımı almalısınız."
+    },
+    {
+      "kod": "E.04.13",
+      "aciklama": "Fan bloke durumda. Bu durumda cihazı resetlemeyi deneyin. Düzelme olmazsa servis yardımı almanız gerekir. Kart veya fan arızası olabilir. Parçalarla birlikte bağlantıların da kontrol edilmesi gerekir."
+    },
+    {
+      "kod": "E.04.14",
+      "aciklama": "Ayar noktasıyla brülör arasında sıcaklık farkı var. Ayrıca GVC konfigürasyonuna kıyasla 60 saniyeden fazla farklılık gösterdiği zaman bu sorun yaşanır."
+    },
+    {
+      "kod": "E.04.17",
+      "aciklama": "Gaz vanası kumanda devresi sorunu. Kart arızalı olabilir."
+    },
+    {
+      "kod": "E.04.18",
+      "aciklama": "Besleme ısısı GVC parametresi tarafından tanımlanan minimum ısıdan düşük. Besleme sıcaklığı, GVC parametresi tarafından tanımlanan en düşük sıcaklıktan daha düşük olursa bu sorun yaşanır."
+    },
+    {
+      "kod": "E.04.19",
+      "aciklama": "Akış sensörü iletişim sorunu."
+    },
+    {
+      "kod": "E.04.20",
+      "aciklama": "Akış sensörü maksimum sapması."
+    },
+    {
+      "kod": "E.04.23",
+      "aciklama": "Gaz kontrol vanasının iç blokajı."
+    },
+    {
+      "kod": "E.04.54",
+      "aciklama": "Gaz vanası kontrol devresi sorunu. Gaz vanası kablo bağlantılarının kontrol edilmesi gerekir. Gaz vanasında veya kombi kartında sorun olabilir."
+    }
+  ],
+  "ham_icerik": "A ile başlayan kodlar; her zaman için uyarıdır. Cihaz çalışmaya devam eder ancak bu duruma yol açan sebep ortadan kaldırıldığında ekrandan kod silinir. H ile başlayan kodlar; engelleme durumudur. Cihaz çalışmaz. Hata durumuna engel olan sorunlar ortadan kaldırıldığında ekrandan kod silinir ve cihaz çalışmaya devam eder. Bazı durumlarda cihaz 10 dakika sonra da çalışabilir. E ile başlayan kodlar; kalıcı kilitli sorunlardır. Cihazı sıfırlamak yani resetlemek gerekir. Düzelmezse servis müdahalesi gerekir. A.00.34 Arızası : Harici sıcaklık sensörü algılanmamış.Dış sıcaklık sensörü tespit edilemediği (öngörülüp algılanmadığı) zaman bu kod ekrana yansır. Harici sıcaklık sensörü bağlı olmayabilir. Sensörün kontrol edilerek, bağlı değilse bağlanması gerekir. Sensör doğru şekilde bağlanamadığı için de bu uyarı ekrana yansıyabilir. A.02.06 Arızası : Düşük basınç uyarısı.Sistem basıncı düşük olduğu zaman bu uyarı kodu ekrana yansır. Sistem basıncını yükseltmek gerekir. Kombinin sağ alt kısmında monteli durumda olan açık mavi renkteki doldurma musluğunu sola çevirerek basıncı 1.5 bar değerine kadar yükseltmeli işlem sonrası doldurma musluğunu kapatmalısınız. İşlem sonrası sorun düzelmezse reset düğmesine 1 kez basarak cihazı resetleyebilirsiniz. A.02.18 Arızası : OBD sorunu.Kombi yapılandırma hatası veriyor. Ürün etiketini kontrol ederek doğru CN1 ve CN2 değerlerini girmeli, yanlış girmediğinizden emin olmalısınız. A.02.36 Arızası : Fonksiyonel cihaz bağlantısı kesildi.Kombiye farklı bir cihaz takıldıysa (oda termostatı, dış hava sensörü gibi) bağlantısı doğru yapışmamış olabilir. Bağlantıları ve kolektörleri kontrol etmek gerekir. Montajı ve bağlantıda hata yoksa eğer takılan cihazda sorun olabilir. A.02.37 Arızası : Pasif fonksiyonel cihaz bağlantısı kesildi.Kombiye farklı bir cihaz takıldıysa bağlantılarda sorun olabilir. Yanlış bir montaj işlemi uygulanmış olabilir veya takılan cihazda-üründe sorun olabilir. A.02.45 Arızası : Bağlantı problemi.Çözüm Servis ekiplerine hitap eden bir uyarıdır. Fonksiyonel cihazın bulunamadığını yani algılanamadığını belirtir. Otomatik algılama parametresini devreye almak gerekir. A.02.46 Arızası : Cihaz önceliklerinde sorun.Fonksiyonel cihazın bulunamadığını-tanınmadığını belirtir. Otomatik algılama (auto detect) parametresini devreye almak gerekir. A.02.48 Arızası : Cihaz işlev yapılandırma sorunu.Fonksiyonel cihazın bulunamadığını-tanınmadığını belirtir. Otomatik algılama parametresini devreye almanız gerekir. A.02.49 Arızası : Döngü başlatma başarısız oldu.Kombiye yeni bir cihaz takıldıysa eğer cihazın algılanmadığını veya bulunamadığını belirtir. Otomatik algılama parametresini devreye almanız gerekir. A.02.54 Arızası : Opentherm veri yolu güç kaynağı sorunu.CU-GH kartının değiştirmesi gerekebilir. A.02.55 Arızası : Eksik veya hatalı seri numarasıCU-GH kartının değişmesi gerekir. A.02.76 Arızası : Dahili bellek dolu, başka değişiklik mümkün değil.Yapılandırma hatası denilebilir. Parametre kişiselleştirmesine ayrılmış dahili bellek dolu olabilir. Başka değişikliğin de mümkün olmadığını belirtir. Servis ekiplerinin CN1 ve CN2 yi yeniden girmesi gerekir. Akabinde CU-GH kartının da değişimi gerekir. H.00.42 Arızası : Basınç sensörü sorunu.Basınç sensörü takılı olmayabilir veya arızalı olabilir. H.01.00 Arızası : Gaz vanası-kart arasında geçici iletişim sorunu.CN1/CN2 nin konfigüre edilmesi gerekir. Anakart tamiri veya değişiminin yapılması gerekir. H.01.05 Arızası : Yetersiz sirkülasyon sorunu.Besleme ve geri dönüş arasından maksimum sıcaklık farkı olduğu zaman bu sorun yaşanır. Öncelikle kombi tesisat basıncının kontrol edilmesi gerekir. Düşük ise su basma işlemi uygulamak gerekir. Basınç ideal değerdeyse; eşanjör, pompa, üç yollu vana, kart, sensör arızası olabilir. Tesisatta ya da filtrede tıkanıklık olabilir. H.01.08 Arızası : Isıtma modunda sıcaklık artışı çok hızlı.Cihaz bu arıza durumunda bir müddet geçici bloke konumuna geçer. Yetersiz devir daim sorunu olarak adlandırılabilir. Kombi basıncı düşükse su basma işlemi uygulamalı, tesisat vanalarının ve kalorifer vanalarının açık olduğundan emin olmalısınız. Cihazı birkaç kez resetlemenize karşın düzelme olmazsa; eşanjör, pompa, sensör, üç yollu vana, kart arızası olabilir. Tesisatta ya da filtrede tıkanıklık olabilir. H.01.14 Arızası : Maksimum besleme sıcaklığı değerine ulaşmış.Bu sorun da yine yetersiz devir daim olarak adlandırılabilir. Sistem basıncı düşükse su basma işlemi uygulamalısınız. Basınç ideal değerdeyse tesisat ve kalorifer vanalarını kontrol ederek vanaların açık olduğundan emin olmalısınız. Cihazı birkaç kez resetlemelisiniz. Yine de sorun düzelmiyorsa; pompa, üç yollu vana, eşanjör, kart, sensör gibi parçaları kontrol etmek gerekir. Filtre veya tesisatta tıkanıklık da olabilir. Her ihtimale karşı kontrolü gerekmektedir. H.01.18 Arızası : Su sirkülasyon eksikliği.Geçici süreliğine su sirkülasyon eksikliği yaşandığını belirtir. Bir nevi devir daim-sirkülasyon sorunu denilebilir. Sistem basıncı ideal seviyedeyse, petek ve tesisat vanaları açıksa, kombiyi resetlemeyi deneyin. Düzelme olmazsa; pompa, sensör, eşanjör, üç yollu vana, anakart arızası olabilir. Tesisat veya filtrede tıkanma olabilir. H.01.21 Arızası : Kullanım suyu besleme sıcaklık artışı çok hızlı.Cihaz geçici olarak 10 dakikalığına bloke konuma geçer. Bu bir devir daim sorunudur. Yetersiz sirkülasyon hatasıdır. Kombi basıncı ideal değerdeyse, petek ve tesisat vanaları açıksa kombiyi resetlemelisiniz. Bu işlemlere rağmen sorun devam ederse; pompa, eşanjör, sensör, kart, üç yollu vana gibi parçaları kontrol etmek gerekir. Aynı zamanda tesisata ve filtreye de bakmak gerekir. H.02.00 Arızası : Cihaz sıfırlanıyor.Cihaz ayarlarında değişiklik yapılırsa ekrana bu kod yansır. Ayarlar sıfırlanana dek beklenmelidir. H.02.02 Arızası : Konfigürasyon parametreleri girişi bekleme.Çözüm Servis ekiplerince müdahale gerektiren bir arızadır. CN1/CN2 konfigürasyonu eksik olabilir, konfigüre edilmesi gerekir. H.02.03 Arızası : Konfigürasyon parametreleri doğru girilmemiş.Servis ekiplerince müdahale gerektirir. CN1/CN2 konfigürasyonu kontrol edilmeli, doğru konfigüre edilmelidir. H.02.05 Arızası : Parametre belleği kombi kart tipiyle uyumlu değil.Cihaza yeni kart takıldıysa eğer, cihaza uygun olmayabilir. Cihaza parametre ayarı girildiyse yanlış girilmiş olabilir. Değerlerin yeniden kontrol edilmesi gerekiyor. H.02.07 Arızası : Isıtma devresinde düşük basınç sorunu.Cihaz önce düşük basınç uyarısı vermiş ancak fark edilip su basma işlemi uygulanmayınca kalıcı olarak arızaya geçmiş. H.02.09 Arızası : Cihaz kısmi bloke algılaması.H.02.10 Arızası : Cihaz komple bloke algılaması.H.03.00 Arızası : Kombi güvenlik kısmı belirlenememiş.Bu bir kart arızası olabilir. Kart kontrol edilerek tamiri veya değişimi yapılmalıdır. H.03.01 Arızası : Konfor devresi iletişim eksikliği.Anakart sorunu. Kartın tamiri veya değişimi gerekir. H.03.02 Arızası : Geçici alev kaybı.Öncelikle gaz kontrolü yapmalısınız. Dairenizde gaz kesintisi olmadığından, kombiye gaz geldiğinden emin olmalıdır. Kombiye gaz geldiğinden ve gaz kesintisi olmadığından eminseniz kombiyi birkaç kez resetlemelisiniz. Resetleme işlemine rağmen düzelme olmuyorsa; gaz valfi, kart, elektrotlar bozuk olabilir. Ayrıca hava akışını da kontrol etmek gerekir. H.03.05 Arızası : Giriş gerilimi çok düşük.Elektrik besleme geriliminin kontrol edilmesi gerekir. Kombiye veya daireye gelen şebeke elektriği düşük olduğunda bu sorun yaşanır. Bir süre kadar gerilimin düzelmesini beklemek gerekir. Uzun süre bekleme neticesinde sorun devam ederse bir kart arızası olabilir. Bu sorunu yaşamamak için mutlaka kombi regülatörü kullanmalısınız. H.03.17 Arızası : Periyodik güvenlik kontrolü yapılıyor.E.00.04 Arızası : Dönüş sıcaklık sensörü bağlı değil.Sensörde veya bağlantılarda sorun olabilir. E.00.05 Arızası : Dönüş sıcaklık sensörü kısa devre sorunu.Dönüş sıcaklık sensörünün çalışması kontrol edilmelidir. Sensör kart bağlantıları kontrol edilmelidir. E.00.06 Arızası : Geri dönüş sensörü algılanmamış.Geri dönüş sensörü öngörülüp algılanmadıysa cihaz bu hatayı verir. Yeni bir sensör montajı yapıldıysa bağlantılar yanlış olabilir veya sensör uygun olmayabilir. E.00.07 Arızası : Geri dönüş sıcaklık farkı çok büyük.Çözüm Bu durum birçok sebebe bağlı olabilir. Hem tesisatın hem de kombinin yerinde kontrol edilmesi gerekir. E.00.16 : Arızası Kullanım sıcak suyu boyleri sensörü bağlı değil.Cihaza yeni sensör takıldıysa sensör uygun olmayabilir, sensör bağlantıları veya kart bağlantılarında sorun olabilir. Bağlantıların kontrol edilmesi gerekiyor. Sensör arızası olabilme ihtimali de var. E.00.17 Arızası : Kullanım sıcak suyu boyleri sensöründe kısa devre sorunu.Sensör ve bağlantılarının ayrıca kart bağlantısının kontrol edilmesi gerekir. Kısa süre önce sensör montajı yapıldıysa, montaj hatası olabilir veya takılan sensör kombiye uyumlu olmayabilir. Sensör arızası görülürse parçanın değişimi gerekir. E.00.20 Arızası : Baca gazı sensöründe kısa devre veya sapma durumu.Baca gazı sensöründe kısa devre olduğunda ya da baca gazı sensörü değer aralığının altında bir sıcaklık ölçtüğünde bu sorun yaşanır. Sensör bağlantılarını kontrol etmek gerekir. Bağlantı sorunu varsa düzeltilmesi gerekir. Sensör arızası görülürse parça değişimi gerekir. E.00.21 Arızası : Baca gazı sensöründe kısa devre veya sapma durumu.Baca gazı sensöründe kısa devre olduğu zaman veya baca gazı sensörü değer aralığının üstünde bir sıcaklık ölçtüğü zaman bu sorun yaşanır. Sensör bağlantılarında sorun olabilir. Sensör arızalı olabilir. E.01.04 Arızası : Kombi 24 saat içerisinde brülör açıkken 5 kez alev kaybı algılamış.Brülör açık olmasına karşın kombi 1 günde, 5 kez alev kaybı algıladığı zaman bu arızayı verir. Gaz vanalarının açık olduğundan ve kombiye gaz geldiğinden emin olun. Kombiye gaz geldiğinden ve kesinti olmadığından eminseniz cihazı resetlemeyi deneyin. Arıza çok sık tekrar eder veya resetleme işlemine rağmen düzelme olmazsa; gaz valfi, iyon elektrodu, kart ayrıca hava emişi kontrol edilmelidir. E.01.12 Arızası : Geri dönüş sensörü tarafından algılanan ısı besleme ısısından yüksek.Bu durum sensörlere veya bağlantılara bağlı olabilir. Sensörlerinin pozisyonunun ters çevrilmesi kontrol edilmelidir. Besleme sensörünün pozisyonunun doğru olup olmadığı kontrol edilmelidir. Sorun görülmezse eğer geri dönüş sıcaklığı ile sensörlerin çalışması kontrol edilmelidir. E.01.17 Arızası : Su sirkülasyon eksikliği (kalıcı hata)Yetersiz sirkülasyon sorunudur. Kombi su basıncını kontrol etmelisiniz. Basınç düşükse cihaza su basmanız, basıncı 1.5 bara çıkarmanız gerekir. Basınç normalse veya yükseltmenize rağmen sorun düzelmiyorsa; petek ve tesisat vanalarını kontrol etmeli, kapalıysa vanaları açmalısınız. Son işlem olarak kombiyi resetlemelisiniz. E.01.20 Arızası : Baca gazı sıcaklığı maksimum değere ulaşmış.Bu arıza durumunda cihaza müdahale etmeden servis yardımı almalısınız. Baca gazı tarafı ısı eşanjörü tıkalı olabilir. Eşanjör temizliği gerekebilir. E.02.13 Arızası : Harici kontrol ünitesinin giriş blokajı.E.02.15 Arızası : Harici kart iletişim zaman aşırımı.Harici karttan haber alınamadığını belirtir. Cihazı birkaç kez resetlemeyi deneyin. E.02.17 Arızası : Gaz vanası-kart arasında kalıcı iletişim sorunu.Olası elektromanyetik parazitlerin ve kombi kartının kontrol edilmesi gerekiyor. Kart tamiri veya değişimi gerekebilir. E.02.35 Arızası : Kritik güvenlik cihazının bağlantısı kesilmiş.E.02.47 Arızası : Harici cihaz ile bağlantı uygun değil.Kombiye takılan harici cihazda veya bağlantılarda sorun olabilir. Otomatik algılama (auto detect) parametresinin/fonksiyonunun devreye alınması gerekir. Takılan ürün bozuk veya kombiye uygun olmayabilir. E.04.00 Arızası : Seviye 5 güvenlik parametreleri sorunu.Kombi kartında arıza olma ihtimali yüksek. Kartın teste alınması gerekir. E.04.01 Arızası : Besleme sıcaklık sensörü kısa devrede.Sensör/kart bağlantılarının kontrol edilmesi gerekir. Sensör arızalı olabilir. E.04.02 Arızası : Besleme sıcaklık sensörü bağlı değil.Kısa süre önce sensör montajı yapıldıysa eğer bağlantılarda sorun olabilir, sensör bozuk veya kombiye kullanım açısından uygun olmayabilir. Gereken kontrollerin yapılması gerekir. E.04.03 Arızası : Besleme maksimum sıcaklık aşımı.Yetersiz sirkülasyon hatası diyebiliriz. Kombi basıncını kontrol edin, basınç düşükse su basma işlemi uygulamalısınız. Kalorifer ve tesisat vanalarının açık olduğundan emin olmalısınız. Cihazı son işlem olarak birkaç kez resetlemelisiniz. E.04.07 Arızası : Besleme sensörleri tarafından algılanan sıcaklık ısı değerleri arasında fark var. Kombi içerisinde yer alan besleme sensörleri 1 ve 2 tarafından algılanan ısı değerleri arasında fark olduğunda bu sorun yaşanır. E.04.08 Arızası : Maksimum güvenlik sıcaklığı değerine ulaşılmış.Öncelikle kombi basıncını kontrol etmelisiniz. Basınç düşükse basıncı 1.5 bara kadar çıkarmalısınız. Petek ve tesisat vanaları kapalıysa açmalısınız. Kombiyi son işlem olarak resetlemeniz gerekir. Sorun düzelmiyorsa servis yardımı almanız gerekir. Tesisatta veya filtrede tıkanıklık olabilir, pompa, eşanjör, sensör, kart, üç yollu vana arızalı olabilir. Güvenlik termostatında veya termostat bağlantılarında sorun olabilir. E.04.09 Arızası : Baca gazı sensörleri tarafından algılanan ısı değerleri arasında fark var.E.04.10 Arızası : Brülör ateşlemesi 4 deneme sonrası başarısız.Dairenizde gaz kesintisi olmadığından, kombiye gaz geldiğinden emin olmalısınız. Gaz vanaları açık, kombiye gaz geliyorsa kombiyi resetlemeniz gerekir. Kombi maksimum 3 resetleme işlemine rağmen düzelmiyorsa; gaz valfi, elektronik kart, elektrotları kontrol etmek gerekir. Bu parçalarda sorun görülmezse fanın çalışması ayrıca baca gazı tahliye durumunu da kontrol etmek gerekir. Bir tıkanıklık durumu söz konusu olabilir. E.04.11 Arızası : VPS gaz vanası testi başarısız.Servis müdahalesi gerekmektedir. E.04.12 Arızası : Parazit alev tespiti nedeniyle ateşleme başarısız.Topraklama ile elektrik besleme gerilimini kontrol etmek gerekir. Değerler normal çıkarsa kart arızası olabilir. Bu konuda servis yardımı almalısınız. E.04.13 Arızası : Fan bloke durumda.Bu durumda cihazı resetlemeyi deneyin. Düzelme olmazsa servis yardımı almanız gerekir. Kart veya fan arızası olabilir. Parçalarla birlikte bağlantıların da kontrol edilmesi gerekir. E.04.14 Arızası : Ayar noktasıyla brülör arasında sıcaklık farkı var.Ayrıca GVC konfigürasyonuna kıyasla 60 saniyeden fazla farklılık gösterdiği zaman bu sorun yaşanır. E.04.17 Arızası : Gaz vanası kumanda devresi sorunu.Kart arızalı olabilir E.04.18 Arızası : Besleme ısısı GVC parametresi tarafından tanımlanan minimum ısıdan düşük.Besleme sıcaklığı, GVC parametresi tarafından tanımlanan en düşük sıcaklıktan daha düşük olursa bu sorun yaşanır. E.04.19 Arızası : Akış sensörü iletişim sorunu.E.04.20 Arızası : Akış sensörü maksimum sapması.E.04.23 Arızası : Gaz kontrol vanasının iç blokajı.E.04.54 Arızası : Gaz vanası kontrol devresi sorunu.Gaz vanası kablo bağlantılarının kontrol edilmesi gerekir. Gaz vanasında veya kombi kartında sorun olabilir.",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:17Z"
+  }
 }

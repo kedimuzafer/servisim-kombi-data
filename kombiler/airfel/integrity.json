@@ -2,39 +2,43 @@
   "marka": "AIRFEL",
   "model": "İntegrity",
   "slug": "integrity",
-  "ariza_kodu_sayisi": 11,
+  "ariza_kodu_sayisi": 12,
   "ariza_kodlari": [
     {
       "kod": "LP",
-      "aciklama": "Düşük"
+      "aciklama": "Düşük Su Basıncı"
     },
     {
       "kod": "HP",
-      "aciklama": "Yüksek"
+      "aciklama": "Yüksek Su Basıncı"
     },
     {
       "kod": "HL",
-      "aciklama": "Aşırı"
+      "aciklama": "Aşırı Isınma Sorunu"
     },
     {
       "kod": "AF",
-      "aciklama": "Baca"
+      "aciklama": "Baca Sistem Hatası"
     },
     {
       "kod": "HB",
-      "aciklama": "Kalorifer"
+      "aciklama": "Kalorifer Sensör Hatası"
     },
     {
       "kod": "DB",
-      "aciklama": "Kullanım"
+      "aciklama": "Kullanım Suyu Sensör Arızası"
     },
     {
       "kod": "BC",
-      "aciklama": "Ateşleme"
+      "aciklama": "Ateşleme Problemi"
+    },
+    {
+      "kod": "GI",
+      "aciklama": "Gaz Valfi Modülasyon Problemi"
     },
     {
       "kod": "A5",
-      "aciklama": "Prosestat"
+      "aciklama": "Prosestat Kontağı Kapalı veya Kararsızlık Sorunu"
     },
     {
       "kod": "FP",
@@ -42,12 +46,17 @@
     },
     {
       "kod": "HE",
-      "aciklama": "Kalorifer"
+      "aciklama": "Kalorifer Sensöründe Aşırı Isınma"
     },
     {
       "kod": "LE",
-      "aciklama": "Düşük"
+      "aciklama": "Düşük Voltaj Hatası"
     }
   ],
-  "ham_icerik": "LP Arıza Kodu : Düşük Su Basıncı HP Arıza Kodu : Yüksek Su Basıncı HL Arıza Kodu : Aşırı Isınma Sorunu AF Arıza Kodu : Baca Sistem Hatası HB Arıza Kodu : Kalorifer Sensör Hatası DB Arıza Kodu : Kullanım Suyu Sensör Arızası. BC Arıza Kodu : Ateşleme Problemi GI Arıza Kodu : Gaz Valfi Modülasyon Problemi. A5 Arıza Kodu : Prosestat Kontağı Kapalı veya Kararsızlık Sorunu. FP Arıza Kodu : Donma sorunu. HE Arıza Kodu : Kalorifer Sensöründe Aşırı Isınma LE Arıza Kodu : Düşük Voltaj Hatası"
+  "ham_icerik": "LP Arıza Kodu : Düşük Su Basıncı HP Arıza Kodu : Yüksek Su Basıncı HL Arıza Kodu : Aşırı Isınma Sorunu AF Arıza Kodu : Baca Sistem Hatası HB Arıza Kodu : Kalorifer Sensör Hatası DB Arıza Kodu : Kullanım Suyu Sensör Arızası. BC Arıza Kodu : Ateşleme Problemi GI Arıza Kodu : Gaz Valfi Modülasyon Problemi. A5 Arıza Kodu : Prosestat Kontağı Kapalı veya Kararsızlık Sorunu. FP Arıza Kodu : Donma sorunu. HE Arıza Kodu : Kalorifer Sensöründe Aşırı Isınma LE Arıza Kodu : Düşük Voltaj Hatası",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:31:53Z"
+  }
 }

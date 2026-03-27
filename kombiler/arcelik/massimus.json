@@ -2,7 +2,85 @@
   "marka": "ARÇELİK",
   "model": "Massimus",
   "slug": "massimus",
-  "ariza_kodu_sayisi": 0,
-  "ariza_kodlari": [],
-  "ham_icerik": "E01 Arıza Kodu Alev Yok veya Sahte Alev E02 Arıza Kodu Limit Termostat Hatası E03 Arıza Kodu Baca Sigortası Hatası E04 Arıza Kodu Düşük Su Basıncı Hatası E05 Arıza Kodu Kalorifer Gidiş Suyu Sensörü Arızası E06 Arıza Kodu Kullanım Suyu Sensörü Arızası E16 Arıza Kodu Fan Arızası E22 Arıza Kodu Elektronik Kart Mikro İşlemci Arızası E31 Arıza Kodu Uzaktan Kumanda Arızası E32 Arıza Kodu Ana Kart İletişim Arızası E35 Arıza Kodu Alev Algılama Hatası E41 Arıza Kodu Eşanjör Sensörü Arızası E44 Arıza Kodu Eşanjör Sensörü Arızası E46 Arıza Kodu Basınç Sensörü Arızası E47 Arıza Kodu Yüksek Tesisat Suyu Basıncı Arızası E62 Arıza Kodu Ekran Kartı İletişim Arızası E98 Arıza Kodu Ana Besleme Arızası E99 Arıza Kodu Güvenlik Arızası — Arıza Kodu Ana Güç Kaynağı Hatası"
+  "ariza_kodu_sayisi": 18,
+  "ariza_kodlari": [
+    {
+      "kod": "E01",
+      "aciklama": "Alev Yok veya Sahte Alev"
+    },
+    {
+      "kod": "E02",
+      "aciklama": "Limit Termostat Hatası"
+    },
+    {
+      "kod": "E03",
+      "aciklama": "Baca Sigortası Hatası"
+    },
+    {
+      "kod": "E04",
+      "aciklama": "Düşük Su Basıncı Hatası"
+    },
+    {
+      "kod": "E05",
+      "aciklama": "Kalorifer Gidiş Suyu Sensörü Arızası"
+    },
+    {
+      "kod": "E06",
+      "aciklama": "Kullanım Suyu Sensörü Arızası"
+    },
+    {
+      "kod": "E16",
+      "aciklama": "Fan Arızası"
+    },
+    {
+      "kod": "E22",
+      "aciklama": "Elektronik Kart Mikro İşlemci Arızası"
+    },
+    {
+      "kod": "E31",
+      "aciklama": "Uzaktan Kumanda Arızası"
+    },
+    {
+      "kod": "E32",
+      "aciklama": "Ana Kart İletişim Arızası"
+    },
+    {
+      "kod": "E35",
+      "aciklama": "Alev Algılama Hatası"
+    },
+    {
+      "kod": "E41",
+      "aciklama": "Eşanjör Sensörü Arızası"
+    },
+    {
+      "kod": "E44",
+      "aciklama": "Eşanjör Sensörü Arızası"
+    },
+    {
+      "kod": "E46",
+      "aciklama": "Basınç Sensörü Arızası"
+    },
+    {
+      "kod": "E47",
+      "aciklama": "Yüksek Tesisat Suyu Basıncı Arızası"
+    },
+    {
+      "kod": "E62",
+      "aciklama": "Ekran Kartı İletişim Arızası"
+    },
+    {
+      "kod": "E98",
+      "aciklama": "Ana Besleme Arızası"
+    },
+    {
+      "kod": "E99",
+      "aciklama": "Güvenlik Arızası — Arıza Kodu Ana Güç Kaynağı Hatası"
+    }
+  ],
+  "ham_icerik": "E01 Arıza Kodu Alev Yok veya Sahte Alev E02 Arıza Kodu Limit Termostat Hatası E03 Arıza Kodu Baca Sigortası Hatası E04 Arıza Kodu Düşük Su Basıncı Hatası E05 Arıza Kodu Kalorifer Gidiş Suyu Sensörü Arızası E06 Arıza Kodu Kullanım Suyu Sensörü Arızası E16 Arıza Kodu Fan Arızası E22 Arıza Kodu Elektronik Kart Mikro İşlemci Arızası E31 Arıza Kodu Uzaktan Kumanda Arızası E32 Arıza Kodu Ana Kart İletişim Arızası E35 Arıza Kodu Alev Algılama Hatası E41 Arıza Kodu Eşanjör Sensörü Arızası E44 Arıza Kodu Eşanjör Sensörü Arızası E46 Arıza Kodu Basınç Sensörü Arızası E47 Arıza Kodu Yüksek Tesisat Suyu Basıncı Arızası E62 Arıza Kodu Ekran Kartı İletişim Arızası E98 Arıza Kodu Ana Besleme Arızası E99 Arıza Kodu Güvenlik Arızası — Arıza Kodu Ana Güç Kaynağı Hatası",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:03Z"
+  }
 }
