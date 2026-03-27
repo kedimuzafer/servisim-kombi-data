@@ -1,0 +1,122 @@
+{
+  "marka": "Şofbenler",
+  "model": "ECA Phoenix",
+  "slug": "eca-phoenix",
+  "ariza_kodu_sayisi": 27,
+  "ariza_kodlari": [
+    {
+      "kod": "AL01",
+      "aciklama": "Alev Kaybı Hatası"
+    },
+    {
+      "kod": "AL02",
+      "aciklama": "Aşırı Isınma Hatası"
+    },
+    {
+      "kod": "AL06",
+      "aciklama": "NTC Hatası"
+    },
+    {
+      "kod": "AL07",
+      "aciklama": "DHW Solar Sensör Hatası"
+    },
+    {
+      "kod": "AL11",
+      "aciklama": "Gaz Vanası Parazit Hatası"
+    },
+    {
+      "kod": "AL12",
+      "aciklama": "Gaz Vanası Kablo Hatası"
+    },
+    {
+      "kod": "AL28",
+      "aciklama": "Sürekli Reset Hatası"
+    },
+    {
+      "kod": "AL37",
+      "aciklama": "Düşük Voltaj Hatası"
+    },
+    {
+      "kod": "AL40",
+      "aciklama": "Frekans Ölçüm Hatası"
+    },
+    {
+      "kod": "AL41",
+      "aciklama": "Ardışık 6 seferden fazla arıza için alev kaybı"
+    },
+    {
+      "kod": "AL42",
+      "aciklama": "Buton Arızası"
+    },
+    {
+      "kod": "AL43",
+      "aciklama": "Opentherm Bağlantı Hatası"
+    },
+    {
+      "kod": "AL44",
+      "aciklama": "Gaz Vanası İçin Alev Tetikleme Zaman Aşımı Hatası"
+    },
+    {
+      "kod": "AL62",
+      "aciklama": "Kalibrasyon İsteği Hatası"
+    },
+    {
+      "kod": "AL70",
+      "aciklama": "DHW Solar Sensör Aşırı Isınma Hatası"
+    },
+    {
+      "kod": "AL71",
+      "aciklama": "Yüksek Sıcaklık Uyarısı"
+    },
+    {
+      "kod": "AL72",
+      "aciklama": "NTC Ölçüm Hatası"
+    },
+    {
+      "kod": "AL80",
+      "aciklama": "Gaz Valfi Sürücü Hatası"
+    },
+    {
+      "kod": "AL81",
+      "aciklama": "İlk Kalkışta Yanma Sorunu"
+    },
+    {
+      "kod": "AL82",
+      "aciklama": "Sürekli Kötü Yanma Sorunu"
+    },
+    {
+      "kod": "AL83",
+      "aciklama": "Geçici Hatalı Yanma Uyarısı"
+    },
+    {
+      "kod": "AL84",
+      "aciklama": "Geçici Yanma Hatası"
+    },
+    {
+      "kod": "AL86",
+      "aciklama": "Fan Sensörü Hatası"
+    },
+    {
+      "kod": "AL98",
+      "aciklama": "Yazılım Hatası"
+    },
+    {
+      "kod": "AL99",
+      "aciklama": "Tanımlanamayan Hata"
+    },
+    {
+      "kod": "FE",
+      "aciklama": "Donma Koruma Hatası"
+    },
+    {
+      "kod": "FX",
+      "aciklama": "Uzun Süreli Çalışma Hatası"
+    }
+  ],
+  "ham_icerik": "AL01 Hata Kodu : Alev Kaybı Hatası AL02 Hata Kodu : Aşırı Isınma Hatası AL06 Hata Kodu : NTC Hatası AL07 Hata Kodu : DHW Solar Sensör Hatası AL11 Hata Kodu : Gaz Vanası Parazit Hatası AL12 Hata Kodu : Gaz Vanası Kablo Hatası AL28 Hata Kodu : Sürekli Reset Hatası AL37 Hata Kodu : Düşük Voltaj Hatası AL40 Hata Kodu : Frekans Ölçüm Hatası AL41 Hata Kodu : Ardışık 6 seferden fazla arıza için alev kaybı AL42 Hata Kodu : Buton Arızası AL43 Hata Kodu : Opentherm Bağlantı Hatası AL44 Hata Kodu : Gaz Vanası İçin Alev Tetikleme Zaman Aşımı Hatası AL62 Hata Kodu : Kalibrasyon İsteği Hatası AL70 Hata Kodu : DHW Solar Sensör Aşırı Isınma Hatası AL71 Hata Kodu : Yüksek Sıcaklık Uyarısı AL72 Hata Kodu : NTC Ölçüm Hatası AL80 Hata Kodu : Gaz Valfi Sürücü Hatası AL81 Hata Kodu : İlk Kalkışta Yanma Sorunu AL82 Hata Kodu : Sürekli Kötü Yanma Sorunu AL83 Hata Kodu : Geçici Hatalı Yanma Uyarısı AL84 Hata Kodu : Geçici Yanma Hatası AL86 Hata Kodu : Fan Sensörü Hatası AL98 Hata Kodu : Yazılım Hatası AL99 Hata Kodu : Tanımlanamayan Hata FE Hata Kodu : Donma Koruma Hatası FX Hata Kodu : Uzun Süreli Çalışma Hatası",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:53Z"
+  }
+}

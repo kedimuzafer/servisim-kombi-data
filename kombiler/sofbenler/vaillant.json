@@ -1,0 +1,46 @@
+{
+  "marka": "Şofbenler",
+  "model": "Vaillant",
+  "slug": "vaillant",
+  "ariza_kodu_sayisi": 8,
+  "ariza_kodlari": [
+    {
+      "kod": "F01",
+      "aciklama": "Aşırı ısınma sorunu"
+    },
+    {
+      "kod": "F02",
+      "aciklama": "Sıcak su sensör arızası"
+    },
+    {
+      "kod": "F04",
+      "aciklama": "Ateşleme Arızası"
+    },
+    {
+      "kod": "F05",
+      "aciklama": "Fan/Prosestat Arızası"
+    },
+    {
+      "kod": "F06",
+      "aciklama": "Düşük voltaj hatası"
+    },
+    {
+      "kod": "F07",
+      "aciklama": "Gaz valfi hatası"
+    },
+    {
+      "kod": "F09",
+      "aciklama": "Prosestat kısa devre"
+    },
+    {
+      "kod": "E",
+      "aciklama": "Don koruması aktif"
+    }
+  ],
+  "ham_icerik": "Vaillant Şofben F01 Hatası : Aşırı ısınma sorunu Vaillant Şofben F02 Hatası : Sıcak su sensör arızası Vaillant Şofben F04 Hatası : Ateşleme Arızası Vaillant Şofben F05 Hatası : Fan/Prosestat Arızası Vaillant Şofben F06 Hatası : Düşük voltaj hatası Vaillant Şofben F07 Hatası : Gaz valfi hatası Vaillant Şofben F09 Hatası : Prosestat kısa devre Vaillant Şofben E Hatası : Don koruması aktif",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:52Z"
+  }
+}

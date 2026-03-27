@@ -1,0 +1,82 @@
+{
+  "marka": "ALARKO",
+  "model": "Seradens Premix",
+  "slug": "seradens-premix",
+  "ariza_kodu_sayisi": 17,
+  "ariza_kodlari": [
+    {
+      "kod": "E01",
+      "aciklama": "Ateşleme Sorunu"
+    },
+    {
+      "kod": "E02",
+      "aciklama": "Limit Termostat Sorunu"
+    },
+    {
+      "kod": "E03",
+      "aciklama": "Atık Gaz Sistemi Sorunu"
+    },
+    {
+      "kod": "E04",
+      "aciklama": "Düşük Su Basınç Sorunu"
+    },
+    {
+      "kod": "E05",
+      "aciklama": "Kalorifer Gidiş Suyu Sensör Sorunu"
+    },
+    {
+      "kod": "E06",
+      "aciklama": "Kullanım Suyu Sensör Sorunu"
+    },
+    {
+      "kod": "E15",
+      "aciklama": "Kalorifer Dönüş Suyu Sensör Sorunu"
+    },
+    {
+      "kod": "E16",
+      "aciklama": "Fan Sorunu"
+    },
+    {
+      "kod": "E22",
+      "aciklama": "Elektronik Kartta Mikro İşlemci Sorunu"
+    },
+    {
+      "kod": "E31",
+      "aciklama": "Uzaktan Kumanda Sorunu"
+    },
+    {
+      "kod": "E32",
+      "aciklama": "Ekran Kartı Sorunu"
+    },
+    {
+      "kod": "E35",
+      "aciklama": "Alev Algılama Sorunu"
+    },
+    {
+      "kod": "E46",
+      "aciklama": "Basınç Sensör Sorunu"
+    },
+    {
+      "kod": "E47",
+      "aciklama": "Yüksek Su Basınç Sorunu"
+    },
+    {
+      "kod": "E98",
+      "aciklama": "Ana Besleme Sorunu"
+    },
+    {
+      "kod": "E99",
+      "aciklama": "Güvenlik Sorunu"
+    },
+    {
+      "kod": "Ana Güç Kaynağı Sorunu",
+      "aciklama": "Ana Güç Kaynağı Sorunu"
+    }
+  ],
+  "ham_icerik": "Alarko Seradens Premix E01 Arızası : Ateşleme Sorunu Alarko Seradens Premix E02 Arızası : Limit Termostat Sorunu Alarko Seradens Premix E03 Arızası : Atık Gaz Sistemi Sorunu Alarko Seradens Premix E04 Arızası : Düşük Su Basınç Sorunu Alarko Seradens Premix E05 Arızası : Kalorifer Gidiş Suyu Sensör Sorunu Alarko Seradens Premix E06 Arızası : Kullanım Suyu Sensör Sorunu Alarko Seradens Premix E15 Arızası : Kalorifer Dönüş Suyu Sensör Sorunu Alarko Seradens Premix E16 Arızası : Fan Sorunu Alarko Seradens Premix E22 Arızası : Elektronik Kartta Mikro Işlemci Sorunu Alarko Seradens Premix E31 Arızası : Uzaktan Kumanda Sorunu Alarko Seradens Premix E32 Arızası : Ekran Kartı Sorunu Alarko Seradens Premix E35 Arızası : Alev Algılama Sorunu Alarko Seradens Premix E46 Arızası : Basınç Sensör Sorunu Alarko Seradens Premix E47 Arızası :Yüksek Su Basınç Sorunu Alarko Seradens Premix E98 Arızası : Ana Besleme Sorunu Alarko Seradens Premix E99 Arızası : Güvenlik Sorunu Alarko Seradens Premix — Arızası : Ana Güç Kaynağı Sorunu",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:31:57Z"
+  }
+}

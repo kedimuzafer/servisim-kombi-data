@@ -1,0 +1,46 @@
+{
+  "marka": "FERROLI",
+  "model": "Domiproject",
+  "slug": "domiproject",
+  "ariza_kodu_sayisi": 8,
+  "ariza_kodlari": [
+    {
+      "kod": "Yeşil ve Sarı Işık Yanmıyor, Kırmızı Işık Yanıp Sönüyor",
+      "aciklama": "Ateşleme hatası"
+    },
+    {
+      "kod": "Yeşil Işık Yanmıyor, Sarı Işık Yanıyor, Kırmızı Işık Yanıp Sönüyor",
+      "aciklama": "Aşırı ısınma"
+    },
+    {
+      "kod": "Yeşil Işık Yanıyor, Sarı ve Kırmızı Işık Yanmıyor",
+      "aciklama": "Parazit alev"
+    },
+    {
+      "kod": "Yeşil Işık Yanıp Sönüyor, Sarı ve Kırmızı Yanmıyor",
+      "aciklama": "Hava akış hatası"
+    },
+    {
+      "kod": "Yeşil ve Kırmızı Işık Yanmıyor, Sarı Işık Yanıp Sönüyor",
+      "aciklama": "Düşük su basıncı"
+    },
+    {
+      "kod": "Yeşil Işık Yanmıyor, Sarı ve Kırmızı Işık Yanıp Sönüyor",
+      "aciklama": "Kalorifer NTC hatası"
+    },
+    {
+      "kod": "Yeşil Işık ve Sarı Işık Yanıp Sönüyor, Kırmızı Işık Yanmıyor",
+      "aciklama": "Sıcak su NTC hatası"
+    },
+    {
+      "kod": "Yeşil Işık Yanmıyor, Sarı ve Kırmızı Işık Yanıp Sönüyor",
+      "aciklama": "Eşanjör koruması devrede"
+    }
+  ],
+  "ham_icerik": "Yeşil ve Sarı Işık Yanmıyor, Kırmızı Işık Yanıp Sönüyor ise; Ateşleme hatası Yeşil Işık Yanmıyor, Sarı Işık Yanıyor, Kırmızı Işık Yanıp Sönüyor ise; Aşırı ısınma Yeşil Işık Yanıyor, Sarı ve Kırmızı Işık Yanmıyor ise; Parazit alev Yeşil Işık Yanıp Sönüyor, Sarı ve Kırmızı Yanmıyor ise; Hava akış hatası Yeşil ve Kırmızı Işık Yanmıyor, Sarı Işık Yanıp Sönüyor ise; Düşük su basıncı Yeşil Işık Yanmıyor, Sarı ve Kırmızı Işık Yanıp Sönüyor ise; Kalorifer NTC hatası Yeşil Işık ve Sarı Işık Yanıp Sönüyor, Kırmızı Işık Yanmıyor ise; Sıcak su NTC hatası Yeşil Işık Yanmıyor, Sarı ve Kırmızı Işık Yanıp Sönüyor ise; Eşanjör koruması devrede",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:39Z"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "marka": "DEMİRDÖKÜM",
+  "model": "Nepto",
+  "slug": "nepto",
+  "ariza_kodu_sayisi": 12,
+  "ariza_kodlari": [
+    {
+      "kod": "F01",
+      "aciklama": "Aşırı ısınma hatası"
+    },
+    {
+      "kod": "F02",
+      "aciklama": "Kullanım suyu NTC sensör hatası"
+    },
+    {
+      "kod": "F03",
+      "aciklama": "Tesisat devresi gidiş NTC sensör hatası"
+    },
+    {
+      "kod": "F04",
+      "aciklama": "İyonizasyon hatası"
+    },
+    {
+      "kod": "F05",
+      "aciklama": "Prosestat / Baca arızası"
+    },
+    {
+      "kod": "F06",
+      "aciklama": "Tesisat devresi dönüş NTC sensör hatası"
+    },
+    {
+      "kod": "F07",
+      "aciklama": "Gaz valfi geri besleme hatası"
+    },
+    {
+      "kod": "F08",
+      "aciklama": "Tesisat gidiş sıcaklığı 90 derece üzerinde"
+    },
+    {
+      "kod": "F09",
+      "aciklama": "Prosestat kapalı hatası"
+    },
+    {
+      "kod": "F10",
+      "aciklama": "Tesisat devresi su basınç hatası"
+    },
+    {
+      "kod": "F11",
+      "aciklama": "Sirkülasyon hatası"
+    },
+    {
+      "kod": "F12",
+      "aciklama": "Düşük voltaj hatası"
+    }
+  ],
+  "ham_icerik": "F01 Aşırı ısınma hatası F02 Kullanım suyu NTC sensör hatası F03 Tesisat devresi gidiş NTC sensör hatası F04 İyonizasyon hatası F05 Prosestat / Baca arızası F06 Tesisat devresi dönüş NTC sensör hatası F07 Gaz valfi geri besleme hatası F08 Tesisat gidiş sıcaklığı 90 derece üzerinde F09 Prosestat kapalı hatası F10 Tesisat devresi su basınç hatası F11 Sirkülasyon hatası F12 Düşük voltaj hatası",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:27Z"
+  }
+}

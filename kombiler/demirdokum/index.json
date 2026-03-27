@@ -1,0 +1,121 @@
+{
+  "marka": "DEMİRDÖKÜM",
+  "slug": "demirdokum",
+  "modeller": [
+    {
+      "model": "Aden",
+      "slug": "aden",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "Ademix",
+      "slug": "ademix",
+      "ariza_kodu_sayisi": 37
+    },
+    {
+      "model": "Adonis",
+      "slug": "adonis",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "Atron",
+      "slug": "atron",
+      "ariza_kodu_sayisi": 13
+    },
+    {
+      "model": "Atron Condense",
+      "slug": "atron-condense",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "Atromix",
+      "slug": "atromix",
+      "ariza_kodu_sayisi": 33
+    },
+    {
+      "model": "İsofast",
+      "slug": "isofast",
+      "ariza_kodu_sayisi": 13
+    },
+    {
+      "model": "Kalisto",
+      "slug": "kalisto",
+      "ariza_kodu_sayisi": 6
+    },
+    {
+      "model": "Millennium Plus",
+      "slug": "millennium-plus",
+      "ariza_kodu_sayisi": 16
+    },
+    {
+      "model": "Nepto",
+      "slug": "nepto",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "Nanomix",
+      "slug": "nanomix",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "Neva",
+      "slug": "neva",
+      "ariza_kodu_sayisi": 13
+    },
+    {
+      "model": "Nitromix",
+      "slug": "nitromix",
+      "ariza_kodu_sayisi": 16
+    },
+    {
+      "model": "Nitron",
+      "slug": "nitron",
+      "ariza_kodu_sayisi": 10
+    },
+    {
+      "model": "Nitron Plus",
+      "slug": "nitron-plus",
+      "ariza_kodu_sayisi": 11
+    },
+    {
+      "model": "Nitron Condense",
+      "slug": "nitron-condense",
+      "ariza_kodu_sayisi": 13
+    },
+    {
+      "model": "Sargon Condense",
+      "slug": "sargon-condense",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "Sargon Premix",
+      "slug": "sargon-premix",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "Solaris",
+      "slug": "solaris",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "Tayros",
+      "slug": "tayros",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "Themafast",
+      "slug": "themafast",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "Vinto",
+      "slug": "vinto",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "Vintomix",
+      "slug": "vintomix",
+      "ariza_kodu_sayisi": 37
+    }
+  ]
+}

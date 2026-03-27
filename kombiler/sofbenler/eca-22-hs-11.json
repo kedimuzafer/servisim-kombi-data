@@ -1,0 +1,54 @@
+{
+  "marka": "Şofbenler",
+  "model": "ECA 22 HS 11",
+  "slug": "eca-22-hs-11",
+  "ariza_kodu_sayisi": 10,
+  "ariza_kodlari": [
+    {
+      "kod": "AP",
+      "aciklama": "Baca Sistem Sorunu Şofben bacasının yerinden çıkmadığını ve baca çıkış ağzının tıkalı olmadığını kontrol edin. Şofbeni resetleyin. Resetleme sonrası arıza durumu devam ediyor ise baca fanında, hava sensöründe veya anakartta arıza olabilir."
+    },
+    {
+      "kod": "Lt",
+      "aciklama": "Aşırı Isınma Şofben su çıkış sıcaklığının 105 C ve üzerinde olduğu için arızaya geçmiştir. Emniyet sensörü arızalı olabilir. Su akış şalteri takılı kalıyor olabilir. Gaz valfi ayarsız oolabilir."
+    },
+    {
+      "kod": "lc",
+      "aciklama": "Donma Uyarısı Şofben içerisindeki suyun donduğu uyarısını vermektedir. Büyük ihtimal ile sıcak su musluğundan hiç su akmıyordur. Sıcak su yardımıyla veya saç kurutma makinasının sıcak ayarıyla şofben altındaki hortumları ısıtmayı deneyiniz. Şofbende donma yok su musluktan akıyor ise şofben ısı sensörlerinde veya anakartta arıza olabilir."
+    },
+    {
+      "kod": "bU",
+      "aciklama": "Voltaj Düşük Şebeke voltajı 165 V ve altına düştüğünde şofben bu arıza kodunu verir ve kendini kilitler. Voltaj düzelmedikçe şofben çalışmaz. Bir müddet bekledikten sonra şofbeni resetleyiniz."
+    },
+    {
+      "kod": "Pb",
+      "aciklama": "Kısa Devre Şofben kablolarında kopukluk veya kısa devre olduğunu bildirir. Servis çağırınız."
+    },
+    {
+      "kod": "No",
+      "aciklama": "Kısa Devre Şofben kablolarında kopukluk veya kısa devre olduğunu bildirir. Servis çağırınız."
+    },
+    {
+      "kod": "Ht",
+      "aciklama": "Aşırı Isınma Şofben su çıkış sıcaklığının 90 C ve üzerinde olduğu için arızaya geçmiştir."
+    },
+    {
+      "kod": "FL",
+      "aciklama": "Ateşleme Hatası Dairenizde gaz olduğundan ve şofben gaz giriş vanasının açık olduğundan emin olunuz. Şofbeni resetleyiniz."
+    },
+    {
+      "kod": "FS",
+      "aciklama": "Yanlış Alev Şofben gaz valfi brülöre gaz vermediği halde brülörde yanma algılanmaktadır."
+    },
+    {
+      "kod": "Fe",
+      "aciklama": "Gaz valfi Arızası Şofben gaz valfinde arıza olduğunu bildiren hata kodudur."
+    }
+  ],
+  "ham_icerik": "ECA Şofben suyu açınca devreye girmiyor : Elektrik voltajında sıkıntı olabilir voltaj regülatörü kullanılmalı. Su akış şalteri arızalı olabilir ve değişmesi gerekebilir. Annnakart arızalı olabilir. ECA Şofbenlerde arıza durumunda ekranda arıza kodu ile birlikte anahtar simgesi belirir. ECA Şofben “AP” Arızası veriyor : Baca Sistem Sorunu Şofben bacasının yerinden çıkmadığını ve baca çıkış ağzının tıkalı olmadığını kontrol edin. Şofbeni resetleyin. Resetleme sonrası arıza durumu devam ediyor ise baca fanında, hava sensöründe veya anakartta arıza olabilir. ECA Şofben “Lt” Arızası veriyor : Aşırı Isınma Şofben su çıkış sıcaklığının 105 C ve üzerinde olduğu için arızaya geçmiştir. Emniyet sensörü arızalı olabilir. Su akış şalteri takılı kalıyor olabilir. Gaz valfi ayarsız oolabilir. ECA Şofben “lc” Arızası veriyor : Donma Uyarısı Şofben içerisindeki suyun donduğu uyarısını vermektedir. Büyük ihtimal ile sıcak su musluğundan hiç su akmıyordur. Sıcak su yardımıyla veya saç kurutma makinasının sıcak ayarıyla şofben altındaki hortumları ısıtmayı deneyiniz. Şofbende donma yok su musluktan akıyor ise şofben ısı sensörlerinde veya anakartta arıza olabilir. ECA Şofben “bU” Arızası veriyor : Voltaj Düşük Şebeke voltajı 165 V ve altına düştüğünde şofben bu arıza kodunu verir ve kendini kilitler. Voltaj düzelmedikçe şofben çalışmaz. Bir müddet bekledikten sonra şofbeni resetleyiniz. ECA Şofben “Pb” Arızası veriyor : Kısa Devre Şofben kablolarında kopukluk veya kısa devre olduğunu bildirir. Servis çağırınız. ECA Şofben “No” Arızası veriyor : Kısa Devre Şofben kablolarında kopukluk veya kısa devre olduğunu bildirir. Servis çağırınız. ECA Şofben “Ht” Arızası veriyor : Aşırı Isınma Şofben su çıkış sıcaklığının 90 C ve üzerinde olduğu için arızaya geçmiştir. ECA Şofben “FL” Arızası veriyor : Ateşleme Hatası Dairenizde gaz olduğundan ve şofben gaz giriş vanasının açık olduğundan emin olunuz. Şofbeni resetleyiniz. ECA Şofben “FS” Arızası veriyor : Yanlış Alev Şofben gaz valfi brülöre gaz vermediği halde brülörde yanma algılanmaktadır. ECA Şofben “Fe” Arızası veriyor : Gaz valfi Arızası Şofben gaz valfinde arıza olduğunu bildiren hata kodudur.",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:51Z"
+  }
+}

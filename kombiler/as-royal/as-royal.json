@@ -1,0 +1,42 @@
+{
+  "marka": "AS ROYAL",
+  "model": "AS ROYAL",
+  "slug": "as-royal",
+  "ariza_kodu_sayisi": 7,
+  "ariza_kodlari": [
+    {
+      "kod": "E1",
+      "aciklama": "Aşırı Isınma"
+    },
+    {
+      "kod": "E2",
+      "aciklama": "Sıcak su limit arızası"
+    },
+    {
+      "kod": "E3",
+      "aciklama": "Kalorifer su basıncı hatası"
+    },
+    {
+      "kod": "E4",
+      "aciklama": "Hava Prosestadı arızası"
+    },
+    {
+      "kod": "E5",
+      "aciklama": "Alev hatası"
+    },
+    {
+      "kod": "E6",
+      "aciklama": "Sıcaksu NTC hatası"
+    },
+    {
+      "kod": "E7",
+      "aciklama": "Kalorifer NTC hatası"
+    }
+  ],
+  "ham_icerik": "E1 Arıza Kodu : Aşırı Isınma E2 Arıza Kodu : Sıcak su limit arızası E3 Arıza Kodu : Kalorifer su basıncı hatası E4 Arıza Kodu : Hava Prosestadı arızası E5 Arıza Kodu : Alev hatası E6 Arıza Kodu : Sıcaksu NTC hatası E7 Arıza Kodu : Kalorifer NTC hatası",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:04Z"
+  }
+}

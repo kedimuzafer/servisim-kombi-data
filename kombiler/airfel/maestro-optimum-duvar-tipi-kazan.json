@@ -1,0 +1,106 @@
+{
+  "marka": "AIRFEL",
+  "model": "Maestro Optimum Duvar Tipi Kazan",
+  "slug": "maestro-optimum-duvar-tipi-kazan",
+  "ariza_kodu_sayisi": 23,
+  "ariza_kodlari": [
+    {
+      "kod": "10-65",
+      "aciklama": "Gaz valfi akımı hatası"
+    },
+    {
+      "kod": "11-64",
+      "aciklama": "Alev oluşmaması"
+    },
+    {
+      "kod": "13-64",
+      "aciklama": "Fan hızı hatası"
+    },
+    {
+      "kod": "16-64",
+      "aciklama": "Yüksek baca gazı sıcaklığı"
+    },
+    {
+      "kod": "1J-64",
+      "aciklama": "Merkezi ısıtma suyu yüksek sıcaklık hatası"
+    },
+    {
+      "kod": "80-01",
+      "aciklama": "Dönüş suyu sıcaklık sensörü hatası"
+    },
+    {
+      "kod": "81-01",
+      "aciklama": "Gidiş suyu sıcaklık sensörü hatası"
+    },
+    {
+      "kod": "8H-67",
+      "aciklama": "Gidiş suyu sıcaklık sensörü takılma hatası"
+    },
+    {
+      "kod": "8H-68",
+      "aciklama": "Dönüş suyu sıcaklık sensörü takılma hatası"
+    },
+    {
+      "kod": "E1-64",
+      "aciklama": "Yanlış alev sinyali"
+    },
+    {
+      "kod": "E1-74",
+      "aciklama": "ADC hatası"
+    },
+    {
+      "kod": "H9-01",
+      "aciklama": "Dış hava sensörü hatası"
+    },
+    {
+      "kod": "8A-46",
+      "aciklama": "Donma koruması"
+    },
+    {
+      "kod": "HJ-09",
+      "aciklama": "Düşük sistem basıncı"
+    },
+    {
+      "kod": "J6-01",
+      "aciklama": "Yüksek gidiş suyu sıcaklığı"
+    },
+    {
+      "kod": "J6-20",
+      "aciklama": "Yüksek dönüş suyu sıcaklığı"
+    },
+    {
+      "kod": "J6-64",
+      "aciklama": "Drift test beklemesi"
+    },
+    {
+      "kod": "J6-65",
+      "aciklama": "Başarısız drift testi"
+    },
+    {
+      "kod": "J6-66",
+      "aciklama": "Başarısız sensör çatlak testi"
+    },
+    {
+      "kod": "JJ-64",
+      "aciklama": "Baca gazı sıcaklık sensörü hatası"
+    },
+    {
+      "kod": "E1-65",
+      "aciklama": "İyonizasyon komponentleri hatası"
+    },
+    {
+      "kod": "U4-67",
+      "aciklama": "Reset denetimi"
+    },
+    {
+      "kod": "U5-01",
+      "aciklama": "Modülasyonlu termostat iletişim kaybı"
+    }
+  ],
+  "ham_icerik": "10-65 Hatası : Gaz valfi akımı hatası 11-64 Hatası : Alev oluşmaması 13-64 Hatası : Fan hızı hatası 16-64 Hatası : Yüksek baca gazı sıcaklığı 1J-64 Hatası : Merkezi ısıtma suyu yüksek sıcaklık hatası 80-01 Hatası : Dönüş suyu sıcaklık sensörü hatası 81-01 Hatası : Gidiş suyu sıcaklık sensörü hatası 8H-67 Hatası : Gidiş suyu sıcaklık sensörü takılma hatası 8H-68 Hatası : Dönüş suyu sıcaklık sensörü takılma hatası E1-64 Hatası : Yanlış alev sinyali E1-74 Hatası : ADC hatası H9-01 Hatası : Dış hava sensörü hatası 8A-46 Hatası : Donma koruması HJ-09 Hatası : Düşük sistem basıncı J6-01 Hatası : Yüksek gidiş suyu sıcaklığı J6-20 Hatası : Yüksek dönüş suyu sıcaklığı J6-64 Hatası : Drift test beklemesi J6-65 Hatası : Başarısız drift testi J6-66 Hatası : Başarısız sensör çatlak testi JJ-64 Hatası : Baca gazı sıcaklık sensörü hatası E1-65 Hatası : Iyonizasyon komponentleri hatası U4-67 Hatası : Reset denetimi U5-01 Hatası : Modülasyonlu termostat iletişim kaybı",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:31:55Z"
+  }
+}

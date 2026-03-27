@@ -1,0 +1,58 @@
+{
+  "marka": "Şofbenler",
+  "model": "Berussa 12 BHS",
+  "slug": "berussa-12-bhs",
+  "ariza_kodu_sayisi": 11,
+  "ariza_kodlari": [
+    {
+      "kod": "EO",
+      "aciklama": "NTC Sensör Arızası"
+    },
+    {
+      "kod": "E1",
+      "aciklama": "Ateşleme Arızası"
+    },
+    {
+      "kod": "E2",
+      "aciklama": "Yanıltıcı Artık Alev"
+    },
+    {
+      "kod": "E3",
+      "aciklama": "Aşırı Isınma +75 C"
+    },
+    {
+      "kod": "E4",
+      "aciklama": "Atık Gaz Fan Hatası"
+    },
+    {
+      "kod": "E5",
+      "aciklama": "Gaz Valfi Bobin hatası"
+    },
+    {
+      "kod": "E6",
+      "aciklama": "Start Öncesi Yanma"
+    },
+    {
+      "kod": "E7",
+      "aciklama": "Fan yada baca sensör Arızası"
+    },
+    {
+      "kod": "E8",
+      "aciklama": "Gaz Valfi Arızası"
+    },
+    {
+      "kod": "E9",
+      "aciklama": "Kuru Yanma Uyarısı"
+    },
+    {
+      "kod": "EE",
+      "aciklama": "Uygun Olmayan Voltaj"
+    }
+  ],
+  "ham_icerik": "EO Hatası : NTC Sensör Arızası E1 Hatası : Ateşleme Arızası E2 Hatası : Yanıltıcı Artık Alev E3 Hatası : Aşırı Isınma +75 C E4 Hatası : Atık Gaz Fan Hatası E5 Hatası : Gaz Valfi Bobin hatası E6 Hatası : Start Öncesi Yanma E7 Hatası : Fan yada baca sensör Arızası E8 Hatası : Gaz Valfi Arızası E9 Hatası : Kuru Yanma Uyarısı EE Hatası : Uygun Olmayan Voltaj",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:50Z"
+  }
+}

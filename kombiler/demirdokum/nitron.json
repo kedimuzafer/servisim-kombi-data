@@ -1,0 +1,62 @@
+{
+  "marka": "DEMİRDÖKÜM",
+  "model": "Nitron",
+  "slug": "nitron",
+  "ariza_kodu_sayisi": 12,
+  "ariza_kodlari": [
+    {
+      "kod": "F1",
+      "aciklama": "Aşırı Isınma Uyarısı"
+    },
+    {
+      "kod": "F2",
+      "aciklama": "Kullanım Suyu Ntc hatası"
+    },
+    {
+      "kod": "F3",
+      "aciklama": "Kalorifer Suyu Ntc hatası"
+    },
+    {
+      "kod": "F4",
+      "aciklama": "Ateşleme Sorunu"
+    },
+    {
+      "kod": "F5",
+      "aciklama": "Baca Atık Gaz Sistem Sorunu"
+    },
+    {
+      "kod": "F6",
+      "aciklama": "Dış Hava Sensör Arızası"
+    },
+    {
+      "kod": "F7",
+      "aciklama": "Hava Akış Sensörü Bağlantı Sorunu"
+    },
+    {
+      "kod": "F8",
+      "aciklama": "Fan Arızası"
+    },
+    {
+      "kod": "F9",
+      "aciklama": "Hava Akış Anahtarı Kısa Devre Sorunu"
+    },
+    {
+      "kod": "F10",
+      "aciklama": "Kalorifer Tesisatı Su Basını Düşük yada Yüksek"
+    },
+    {
+      "kod": "F11",
+      "aciklama": "Sirkülasyon Problemi"
+    },
+    {
+      "kod": "F12",
+      "aciklama": "Düşük Voltaj Problemi"
+    }
+  ],
+  "ham_icerik": "F1 Arıza Kodu : Aşırı Isınma Uyarısı F2 Arıza Kodu : Kullanım Suyu Ntc hatası F3 Arıza Kodu : Kalorifer Suyu Ntc hatası F4 Arıza Kodu : Ateşleme Sorunu. F5 Arıza Kodu : Baca Atık Gaz Sistem Sorunu F6 Arıza Kodu : Dış Hava Sensör Arızası F7 Arıza Kodu : Hava Akış Sensörü Bağlantı Sorunu F8 Arıza Kodu : Fan Arızası F9 Arıza Kodu : Hava Akış Anahtarı Kısa Devre Sorunu Demektir. F10 Arıza Kodu : Kalorifer Tesisatı Su Basını Düşük yada Yüksek F11 Arıza Kodu : Sirkülasyon Problemi F12 Arıza Kodu : Düşük Voltaj Problemi",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:27Z"
+  }
+}

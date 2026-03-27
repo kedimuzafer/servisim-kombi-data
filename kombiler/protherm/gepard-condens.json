@@ -1,0 +1,74 @@
+{
+  "marka": "PROTHERM",
+  "model": "Gepard Condens",
+  "slug": "gepard-condens",
+  "ariza_kodu_sayisi": 15,
+  "ariza_kodlari": [
+    {
+      "kod": "F01",
+      "aciklama": "Aşırı ısınma"
+    },
+    {
+      "kod": "F02",
+      "aciklama": "NTC arızası (sıcak su)"
+    },
+    {
+      "kod": "F03",
+      "aciklama": "NTC arızası (gidiş devresi)"
+    },
+    {
+      "kod": "F04",
+      "aciklama": "Ateşleme arızası"
+    },
+    {
+      "kod": "F05",
+      "aciklama": "Presostat hatalı"
+    },
+    {
+      "kod": "F06",
+      "aciklama": "NTC arızası (dönüş devresi)"
+    },
+    {
+      "kod": "F07",
+      "aciklama": "Gaz vanası hatalı"
+    },
+    {
+      "kod": "F08",
+      "aciklama": "NTC sensörü (dönüş devresi) aşırı ısınmış"
+    },
+    {
+      "kod": "F09",
+      "aciklama": "Presostat hatalı"
+    },
+    {
+      "kod": "F10",
+      "aciklama": "Tesisat basıncı doğru değil"
+    },
+    {
+      "kod": "F11",
+      "aciklama": "Sıcak su sıcaklık genliği çok yüksek(ısıtma konumu)"
+    },
+    {
+      "kod": "F12",
+      "aciklama": "Şebeke gerilimi çok düşük"
+    },
+    {
+      "kod": "F13",
+      "aciklama": "NTC sensörleri yanlış bağlanmış veya hiç bağlanmamış"
+    },
+    {
+      "kod": "F14",
+      "aciklama": "Ateşleme bloke oluyor"
+    },
+    {
+      "kod": "F15",
+      "aciklama": "Alev devre dışı, ateşleme bloke oluyor"
+    }
+  ],
+  "ham_icerik": "F01 Arıza Kodu : Aşırı ısınma F02 Arıza Kodu : NTC arızası (sıcak su) F03 Arıza Kodu : NTC arızası (gidiş devresi) F04 Arıza Kodu : Ateşleme arızası F05 Arıza Kodu : Presostat hatalı F06 Arıza Kodu : NTC arızası (dönüş devresi) F07 Arıza Kodu : Gaz vanası hatalı F08 Arıza Kodu : NTC sensörü (dönüş devresi) aşırı ısınmış F09 Arıza Kodu : Presostat hatalı F10 Arıza Kodu : Tesisat basıncı doğru değil F11 Arıza Kodu : Sıcak su sıcaklık genliği çok yüksek(ısıtma konumu) F12 Arıza Kodu : Şebeke gerilimi çok düşük F13 Arıza Kodu : NTC sensörleri yanlış bağlanmış veya hiç bağlanmamış F14 Arıza Kodu : Ateşleme bloke oluyor F15 Arıza Kodu : Alev devre dışı, ateşleme bloke oluyor",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:45Z"
+  }
+}

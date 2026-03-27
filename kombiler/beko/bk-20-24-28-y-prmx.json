@@ -1,0 +1,126 @@
+{
+  "marka": "BEKO",
+  "model": "BK 20/24/28 Y PRMX",
+  "slug": "bk-20-24-28-y-prmx",
+  "ariza_kodu_sayisi": 28,
+  "ariza_kodlari": [
+    {
+      "kod": "E01",
+      "aciklama": "Başarısız ateşleme"
+    },
+    {
+      "kod": "E02",
+      "aciklama": "Hatalı alev oluşumu"
+    },
+    {
+      "kod": "E03",
+      "aciklama": "Sensör aşırı ısınma hatası"
+    },
+    {
+      "kod": "E05",
+      "aciklama": "Fan geri besleme hatası"
+    },
+    {
+      "kod": "E08",
+      "aciklama": "Ateşleme devresi hatası"
+    },
+    {
+      "kod": "E09",
+      "aciklama": "Gaz valfi geri besleme arızası"
+    },
+    {
+      "kod": "E12",
+      "aciklama": "EEPROM (yazılım) arızası"
+    },
+    {
+      "kod": "E15",
+      "aciklama": "Sensor sıcaklık değişim hatası"
+    },
+    {
+      "kod": "E16",
+      "aciklama": "Dönüş sıcaklık sensör kilitlenme hatası"
+    },
+    {
+      "kod": "E17",
+      "aciklama": "Çıkış sıcaklık sensör kilitlenme hatası"
+    },
+    {
+      "kod": "E18",
+      "aciklama": "NTC sensor çatlak test hatası"
+    },
+    {
+      "kod": "E21",
+      "aciklama": "Elektronik kart arızası"
+    },
+    {
+      "kod": "E33",
+      "aciklama": "Dönüş sıcaklık sensörü arızası"
+    },
+    {
+      "kod": "E35",
+      "aciklama": "Çıkış sıcaklık sensörü arızası"
+    },
+    {
+      "kod": "F13",
+      "aciklama": "Reset kilitlenmesi (cihaz elektrik beslemesini açıp kapatın.)"
+    },
+    {
+      "kod": "F34",
+      "aciklama": "Düşük besleme gerilimi"
+    },
+    {
+      "kod": "F37",
+      "aciklama": "Düşük su basıncı"
+    },
+    {
+      "kod": "F39",
+      "aciklama": "Dış hava sensör arızası"
+    },
+    {
+      "kod": "F40",
+      "aciklama": "Yüksek su basıncı"
+    },
+    {
+      "kod": "F41",
+      "aciklama": "Otomatik doldurma devrede"
+    },
+    {
+      "kod": "F42",
+      "aciklama": "Otomatik doldurma tamamlanamadı"
+    },
+    {
+      "kod": "F43",
+      "aciklama": "Otomatik doldurma sonrası düşük su basıncı"
+    },
+    {
+      "kod": "F47",
+      "aciklama": "Su basınç anahtarı bağlı değil"
+    },
+    {
+      "kod": "F50",
+      "aciklama": "Sıcak su boyler sensör arızası"
+    },
+    {
+      "kod": "F51",
+      "aciklama": "PT1000 sensör arızası"
+    },
+    {
+      "kod": "F52",
+      "aciklama": "Kullanım suyu sensör arızası"
+    },
+    {
+      "kod": "F53",
+      "aciklama": "HE thermal fuse switched off"
+    },
+    {
+      "kod": "F81",
+      "aciklama": "Sensör drift test arızası"
+    }
+  ],
+  "ham_icerik": "E01 Başarısız ateşleme E02 Hatalı alev oluşumu E03 Sensör aşırı ısınma hatası E05 Fan geri besleme hatası E08 Ateşleme devresi hatası E09 Gaz valfi geri besleme arızası E12 EEPROM (yazılım) arızası E15 Sensor sıcaklık değişim hatası E16 Dönüş sıcaklık sensör kilitlenme hatası E17 Çıkış sıcaklık sensör kilitlenme hatası E18 NTC sensor çatlak test hatası E21 Elektronik kart arızası E33 Dönüş sıcaklık sensörü arızası E35 Çıkış sıcaklık sensörü arızası F13 Reset kilitlenmesi (cihaz elektrik beslemesini açıp kapatın.) F34 Düşük besleme gerilimi F37 Düşük su basıncı F39 Dış hava sensör arızası F40 Yüksek su basıncı F41 Otomatik doldurma devrede F42 Otomatik doldurma tamamlanamadı F43 Otomatik doldurma sonrası düşük su basıncı F47 Su basınç anahtarı bağlı değil F50 Sıcak su boyler sensör arızası F51 PT1000 sensör arızası F52 Kullanım suyu sensör arızası F53 HE thermal fuse switched off F81 Sensör drift test arızası",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:12Z"
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "marka": "TERMODİNAMİK",
+  "model": "Termoalu",
+  "slug": "termoalu",
+  "ariza_kodu_sayisi": 29,
+  "ariza_kodlari": [
+    {
+      "kod": "E01",
+      "aciklama": "Ateşleme Kilitlenme Göstergesi"
+    },
+    {
+      "kod": "E02",
+      "aciklama": "Hatalı Alev Göstergesi"
+    },
+    {
+      "kod": "E03",
+      "aciklama": "Aşırı Isınma Koruması"
+    },
+    {
+      "kod": "E05",
+      "aciklama": "1 dakika sonunda, fan frekans geri bildirimi olmadı."
+    },
+    {
+      "kod": "E08",
+      "aciklama": "İstenilen dışında alev seviyesi."
+    },
+    {
+      "kod": "E09",
+      "aciklama": "Valf geri bildirimi, kontrol kumandasıyla uyumlu değil."
+    },
+    {
+      "kod": "E12",
+      "aciklama": "EEPROM okuma yarıda kesildi."
+    },
+    {
+      "kod": "E15",
+      "aciklama": "Hareket sensörleri kontrol hatası."
+    },
+    {
+      "kod": "E16",
+      "aciklama": "Çıkış suyu sıcaklık sensörü arıza."
+    },
+    {
+      "kod": "E17",
+      "aciklama": "Dönüş sensörü arıza."
+    },
+    {
+      "kod": "E18",
+      "aciklama": "Kırık sensör test aşamasında başarısız."
+    },
+    {
+      "kod": "E21",
+      "aciklama": "Analog dijital dönüştürücü (adc) hatası."
+    },
+    {
+      "kod": "E33",
+      "aciklama": "Dönüş suyu sıcaklık sensörü hatası."
+    },
+    {
+      "kod": "E35",
+      "aciklama": "Çıkış suyu sıcaklık sensör hatası."
+    },
+    {
+      "kod": "F07",
+      "aciklama": "Baca gazı sıcaklığı çok yüksek."
+    },
+    {
+      "kod": "F13",
+      "aciklama": "Başarısız resetleme."
+    },
+    {
+      "kod": "F34",
+      "aciklama": "Düşük voltaj"
+    },
+    {
+      "kod": "F37",
+      "aciklama": "Düşük su basıncı."
+    },
+    {
+      "kod": "F39",
+      "aciklama": "Dış hava sensör hatası."
+    },
+    {
+      "kod": "F40",
+      "aciklama": "Merkezi ısıtma devresinde su basıncı çok yüksek."
+    },
+    {
+      "kod": "F41",
+      "aciklama": "Otomatik su beslemesi çalışıyor."
+    },
+    {
+      "kod": "F42",
+      "aciklama": "Otomatik su beslemesi tamamlanamadı."
+    },
+    {
+      "kod": "F43",
+      "aciklama": "Otomatik su beslemesinde düşük su basıncı."
+    },
+    {
+      "kod": "F47",
+      "aciklama": "Su basınç sensörü takılı değil."
+    },
+    {
+      "kod": "F50",
+      "aciklama": "Kullanım suyu (güneş enerjisi depolama tankı) sensör hatası."
+    },
+    {
+      "kod": "F51",
+      "aciklama": "PT1000 (güneş panel sensörü) sıcaklık sensörü hatası."
+    },
+    {
+      "kod": "F52",
+      "aciklama": "Kullanım suyu sensörü hatası."
+    },
+    {
+      "kod": "F53",
+      "aciklama": "Baca gazı sensör hatası."
+    },
+    {
+      "kod": "F81",
+      "aciklama": "Sensör sapma testi beklemesi"
+    }
+  ],
+  "ham_icerik": "E01 Ateşleme Kilitlenme GöstergesiE02 Hatalı Alev GöstergesiE03 Aşırı Isınma KorumasıE05 1 dakika sonunda, fan frekans geri bildirimi olmadı.E08 İstenilen dışında alev seviyesi.Elektrik komponentlerde arıza varE09 Valf geri bildirimi, kontrol kumandasıyla uyumlu değil.E12 EEPROM okuma yarıda kesildi.E15 Hareket sensörleri kontrol hatası.E16 Çıkış suyu sıcaklık sensörü arıza.E17 Dönüş sensörü arıza.E18 Kırık sensör test aşamasında başarısız.E21 Analog dijital dönüştürücü (adc) hatası.E33 Dönüş suyu sıcaklık sensörü hatası.E35 Çıkış suyu sıcaklık sensör hatası. F07 Baca gazı sıcaklığı çok yüksek.F13 Başarısız resetleme.F34 Düşük voltajF37 Düşük su basıncı.F39 Dış hava sensör hatası.F40 Merkezi ısıtma devresinde su basıncı çok yüksek.F41 Otomatik su beslemesi çalışıyor.F42 Otomatik su beslemesi tamamlanamadı.F43 Otomatik su beslemesinde düşük su basıncı.F47 Su basınç sensörü takılı değil.F50 Kullanım suyu (güneş enerjisi depolama tankı) sensör hatası.F51 PT1000 (güneş panel sensörü) sıcaklık sensörü hatası.F52 Kullanım suyu sensörü hatası.F53 Baca gazı sensör hatası.F81 Sensör sapma testi beklemesi",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:54Z"
+  }
+}

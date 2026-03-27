@@ -1,0 +1,122 @@
+{
+  "marka": "THERMEX",
+  "model": "Sirius",
+  "slug": "sirius",
+  "ariza_kodu_sayisi": 27,
+  "ariza_kodlari": [
+    {
+      "kod": "E01",
+      "aciklama": "Başarısız Ateşleme"
+    },
+    {
+      "kod": "E02",
+      "aciklama": "Hatalı Alev Oluşumu"
+    },
+    {
+      "kod": "E03",
+      "aciklama": "Aşırı Isınma Hatası"
+    },
+    {
+      "kod": "E05",
+      "aciklama": "Fan Geri Besleme Hatası"
+    },
+    {
+      "kod": "E09",
+      "aciklama": "Gaz Valfi Geri Besleme Hatası"
+    },
+    {
+      "kod": "E12",
+      "aciklama": "EEPROM (Yazılım) Arızası"
+    },
+    {
+      "kod": "E15",
+      "aciklama": "Sensör Sıcaklık Değişim Hatası"
+    },
+    {
+      "kod": "E16",
+      "aciklama": "Dönüş Sıcaklık Sensör Kilitlenme Hatası"
+    },
+    {
+      "kod": "E17",
+      "aciklama": "Çıkış Sıcaklık Sensör Kilitlenme Hatası"
+    },
+    {
+      "kod": "E18",
+      "aciklama": "NTC Sensör Test Hatası"
+    },
+    {
+      "kod": "E21",
+      "aciklama": "Elektronik Kart Arızası"
+    },
+    {
+      "kod": "E33",
+      "aciklama": "Dönüş Sıcaklık Sensörü Arızası"
+    },
+    {
+      "kod": "E35",
+      "aciklama": "Çıkış Sıcaklık Sensörü Arızası"
+    },
+    {
+      "kod": "F13",
+      "aciklama": "Reset Kilitlenmesi"
+    },
+    {
+      "kod": "F34",
+      "aciklama": "Düşük Besleme Gerilimi"
+    },
+    {
+      "kod": "F37",
+      "aciklama": "Düşük Su Basıncı"
+    },
+    {
+      "kod": "F39",
+      "aciklama": "Dış Hava Sensör Arızası"
+    },
+    {
+      "kod": "F40",
+      "aciklama": "Yüksek Su Basıncı"
+    },
+    {
+      "kod": "F41",
+      "aciklama": "Otomatik Doldurma Devrede"
+    },
+    {
+      "kod": "F42",
+      "aciklama": "Otomotik Doldurma Tamamlanamadı"
+    },
+    {
+      "kod": "F43",
+      "aciklama": "Otomatik Doldurma Sonrası Düşük Su Basıncı"
+    },
+    {
+      "kod": "F47",
+      "aciklama": "Su Basınç Anahtarı Bağlı Değil"
+    },
+    {
+      "kod": "F50",
+      "aciklama": "Sıcak Su Boyler Sensörü Arızası"
+    },
+    {
+      "kod": "F51",
+      "aciklama": "PT1000 Sensör Arızası Cihazı"
+    },
+    {
+      "kod": "F52",
+      "aciklama": "Kullanım Suyu Sensör Arızası"
+    },
+    {
+      "kod": "F53",
+      "aciklama": "Ana Eşanjör Isı Sigortası Arızası"
+    },
+    {
+      "kod": "F81",
+      "aciklama": "Sensör Test Arızası"
+    }
+  ],
+  "ham_icerik": "E01 : Başarısız Ateşleme E02 : Hatalı Alev Oluşumu E03 : Aşırı Isınma Hatası E05 : Fan Geri Besleme Hatası E09 : Gaz Valfi Geri Besleme Hatası E12 : EEPROM (Yazılım) Arızası E15 : Sensör Sıcaklık Değişim Hatası E16 : Dönüş Sıcaklık Sensör Kilitlenme Hatası E17 : Çıkış Sıcaklık Sensör Kilitlenme Hatası E18 : NTC Sensör Test Hatası E21 : Elektronik Kart Arızası E33 : Dönüş Sıcaklık Sensörü Arızası.E35 : Çıkış Sıcaklık Sensörü Arızası F13 : Reset Kilitlenmesi F34 : Düşük Besleme GerilimiF37 : Düşük Su Basıncı F39 : Dış Hava Sensör Arızası F40 : Yüksek Su BasıncıF41 : Otomatik Doldurma Devrede F42 : Otomotik Doldurma Tamamlanamadı F43 : Otomatik Doldurma Sonrası Düşük Su Basıncı F47 : Su Basınç Anahtarı Bağlı Değil F50 : Sıcak Su Boyler Sensörü Arızası F51 : PT1000 Sensör Arızası Cihazı F52 : Kullanım Suyu Sensör ArızasıF53 : Ana Eşanjör Isı Sigortası Arızası F81 : Sensör Test Arızası",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:55Z"
+  }
+}

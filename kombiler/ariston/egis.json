@@ -1,0 +1,62 @@
+{
+  "marka": "ARISTON",
+  "model": "Egis",
+  "slug": "egis",
+  "ariza_kodu_sayisi": 12,
+  "ariza_kodlari": [
+    {
+      "kod": "90 Ledi + Kırmızı Led",
+      "aciklama": "Aşırı Isınma Problemi"
+    },
+    {
+      "kod": "50 Ve 60 Ledi + Sarı Led",
+      "aciklama": "Yetersiz Su Basıncı"
+    },
+    {
+      "kod": "60 Ve 70 Ledi + Sarı Led",
+      "aciklama": "Kalorifer Sensörü Arızası"
+    },
+    {
+      "kod": "50 Ve 70 Ledi + Sarı Led",
+      "aciklama": "Sıcak Su Sensörü Arızası"
+    },
+    {
+      "kod": "70 Ledi + Sarı Led",
+      "aciklama": "Elektronik Kart Sorunu"
+    },
+    {
+      "kod": "80 Ledi + Sarı Led",
+      "aciklama": "Elektronik Kartla Kumanda Panosu Arasında Irtibat Yok"
+    },
+    {
+      "kod": "40, 50, 60, 70 Ve 80 Ledi + Sarı Led",
+      "aciklama": "Üst Üste Çok Sayıda Reset Atılmış"
+    },
+    {
+      "kod": "70 Ledi Yanıp Sönüyor + Kırmızı Led",
+      "aciklama": "Elektronik Kart Sorunu"
+    },
+    {
+      "kod": "Sadece Kırmızı Led",
+      "aciklama": "Alev Algılanmıyor"
+    },
+    {
+      "kod": "50, 60 Ve 70 Ledi + Sarı Led",
+      "aciklama": "Gaz Valfi Kapalı Olmasına Karşın Alev Algılanıyor"
+    },
+    {
+      "kod": "60, 70 Ve 80 Ledi + Sarı Led",
+      "aciklama": "Cihaz Çalışırken Alev Sönüyor"
+    },
+    {
+      "kod": "Sadece Sarı Led",
+      "aciklama": "Atık Gazı Tahliye Sorunu"
+    }
+  ],
+  "ham_icerik": "Ariston Egis 90 Ledi + Kırmızı Led Yanıyor : Aşırı Isınma Problemi. Ariston Egis 50 Ve 60 Ledi + Sarı Led Yanıp Sönüyor : Yetersiz Su Basıncı. Ariston Egis 60 Ve 70 Ledi + Sarı Led Yanıp Sönüyor : Kalorifer Sensörü Arızası. Ariston Egis 50 Ve 70 Ledi + Sarı Led Yanıp Sönüyor : Sıcak Su Sensörü Arızası. Ariston Egis 70 Ledi + Sarı Led Yanıp Sönüyor : Elektronik Kart Sorunu. Ariston Egis 80 Ledi + Sarı Led Yanıp Sönüyor : Elektronik Kartla Kumanda Panosu Arasında Irtibat Yok. Ariston Egis 40, 50, 60, 70 Ve 80 Ledi + Sarı Led Yanıp Sönüyor : Üst Üste Çok Sayıda Reset Atılmış. Ariston Egis 70 Ledi Yanıp Sönüyor + Kırmızı Led Yanıyor : Elektronik Kart Sorunu. Ariston Egis Sadece Kırmızı Led Yanıyor : Alev Algılanmıyor. Ariston Egis 50, 60 Ve 70 Ledi + Sarı Led Yanıp Sönüyor : Gaz Valfi Kapalı Olmasına Karşın Alev Algılanıyor. Ariston 60, 70 Ve 80 Ledi + Sarı Led Yanıp Sönüyor : Cihaz Çalışırken Alev Sönüyor. Ariston Egis Sadece Sarı Led Yanıyor : Atık Gazı Tahliye Sorunu.",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:04Z"
+  }
+}

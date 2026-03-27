@@ -1,0 +1,106 @@
+{
+  "marka": "THERMEX",
+  "model": "Rigel",
+  "slug": "rigel",
+  "ariza_kodu_sayisi": 23,
+  "ariza_kodlari": [
+    {
+      "kod": "1.A",
+      "aciklama": "Dış hava sıcaklığı sensörü arızalı"
+    },
+    {
+      "kod": "2.A",
+      "aciklama": "Kalorifer dönüş sensör arızası"
+    },
+    {
+      "kod": "3.A",
+      "aciklama": "Yüksek su basıncı"
+    },
+    {
+      "kod": "4.A",
+      "aciklama": "Dahili parametreler karıştı"
+    },
+    {
+      "kod": "5.A",
+      "aciklama": "Düşük su akışı. Eğer kesintisiz en az 15 dakika ΔT = CH (Merkezi Isıtma) sensörü – RET (Dönüş) sensörü> 26°C ise görülür. ΔT <25°C olduğunda kaybolur."
+    },
+    {
+      "kod": "6.A",
+      "aciklama": "Cihaz voltajı hatalı"
+    },
+    {
+      "kod": "7.A",
+      "aciklama": "Çok düşük su akış oranı. ΔT = CH (Merkezi ısıtma) sensörü– RET (dönüş) sensörü> 35°C ise algılanır. ΔT<25° olduğunda kaybolur."
+    },
+    {
+      "kod": "8.A",
+      "aciklama": "Sensör hatası Anlamı sensör bağlantılarının yanlış olduğu veya arızalı olduğudur."
+    },
+    {
+      "kod": "9.A",
+      "aciklama": "Fan düşük devir"
+    },
+    {
+      "kod": "10.A",
+      "aciklama": "Fan yüksek devir."
+    },
+    {
+      "kod": "11.A",
+      "aciklama": "Ana eşanjörde aşırı sıcaklık."
+    },
+    {
+      "kod": "12.A",
+      "aciklama": "Su basıncı düşük"
+    },
+    {
+      "kod": "13.A",
+      "aciklama": "Su basınç sensörü arızalı"
+    },
+    {
+      "kod": "14.A",
+      "aciklama": "Ana eşanjör donmuş"
+    },
+    {
+      "kod": "16.A",
+      "aciklama": "Sıcak su sensörü arızalı (kullanım suyu)"
+    },
+    {
+      "kod": "17.A",
+      "aciklama": "MI sensörü arızası (kalorifer suyu )"
+    },
+    {
+      "kod": "1.L",
+      "aciklama": "Elektronik kart Eeprom arızası"
+    },
+    {
+      "kod": "2.L",
+      "aciklama": "STB Emniyet termostatı"
+    },
+    {
+      "kod": "3.L",
+      "aciklama": "Alevin kaybolması veya ateşleme arızası"
+    },
+    {
+      "kod": "4.L",
+      "aciklama": "Ateşleme başlangıcında alev sinyali algılandı"
+    },
+    {
+      "kod": "5.L",
+      "aciklama": "Sahte alev arızası"
+    },
+    {
+      "kod": "6.L",
+      "aciklama": "Baca termostatı"
+    },
+    {
+      "kod": "7.L",
+      "aciklama": "Ateşleme hatası"
+    }
+  ],
+  "ham_icerik": "1.A Arıza Kodu : Dış hava sıcaklığı sensörü arızalı 2.A Arıza Kodu : Kalorifer dönüş sensör arızası 3.A Arıza Kodu : Yüksek su basıncı 4.A Arıza Kodu : Dahili parametreler karıştı 5.A Arıza Kodu : Düşük su akışı. Eğer kesintisiz en az 15 dakika ΔT = CH (Merkezi Isıtma) sensörü – RET (Dönüş) sensörü&gt; 26°C ise görülür. ΔT &lt;25°C olduğunda kaybolur. 6.A Arıza Kodu : Cihaz voltajı hatalı 7.A Arıza Kodu : Çok düşük su akış oranı. ΔT = CH (Merkezi ısıtma) sensörü– RET (dönüş) sensörü&gt; 35°C ise algılanır. ΔT&lt;25° olduğunda kaybolur. 8.A Arıza Kodu : Sensör hatası Anlamı sensör bağlantılarının yanlış olduğu veya arızalı olduğudur. 9.A Arıza Kodu : Fan düşük devir 10.A Arıza Kodu : Fan yüksek devir. 11.A Arıza Kodu : Ana eşanjörde aşırı sıcaklık. 12.A Arıza Kodu : Su basıncı düşük 13.A Arıza Kodu : Su basınç sensörü arızalı 14.A Arıza Kodu : Ana eşanjör donmuş 16.A Arıza Kodu : Sıcak su sensörü arızalı (kullanım suyu) 17.A Arıza Kodu : MI sensörü arızası (kalorifer suyu ) 1.L Arıza Kodu : Elektronik kart Eeprom arızası 2.L Arıza Kodu : STB Emniyet termostatı 3.L Arıza Kodu : Alevin kaybolması veya ateşleme arızası 4.L Arıza Kodu : Ateşleme başlangıcında alev sinyali algılandı 5.L Arıza Kodu : Sahte alev arızası 6.L Arıza Kodu : Baca termostatı 7.L Arıza Kodu : Ateşleme hatası",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:55Z"
+  }
+}

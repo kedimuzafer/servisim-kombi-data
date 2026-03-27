@@ -1,0 +1,94 @@
+{
+  "marka": "AIRFEL",
+  "model": "Digifel Premix",
+  "slug": "digifel-premix",
+  "ariza_kodu_sayisi": 20,
+  "ariza_kodlari": [
+    {
+      "kod": "64",
+      "aciklama": "İyonizasyon Problemi İyonizasyon elektrodu kirli veya hasarlı olabilir Yanma odası aşırı kirli veya hasarlı olabilir Gaz valfi arızalı olabilir Anakart arızalı olabilir"
+    },
+    {
+      "kod": "C 20",
+      "aciklama": "Kalorifer gidiş sensör sorunu."
+    },
+    {
+      "kod": "C 40",
+      "aciklama": "Kalorifer dönüş sensör sorunu."
+    },
+    {
+      "kod": "C 28",
+      "aciklama": "Baca gazı sensör sorunu."
+    },
+    {
+      "kod": "C 78",
+      "aciklama": "Basınç sensör sorunu."
+    },
+    {
+      "kod": "C 50",
+      "aciklama": "Kullanım suyu sensör sorunu."
+    },
+    {
+      "kod": "C1 05",
+      "aciklama": "Hava atma programı aktif."
+    },
+    {
+      "kod": "C1 10",
+      "aciklama": "Limit termostat devrede."
+    },
+    {
+      "kod": "C1 11",
+      "aciklama": "Güvenlik sıcaklık seviyesi aşıldı."
+    },
+    {
+      "kod": "C1 17",
+      "aciklama": "Su basıncı yüksek."
+    },
+    {
+      "kod": "C1 18",
+      "aciklama": "Su basıncı düşük."
+    },
+    {
+      "kod": "C1 29",
+      "aciklama": "Fan arızası."
+    },
+    {
+      "kod": "C1 30",
+      "aciklama": "Baca gazı güvenlik sıcaklığı aşıldı."
+    },
+    {
+      "kod": "C1 33",
+      "aciklama": "Ateşleme sorunu."
+    },
+    {
+      "kod": "C1 51",
+      "aciklama": "Fan devir kontrol hatası, anakart dahili hata Fan arızalı olabilir ( öncelikli ) Anakart arızalı olabilir"
+    },
+    {
+      "kod": "C1 52",
+      "aciklama": "Anakart parametre yükleme hatası Fabrika ayarlarına dönün. Sorun devam ederse anakartı değiştirin"
+    },
+    {
+      "kod": "C1 54",
+      "aciklama": "Kalorifer dönüş suyu sıcaklığı gidiş suyu sıcaklığından yüksek."
+    },
+    {
+      "kod": "C1 56",
+      "aciklama": "Hatalı besleme voltaj sorunu."
+    },
+    {
+      "kod": "C1 80",
+      "aciklama": "Baca temizleme işlevi etkin"
+    },
+    {
+      "kod": "C1 81",
+      "aciklama": "Baca temizleme işlevinden çıkıldı"
+    }
+  ],
+  "ham_icerik": "Digifel Premix 11 64 Arızası : İyonizasyon Problemi İyonizasyon elektrodu kirli veya hasarlı olabilir Yanma odası aşırı kirli veya hasarlı olabilir Gaz valfi arızalı olabilir Anakart arızalı olabilir Digifel Premix C 20 Arızası : Kalorifer gidiş sensör sorunu. Digifel Premix C 40 Arızası : Kalorifer dönüş sensör sorunu. Digifel Premix C 28 Arızası : Baca gazı sensör sorunu. Digifel Premix C 78 Arızası : Basınç sensör sorunu. Digifel Premix C 50 Arızası : Kullanım suyu sensör sorunu. Digifel Premix C1 05 Arızası : Hava atma programı aktif. Digifel Premix C1 10 Arızası : Limit termostat devrede. Digifel Premix C1 11 Arızası : Güvenlik sıcaklık seviyesi aşıldı. Digifel Premix C1 17 Arızası : Su basıncı yüksek. Digifel Premix C1 18 Arızası : Su basıncı düşük. Digifel Premix C1 29 Arızası : Fan arızası. Digifel Premix C1 30 Arızası : Baca gazı güvenlik sıcaklığı aşıldı. Digifel Premix C1 33 Arızası : Ateşleme sorunu. Digifel Premix C1 51 Arızası : Fan devir kontrol hatası, anakart dahili hata Fan arızalı olabilir ( öncelikli ) Anakart arızalı olabilir Digifel Premix C1 52 Arızası : Anakart parametre yükleme hatası Fabrika ayarlarına dönün. Sorun devam ederse anakartı değiştirin Digifel Premix C1 54 Arızası : Kalorifer dönüş suyu sıcaklığı gidiş suyu sıcaklığından yüksek. Digifel Premix C1 56 Arızası : Hatalı besleme voltaj sorunu. Digifel Premix C1 80 Arızası : Baca temizleme işlevi etkin Digifel Premix C1 81 Arızası : Baca temizleme işlevinden çıkıldı",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:00Z"
+  }
+}

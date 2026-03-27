@@ -1,0 +1,94 @@
+{
+  "marka": "SANİCA",
+  "model": "Java",
+  "slug": "java",
+  "ariza_kodu_sayisi": 20,
+  "ariza_kodlari": [
+    {
+      "kod": "E01",
+      "aciklama": "Alev Yok"
+    },
+    {
+      "kod": "E02",
+      "aciklama": "Baca Gazı Sensör Uyarısı"
+    },
+    {
+      "kod": "E03",
+      "aciklama": "Kalorifer Sensörü Arızası"
+    },
+    {
+      "kod": "E04",
+      "aciklama": "Kullanım Suyu Sensörü Arızası"
+    },
+    {
+      "kod": "E05",
+      "aciklama": "Fan Hatası"
+    },
+    {
+      "kod": "E06",
+      "aciklama": "Baca Gazı Aşırı Sıcaklık Uyarısı"
+    },
+    {
+      "kod": "E08",
+      "aciklama": "Düşük Su Basıncı"
+    },
+    {
+      "kod": "E09",
+      "aciklama": "Aşırı Isınma"
+    },
+    {
+      "kod": "E10",
+      "aciklama": "Yüksek Su Basıncı Uyarısı"
+    },
+    {
+      "kod": "E13",
+      "aciklama": "İşlemci Eeprom Hatası"
+    },
+    {
+      "kod": "E24",
+      "aciklama": "Kalorifer Dönüş Sensörü Arızası"
+    },
+    {
+      "kod": "E25",
+      "aciklama": "Donma Uyarısı"
+    },
+    {
+      "kod": "E30",
+      "aciklama": "Fan Enkoder Uyarısı"
+    },
+    {
+      "kod": "E40",
+      "aciklama": "Fan Enkoder Sinyali – Frekans Mertebe Uyarısı"
+    },
+    {
+      "kod": "E41",
+      "aciklama": "Süpriz Alev Uyarısı"
+    },
+    {
+      "kod": "E42",
+      "aciklama": "Alev Algılama Devresi Uyarısı"
+    },
+    {
+      "kod": "E43",
+      "aciklama": "Sifon Dolu Uyarısı"
+    },
+    {
+      "kod": "E44",
+      "aciklama": "Gaz Valfi Geri Besleme Uyarısı"
+    },
+    {
+      "kod": "E45",
+      "aciklama": "Baca Gazı Aşırı Isınma Uyarısı"
+    },
+    {
+      "kod": "E46",
+      "aciklama": "Pompa Geri Besleme Uyarısı"
+    }
+  ],
+  "ham_icerik": "E01 Arıza Kodu : Alev Yok E02 Arıza Kodu : Baca Gazı Sensör Uyarısı E03 Arıza Kodu : Kalorifer Sensörü Arızası E04 Arıza Kodu : Kullanım Suyu Sensörü Arızası E05 Arıza Kodu : Fan Hatası E06 Arıza Kodu : Baca Gazı Aşırı Sıcaklık Uyarısı E08 Arıza Kodu : Düşük Su Basıncı E09 Arıza Kodu : Aşırı Isınma E10 Arıza Kodu : Yüksek Su Basıncı Uyarısı E13 Arıza Kodu : İşlemci Eeprom Hatası E24 Arıza Kodu : Kalorifer Dönüş Sensörü Arızası E25 Arıza Kodu : Donma Uyarısı E30 Arıza Kodu : Fan Enkoder Uyarısı E40 Arıza Kodu : Fan Enkoder Sinyali – Frekans Mertebe Uyarısı E41 Arıza Kodu : Süpriz Alev Uyarısı E42 Arıza Kodu : Alev Algılama Devresi Uyarısı E43 Arıza Kodu : Sifon Dolu Uyarısı E44 Arıza Kodu : Gaz Valfi Geri Besleme Uyarısı E45 Arıza Kodu : Baca Gazı Aşırı Isınma Uyarısı E46 Arıza Kodu : Pompa Geri Besleme Uyarısı",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:47Z"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "marka": "CHAFFOTEAUX",
+  "slug": "chaffoteaux",
+  "modeller": [
+    {
+      "model": "Alixia",
+      "slug": "alixia",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "Compy",
+      "slug": "compy",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "Maury",
+      "slug": "maury",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "Talia Green",
+      "slug": "talia-green",
+      "ariza_kodu_sayisi": 3
+    }
+  ]
+}

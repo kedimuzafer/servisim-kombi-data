@@ -1,0 +1,42 @@
+{
+  "marka": "BAYMAK",
+  "model": "Eco",
+  "slug": "eco",
+  "ariza_kodu_sayisi": 7,
+  "ariza_kodlari": [
+    {
+      "kod": "A01",
+      "aciklama": "Ateşleme Hatası"
+    },
+    {
+      "kod": "E02",
+      "aciklama": "Aşırı Isınma Sorunu"
+    },
+    {
+      "kod": "E03",
+      "aciklama": "Hava Prosestat Hatası"
+    },
+    {
+      "kod": "E05",
+      "aciklama": "Kalorifer NTC Hatası"
+    },
+    {
+      "kod": "E06",
+      "aciklama": "Sıcak Su NTC Hatası"
+    },
+    {
+      "kod": "E10",
+      "aciklama": "Düşük Su Basıncı"
+    },
+    {
+      "kod": "E23",
+      "aciklama": "Hava Prosestat Hatası"
+    }
+  ],
+  "ham_icerik": "A01 Arıza Kodu : Ateşleme Hatası E02 Arıza Kodu : Aşırı Isınma Sorunu E03 Arıza Kodu : Hava Prosestat Hatası E05 Arıza Kodu : Kalorifer NTC Hatası E06 Arıza Kodu : Sıcak Su NTC Hatası E10 Arıza Kodu : Düşük Su Basıncı E23 Arıza Kodu : Hava Prosestat Hatası Anakart fan rölesi arızalı olabilir Prosestat arızalı olabilir Baca fanı aşırı kirli olabilir",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:08Z"
+  }
+}

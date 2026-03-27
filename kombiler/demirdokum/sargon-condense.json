@@ -1,0 +1,50 @@
+{
+  "marka": "DEMİRDÖKÜM",
+  "model": "Sargon Condense",
+  "slug": "sargon-condense",
+  "ariza_kodu_sayisi": 9,
+  "ariza_kodlari": [
+    {
+      "kod": "F0",
+      "aciklama": "Kombi Su Basıncı düşük"
+    },
+    {
+      "kod": "F1",
+      "aciklama": "Aşırı Isınma Hatası"
+    },
+    {
+      "kod": "F2",
+      "aciklama": "Sıcak Su Ntc Hatası"
+    },
+    {
+      "kod": "F3",
+      "aciklama": "Kalorifer Ntc Hatası"
+    },
+    {
+      "kod": "F4",
+      "aciklama": "Ateşleme Hatası"
+    },
+    {
+      "kod": "F5",
+      "aciklama": "Baca Hava Akış Problemi"
+    },
+    {
+      "kod": "F5",
+      "aciklama": "Dış Have Sensör Problemi"
+    },
+    {
+      "kod": "OC",
+      "aciklama": "Dış Hava Sensörü Devrede"
+    },
+    {
+      "kod": "CC",
+      "aciklama": "Dış Hava Sensörü Devre Dışı"
+    }
+  ],
+  "ham_icerik": "F0 ARIZA KODU : Kombi Su Basıncı düşük F1 ARIZA KODU : Aşırı Isınma Hatası F2 ARIZA KODU : Sıcak Su Ntc Hatası F3 ARIZA KODU : Kalorifer Ntc Hatası F4 ARIZA KODU : Ateşleme Hatası F5 ARIZA KODU : Baca Hava Akış Problemi F5 ARIZA KODU : Dış Have Sensör Problemi OC ARIZA KODU : Dış Hava Sensörü Devrede CC ARIZA KODU : Dış Hava Sensörü Devre Dışı",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:28Z"
+  }
+}

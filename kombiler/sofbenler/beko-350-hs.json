@@ -1,0 +1,46 @@
+{
+  "marka": "Şofbenler",
+  "model": "Beko 350 HS",
+  "slug": "beko-350-hs",
+  "ariza_kodu_sayisi": 8,
+  "ariza_kodlari": [
+    {
+      "kod": "A01",
+      "aciklama": "Ateşleme arızası"
+    },
+    {
+      "kod": "A03",
+      "aciklama": "Aşırı ısınma sorunu"
+    },
+    {
+      "kod": "E03",
+      "aciklama": "Fan prosestat arızası"
+    },
+    {
+      "kod": "E06",
+      "aciklama": "Sıcak Su NTC Arızası"
+    },
+    {
+      "kod": "E26",
+      "aciklama": "Kullanım suyu aşırı ısınma problemi"
+    },
+    {
+      "kod": "E35",
+      "aciklama": "Alev oluşmuyor"
+    },
+    {
+      "kod": "E36",
+      "aciklama": "İyonizasyon sorunu"
+    },
+    {
+      "kod": "E40",
+      "aciklama": "Gaz valfi modülasyon arızası"
+    }
+  ],
+  "ham_icerik": "Beko Şofben A01 Hatası : Ateşleme arızası Beko Şofben A03 Hatası : Aşırı ısınma sorunu Beko Şofben E03 Hatası : Fan prosestat arızası Beko Şofben E06 Hatası : Sıcak Su NTC Arızası Beko Şofben E26 Hatası : Kullanım suyu aşırı ısınma problemi Beko Şofben E35 Hatası : Alev oluşmuyor Beko Şofben E36 Hatası : İyonizasyon sorunu Beko Şofben E40 Hatası : Gaz valfi modülasyon arızası",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:49Z"
+  }
+}

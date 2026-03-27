@@ -1,0 +1,46 @@
+{
+  "marka": "BAYMAK",
+  "model": "Falke Master",
+  "slug": "falke-master",
+  "ariza_kodu_sayisi": 8,
+  "ariza_kodlari": [
+    {
+      "kod": "E01",
+      "aciklama": "Ateşleme Hatası"
+    },
+    {
+      "kod": "E02",
+      "aciklama": "Aşırı ısı emniyet termostatı arızalı"
+    },
+    {
+      "kod": "E03",
+      "aciklama": "Prosestat Hatası"
+    },
+    {
+      "kod": "E05",
+      "aciklama": "Kalorifer NTC Sensör Hatası"
+    },
+    {
+      "kod": "E06",
+      "aciklama": "Sıcak Kullanım suyu NTC arızası"
+    },
+    {
+      "kod": "E10 - F37",
+      "aciklama": "Düşük Su Basıncı Hatası"
+    },
+    {
+      "kod": "E25",
+      "aciklama": "Aşırı Isınma Problemi"
+    },
+    {
+      "kod": "E35",
+      "aciklama": "Alev Yok Hatası"
+    }
+  ],
+  "ham_icerik": "Falke Master E01 Hata Kodu : Ateşleme Hatası Falke Master E02 Hata Kodu : Aşırı ısı emniyet termostatı arızalı. Falke Master E03 Hata Kodu : Prosestat Hatası Falke Master E05 Hata Kodu : Kalorifer NTC Sensör Hatası Falke Master E06 Hata Kodu : Sıcak Kullanım suyu NTC arızası. Falke Master E10 - F37 Hata Kodu : Düşük Su Basıncı Hatası. Falke Master E25 Hata Kodu : Aşırı Isınma Problemi. Falke Master E35 Hata Kodu : Alev Yok Hatası",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:08Z"
+  }
+}

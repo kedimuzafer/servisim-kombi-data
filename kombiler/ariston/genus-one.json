@@ -1,0 +1,34 @@
+{
+  "marka": "ARISTON",
+  "model": "Genus One",
+  "slug": "genus-one",
+  "ariza_kodu_sayisi": 5,
+  "ariza_kodlari": [
+    {
+      "kod": "101",
+      "aciklama": "Aşırı Isınma"
+    },
+    {
+      "kod": "103",
+      "aciklama": "Yetersiz Dolaşım"
+    },
+    {
+      "kod": "305",
+      "aciklama": "P.C.B. Arızası"
+    },
+    {
+      "kod": "501",
+      "aciklama": "Alev Yok"
+    },
+    {
+      "kod": "503",
+      "aciklama": "Parazit Alev Algılandı"
+    }
+  ],
+  "ham_icerik": "101 Arıza Kodu : Aşırı Isınma 103 Arıza Kodu : Yetersiz Dolaşım 104 Arıza Kodu : Yetersiz Dolaşım 105 Arıza Kodu : Yetersiz Dolaşım 106 Arıza Kodu : Yetersiz Dolaşım 107 Arıza Kodu : Yetersiz Dolaşım 108 Arıza Kodu : Yetersiz Dolaşım 305 Arıza Kodu : P.C.B. Arızası 306 Arıza Kodu : P.C.B. Arızası 307 Arıza Kodu : P.C.B. Arızası 501 Arıza Kodu : Alev Yok 503 Arıza Kodu : Parazit Alev Algılandı",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:04Z"
+  }
+}

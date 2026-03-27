@@ -1,0 +1,66 @@
+{
+  "marka": "VIESSMANN",
+  "model": "Vitopend100",
+  "slug": "vitopend100",
+  "ariza_kodu_sayisi": 13,
+  "ariza_kodlari": [
+    {
+      "kod": "0b",
+      "aciklama": "Isıtma suyu sirkülasyonu düşük eşanjör hava yapmış veya su akış sensörü de arızalanmış olabilir."
+    },
+    {
+      "kod": "A0",
+      "aciklama": "Gaz şebekesinden gelen gaz basıncının düşük olduğunu belirten arıza kodudur."
+    },
+    {
+      "kod": "E0 / F6",
+      "aciklama": "Brülör blokajında baca sistemi ile alakalı baca gazı sensörünün kapalı konuma geçtiğini belirleyen hata kodudur."
+    },
+    {
+      "kod": "F2",
+      "aciklama": "Aşırı ısınma limit termostatı aşırı ısınma sebebi ile atar kombi eşanjöründeki sıcaklık olması gerekenin üstüne çıktı ise bu sorun yaşanmış demektir."
+    },
+    {
+      "kod": "F3",
+      "aciklama": "Brülör çalışır durumdayken cihaz alev almış durumda brülörün çalışır durumda olmasına rağmen kombinin yanlış alev algıladığını belirtir."
+    },
+    {
+      "kod": "F5",
+      "aciklama": "Kombide baca sisteminde problem olduğunda bu arıza kodunu verir eğer fan çalışıyorsa prosestat arızalıdır fan çalışmıyor ise fan yada anakart arızalıdır."
+    },
+    {
+      "kod": "F4",
+      "aciklama": "Kombide ateşleme oluşmuyor yada ateşleme sonrası alev oluşmuyor diyebiliriz."
+    },
+    {
+      "kod": "F30",
+      "aciklama": "Kalorifer NTC sensörü arızalı diyebiliriz kalorifer sensöründe veya kablolarında sorun olabilir."
+    },
+    {
+      "kod": "38",
+      "aciklama": "Kombi kalorifer çıkış NTC sensörü kısa devre yaptığında yada temassızlık söz konusu olduğunda kombi bu uyarı kodlarını vermektedir."
+    },
+    {
+      "kod": "F38",
+      "aciklama": "Kalorifer sensöründe temassızlık var diyebiliriz."
+    },
+    {
+      "kod": "F51",
+      "aciklama": "Kombide sıcak su NTC sensör sorunu var diyebiliriz."
+    },
+    {
+      "kod": "B0 / B8",
+      "aciklama": "Kombide baca gazı sensörü sorunu var diyebiliriz baca gazı sensöründe arıza kablolarda kopma ve kısa devre veya borularında nemlenme olduğunda bu sorun yaşanır."
+    },
+    {
+      "kod": "59",
+      "aciklama": "Kombi kullanım sıcak suyu sensöründe kesinti olduğunda yada kısa devre oluştuğunda bu uyarı kodları belirmektedir."
+    }
+  ],
+  "ham_icerik": "Viessmann Vitopend 100 Ob Arıza Kodu : Vitopend 100 kombi ekranında 0b arıza kodu veriyor ise ısıtma suyu sirkülasyonu düşük diyebiliriz. Eşanjör hava yapmış veya su akış sensörü de arızalanmış olabilir. Arızanın teşhisi ve arızanın çözümü için servis çağırmanızı öneririz. Viessmann Vitopend 100 A0 Arıza Kodu :Vitopend 100 kombi A0 Arıza Kodu veriyor ise eğer Gaz şebekesinden gelen gaz basıncının düşük olduğunu belirten arıza kodudur. Bu durumda bölgenizdeki doğalgaz dağıtım şirketini arayarak bilgi almalısınız. Viessmann Vitopend 100 E0 / F6 Arıza Kodu :Brülör blokajında baca sistemi ile alakalı baca gazı sensörünün kapalı konuma geçtiğini belirleyen hata kodudur. Arızanın teşhisi ve arızanın çözümü için servis çağırmanızı öneririz. Viessmann Vitopend 100 F2 Arıza Kodu : Aşırı Isınma HatasıAşırı ısınma limit termostatı aşırı ısınma sebebi ile atar. Kombi eşanjöründeki sıcaklık olması gerekenin üstüne çıktı ise bu sorun yaşanmış demektir. Bu durumda kombi eğer petek konumunda ise petek vanalarının ve kombinin altındaki tesisat vanalarının açık olduğundan emin olmalı, kapalı ise açmalısınız. Kombiyi birkaç kez resetlemeli sorun düzelmiyorsa arızanın çözümü için servisi aramalısınız. Ana eşanjörde kireçlenme ve tıkanma, üç yollu vana arızası, pompanın sıkışması, kalorifer tesisatında tıkanma olması, kalorifer filtresinin tıkanması veya limit termostat arızası gibi durumlarda bu sorun yaşanabilir. Tespit için sorunu yerinde görmek gerekir. Arızanın teşhisi ve arızanın çözümü için servis çağırmanızı öneririz. Viessmann Vitopend 100 F3 Arıza Kodu :Brülör çalışır durumdayken cihaz alev almış durumda. Brülörün çalışır durumda olmasına rağmen kombinin yanlış alev algıladığını belirtir. Kullanıcı olarak kombiyi resetleyiniz. Resetleme sonrası arıza durumunda düzelmeolmaz ise; elektronik kartta, gaz armatöründe veya iyonizasyon elektrodunda sorun olabilir. Arızanın teşhisi ve arızanın çözümü için servis çağırmanızı öneririz. Viessmann Vitopend 100 F5 Arıza Kodu : Kombide baca sisteminde problem olduğunda bu arıza kodunu verir. Eğer fan çalışıyorsa prosestat arızalıdır. Fan çalışmıyor ise fan yada anakart arızalıdır. Kombiyi servis çağırmadan önce resetleyiniz. Arıza durumunda düzelme olmuyor veya sık sık tekrarlıyorsa arızanın net teşhis ve çözümü için servis çağırınız. Viessmann Vitopend 100 F4 Arıza Kodu :Kombide ateşleme oluşmuyor yada ateşleme sonrası alev oluşmuyor diyebiliriz. Bu durumda önce gaz girişlerini kontrol edin. Gaz vanaları kapalı durumda ise açın. Kombiye gaz geldiğinden emin olun. Gaz geldiğinden eminseniz resetleme işlemi uygulayın. Maksimum 3 resetleme sonrasında sorun devam etmekte ise servis yardımı alın. Anakartta, gaz valfinde veya elektrotlarda sorun olabilir. Arızanın teşhisi ve arızanın çözümü için servis çağırmanızı öneririz. Viessmann Vitopend 100 F30 Arıza Kodu :vitopend 100 kombi f30 arıza kodu veriyor ise kalorifer NTC sensörü arızalı diyebiliriz. Kalorifer sensöründe veya kablolarında sorun olabilir. Arızanın teşhisi ve arızanın çözümü için servis çağırmanızı öneririz. Viessmann Vitopend 100 38 Arıza Kodu : Kombi kalorier çıkış NTC sensörü kısa devre yaptığında yada temassızlık söz konusu olduğunda kombi bu uyarı kodlarını vermektedir. Bu durumda petekler ısınmaz ve sensör değişimi gerekebilir. Arızanın net teşhis ve çözümü için servis çağırmanızı tavsiye ederiz. Viessmann Vitopend 100 F38 Arıza Kodu :vitopend 100 kombi f38 arıza kodu veriyor ise Kalorifer sensöründe temassızlık var diyebiliriz. Bu durumda kablo grubuna müdahale edilir veya sorun kalorifer sensöründe ise sensör değişimi ile sorun çözümlenir. Arızanın teşhisi ve arızanın çözümü için servis çağırmanızı öneririz. Viessmann Vitopend 100 F51 Arıza Kodu :vitopend 100 kombi f51 arıza kodu veriyor ise kombide sıcak su NTC sensör sorunu var diyebiliriz. Bu durumda sensör değişimi gerekebilir ya da sorun sensör kablolarında olabilir. Arızanın teşhisi ve arızanın çözümü için servis çağırmanızı öneririz. Viessmann Vitopend 100 B0 / B8 Arıza Kodu :vitopend 100 kombi B0 veya B8 arıza kodu veriyor ise kombide baca gazı sensörü sorunu var diyebiliriz. Baca gazı sensöründe arıza, kablolarda kopma ve kısa devre veya borularında nemlenme olduğunda bu sorun yaşanır. Arızanın teşhisi ve arızanın çözümü için servis çağırmanızı öneririz. Viessmann Vitopend 100 59 Arıza Kodu : Kombi kullanım sıcak suyu sensöründe kesinti olduğunda yada kısa devre oluştuğunda Vitopend 100 kombi ekranında bu uyarı kodları belirmektedir. Bu durumda kombi sıcak su sağlamaz ve sensörün değişimi gerekebilir. Arızanın net teşhis ve çözümü için servis çağırmanızı tavsiye ederiz.",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:33:03Z"
+  }
+}

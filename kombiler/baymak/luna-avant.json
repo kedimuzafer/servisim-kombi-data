@@ -1,0 +1,82 @@
+{
+  "marka": "BAYMAK",
+  "model": "Luna Avant",
+  "slug": "luna-avant",
+  "ariza_kodu_sayisi": 17,
+  "ariza_kodlari": [
+    {
+      "kod": "E01",
+      "aciklama": "Ateşleme Hatası"
+    },
+    {
+      "kod": "E02",
+      "aciklama": "Hatalı Alev Oluşumu"
+    },
+    {
+      "kod": "E03",
+      "aciklama": "Aşırı Isınma"
+    },
+    {
+      "kod": "E04",
+      "aciklama": "Baca Sistem Hatası"
+    },
+    {
+      "kod": "E05",
+      "aciklama": "Baca Sistem Hatası"
+    },
+    {
+      "kod": "E06",
+      "aciklama": "Baca Sistem Hatası"
+    },
+    {
+      "kod": "E08",
+      "aciklama": "İyonizasyon Hatası"
+    },
+    {
+      "kod": "E09",
+      "aciklama": "Gaz Valfi Geri Besleme Hatası"
+    },
+    {
+      "kod": "E12",
+      "aciklama": "Anakart Hatası"
+    },
+    {
+      "kod": "E21",
+      "aciklama": "Anakart Hatası"
+    },
+    {
+      "kod": "F13",
+      "aciklama": "Reset Kilitlenmesi"
+    },
+    {
+      "kod": "F22",
+      "aciklama": "Düşük Voltaj Hatası"
+    },
+    {
+      "kod": "F31",
+      "aciklama": "Kalorifer Sensör Sorunu"
+    },
+    {
+      "kod": "F32",
+      "aciklama": "Dış Hava Sensör Sorunu"
+    },
+    {
+      "kod": "F33",
+      "aciklama": "Sıcak Su Sensör Sorunu"
+    },
+    {
+      "kod": "F37",
+      "aciklama": "Düşük Su Basıncı"
+    },
+    {
+      "kod": "F59",
+      "aciklama": "Gaz Valfi Sorunu"
+    }
+  ],
+  "ham_icerik": "E01 Arıza kodu : Ateşleme Hatası E02 -F02 Arıza Kodu : Hatalı Alev Oluşumu E03 Arıza Kodu : Aşırı Isınma E04 / E05 / E06 Arıza Kodu : Baca Sistem Hatası E08 Arıza kodu : İyonizasyon Hatası E09 Arıza kodu : Gaz Valfi Geri Besleme Hatası E12 / E21 Arıza kodu : Anakart Hatası F13 Arıza kodu : Reset Kilitlenmesi F22 Arıza kodu : Düşük Voltaj Hatası F31 Arızası : Kalorifer Sensör Sorunu. F32 Arızası : Dış Hava Sensör Sorunu. F33 Arızası : Sıcak Su Sensör Sorunu. F37 Arızası : Düşük Su Basıncı F59 Arızası : Gaz Valfi Sorunu.Kombide F59 hata kodu gaz grubu, gaz armatürü olarak da bilinen gaz valfinde sorun olduğunu gösterir. İlk olarak kombiyi birkaç kez resetlemeyi deneyin. Resetleme sonrasında sonuç alamıyorsanız eğer mutlaka servis çağırınız.",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:10Z"
+  }
+}

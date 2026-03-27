@@ -1,0 +1,51 @@
+{
+  "marka": "PROTHERM",
+  "slug": "protherm",
+  "modeller": [
+    {
+      "model": "Lynx",
+      "slug": "lynx",
+      "ariza_kodu_sayisi": 6
+    },
+    {
+      "model": "Lynx Condens",
+      "slug": "lynx-condens",
+      "ariza_kodu_sayisi": 37
+    },
+    {
+      "model": "Leopar",
+      "slug": "leopar",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "Leon",
+      "slug": "leon",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "Leopard",
+      "slug": "leopard",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "Puma Condens",
+      "slug": "puma-condens",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "Panther",
+      "slug": "panther",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "Jaguar Condens",
+      "slug": "jaguar-condens",
+      "ariza_kodu_sayisi": 2
+    },
+    {
+      "model": "Gepard Condens",
+      "slug": "gepard-condens",
+      "ariza_kodu_sayisi": 15
+    }
+  ]
+}

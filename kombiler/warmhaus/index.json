@@ -1,0 +1,51 @@
+{
+  "marka": "WARMHAUS",
+  "slug": "warmhaus",
+  "modeller": [
+    {
+      "model": "Ewa",
+      "slug": "ewa",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "EnerWa Plus",
+      "slug": "enerwa-plus",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "Enerwa",
+      "slug": "enerwa",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "Lawa",
+      "slug": "lawa",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "Lawa Plus",
+      "slug": "lawa-plus",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "Minerwa",
+      "slug": "minerwa",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "Priwa",
+      "slug": "priwa",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "Priwa Plus",
+      "slug": "priwa-plus",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "Wiva",
+      "slug": "wiva",
+      "ariza_kodu_sayisi": 0
+    }
+  ]
+}

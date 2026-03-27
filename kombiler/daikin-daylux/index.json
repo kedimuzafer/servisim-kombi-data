@@ -1,0 +1,21 @@
+{
+  "marka": "DAIKIN - DAYLUX",
+  "slug": "daikin-daylux",
+  "modeller": [
+    {
+      "model": "Condense",
+      "slug": "condense",
+      "ariza_kodu_sayisi": 15
+    },
+    {
+      "model": "Premix",
+      "slug": "premix",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "Daylux Plus",
+      "slug": "daylux-plus",
+      "ariza_kodu_sayisi": 0
+    }
+  ]
+}

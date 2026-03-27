@@ -1,0 +1,74 @@
+{
+  "marka": "BAYMAK",
+  "model": "Novadens Extra ( Yeni model )",
+  "slug": "novadens-extra-yeni-model",
+  "ariza_kodu_sayisi": 15,
+  "ariza_kodlari": [
+    {
+      "kod": "E1",
+      "aciklama": "Alev yok anakart iyonizasyon elektrodu ateşleme elektrodu gaz valfi topraklamada kaçak"
+    },
+    {
+      "kod": "E2",
+      "aciklama": "Termostat hatası"
+    },
+    {
+      "kod": "E3",
+      "aciklama": "Kalorifer ntc hatası kalorifer NTC kablolarda kopukluk"
+    },
+    {
+      "kod": "E4",
+      "aciklama": "Kullanım suyu NTC hatası sıcak su NTC kablolarda kopukluk"
+    },
+    {
+      "kod": "E5",
+      "aciklama": "Fandan sinyal alınamadığını belirtir. fan anakart baca bağlantıları"
+    },
+    {
+      "kod": "E6",
+      "aciklama": "Yüksek sıcaklık sorunudur. tesisat vanaları eşanjörde hava filtre pompa anakart 3 yollu"
+    },
+    {
+      "kod": "E8",
+      "aciklama": "Düşük su basıncı su eksikliği basınç sondası"
+    },
+    {
+      "kod": "E9",
+      "aciklama": "Limit termostat hatası tesisat vanaları eşanjörde hava filtre pompa anakart limit termostat"
+    },
+    {
+      "kod": "E10",
+      "aciklama": "Yüksek basınç sorunudur su fazla basınç sondası"
+    },
+    {
+      "kod": "E12",
+      "aciklama": "Resetleme sorunudur. - beslemeyi kesip açın"
+    },
+    {
+      "kod": "E13",
+      "aciklama": "EEPROM sorunudur. anakart"
+    },
+    {
+      "kod": "E16",
+      "aciklama": "Baca termostatın kapaması sorunudur."
+    },
+    {
+      "kod": "E23",
+      "aciklama": "Dış hava sensörü arızasıdır."
+    },
+    {
+      "kod": "E25",
+      "aciklama": "Sistem donma sorunu"
+    },
+    {
+      "kod": "E26",
+      "aciklama": "Elektrik valfi geri besleme sorunudur."
+    }
+  ],
+  "ham_icerik": "E1 Arıza Kodu : Alev yok anakart iyonizasyon elektrodu ateşleme elektrodu gaz valfi topraklamada kaçak E2 Arıza Kodu : Termostat hatası E3 Arıza Kodu : Kalorifer ntc hatası kalorifer NTC kablolarda kopukluk E4 Arıza Kodu : Kullanım suyu NTC hatası sıcak su NTC kablolarda kopukluk E5 Arıza Kodu : Fandan sinyal alınamadığını belirtir. fan anakart baca bağlantıları E6 Arıza Kodu : Yüksek sıcaklık sorunudur. tesisat vanaları eşanjörde hava filtre pompa anakart 3 yollu E8 Arıza Kodu : Düşük su basıncı su eksikliği basınç sondası E9 Arıza Kodu : Limit termostat hatası tesisat vanaları eşanjörde hava filtre pompa anakart limit termostat E10 Arıza Kodu : Yüksek basınç sorunudur su fazla basınç sondası E12 Arıza Kodu : Resetleme sorunudur. - beslemeyi kesip açın E13 Arıza Kodu : EEPROM sorunudur. anakart E16 Arıza Kodu : Baca termostatın kapaması sorunudur. E23 Arıza Kodu : Dış hava sensörü arızasıdır. E25 Arıza Kodu : Sistem donma sorunu E26 Arıza Kodu : Elektrik valfi geri besleme sorunudur.",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:18Z"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "marka": "ETNA",
+  "slug": "etna",
+  "modeller": [
+    {
+      "model": "ETNA",
+      "slug": "etna",
+      "ariza_kodu_sayisi": 2
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "marka": "BUDERUS",
+  "model": "Logamax U042",
+  "slug": "logamax-u042",
+  "ariza_kodu_sayisi": 5,
+  "ariza_kodlari": [
+    {
+      "kod": "40°C LED",
+      "aciklama": "Düşük su basıncı veya aşırı ısınma sorunu."
+    },
+    {
+      "kod": "50°C LED",
+      "aciklama": "Alev algılanmıyor."
+    },
+    {
+      "kod": "60°C LED",
+      "aciklama": "Prosestat işletme sırasında açılıyor."
+    },
+    {
+      "kod": "70°C LED",
+      "aciklama": "Prosestat ateşleme sırasında devreye girmiyor."
+    },
+    {
+      "kod": "80°C LED",
+      "aciklama": "Fan motoru devir hızını sağlayamıyor."
+    }
+  ],
+  "ham_icerik": "40°C LED i Yanıp Sönüyor ise: Düşük su basıncı veya aşırı ısınma sorunu. 50°C LED i Yanıp Sönüyor ise: Alev algılanmıyor. 60°C LED i Yanıp Sönüyor ise: Prosestat işletme sırasında açılıyor. 70°C LED i Yanıp Sönüyor ise: Prosestat ateşleme sırasında devreye girmiyor. 80°C LED i Yanıp Sönüyor ise: Fan motoru devir hızını sağlayamıyor.",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:18Z"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "marka": "DEMİRDÖKÜM",
+  "model": "Nanomix",
+  "slug": "nanomix",
+  "ariza_kodu_sayisi": 10,
+  "ariza_kodlari": [
+    {
+      "kod": "F0",
+      "aciklama": "Düşük su basıncı hatası"
+    },
+    {
+      "kod": "F1",
+      "aciklama": "Limit termostat hatası"
+    },
+    {
+      "kod": "F2",
+      "aciklama": "Kullanım suyu sensör arızası"
+    },
+    {
+      "kod": "F3",
+      "aciklama": "Tesisat gidiş ve dönüş suyu sıcaklık sensör problemi"
+    },
+    {
+      "kod": "F4",
+      "aciklama": "Ateşleme problemi"
+    },
+    {
+      "kod": "F5",
+      "aciklama": "Baca sıcaklık sensörü sorunu"
+    },
+    {
+      "kod": "F6",
+      "aciklama": "Dış ortam sensör sorunudur"
+    },
+    {
+      "kod": "F8",
+      "aciklama": "Fan hızının limit dışında olduğu hata kodudur"
+    },
+    {
+      "kod": "F9",
+      "aciklama": "Parametrenin yüklendiği hata kodudur"
+    },
+    {
+      "kod": "FF",
+      "aciklama": "Donanım/Topraklama/İşlemci sorunu"
+    }
+  ],
+  "ham_icerik": "Nanomix F0 Hata Kodu : Düşük su basıncı hatası Nanomix F1 Hata Kodu : Limit termostat hatası Nanomix F2 Hata Kodu : Kullanım suyu sensör arızası Nanomix F3 Hata Kodu :Tesisat gidiş ve dönüş suyu sıcaklık sensör problemi Nanomix F4 Hata Kodu : Ateşleme problemi Nanomix F5 Hata Kodu : Baca sıcaklık sensörü sorunu Nanomix F6 Hata Kodu : Dış ortam sensör sorunudur. Nanomix F8 Hata Kodu : Fan hızının limit dışında olduğu hata kodudur. Nanomix F9 Hata Kodu : Parametrenin yüklendiği hata kodudur. Nanomix FF Hata Kodu : Donanım/Topraklama/İşlemci sorunu",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:27Z"
+  }
+}

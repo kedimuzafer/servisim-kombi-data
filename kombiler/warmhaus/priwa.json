@@ -1,0 +1,138 @@
+{
+  "marka": "WARMHAUS",
+  "model": "Priwa",
+  "slug": "priwa",
+  "ariza_kodu_sayisi": 31,
+  "ariza_kodlari": [
+    {
+      "kod": "E 02",
+      "aciklama": "Düşük Su Basıncı"
+    },
+    {
+      "kod": "E 03",
+      "aciklama": "Yüksek Su Basıncı"
+    },
+    {
+      "kod": "E 04",
+      "aciklama": "Sıcak Su NTC Arızası"
+    },
+    {
+      "kod": "E 05",
+      "aciklama": "Kalorifer NTC Arızası"
+    },
+    {
+      "kod": "E 14",
+      "aciklama": "Baca Sistem Hatası"
+    },
+    {
+      "kod": "E 15",
+      "aciklama": "Baca Fan Arızası"
+    },
+    {
+      "kod": "rE 06 - rE 08",
+      "aciklama": "Ateşleme yok"
+    },
+    {
+      "kod": "rE 07",
+      "aciklama": "Aşırı Isınma Sorunu"
+    },
+    {
+      "kod": "E 09",
+      "aciklama": "Susuz çalışma"
+    },
+    {
+      "kod": "E 10",
+      "aciklama": "AUX Gidiş Sensörü arızası"
+    },
+    {
+      "kod": "E 16",
+      "aciklama": "AUX Dönüş Sensörü arızası"
+    },
+    {
+      "kod": "E 11",
+      "aciklama": "Gaz valfi modülatörü bağlantısı kopuk ve/veya gaz valfi arızası"
+    },
+    {
+      "kod": "E 17",
+      "aciklama": "2 NTC sıcaklık sensörü arasında Maksimum fark arızası"
+    },
+    {
+      "kod": "E 19",
+      "aciklama": "Okuma girişi debimetre ile WFS seçimi. Dahili arıza"
+    },
+    {
+      "kod": "rE 28",
+      "aciklama": "Maksimum kilitlenme sayısına ulaşıldı"
+    },
+    {
+      "kod": "E 37",
+      "aciklama": "Düşük Voltaj"
+    },
+    {
+      "kod": "E 40",
+      "aciklama": "Elektrik ağı frekansı hatası"
+    },
+    {
+      "kod": "rE 41",
+      "aciklama": "Birbirini izleyen 6 ateşleme sonrasında alev kaybı"
+    },
+    {
+      "kod": "E 42",
+      "aciklama": "Basma butonlarında arıza"
+    },
+    {
+      "kod": "E 43",
+      "aciklama": "Oda Termostatı (OT) iletişim arızası"
+    },
+    {
+      "kod": "rE 44",
+      "aciklama": "Alev olmadan gaz valfi açma süresinin aşılması arızası"
+    },
+    {
+      "kod": "E 62",
+      "aciklama": "Kalibrasyon isteği"
+    },
+    {
+      "kod": "rE 72",
+      "aciklama": "Ateşleme oluşmaması nedeniyle Delta T hatası"
+    },
+    {
+      "kod": "E 74",
+      "aciklama": "İkinci Kal. Sıcaklık Sensörü arızası"
+    },
+    {
+      "kod": "rE 80",
+      "aciklama": "Gaz valfi arızası"
+    },
+    {
+      "kod": "rE 81",
+      "aciklama": "İlk çalıştırmada yanma problemi"
+    },
+    {
+      "kod": "rE 82",
+      "aciklama": "Yanma problemi arızası"
+    },
+    {
+      "kod": "E 83",
+      "aciklama": "Geçici kötü yanma arızası"
+    },
+    {
+      "kod": "rE 88",
+      "aciklama": "Gaz hattı devresinde arıza"
+    },
+    {
+      "kod": "rE 98",
+      "aciklama": "Elektronik kart başlama (ilk çalışma) arızası"
+    },
+    {
+      "kod": "rE 99",
+      "aciklama": "Genel arıza"
+    }
+  ],
+  "ham_icerik": "E 02 Hata Kodu : Düşük Su Basıncı E 03 Hata Kodu : Yüksek Su Basıncı E 04 Hata Kodu : Sıcak Su NTC Arızası E 05 Hata Kodu : Kalorifer NTC Arızası E 14 Hata Kodu : Baca Sistem Hatası E 15 Hata Kodu : Baca Fan Arızası rE 06 - rE 08 Hata Kodu : Ateşleme yok. rE 07 Hata Kodu : Aşırı Isınma Sorunu E 09 Hata Kodu : Susuz çalışma E 10 Hata Kodu : AUX Gidiş Sensörü arızası Sensör arızası E 16 Hata Kodu : AUX Dönüş Sensörü arızası Sensör arızası E 11 Hata Kodu : Gaz valfi modülatörü bağlantısı kopuk ve/veya gaz valfi arızası. E 17 Hata Kodu : 2 NTC sıcaklık sensörü arasında Maksimum fark arızası. Yetersiz sirkülasyon Resetleme sonrasında tekrarı halinde yetkili tesisatçı ve servis çağırın. E 19 Hata Kodu : Okuma girişi debimetre ile WFS seçimi. Dahili arıza. Resetleme sonrasında tekrarı halinde servis çağırın. rE 28 Hata Kodu : Maksimum kilitlenme sayısına ulaşıldı Kullanılabilir RESET sayısına ulaşıldı. Dikkat: Arızayı üst üste en fazla 5 defa resetlemek mümkündür, ardından en azından bir saat boyunca fonksiyon durdurulur ve en fazla 5 deneme olmak üzere, saat başına bir deneme hakkı daha kazanılır. Kombi kapatılıp açıldığında 5 deneme daha yapılabilir. E 37 Hata Kodu : Düşük Voltaj E 40 Hata Kodu : Elektrik ağı frekansı hatası Elektrik frekansında dalgalanma. rE 41 Hata Kodu : Birbirini izleyen 6 ateşleme sonrasında alev kaybı Gaz besleme hattı vanalarının açık olduğunu kontrol edin. Sırasıyla kombinin, evinizin ve binanızın gaz vanalarının açık olduğunu kontrol edin. E 42 Hata Kodu : Basma butonlarında arıza Buton arızası. E 43 Hata Kodu : Oda Termostatı (OT) iletişim arızası Oda termostatı bağlantısında kopma veya iletişim kaybı. rE 44 Hata Kodu : Alev olmadan gaz valfi açma süresinin aşılması arızası. Gaz vanası beklenenden daha büyük bir süre açık kalırsa oluşur normal işleyişi için kombi çalışmaya devam eder. Kombiyi resetleyiniz. E 62 Hata Kodu : Kalibrasyon isteğiElektronik beyin kalibrasyon yokluğunu algılar. Elektronik kartın değiştirilmesi durumunda kontrol edin veya parametreler bölümünde bir hava ve gaz varyasyonun değiştirilmesi durumu için gerekli olur. Kalibrasyon tamamlandığında sona erer. rE 72 Hata Kodu : Ateşleme oluşmaması nedeniyle Delta T hatası Gaz hattı vanaları kapalı veya baca problemi Gaz hattı vanalarının açık olduğunu ve baca atımını/sirkülasyonunu kontrol edin. E 74 Hata Kodu : İkinci Kal. Sıcaklık Sensörü arızası rE 80 Hata Kodu : Gaz valfi arızası rE 81 Hata Kodu : İlk çalıştırmada yanma problemi Baca hattında problem. rE 82 Hata Kodu : Yanma problemi arızası Baca hattında problem. E 83 Hata Kodu : Geçici kötü yanma arızası Gaz basıncı ve/veya baca hattı problemi Gaz basıncını ve baca hattını kontrol ettirin. rE 88 Hata Kodu : Gaz hattı devresinde arıza Gaz vanası bileşenlerinde bir arıza tespit edildi. rE 98 Hata Kodu : Elektronik kart başlama (ilk çalışma) arızası Dahili arıza Yetkili servis çağırın rE 99 Hata Kodu : Genel arıza Kombi içinde bir hata algılandı. RESET düğmesine basın",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:33:05Z"
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "marka": "IMMERGAS",
+  "model": "Eolo Star - Eolo Mythos",
+  "slug": "eolo-star-eolo-mythos",
+  "ariza_kodu_sayisi": 13,
+  "ariza_kodlari": [
+    {
+      "kod": "01",
+      "aciklama": "Ateşleme Devresi Sorunu."
+    },
+    {
+      "kod": "02",
+      "aciklama": "Aşırı Isınma (Limit Termostat) Sorunu."
+    },
+    {
+      "kod": "03",
+      "aciklama": "Baca Sensörü Arızası."
+    },
+    {
+      "kod": "05",
+      "aciklama": "Sıcak Su Ntc Sinde Sorun."
+    },
+    {
+      "kod": "06",
+      "aciklama": "Kalorifer Ntc Sinde Sorun."
+    },
+    {
+      "kod": "08",
+      "aciklama": "Maksimum Reset Cihazı şalterinden açıp kapatınız"
+    },
+    {
+      "kod": "10",
+      "aciklama": "Su Basıncı Düşük"
+    },
+    {
+      "kod": "11",
+      "aciklama": "Baca Sensör Sorunu."
+    },
+    {
+      "kod": "20",
+      "aciklama": "Parazit Alev"
+    },
+    {
+      "kod": "27",
+      "aciklama": "Yetersiz Devir Daim Sorunu."
+    },
+    {
+      "kod": "28",
+      "aciklama": "Devrede Su Kaçağı Var."
+    },
+    {
+      "kod": "31",
+      "aciklama": "Dijital Uzaktan Kumanda Ile Iletişim Kaybı."
+    },
+    {
+      "kod": "59",
+      "aciklama": "Besleme gerilimi hatası, düşük voltaj"
+    }
+  ],
+  "ham_icerik": "01 Arıza Kodu : Ateşleme Devresi Sorunu. 02 Arıza Kodu : Aşırı Isınma (Limit Termostat) Sorunu. 03 Arıza Kodu : Baca Sensörü Arızası. Fan kirli veya baca bağlantılarında sorun olabilir Fan arızalı olabilir Prosestat arızalı olabilir Anakart arızalı olabilir 05 Arıza Kodu : Sıcak Su Ntc Sinde Sorun. 06 Arıza Kodu : Kalorifer Ntc Sinde Sorun. 08 Arıza Kodu : Maksimum Reset Cihazı şalterinden açıp kapatınız 10 Arıza Kodu : Su Basıncı Düşük 11 Arıza Kodu : Baca Sensör Sorunu. Fan kirli veya baca bağlantılarında sorun olabilir Fan arızalı olabilir Prosestat arızalı olabilir Anakart arızalı olabilir 20 Arıza Kodu : Parazit Alev 27 Arıza Kodu : Yetersiz Devir Daim Sorunu. 28 Arıza Kodu : Devrede Su Kaçağı Var. Tüm kullanım suyu musluklarının kapalı olduğundan ve sızıntı olmadığından, ayrı-ca da tesisatta kaçak olmadığından emin olunuz. Kullanım suyu devresi üzerindeki şartların düzeltilmesini müteakiben kombi normal çalışma düzenine geri döner 31 Arıza Kodu : Dijital Uzaktan Kumanda Ile Iletişim Kaybı. Bu durum, uygun olmayan bir uzaktan kumandanın bağlanması halinde ya da kombi ile uzaktan kumanda arasındaki iletişim kaybolması durumunda meydana gelir. Kombinin güç bağlantısını kesiniz ve yeniden bağlayınız. Eğer uzaktan ku­man- da, yeniden çalıştırma durumunda belirlenmezse, kombi; “Yaz” işletim mo­duna geçecektir. Bu durumda kombinin kontrol panelindeki kontroller, yeniden etkileşir 59 Arıza Kodu : Besleme gerilimi hatası, düşük voltaj Besleme gerilimini ölçün Anakart arızalı olabilir",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:42Z"
+  }
+}

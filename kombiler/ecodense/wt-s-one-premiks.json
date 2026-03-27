@@ -1,0 +1,70 @@
+{
+  "marka": "ECODENSE",
+  "model": "WT-S ONE Premiks",
+  "slug": "wt-s-one-premiks",
+  "ariza_kodu_sayisi": 14,
+  "ariza_kodlari": [
+    {
+      "kod": "E01",
+      "aciklama": "Başarısız ateşleme Alev oluşmadığında kilitleme sinyali belirir ve tüm ateşleme denemelerinin sona erdiğini belirtir. Manuel / uzaktan sıfırlama gereklidir."
+    },
+    {
+      "kod": "E02",
+      "aciklama": "Hatalı alev oluşumu Isı talebi olmadığı halde, alev oluştuğunu belirtir. Manuel / uzaktan sıfırlama gereklidir."
+    },
+    {
+      "kod": "E03",
+      "aciklama": "Sensör aşırı ısınma hatası Çıkış ve dönüş sıcaklık sensöründe yüksek limit sıcaklık koruması oluştuğunu belirtir. Manuel / uzaktan sıfırlama gereklidir."
+    },
+    {
+      "kod": "E05",
+      "aciklama": "Fan geri besleme hatası Fan sürücüsü hatası – Eğer kart fandan tako sinyalini 1 dakika boyunca almazsa bu hata belirir. Manuel / uzaktan sıfırlama gereklidir."
+    },
+    {
+      "kod": "E08",
+      "aciklama": "Ateşleme devresi hatası Algılanan alev seviyesi, elektronik bileşenler üzerinde bir problem anlamına gelen, beklenen sınırların dışında olduğu durumda ortaya çıkar."
+    },
+    {
+      "kod": "E09",
+      "aciklama": "Gaz valfi geri besleme arızası Valf geri beslemesi kart ile iletişimi sağlayamıyor."
+    },
+    {
+      "kod": "E12",
+      "aciklama": "EEPROM (yazılım) arızası EEPROM kontrolü başarısız. EEPROM'daki veriler bozuk."
+    },
+    {
+      "kod": "E15",
+      "aciklama": "Sensör sıcaklık değişim hatası Drift sensör doğrulaması başarısız. Manuel / uzaktan sıfırlama gereklidir."
+    },
+    {
+      "kod": "E16",
+      "aciklama": "Dönüş sıcaklık sensörü kilitlenme hatası Test anında dönüş sıcaklık sensörü kilitlendi. Manuel / uzaktan sıfırlama gereklidir."
+    },
+    {
+      "kod": "E17",
+      "aciklama": "Çıkış sıcaklık sensor kilitlenme hatası Test anında çıkış sıcaklık sensörü kilitlendi. Manuel / uzaktan sıfırlama gereklidir."
+    },
+    {
+      "kod": "E18",
+      "aciklama": "NTC sensor çatlak hatası Çatlak sensor başarısız. Manuel / uzaktan sıfırlama gereklidir."
+    },
+    {
+      "kod": "E21",
+      "aciklama": "Elektronik kart arızası Elektronik kart doğru çalışmıyor.ADC testi başarısız."
+    },
+    {
+      "kod": "E33",
+      "aciklama": "Dönüş sıcaklık sensörü arızası Dönüş sıcaklık sensörü normal çalışma aralığının dışında (kısa devre veya açık devre)."
+    },
+    {
+      "kod": "E35",
+      "aciklama": "Çıkış sıcaklık sensörü arızası Çıkış sıcaklık sensörü normal çalışma aralığının dışında (kısa devre veya açık devre)."
+    }
+  ],
+  "ham_icerik": "E01 Başarısız ateşleme Alev oluşmadığında kilitleme sinyali belirir ve tüm ateşleme denemelerinin sona erdiğini belirtir. Manuel / uzaktan sıfırlama gereklidir. E02 Hatalı alev oluşumu Isı talebi olmadığı halde, alev oluştuğunu belirtir. Manuel / uzaktan sıfırlama gereklidir. E03 Sensör aşırı ısınma hatası Çıkış ve dönüş sıcaklık sensöründe yüksek limit sıcaklık koruması oluştuğunu belirtir. Manuel / uzaktan sıfırlama gereklidir. E05 Fan geri besleme hatası Fan sürücüsü hatası – Eğer kart fandan tako sinyalini 1 dakika boyunca almazsa bu hata belirir. Manuel / uzaktan sıfırlama gereklidir. E08 Ateşleme devresi hatası Algılanan alev seviyesi, elektronik bileşenler üzerinde bir problem anlamına gelen, beklenen sınırların dışında olduğu durumda ortaya çıkar. E09 Gaz valfi geri besleme arızası Valf geri beslemesi kart ile iletişimi sağlayamıyor. E12 EEPROM (yazılım) arızası EEPROM kontrolü başarısız. EEPROM'daki veriler bozuk. E15 Sensör sıcaklık değişim hatası Drift sensör doğrulaması başarısız. Manuel / uzaktan sıfırlama gereklidir. E16 Dönüş sıcaklık sensörü kilitlenme hatası Test anında dönüş sıcaklık sensörü kilitlendi. Manuel / uzaktan sıfırlama gereklidir. E17 Çıkış sıcaklık sensor kilitlenme hatası Test anında çıkış sıcaklık sensörü kilitlendi. Manuel / uzaktan sıfırlama gereklidir. E18 NTC sensor çatlak hatası Çatlak sensor başarısız. Manuel / uzaktan sıfırlama gereklidir. E21 Elektronik kart arızası Elektronik kart doğru çalışmıyor.ADC testi başarısız. E33 Dönüş sıcaklık sensörü arızası Dönüş sıcaklık sensörü normal çalışma aralığının dışında (kısa devre veya açık devre). E35 Çıkış sıcaklık sensörü arızası Çıkış sıcaklık sensörü normal çalışma aralığının dışında (kısa devre veya açık devre).",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:39Z"
+  }
+}

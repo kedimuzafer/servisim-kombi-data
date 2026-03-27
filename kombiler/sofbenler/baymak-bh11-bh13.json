@@ -1,0 +1,46 @@
+{
+  "marka": "Şofbenler",
+  "model": "Baymak BH11 / BH13",
+  "slug": "baymak-bh11-bh13",
+  "ariza_kodu_sayisi": 8,
+  "ariza_kodlari": [
+    {
+      "kod": "A1",
+      "aciklama": "Ateşleme Arızası"
+    },
+    {
+      "kod": "A3",
+      "aciklama": "Aşırı Isınma"
+    },
+    {
+      "kod": "E3",
+      "aciklama": "Fan Prosestad Arızası"
+    },
+    {
+      "kod": "E6",
+      "aciklama": "Sıcak Su NTC Arızası"
+    },
+    {
+      "kod": "E26",
+      "aciklama": "Kullanım Suyu Aşırı Isınma Arızası"
+    },
+    {
+      "kod": "E35",
+      "aciklama": "Alev Oluşmuyor"
+    },
+    {
+      "kod": "E36",
+      "aciklama": "İyonizasyon Yok"
+    },
+    {
+      "kod": "E40",
+      "aciklama": "Gaz Valfi Modülasyon Arızası"
+    }
+  ],
+  "ham_icerik": "Baymak Şofben suyu açınca devreye girmiyor : Elektrik voltajında sıkıntı olabilir voltaj regülatörü kullanılmalı. Su akış şalteri veya anakart arızalı olabilir ve değişmesi gerekebilir. Musluklardan su az akıyor ise filtreleri takanmış olabilir. Baymak Şofben A1 Hatası : Ateşleme Arızası Baymak Şofben A3 Hatası : Aşırı Isınma Baymak Şofben E3 Hatası : Fan Prosestad Arızası Baymak Şofben E6 Hatası : Sıcak Su NTC Arızası Baymak Şofben E26 Hatası : Kullanım Suyu Aşırı Isınma Arızası Baymak Şofben E35 Hatası : Alev Oluşmuyor Baymak Şofben E36 Hatası : İyonizasyon Yok Baymak Şofben E40 Hatası : Gaz Valfi Modülasyon Arızası",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:49Z"
+  }
+}

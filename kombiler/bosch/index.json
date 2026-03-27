@@ -1,0 +1,61 @@
+{
+  "marka": "BOSCH",
+  "slug": "bosch",
+  "modeller": [
+    {
+      "model": "Cerastar",
+      "slug": "cerastar",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "Class 6000 W",
+      "slug": "class-6000-w",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "Classic",
+      "slug": "classic",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "Classic Condense",
+      "slug": "classic-condense",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "Classic Plus",
+      "slug": "classic-plus",
+      "ariza_kodu_sayisi": 7
+    },
+    {
+      "model": "Classic Silver",
+      "slug": "classic-silver",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "Condens 2000",
+      "slug": "condens-2000",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "Condens 2300i W",
+      "slug": "condens-2300i-w",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "Condens 2200i W",
+      "slug": "condens-2200i-w",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "Condens 2500 W",
+      "slug": "condens-2500-w",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "Eurosmile",
+      "slug": "eurosmile",
+      "ariza_kodu_sayisi": 0
+    }
+  ]
+}

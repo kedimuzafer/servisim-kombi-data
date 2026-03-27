@@ -1,0 +1,110 @@
+{
+  "marka": "AIRFEL",
+  "model": "Maestro Power Premix",
+  "slug": "maestro-power-premix",
+  "ariza_kodu_sayisi": 24,
+  "ariza_kodlari": [
+    {
+      "kod": "10-64",
+      "aciklama": "Gaz valfi devresi hatası"
+    },
+    {
+      "kod": "11-64",
+      "aciklama": "Alev oluşmaması"
+    },
+    {
+      "kod": "11-67",
+      "aciklama": "Alev kaybı Geçici hata"
+    },
+    {
+      "kod": "13-64",
+      "aciklama": "Fan hızı hatası"
+    },
+    {
+      "kod": "16-64",
+      "aciklama": "Yüksek baca gazı sıcaklığı"
+    },
+    {
+      "kod": "1J-64",
+      "aciklama": "Limit termostat hatası"
+    },
+    {
+      "kod": "80-01",
+      "aciklama": "Dönüş sıcaklık sensörü"
+    },
+    {
+      "kod": "81-01",
+      "aciklama": "Gidiş sıcaklık sensörü"
+    },
+    {
+      "kod": "81-65",
+      "aciklama": "Solar sensör hatası Solar sensör devre dışı"
+    },
+    {
+      "kod": "8A-46",
+      "aciklama": "Donmaya karşı koruma"
+    },
+    {
+      "kod": "E1-64",
+      "aciklama": "Yanlış alev sinyali"
+    },
+    {
+      "kod": "E1-69",
+      "aciklama": "CRC parametre hatası"
+    },
+    {
+      "kod": "E1-71",
+      "aciklama": "EK kilitlenme hatası"
+    },
+    {
+      "kod": "E1-73",
+      "aciklama": "Dahili kart hatası"
+    },
+    {
+      "kod": "H9-01",
+      "aciklama": "Dış hava sensörü hatası Kazan çalışmaya devam eder fakat dış hava sensörü devre dışıdır"
+    },
+    {
+      "kod": "HC-01",
+      "aciklama": "Kullanım sıcak suyu hatası Kazan çalışmaya devam eder"
+    },
+    {
+      "kod": "HJ-08",
+      "aciklama": "Yüksek sistem basıncı"
+    },
+    {
+      "kod": "HJ-09",
+      "aciklama": "Düşük sistem basıncı"
+    },
+    {
+      "kod": "HJ-10",
+      "aciklama": "Su basıncı sensörü hatası"
+    },
+    {
+      "kod": "J6-01",
+      "aciklama": "Yüksek gidiş suyu sıcaklığı"
+    },
+    {
+      "kod": "J6-21",
+      "aciklama": "Dönüş sıcaklığı gidiş sıcaklığından yüksek"
+    },
+    {
+      "kod": "JJ-64",
+      "aciklama": "Baca gazı sıcaklık sensörü"
+    },
+    {
+      "kod": "U4-67",
+      "aciklama": "Reset denetimi Kazanın elektrik bağlantısını kesip tekrar açın. Hata tekrarlarsa yetkili servise başvurun."
+    },
+    {
+      "kod": "U5-01",
+      "aciklama": "Termostat bağlantı hatasıTermostat bağlantısı koptuktan sonra cihaz 30 saniye boyunca termostat bağlantısıvarmış gibi çalışmaya devam eder, 30 saniye sonra cihaz termostat bağlantısı yokmuşgibi çalışmaya devam eder. 3 dakika boyunca termostat bağlantısı sağlanmazsa bu hatameydana gelir. Reset atılması durumunda; eğer termostat bağlantısı sağlandıysa, cihaztermostat bağlantısına göre çalışmaya devam eder. Termostat bağlantısı sağlanmadı isehata 3dk sonra te"
+    }
+  ],
+  "ham_icerik": "10-64 Gaz valfi devresi hatası 11-64 Alev oluşmaması 11-67 Alev kaybı Geçici hata. 13-64 Fan hızı hatası 16-64 Yüksek baca gazı sıcaklığı 1J-64 Limit termostat hatası- Radyatör vanalarının açık konumda olduğundan emin olun.- Sistem basıncını kontrol edin, düşükse tamamlayın.- Kazanı resetleyin. 80-01 Dönüş sıcaklık sensörü 81-01 Gidiş sıcaklık sensörü 81-65 Solar sensör hatası Solar sensör devre dışı 8A-46 Donmaya karşı koruma E1-64 Yanlış alev sinyali E1-69 CRC parametre hatası E1-71 EK kilitlenme hatası E1-73 Dahili kart hatası H9-01 Dış hava sensörü hatası Kazan çalışmaya devam eder fakat dış hava sensörü devre dışıdır. HC-01 Kullanım sıcak suyu hatası Kazan çalışmaya devam eder HJ-08 Yüksek sistem basıncı HJ-09 Düşük sistem basıncı HJ-10 Su basıncı sensörü hatası J6-01 Yüksek gidiş suyu sıcaklığıRadyatör vanalarının açık konumda olduğundan emin olun.Sistem basıncını kontrol edin, düşükse tamamlayın. J6-21 Dönüş sıcaklığı gidiş sıcaklığından yüksek JJ-64 Baca gazı sıcaklık sensörü U4-67 Reset denetimi Kazanın elektrik bağlantısını kesip tekrar açın. Hata tekrarlarsa yetkili servise başvurun. U5-01 Termostat bağlantı hatasıTermostat bağlantısı koptuktan sonra cihaz 30 saniye boyunca termostat bağlantısıvarmış gibi çalışmaya devam eder, 30 saniye sonra cihaz termostat bağlantısı yokmuşgibi çalışmaya devam eder. 3 dakika boyunca termostat bağlantısı sağlanmazsa bu hatameydana gelir. Reset atılması durumunda; eğer termostat bağlantısı sağlandıysa, cihaztermostat bağlantısına göre çalışmaya devam eder. Termostat bağlantısı sağlanmadı isehata 3dk sonra te",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:31:55Z"
+  }
+}

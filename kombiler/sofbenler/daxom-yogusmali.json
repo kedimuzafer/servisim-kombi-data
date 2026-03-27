@@ -1,0 +1,74 @@
+{
+  "marka": "Şofbenler",
+  "model": "Daxom Yoğuşmalı",
+  "slug": "daxom-yogusmali",
+  "ariza_kodu_sayisi": 15,
+  "ariza_kodlari": [
+    {
+      "kod": "A0",
+      "aciklama": "Akış kontrol valfi arızası"
+    },
+    {
+      "kod": "A1",
+      "aciklama": "Baypass kontrol valfi arızası"
+    },
+    {
+      "kod": "A2",
+      "aciklama": "Fan arızası"
+    },
+    {
+      "kod": "A3",
+      "aciklama": "Veri Bağlantı arızası"
+    },
+    {
+      "kod": "A4",
+      "aciklama": "Yüksek sıcaklık"
+    },
+    {
+      "kod": "A5",
+      "aciklama": "Eşanjörde aşırı ısınma"
+    },
+    {
+      "kod": "A6",
+      "aciklama": "Ateşleme hatası"
+    },
+    {
+      "kod": "A7",
+      "aciklama": "Gaz valfi arızası"
+    },
+    {
+      "kod": "A8",
+      "aciklama": "Ateşleme arızası"
+    },
+    {
+      "kod": "A9",
+      "aciklama": "Don koruması"
+    },
+    {
+      "kod": "AA",
+      "aciklama": "Su giriş sensörü arızası"
+    },
+    {
+      "kod": "AB",
+      "aciklama": "Eşanjör sıcaklık sensörü arızası"
+    },
+    {
+      "kod": "AC",
+      "aciklama": "Sıcak su çıkış sensörü arızası"
+    },
+    {
+      "kod": "AD",
+      "aciklama": "Yoğuşma tahliyesi tıkanıklığı"
+    },
+    {
+      "kod": "AE",
+      "aciklama": "Baca arızası"
+    }
+  ],
+  "ham_icerik": "AO Hata Kodu : Akış kontrol valfi arızası A1 Hata Kodu : Baypass kontrol valfi arızası A2 Hata Kodu : Fan arızası A3 Hata Kodu : Veri Bağlantı arızası A4 Hata Kodu : Yüksek sıcaklık. Musluktan su az kıyor ise, su sayaç vanasını ve musluğunuzu tam olarak açınız. Musluk filtrelerini ve varsa şofben su giriindeki filtreleri temizleyiniz. A5 Hata Kodu : Eşanjörde aşırı ısınma A6 Hata Kodu : Ateşleme hatası. Dairenizde gaz olduğundan emin olunuz. Şofbeni resetleyiniz. Yani kapatıp açınız. A7 Hata Kodu : Gaz valfi arızası A8 Hata Kodu : Ateşleme arızası A9 Hata Kodu : Don koruması AA Hata Kodu : Su giriş sensörü arızası AB Hata Kodu : Eşanjör sıcaklık sensörü arızası AC Hata Kodu : Sıcak su çıkış sensörü arızası AD Hata Kodu : Yoğuşma tahliyesi tıkanıklığı AE Hata Kodu : Baca arızası",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:56Z"
+  }
+}

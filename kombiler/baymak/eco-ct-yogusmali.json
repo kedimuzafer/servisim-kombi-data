@@ -1,0 +1,102 @@
+{
+  "marka": "BAYMAK",
+  "model": "Eco CT Yoğuşmalı",
+  "slug": "eco-ct-yogusmali",
+  "ariza_kodu_sayisi": 22,
+  "ariza_kodlari": [
+    {
+      "kod": "E01",
+      "aciklama": "Ateşleme Hatası"
+    },
+    {
+      "kod": "E02",
+      "aciklama": "Hatalı Alev Oluşumu"
+    },
+    {
+      "kod": "E03",
+      "aciklama": "Aşırı Isınma Sorunu"
+    },
+    {
+      "kod": "E05",
+      "aciklama": "Hava Akış Sorunu"
+    },
+    {
+      "kod": "E09",
+      "aciklama": "Gaz Valfi Geri Besleme Hatası"
+    },
+    {
+      "kod": "E12",
+      "aciklama": "EEPROM (Yazılım) Hatası"
+    },
+    {
+      "kod": "F13",
+      "aciklama": "Reset Kilitlemesi"
+    },
+    {
+      "kod": "E15",
+      "aciklama": "Sensör Sıcaklık Değişim Hatası"
+    },
+    {
+      "kod": "E16",
+      "aciklama": "Dönüş Sıcaklık Sensöründe Kilitlemesi"
+    },
+    {
+      "kod": "E17",
+      "aciklama": "Gidiş Sıcaklık Sensöründe Kilitlemesi"
+    },
+    {
+      "kod": "E18",
+      "aciklama": "NTC Sensör Test Hatası"
+    },
+    {
+      "kod": "E21",
+      "aciklama": "Elektronik Kart Hatası"
+    },
+    {
+      "kod": "E33",
+      "aciklama": "Dönüş Sıcaklık Sensör Hatası"
+    },
+    {
+      "kod": "E35",
+      "aciklama": "Gidiş Sıcaklık Sensör Hatası"
+    },
+    {
+      "kod": "F34",
+      "aciklama": "Düşük Voltaj Sorunu"
+    },
+    {
+      "kod": "F37",
+      "aciklama": "Düşük Su Basıncı"
+    },
+    {
+      "kod": "F39",
+      "aciklama": "Dış Hava Sensör Hatası"
+    },
+    {
+      "kod": "F40",
+      "aciklama": "Yüksek Su Basıncı"
+    },
+    {
+      "kod": "F47",
+      "aciklama": "Su Basınç Sensörü Hatası"
+    },
+    {
+      "kod": "F52",
+      "aciklama": "Sıcak su sensöründe problem var."
+    },
+    {
+      "kod": "F53",
+      "aciklama": "Termal sigorta sorunudur."
+    },
+    {
+      "kod": "F81",
+      "aciklama": "Sensör drift tes sorunudur."
+    }
+  ],
+  "ham_icerik": "Baymak Eco CT Kombi E01 Arıza Kodu : Ateşleme Hatası Baymak Eco CT Kombi E02 Arıza Kodu : Hatalı Alev Oluşumu Baymak Eco CT Kombi E03 Arıza Kodu : Aşırı Isınma Sorunu Baymak Eco CT Kombi E05 Arıza Kodu : Hava Akış Sorunu Baymak Eco CT Kombi E09 Arıza Kodu : Gaz Valfi Geri Besleme HatasıBaymak Eco CT Kombi E12 Arıza Kodu : EEPROM (Yazılım) Hatası Baymak Eco CT Kombi F13 Arıza Kodu : Reset Kilitlemesi Baymak Eco CT Kombi E15 Arıza Kodu : Sensör Sıcaklık Değişim Hatası Baymak Eco CT Kombi E16 Arıza Kodu : Dönüş Sıcaklık Sensöründe Kilitlemesi Baymak Eco CT Kombi E17 Arıza Kodu : Gidiş Sıcaklık Sensöründe Kilitlemesi Baymak Eco CT Kombi E18 Arıza Kodu : NTC Sensör Test Hatası Baymak Eco CT Kombi E21 Arıza Kodu : Elektronik Kart Hatası Baymak Eco CT Kombi E33 Arıza Kodu : Dönüş Sıcaklık Sensör Hatası Baymak Eco CT Kombi E35 Arıza Kodu : Gidiş Sıcaklık Sensör Hatası Baymak Eco CT Kombi F34 Arıza Kodu : Düşük Voltaj Sorunu Baymak Eco CT Kombi F37 Arıza Kodu : Düşük Su Basıncı Baymak Eco CT Kombi F39 Arıza Kodu : Dış Hava Sensör Hatası Baymak Eco CT Kombi F40 Arıza Kodu : Yüksek Su Basıncı Baymak Eco CT Kombi F47 Arıza Kodu : Su Basınç Sensörü Hatası Baymak Eco CT Kombi F52 Arıza Kodu : Sıcak su sensöründe problem var. Baymak Eco CT Kombi F53 Arıza Kodu : Termal sigorta sorunudur. Baymak Eco CT Kombi F81 Arıza Kodu : Sensör drift tes sorunudur.",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:08Z"
+  }
+}

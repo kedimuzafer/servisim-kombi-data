@@ -1,0 +1,31 @@
+{
+  "marka": "FONDİTAL",
+  "slug": "fondital",
+  "modeller": [
+    {
+      "model": "Delfis CTFS",
+      "slug": "delfis-ctfs",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "Delfis KC Youşmalı",
+      "slug": "delfis-kc-yousmali",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "Panarea",
+      "slug": "panarea",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "Formentera",
+      "slug": "formentera",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "Formentera Yoğuşmalı",
+      "slug": "formentera-yogusmali",
+      "ariza_kodu_sayisi": 0
+    }
+  ]
+}

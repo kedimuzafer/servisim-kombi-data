@@ -1,0 +1,42 @@
+{
+  "marka": "Şofbenler",
+  "model": "Opex",
+  "slug": "opex",
+  "ariza_kodu_sayisi": 7,
+  "ariza_kodlari": [
+    {
+      "kod": "E0/E8",
+      "aciklama": "Fan Hatası"
+    },
+    {
+      "kod": "E1",
+      "aciklama": "Sıcak Su NTC Sensör Hatası"
+    },
+    {
+      "kod": "E2",
+      "aciklama": "Alev Yok"
+    },
+    {
+      "kod": "E4",
+      "aciklama": "Aşırı Isınma"
+    },
+    {
+      "kod": "E5",
+      "aciklama": "Aşırı Sıcaklık Uyarısı"
+    },
+    {
+      "kod": "E6",
+      "aciklama": "Selonaid Vana Sorunu"
+    },
+    {
+      "kod": "H0",
+      "aciklama": "40 dakika oldu uyarısı"
+    }
+  ],
+  "ham_icerik": "E0/E8 Arıza Kodu : Fan Hatası E1 Arıza Kodu : Sıcak Su NTC Sensör Hatası E2 Arıza Kodu : Alev Yok E4 Arıza Kodu : Aşırı Isınma E5 Arıza Kodu : Aşırı Sıcaklık Uyarısı E6 Arıza Kodu : Selonaid Vana Sorunu H0 Arıza Kodu : 40 dakika oldu uyarısı",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:51Z"
+  }
+}

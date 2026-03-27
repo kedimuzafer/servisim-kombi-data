@@ -1,0 +1,114 @@
+{
+  "marka": "DİZAYN",
+  "model": "Kombimix",
+  "slug": "kombimix",
+  "ariza_kodu_sayisi": 25,
+  "ariza_kodlari": [
+    {
+      "kod": "E02",
+      "aciklama": "Su Basıncı Düşük"
+    },
+    {
+      "kod": "E04",
+      "aciklama": "Sıcak Su Sensör Hatası"
+    },
+    {
+      "kod": "E05",
+      "aciklama": "Kalorifer Sensör Hatası"
+    },
+    {
+      "kod": "rE06",
+      "aciklama": "Ateşleme Hatası"
+    },
+    {
+      "kod": "rE07",
+      "aciklama": "Limit Termostat Sorunu"
+    },
+    {
+      "kod": "rE08",
+      "aciklama": "İyonizasyon Hatası"
+    },
+    {
+      "kod": "E09",
+      "aciklama": "Pompa Arızası"
+    },
+    {
+      "kod": "E10",
+      "aciklama": "Harici Sensör Sorunu"
+    },
+    {
+      "kod": "E11",
+      "aciklama": "Gaz Valfi Modülasyon Sorunu"
+    },
+    {
+      "kod": "E12",
+      "aciklama": "Harici depo kullanımında sıcak su sensör sorunu"
+    },
+    {
+      "kod": "E13",
+      "aciklama": "Baca Aşırı Sıcaklık Uyarısı"
+    },
+    {
+      "kod": "E14",
+      "aciklama": "Baca Sıcaklık Sensör Arızası"
+    },
+    {
+      "kod": "E17",
+      "aciklama": "Tesisat devresinde iki sensör için yüksek ısı farkı"
+    },
+    {
+      "kod": "rE28",
+      "aciklama": "Fazla İşlem Tekrarı"
+    },
+    {
+      "kod": "E37",
+      "aciklama": "Düşük voltaj sorunu"
+    },
+    {
+      "kod": "E40",
+      "aciklama": "Elektrikte Frekans Sorunu"
+    },
+    {
+      "kod": "Re41",
+      "aciklama": "6 deneme sonrası gaz yokluğu hatası"
+    },
+    {
+      "kod": "E42",
+      "aciklama": "Düğme veya tuş sorunu"
+    },
+    {
+      "kod": "E43",
+      "aciklama": "Dış Hava Sensör Sorunu"
+    },
+    {
+      "kod": "Re44",
+      "aciklama": "Gaz Valfi Arızası"
+    },
+    {
+      "kod": "E62",
+      "aciklama": "Kalibrasyon ihtiyacı"
+    },
+    {
+      "kod": "rE72",
+      "aciklama": "Ateşlemede Sıcaklık Arızası"
+    },
+    {
+      "kod": "E74",
+      "aciklama": "İkinci Tesisat Sensör Hatası"
+    },
+    {
+      "kod": "rE88",
+      "aciklama": "Anakart Sorunu"
+    },
+    {
+      "kod": "rE99",
+      "aciklama": "Sistem Sorunu."
+    }
+  ],
+  "ham_icerik": "E02 Arıza Kodu : Su Basıncı Düşük E04 Arıza Kodu : Sıcak Su Sensör Hatası E05 Arıza Kodu : Kalorifer Sensör Hatası rE06 Arıza Kodu : Ateşleme Hatası rE07 Arıza Kodu : Limit Termostat Sorunu rE08 Arıza Kodu : İyonizasyon Hatası E09 Arıza Kodu : Pompa Arızası E10 Arıza Kodu : Harici Sensör Sorunu E11 Arıza Koda : Gaz Valfi Modülasyon Sorunu E12 Arıza Kodu : Harici depo kullanımında sıcak su sensör sorunu E13 Arıza Kodu : Baca Aşırı Sıcaklık Uyarısı E14 Arıza Kodu : Baca Sıcaklık Sensör Arızası E17 Arıza Kodu : Tesisat devresinde iki sensör için yüksek ısı farkı rE28 Arıza Kodu : Fazla İşlem Tekrarı E37 Arıza Kodu : Düşük voltaj sorunu E40 Arıza Kodu : Elektrikte Frekans Sorunu Re41 Arıza Kodu : 6 deneme sonrası gaz yokluğu hatası E42 Arıza Kodu : Düğme veya tuş sorunu E43 Arıza Kodu : Dış Hava Sensör Sorunu Re44 Arıza Kodu : Gaz Valfi Arızası E62 Arıza Kodu : Kalibrasyon ihtiyacı rE72 Arıza Kodu : Ateşlemede Sıcaklık Arızası E74 Arıza Kodu : İkinci Tesisat Sensör Hatası rE88 Arıza Kodu : Anakart Sorunu rE99 Arıza Kodu : Sistem Sorunu.",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:32Z"
+  }
+}

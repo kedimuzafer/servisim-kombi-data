@@ -1,0 +1,54 @@
+{
+  "marka": "BEKO",
+  "model": "BK 20 HR LCD",
+  "slug": "bk-20-hr-lcd",
+  "ariza_kodu_sayisi": 10,
+  "ariza_kodlari": [
+    {
+      "kod": "E01",
+      "aciklama": "Başarısız Ateşleme"
+    },
+    {
+      "kod": "E02",
+      "aciklama": "Aşırı Isınma"
+    },
+    {
+      "kod": "E03",
+      "aciklama": "Hava Prosestat Sorunu"
+    },
+    {
+      "kod": "E04",
+      "aciklama": "Alev Kaybı"
+    },
+    {
+      "kod": "E05",
+      "aciklama": "Kalorifer NTC Sensör Sorunu"
+    },
+    {
+      "kod": "E06",
+      "aciklama": "Sıcak Su NTC Sensör Sorunu"
+    },
+    {
+      "kod": "E10",
+      "aciklama": "Düşük Su Basıncı"
+    },
+    {
+      "kod": "E25 / E26",
+      "aciklama": "Pompa Blokaj Hatası"
+    },
+    {
+      "kod": "E35",
+      "aciklama": "Alev Yok"
+    },
+    {
+      "kod": "E96",
+      "aciklama": "Düşük Voltaj Sorunu"
+    }
+  ],
+  "ham_icerik": "E01 Arızası : Başarısız Ateşleme E02 Arızası : Aşırı Isınma E03 Arızası : Hava Prosestat Sorunu E04 Arızası : Alev Kaybı E05 Arızası : Kalorifer NTC Sensör Sorunu E06 Arızası : Sıcak Su NTC Sensör Sorunu E10 Arızası : Düşük Su Basıncı E25 / E26 Arızası : Pompa Blokaj Hatası E35 Arızası : Alev Yok E96 Arızası : Düşük Voltaj Sorunu",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:12Z"
+  }
+}

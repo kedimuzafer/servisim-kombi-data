@@ -1,0 +1,34 @@
+{
+  "marka": "ALARKO",
+  "model": "Minea",
+  "slug": "minea",
+  "ariza_kodu_sayisi": 5,
+  "ariza_kodlari": [
+    {
+      "kod": "40",
+      "aciklama": "Düşük Su Basıncı"
+    },
+    {
+      "kod": "50",
+      "aciklama": "Baca Hatası"
+    },
+    {
+      "kod": "60",
+      "aciklama": "Ateşleme Arızası"
+    },
+    {
+      "kod": "70",
+      "aciklama": "Aşırı Isınma Hatası"
+    },
+    {
+      "kod": "80",
+      "aciklama": "NTC Sensör Hatası"
+    }
+  ],
+  "ham_icerik": "Minea Kombi 40 Led’i yanıp sönüyorsa : Düşük Su BasıncıKombi kalorifer devresindeki su basıncının düşük olduğu anlamına gelir. Kombinizin altında bulunan su doldurma musluğundan kalorifer sistemine su basarak 1,5 bar seviyesine gelene kadar su basınız. Suyu basarken dikkatli olunuz, fazla su basmayınız. Eğer fazla basarsanız herhangi bir peteğinizin hava alma pürüjör tapasından hava alma anahtarı ile veya ince bir düz tornavida ile suyu 1,5 bar seviyesine kadar eksiltiniz. Kombiniz çalışmaya başlayacaktır. Çalışmaz ise sigortasından kombiyi kapatıp açarak resetleyiniz. Yine de çalışmıyorsa kombi basınç sensörü arızalanmış olabilir. Arızanın net teşhis ve çözümü için bizi arayabilir veya whatsApp hattımızdan servis desteği alabilirsiniz. Minea Kombi 50 Led’i yanıp sönüyorsa : Baca HatasıBaca sisteminde sorun oluştuğunu bildirir. Kombinizin Baca gazı atma sistemi problemli oldu için çalışmaz ve bloke olmuş vaziyettedir. Kombiyi sigorta şalterinden kapatıp açarak resetleyiniz. Arıza durumunda düzelme olmaz ise; Baca yıllık periyodik bakım yapılmadığı için çok kirli olabilir, fan veya prosestat arızazlanmış olabilir, anakart arızalanmış olabilir. Arızanın net teşhis ve çözümü için bizi arayabilir veya whatsApp hattımızdan servis desteği alabilirsiniz. Minea Kombi 60 Led’i yanıp sönüyorsa : Ateşleme ArızasıSıklıkla yaşanılan arıza durumlarından biridir. Bu gibi durumlarda kombi ve daire gaz girişlerini kontrol ederek dairenize ve kombinize gazın geldiğinden emin olmanız gerekmektedir. Sonrasında kombinize resetleme işlemi yapabilirsiniz. Resetleme içi kombinin sigorta şalterini kapatıp bir müddet bekledikten sonra açınız. Resetleme ardından sorunda düzelme olmaz ve dairenizde gaz olduğundan eminseniz servisi aramalısınız. Baymak Lambert Lx 24 Fi model kombinizin; anakartı, gaz valfi ya da elektrotları arızalı olabilir. Arızanın net teşhisi ve çözümü için bizi arayabilir veya whatsApp hattımızdan servis talebinde bulunabilirsiniz. Minea Kombi 70 Led’i yanıp sönüyorsa : Aşırı Isınma HatasıKombi eşanjöründe aşırı ısınma olduğu zaman limit termostat devreye girer ve cihazı bloke eder. Kalorifer vanalarına bakarak açık olduğundan emin olun. Vanalar kapalıysa açın ve en az 3 kalorifer vanasının açık olduğundan emin olun. Kombi su basıncına bakarak düşük olmadığından emin olun. Basınç düşükse eğer cihaza su basın. Kombiyi birkaç kez resetleyin. Sorun düzelmezse eğer; limit termostat arızası, sirkülasyon pompası arızası veya 3 yollu vana arızası meydana gelmiş olabilir. Arızanın net teşhisi ve çözümü için bizi arayabilir veya whatsApp hattımızdan servis talebinde bulunabilirsiniz. Minea Kombi 80 Led’i yanıp sönüyorsa : NTC Sensör HatasıKalorifer veya sıvak su sensörlerinde arıza olduğunu bildirir. Bu parçalarda sorun olduğunda veya sensör kablolarında sorun olduğunda bu arıza durumu yaşanır. Arızanın net teşhisi ve çözümü için bizi arayabilir veya whatsApp hattımızdan servis talebinde bulunabilirsiniz.",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:31:56Z"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "marka": "AIRFEL",
+  "model": "Digifel Duo",
+  "slug": "digifel-duo",
+  "ariza_kodu_sayisi": 9,
+  "ariza_kodlari": [
+    {
+      "kod": "LP",
+      "aciklama": "Düşük Su Basıncı Sorunu"
+    },
+    {
+      "kod": "HL / Ht",
+      "aciklama": "Aşırı Isınma"
+    },
+    {
+      "kod": "AF",
+      "aciklama": "Baca Prosestatı Devrede"
+    },
+    {
+      "kod": "HB",
+      "aciklama": "Kalorifer Sensörü Arızası"
+    },
+    {
+      "kod": "DB",
+      "aciklama": "Sıcak Su Sensörü Arızası"
+    },
+    {
+      "kod": "BC",
+      "aciklama": "Brülörde Kontrol Sorunu Ya Da Ateşleme Görülmedi"
+    },
+    {
+      "kod": "C1",
+      "aciklama": "Gaz Valfi Modülasyon Arızası"
+    },
+    {
+      "kod": "A5",
+      "aciklama": "Prosestat Kapalı / Kararsızlık Var"
+    },
+    {
+      "kod": "FR",
+      "aciklama": "Donma Tehlikesi"
+    }
+  ],
+  "ham_icerik": "Digifel Duo LP Arıza Kodu : Düşük Su Basıncı Sorunu Digifel Duo HL / Ht Arıza Kodu : Aşırı Isınma Digifel Duo AF Arıza Kodu : Baca Prosestatı Devrede Digifel Duo HB Arıza Kodu : Kalorifer Sensörü Arızası Digifel Duo DB Arıza Kodu : Sıcak Su Sensörü Arızası Digifel Duo BC Arıza Kodu : Brülörde Kontrol Sorunu Ya Da Ateşleme Görülmedi. Digifel Duo C1 Arıza Kodu : Gaz Valfi Modülasyon Arızası Digifel Duo A5 Arıza Kodu : Prosestat Kapalı / Kararsızlık Var. Digifel Duo FR Arıza Kodu : Donma Tehlikesi",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:31:53Z"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "marka": "TERMOTEKNİK",
+  "slug": "termoteknik",
+  "modeller": [
+    {
+      "model": "Logic",
+      "slug": "logic",
+      "ariza_kodu_sayisi": 12
+    },
+    {
+      "model": "Thermoplus",
+      "slug": "thermoplus",
+      "ariza_kodu_sayisi": 6
+    },
+    {
+      "model": "Termoslim",
+      "slug": "termoslim",
+      "ariza_kodu_sayisi": 1
+    },
+    {
+      "model": "Termostel",
+      "slug": "termostel",
+      "ariza_kodu_sayisi": 10
+    }
+  ]
+}

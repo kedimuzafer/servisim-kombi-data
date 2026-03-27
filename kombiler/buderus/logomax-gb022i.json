@@ -1,0 +1,330 @@
+{
+  "marka": "BUDERUS",
+  "model": "Logomax GB022i",
+  "slug": "logomax-gb022i",
+  "ariza_kodu_sayisi": 79,
+  "ariza_kodlari": [
+    {
+      "kod": "200",
+      "aciklama": "Cihaz ısıtma modunda."
+    },
+    {
+      "kod": "201",
+      "aciklama": "Cihaz kullanım suyu işletmesinde."
+    },
+    {
+      "kod": "202",
+      "aciklama": "Cihaz çalışma optimizasyonu programında çalışıyor."
+    },
+    {
+      "kod": "203",
+      "aciklama": "Cihaz işletmeye hazır durumda, bir ısı ihtiyacı yok."
+    },
+    {
+      "kod": "204",
+      "aciklama": "Güncel gidiş suyu sıcaklığı, gidiş suyu ayarsıcaklığından daha yüksek. Brülör devre dışı bırakıldı."
+    },
+    {
+      "kod": "207",
+      "aciklama": "Sistem basıncı çok düşük."
+    },
+    {
+      "kod": "208",
+      "aciklama": "Cihaz, bacacı çalışma modundadır. Bacacı çalışma modu 30 dakika sonra otomatik olarak devre dışı bırakılır."
+    },
+    {
+      "kod": "212",
+      "aciklama": "Emniyet veya kazan akış sensöründe sıkcaklık artışı çok hızlı."
+    },
+    {
+      "kod": "214",
+      "aciklama": "Fan, emniyet süresi içerisinde kapatılıyor."
+    },
+    {
+      "kod": "215",
+      "aciklama": "Fan çok hızlı."
+    },
+    {
+      "kod": "224",
+      "aciklama": "Atık gaz sıcaklık sınırlayıcı veya ısı bloğu sıcaklık sınırlayıcı devreye girdi."
+    },
+    {
+      "kod": "227",
+      "aciklama": "Alev algılanmıyor."
+    },
+    {
+      "kod": "228",
+      "aciklama": "Brülör kapalı olmasına rağmen alev sinyali."
+    },
+    {
+      "kod": "259",
+      "aciklama": "Elektronik kart sistem arızası."
+    },
+    {
+      "kod": "262",
+      "aciklama": "Elektronik kart sistem arızası."
+    },
+    {
+      "kod": "263",
+      "aciklama": "Elektronik kart sistem arızası."
+    },
+    {
+      "kod": "264",
+      "aciklama": "Çalışma aşamasında hava iletimi devre dışı kaldı."
+    },
+    {
+      "kod": "265",
+      "aciklama": "Isı ihtiyacı, verilen enerjiden daha az."
+    },
+    {
+      "kod": "268",
+      "aciklama": "Bileşen test modu."
+    },
+    {
+      "kod": "269",
+      "aciklama": "Alev denetimi."
+    },
+    {
+      "kod": "270",
+      "aciklama": "Isıtma cihazı devreye sokuluyor."
+    },
+    {
+      "kod": "273",
+      "aciklama": "Çalışma kesintisi: 24 saat kesintisiz işletim sonrası görsel kontrol."
+    },
+    {
+      "kod": "275",
+      "aciklama": "Test kod anahtarı tespit edildi."
+    },
+    {
+      "kod": "281",
+      "aciklama": "Pompa takılmış veya havada çalışıyor."
+    },
+    {
+      "kod": "305",
+      "aciklama": "Kazan, boyler önceliğine göre geçici olarak devreye giremiyor."
+    },
+    {
+      "kod": "306",
+      "aciklama": "Gaz kesildikten sonra: Alev algılanıyor."
+    },
+    {
+      "kod": "323",
+      "aciklama": "Kumanda cihazı iletişim hatası."
+    },
+    {
+      "kod": "328",
+      "aciklama": "Şebeke geriliminde kısa süreli kesinti."
+    },
+    {
+      "kod": "341",
+      "aciklama": "Isıtma cihazı sıcaklık artışı çok hızlı."
+    },
+    {
+      "kod": "342",
+      "aciklama": "Boyler işletmesindeki sıcaklık artışı çok hızlı."
+    },
+    {
+      "kod": "350",
+      "aciklama": "Gidiş suyu sıcaklık sensöründe kısa devre."
+    },
+    {
+      "kod": "351",
+      "aciklama": "Gidiş suyu sıcaklık sensöründe kesinti."
+    },
+    {
+      "kod": "356",
+      "aciklama": "Isıtma cihazı için besleme gerilimi çok düşük."
+    },
+    {
+      "kod": "357",
+      "aciklama": "Hava alma programı."
+    },
+    {
+      "kod": "358",
+      "aciklama": "Blokaj koruması etkin."
+    },
+    {
+      "kod": "360",
+      "aciklama": "Yanlış kod anahtarı."
+    },
+    {
+      "kod": "362",
+      "aciklama": "Servis kod anahtarı tespit edildi."
+    },
+    {
+      "kod": "363",
+      "aciklama": "Elektronik kart sistem arızası: İyonizasyon sinyali testi sırasında hata oluştu."
+    },
+    {
+      "kod": "364",
+      "aciklama": "Solenoid valf EV2 sızdırıyor."
+    },
+    {
+      "kod": "365",
+      "aciklama": "Solenoid valf EV1 sızdırıyor."
+    },
+    {
+      "kod": "1075",
+      "aciklama": "Isı bloğu sıcaklık sınırlayıcı kısa devresi."
+    },
+    {
+      "kod": "1076",
+      "aciklama": "Isı bloğu sıcaklık sınırlayıcıdan sinyal yok."
+    },
+    {
+      "kod": "2051",
+      "aciklama": "Dahili hata."
+    },
+    {
+      "kod": "2052",
+      "aciklama": "Ateşleme trafosu maks. çalışma süresi aşıldı."
+    },
+    {
+      "kod": "2085",
+      "aciklama": "Brülör beyninde dahili hata."
+    },
+    {
+      "kod": "2908",
+      "aciklama": "Brülör beyninde dahili hata."
+    },
+    {
+      "kod": "2909",
+      "aciklama": "Cihaz elektroniği / temel kontrl ünitesi sistem arızası."
+    },
+    {
+      "kod": "2910",
+      "aciklama": "Atık gaz donanımında hata var."
+    },
+    {
+      "kod": "2911",
+      "aciklama": "Kalibrasyon başarısız."
+    },
+    {
+      "kod": "2912",
+      "aciklama": "Kalibrasyon sırasında alev sinyali yok."
+    },
+    {
+      "kod": "2913",
+      "aciklama": "Kalibrasyon sırasında alev sinyali çok düşük."
+    },
+    {
+      "kod": "2914",
+      "aciklama": "Cihaz elektroniği sistem arızası."
+    },
+    {
+      "kod": "2915",
+      "aciklama": "Elektronik kart sistem arızası."
+    },
+    {
+      "kod": "2916",
+      "aciklama": "Cihaz elektroniği sistem arızası."
+    },
+    {
+      "kod": "2917",
+      "aciklama": "Yanma regülasyonu kontrolü sırasında alev sinyali yok."
+    },
+    {
+      "kod": "2918",
+      "aciklama": "Atık gaz yolunda arıza."
+    },
+    {
+      "kod": "2920",
+      "aciklama": "Alev denetimi arızası."
+    },
+    {
+      "kod": "2921",
+      "aciklama": "Cihaz test modundadır."
+    },
+    {
+      "kod": "2922",
+      "aciklama": "Dahili brülör kumandası hatası."
+    },
+    {
+      "kod": "2923",
+      "aciklama": "Elektronik kart sistem arızası."
+    },
+    {
+      "kod": "2924",
+      "aciklama": "Elektronik kart sistem arızası."
+    },
+    {
+      "kod": "2925",
+      "aciklama": "Elektronik kart sistem arızası."
+    },
+    {
+      "kod": "2926",
+      "aciklama": "Elektronik kart sistem arızası."
+    },
+    {
+      "kod": "2950",
+      "aciklama": "Başlatma işlemi sonrası alev sinyali yok."
+    },
+    {
+      "kod": "2951",
+      "aciklama": "Çok fazla sayıda alev kesintisi var."
+    },
+    {
+      "kod": "2953",
+      "aciklama": "Düşük kapasitede alev sinyali yok."
+    },
+    {
+      "kod": "2954",
+      "aciklama": "Yüksek kapasitede alev sinyali yok."
+    },
+    {
+      "kod": "2955",
+      "aciklama": "Hidrolik konfigürasyon için ayarlanmış parametreler ısıtma cihazı tarafından desteklenmiyor."
+    },
+    {
+      "kod": "2956",
+      "aciklama": "Isıtma cihazında hidrolik konfigürasyon etkin."
+    },
+    {
+      "kod": "2957",
+      "aciklama": "Elektronik kart sistem arızası."
+    },
+    {
+      "kod": "2958",
+      "aciklama": "Elektronik kart sistem arızası."
+    },
+    {
+      "kod": "2959",
+      "aciklama": "Elektronik kart sistem arızası."
+    },
+    {
+      "kod": "2960",
+      "aciklama": "Elektronik kart sistem arızası."
+    },
+    {
+      "kod": "2961",
+      "aciklama": "Fan sinyali yok."
+    },
+    {
+      "kod": "2962",
+      "aciklama": "Fan sinyali yok."
+    },
+    {
+      "kod": "2963",
+      "aciklama": "Isı bloğu sıcaklık sınırlayıcı ve gidiş suyu sıcaklık sensörü sinyali, müsaade edilen aralığın dışındadır."
+    },
+    {
+      "kod": "2964",
+      "aciklama": "Isı bloğundak debi çok düşük."
+    },
+    {
+      "kod": "2965",
+      "aciklama": "Gidiş suyu sıcaklığı çok yüksek."
+    },
+    {
+      "kod": "2966",
+      "aciklama": "Isı bloğundaki gidiş suyu sıcaklığı çok hızlı yükseliyor."
+    }
+  ],
+  "ham_icerik": "Buderus GB022i 200 Arıza Kodu Cihaz ısıtma modunda. Buderus GB022i 201 Arıza Kodu Cihaz kullanım suyu işletmesinde. Buderus GB022i 202 Arıza Kodu Cihaz çalışma optimizasyonu programında çalışıyor Buderus GB022i 203 Arıza Kodu Cihaz işletmeye hazır durumda, bir ısı ihtiyacı yok. Buderus GB022i 204 Arıza Kodu Güncel gidiş suyu sıcaklığı, gidiş suyu ayarsıcaklığından daha yüksek. Brülör devre dışı bırakıldı. Buderus GB022i 207 Arıza Kodu Sistem basıncı çok düşük Buderus GB022i 208 Arıza Kodu Cihaz, bacacı çalışma modundadır. Bacacı çalışma modu 30 dakika sonra otomatik olarak devre dışı bırakılır. Buderus GB022i 212 Arıza Kodu Emniyet veya kazan akış sensöründe sıkcaklık artışı çok hızlı Buderus GB022i 214 Arıza Kodu Fan, emniyet süresi içerisinde kapatılıyor. Buderus GB022i 215 Arıza Kodu Fan çok hızlı Buderus GB022i 224 Arıza Kodu Atık gaz sıcaklık sınırlayıcı veya ısı bloğu sıcaklık sınırlayıcı devreye girdi. Buderus GB022i 227 Arıza Kodu Alev algılanmıyor. Buderus GB022i 228 Arıza Kodu Brülör kapalı olmasına rağmen alev sinyali. Buderus GB022i 259 Arıza Kodu Elektronik kart sistem arızası. Buderus GB022i 262 Arıza Kodu Elektronik kart sistem arızası. Buderus GB022i 263 Arıza Kodu Elektronik kart sistem arızası. Buderus GB022i 264 Arıza Kodu Çalışma aşamasında hava iletimi devre dışı kaldı Buderus GB022i 265 Arıza Kodu Isı ihtiyacı, verilen enerjiden daha az. Buderus GB022i 268 Arıza Kodu Bileşen test modu Buderus GB022i 269 Arıza Kodu Alev denetimi. Buderus GB022i 270 Arıza Kodu Isıtma cihazı devreye sokuluyor. Buderus GB022i 273 Arıza Kodu Çalışma kesintisi: 24 saat kesintisiz işletim sonrası görsel kontrol Buderus GB022i 275 Arıza Kodu Test kod anahtarı tespit edildi. Buderus GB022i 281 Arıza Kodu Pompa takılmış veya havada çalışıyor Buderus GB022i 305 Arıza Kodu Kazan, boyler önceliğine göre geçici olarak devreye giremiyor Buderus GB022i 306 Arıza Kodu Gaz kesildikten sonra: Alev algılanıyor. Buderus GB022i 323 Arıza Kodu Kumanda cihazı iletişim hatası Buderus GB022i 328 Arıza Kodu Şebeke geriliminde kısa süreli kesinti. Buderus GB022i 341 Arıza Kodu Isıtma cihazı sıcaklık artışı çok hızlı. Buderus GB022i 342 Arıza Kodu Boyler işletmesindeki sıcaklık artışı çok hızlı Buderus GB022i 350 Arıza Kodu Gidiş suyu sıcaklık sensöründe kısa devre. Buderus GB022i 351 Arıza Kodu Gidiş suyu sıcaklık sensöründe kesinti. Buderus GB022i 356 Arıza Kodu Isıtma cihazı için besleme gerilimi çok düşük. Buderus GB022i 357 Arıza Kodu Hava alma programı. Buderus GB022i 358 Arıza Kodu Blokaj koruması etkin. Buderus GB022i 360 Arıza Kodu Yanlış kod anahtarı. Buderus GB022i 362 Arıza Kodu Servis kod anahtarı tespit edildi. Buderus GB022i 363 Arıza Kodu Elektronik kart sistem arızası: İyonizasyon sinyali testi sırasında hata oluştu. Buderus GB022i 364 Arıza Kodu Solenoid valf EV2 sızdırıyor. Buderus GB022i 365 Arıza Kodu Solenoid valf EV1 sızdırıyor. Buderus GB022i 1075 Arıza Kodu Isı bloğu sıcaklık sınırlayıcı kısa devresi. Buderus GB022i 1076 Arıza Kodu Isı bloğu sıcaklık sınırlayıcıdan sinyal yok. Buderus GB022i 2051 Arıza Kodu Dahili hata. Buderus GB022i 2052 Arıza Kodu Ateşleme trafosu maks. çalışma süresi aşıldı. Buderus GB022i 2085 Arıza Kodu Brülör beyninde dahili hata. Buderus GB022i 2908 Arıza Kodu Brülör beyninde dahili hata. Buderus GB022i 2909 Arıza Kodu Cihaz elektroniği / temel kontrl ünitesi sistem arızası Buderus GB022i 2910 Arıza Kodu Atık gaz donanımında hata var. Buderus GB022i 2911 Arıza Kodu Kalibrasyon başarısız. Buderus GB022i 2912 Arıza Kodu Kalibrasyon sırasında alev sinyali yok. Buderus GB022i 2913 Arıza Kodu Kalibrasyon sırasında alev sinyali çok düşük. Buderus GB022i 2914 Arıza Kodu Cihaz elektroniği sistem arızası. Buderus GB022i 2915 Arıza Kodu Elektronik kart sistem arızası. Buderus GB022i 2916 Arıza Kodu Cihaz elektroniği sistem arızası. Buderus GB022i 2917 Arıza Kodu Yanma regülasyonu kontrolü sırasında alev sinyali yok Buderus GB022i 2918 Arıza Kodu Atık gaz yolunda arıza. Buderus GB022i 2920 Arıza Kodu Alev denetimi arızası. Buderus GB022i 2921 Arıza Kodu Cihaz test modundadır Buderus GB022i 2922 Arıza Kodu Dahili brülör kumandası hatası Buderus GB022i 2923 Arıza Kodu Elektronik kart sistem arızası. Buderus GB022i 2924 Arıza Kodu Elektronik kart sistem arızası. Buderus GB022i 2925 Arıza Kodu Elektronik kart sistem arızası. Buderus GB022i 2926 Arıza Kodu Elektronik kart sistem arızası. Buderus GB022i 2950 Arıza Kodu Başlatma işlemi sonrası alev sinyali yok. Buderus GB022i 2951 Arıza Kodu Çok fazla sayıda alev kesintisi var. Buderus GB022i 2953 Arıza Kodu Düşük kapasitede alev sinyali yok. Buderus GB022i 2954 Arıza Kodu Yüksek kapasitede alev sinyali yok. Buderus GB022i 2955 Arıza Kodu Hidrolik konfigürasyon için ayarlanmış parametreler ısıtma cihazı tarafından desteklenmiyor Buderus GB022i 2956 Arıza Kodu Isıtma cihazında hidrolik konfigürasyon etkin. Buderus GB022i 2957 Arıza Kodu Elektronik kart sistem arızası. Buderus GB022i 2958 Arıza Kodu Elektronik kart sistem arızası. Buderus GB022i 2959 Arıza Kodu Elektronik kart sistem arızası. Buderus GB022i 2960 Arıza Kodu Elektronik kart sistem arızası. Buderus GB022i 2961 Arıza Kodu Fan sinyali yok. Buderus GB022i 2962 Arıza Kodu Fan sinyali yok. Buderus GB022i 2963 Arıza Kodu Isı bloğu sıcaklık sınırlayıcı ve gidiş suyu sıcaklık sensörü sinyali, müsaade edilen aralığın dışındadır Buderus GB022i 2964 Arıza Kodu Isı bloğundak debi çok düşük. Buderus GB022i 2965 Arıza Kodu Gidiş suyu sıcaklığı çok yüksek. Buderus GB022i 2966 Arıza Kodu Isı bloğundaki gidiş suyu sıcaklığı çok hızlı yükseliyor",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:32Z"
+  }
+}

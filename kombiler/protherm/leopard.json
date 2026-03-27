@@ -1,0 +1,82 @@
+{
+  "marka": "PROTHERM",
+  "model": "Leopard",
+  "slug": "leopard",
+  "ariza_kodu_sayisi": 17,
+  "ariza_kodlari": [
+    {
+      "kod": "F0",
+      "aciklama": "Düşük su basınç problemi"
+    },
+    {
+      "kod": "F1",
+      "aciklama": "Ateşleme arızası"
+    },
+    {
+      "kod": "F2",
+      "aciklama": "Kalorifer gidiş suyu sensör arızası"
+    },
+    {
+      "kod": "F3",
+      "aciklama": "Aşırı ısınma problemi"
+    },
+    {
+      "kod": "F4",
+      "aciklama": "Sıcak su sensör arızası"
+    },
+    {
+      "kod": "F5",
+      "aciklama": "Dış hava sensör arızası"
+    },
+    {
+      "kod": "F7",
+      "aciklama": "Kart Hatası yada Su Basınç Hatası"
+    },
+    {
+      "kod": "F9",
+      "aciklama": "Cihazın çalışmasına karşın değerler değiştirilemiyor"
+    },
+    {
+      "kod": "Protherm Leopard eco Ledi Yanıp Sönüyor",
+      "aciklama": "Tesisat devresi gidiş-dönüş suyu sensör sorunu"
+    },
+    {
+      "kod": "Protherm Leopard 40 Ledi Yanıp Sönüyor",
+      "aciklama": "Kullanım suyu sensör sorunu"
+    },
+    {
+      "kod": "Protherm Leopard 50 Ledi Yanıp Sönüyor",
+      "aciklama": "Hava akış anahtarı sorunu"
+    },
+    {
+      "kod": "Protherm Leopard 60 Ledi Yanıp Sönüyor",
+      "aciklama": "Aşırı ısınma problemi"
+    },
+    {
+      "kod": "Protherm Leopard 70 Ledi Yanıp Sönüyor",
+      "aciklama": "İyonizasyon-ateşleme sorunu"
+    },
+    {
+      "kod": "Protherm Leopard 80 Ledi Yanıp Sönüyor",
+      "aciklama": "Tesisat devresi su basınç hatası"
+    },
+    {
+      "kod": "Protherm Leopard 70 ve 80 Ledi Yanıp Sönüyor",
+      "aciklama": "Sirkülasyon problemi"
+    },
+    {
+      "kod": "Protherm Leopard 60 ve 80 Ledi Yanıp Sönüyor",
+      "aciklama": "Düşük voltaj sorunu"
+    },
+    {
+      "kod": "Protherm Leopard 50 ve 80 Ledi Yanıp Sönüyor",
+      "aciklama": "Gaz valfi geri besleme problemi"
+    }
+  ],
+  "ham_icerik": "F0 Hata Kodu : Düşük su basınç problemi F1 Hata Kodu : Ateşleme arızası. F2 Hata Kodu : Kalorifer gidiş suyu sensör arızası. F3 Hata Kodu : Aşırı ısınma problemi. F4 Hata Kodu : Sıcak su sensör arızası. F5 Hata Kodu : Dış hava sensör arızası. F7 Hata Kodu : Kart Hatası yada Su Basınç Hatası F9 Hata Kodu : Cihazın çalışmasına karşın değerler değiştirilemiyor. Protherm Leopard Ledli Model Hata Kodları : Protherm Leopard eco Ledi Yanıp Sönüyor ise : Tesisat devresi gidiş-dönüş suyu sensör sorunu. Protherm Leopard 40 Ledi Yanıp Sönüyor ise: Kullanım suyu sensör sorunu. Protherm Leopard 50 Ledi Yanıp Sönüyor ise : Hava akış anahtarı sorunu. Protherm Leopard 60 Ledi Yanıp Sönüyor ise : Aşırı ısınma problemi. Tesisat vanaları veya petek vanalarının açık olduğundan emin olunuz Tesisat filtresinin tıkalı olmadığında emin olunuz Eşanjör tıkalı olabilir Sirkülasyon pompası arızalı olabilir Anakat arızalı olabilir Emniyet Termostatı arızalı olabilir Protherm Leopard 70 Ledi Yanıp Sönüyor ise : İyonizasyon-ateşleme sorunu. Protherm Leopard 80 Ledi Yanıp Sönüyor ise : Tesisat devresi su basınç hatası. Protherm Leopard 70 ve 80 Ledi Yanıp Sönüyor ise : Sirkülasyon problemi. Protherm Leopard 60 ve 80 Ledi Yanıp Sönüyor ise : Düşük voltaj sorunu. Protherm Leopard 50 ve 80 Ledi Yanıp Sönüyor ise : Gaz valfi geri besleme problemi.",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:46Z"
+  }
+}

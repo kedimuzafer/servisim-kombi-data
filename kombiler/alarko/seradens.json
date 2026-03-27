@@ -1,0 +1,86 @@
+{
+  "marka": "ALARKO",
+  "model": "Seradens",
+  "slug": "seradens",
+  "ariza_kodu_sayisi": 18,
+  "ariza_kodlari": [
+    {
+      "kod": "E01",
+      "aciklama": "Ateşleme Sorunu"
+    },
+    {
+      "kod": "E02",
+      "aciklama": "Limit Termostat Sorunu"
+    },
+    {
+      "kod": "E03",
+      "aciklama": "Atık Gaz Sistemi Sorunu"
+    },
+    {
+      "kod": "E04",
+      "aciklama": "Düşük Su Basınç Sorunu"
+    },
+    {
+      "kod": "H20",
+      "aciklama": "Düşük Su Basınç Sorunu"
+    },
+    {
+      "kod": "E05",
+      "aciklama": "Kalorifer Gidiş Suyu Sensör Sorunu"
+    },
+    {
+      "kod": "E06",
+      "aciklama": "Kullanım Suyu Sensör Sorunu"
+    },
+    {
+      "kod": "E15",
+      "aciklama": "Kalorifer Dönüş Suyu Sensör Sorunu"
+    },
+    {
+      "kod": "E16",
+      "aciklama": "Fan Sorunu"
+    },
+    {
+      "kod": "E22",
+      "aciklama": "Elektronik Kartta Mikro İşlemci Sorunu"
+    },
+    {
+      "kod": "E31",
+      "aciklama": "Uzaktan Kumanda Sorunu"
+    },
+    {
+      "kod": "E32",
+      "aciklama": "Ekran Kartı Sorunu"
+    },
+    {
+      "kod": "E35",
+      "aciklama": "Alev Algılama Sorunu"
+    },
+    {
+      "kod": "E46",
+      "aciklama": "Basınç Sensör Sorunu"
+    },
+    {
+      "kod": "E47",
+      "aciklama": "Yüksek Su Basınç Sorunu"
+    },
+    {
+      "kod": "E98",
+      "aciklama": "Ana Besleme Sorunu"
+    },
+    {
+      "kod": "E99",
+      "aciklama": "Güvenlik Sorunu"
+    },
+    {
+      "kod": "Ana Güç Kaynağı Sorunu",
+      "aciklama": "Ana Güç Kaynağı Sorunu"
+    }
+  ],
+  "ham_icerik": "Alarko Seradens E01 Arızası : Ateşleme Sorunu Alarko Seradens E02 Arızası : Limit Termostat Sorunu Alarko Seradens E03 Arızası : Atık Gaz Sistemi Sorunu Alarko Seradens E04 Arızası : Düşük Su Basınç Sorunu Alarko Seradens H20 Arızası : Düşük Su Basınç Sorunu Alarko Seradens E05 Arızası : Kalorifer Gidiş Suyu Sensör Sorunu Alarko Seradens E06 Arızası : Kullanım Suyu Sensör Sorunu Alarko Seradens E15 Arızası : Kalorifer Dönüş Suyu Sensör Sorunu Alarko Seradens E16 Arızası : Fan Sorunu Alarko Seradens E22 Arızası : Elektronik Kartta Mikro Işlemci Sorunu Alarko Seradens E31 Arızası : Uzaktan Kumanda Sorunu Alarko Seradens E32 Arızası : Ekran Kartı Sorunu Alarko Seradens E35 Arızası : Alev Algılama Sorunu Alarko Seradens E46 Arızası : Basınç Sensör Sorunu Alarko Seradens E47 Arızası :Yüksek Su Basınç Sorunu Alarko Seradens E98 Arızası : Ana Besleme Sorunu Alarko Seradens E99 Arızası : Güvenlik Sorunu Alarko Seradens — Arızası : Ana Güç Kaynağı Sorunu",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:31:59Z"
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "marka": "ARÇELİK",
+  "model": "Atria - Armor",
+  "slug": "atria-armor",
+  "ariza_kodu_sayisi": 11,
+  "ariza_kodlari": [
+    {
+      "kod": "E01",
+      "aciklama": "Alev Yok veya Sahte Alev"
+    },
+    {
+      "kod": "E02",
+      "aciklama": "Limit Termostat Hatası"
+    },
+    {
+      "kod": "E03",
+      "aciklama": "Baca Sigortası Hatası"
+    },
+    {
+      "kod": "E04",
+      "aciklama": "Düşük Su Basıncı Hatası"
+    },
+    {
+      "kod": "E05",
+      "aciklama": "Kalorifer Gidiş Suyu Sensörü Arızası"
+    },
+    {
+      "kod": "E06",
+      "aciklama": "Kullanım Suyu Sensörü Arızası"
+    },
+    {
+      "kod": "E16",
+      "aciklama": "Fan Arızası"
+    },
+    {
+      "kod": "E22",
+      "aciklama": "Elektronik Kart Mikro İşlemci Arızası"
+    },
+    {
+      "kod": "E31",
+      "aciklama": "Uzaktan Kumanda Arızası"
+    },
+    {
+      "kod": "E98",
+      "aciklama": "Ana Besleme Arızası"
+    },
+    {
+      "kod": "E99",
+      "aciklama": "Güvenlik Arızası — Ana Güç Kaynağı Hatası"
+    }
+  ],
+  "ham_icerik": "E01 Arıza Kodu : Alev Yok veya Sahte Alev E02 Arıza Kodu : Limit Termostat Hatası E03 Arıza Kodu : Baca Sigortası Hatası E04 Arıza Kodu : Düşük Su Basıncı Hatası E05 Arıza Kodu : Kalorifer Gidiş Suyu Sensörü Arızası E06 Arıza Kodu : Kullanım Suyu Sensörü Arızası E16 Arıza Kodu : Fan Arızası E22 Arıza Kodu : Elektronik Kart Mikro İşlemci Arızası E31 Arıza Kodu : Uzaktan Kumanda Arızası E98 Arıza Kodu : Ana Besleme Arızası E99 Arıza Kodu : Güvenlik Arızası — Arıza Kodu : Ana Güç Kaynağı Hatası",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:01Z"
+  }
+}

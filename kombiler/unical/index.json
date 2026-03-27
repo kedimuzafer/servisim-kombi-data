@@ -1,0 +1,21 @@
+{
+  "marka": "UNICAL",
+  "slug": "unical",
+  "modeller": [
+    {
+      "model": "Eve",
+      "slug": "eve",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "Idea",
+      "slug": "idea",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "Xeta",
+      "slug": "xeta",
+      "ariza_kodu_sayisi": 0
+    }
+  ]
+}

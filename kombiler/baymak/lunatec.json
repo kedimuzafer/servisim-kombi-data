@@ -1,0 +1,246 @@
+{
+  "marka": "BAYMAK",
+  "model": "Lunatec",
+  "slug": "lunatec",
+  "ariza_kodu_sayisi": 58,
+  "ariza_kodlari": [
+    {
+      "kod": "H.00.42",
+      "aciklama": "Basınç sensörü arızası veya hatası"
+    },
+    {
+      "kod": "H.01.00",
+      "aciklama": "Geçici PCB bağlantı hatası"
+    },
+    {
+      "kod": "H.01.05",
+      "aciklama": "Gidiş dönüş sıcaklıkları arasındaki maksimum sıcaklık değerine ulaşıldı. Yetersiz sirkülasyon"
+    },
+    {
+      "kod": "H.01.08",
+      "aciklama": "Çıkış sıcaklığına çok yakın sürede ulaşıldı. Yetersiz sirkülasyon"
+    },
+    {
+      "kod": "H.01.14",
+      "aciklama": "Maksimum çıkış veya giriş sıcaklık değerine ulaşıldı. Yetersiz sirkülasyon"
+    },
+    {
+      "kod": "H.01.18",
+      "aciklama": "Su sirkülasyon yok (geçici). Yetersiz sirkülasyon"
+    },
+    {
+      "kod": "H.01.21",
+      "aciklama": "Kullanım sıcak suyu çalışması sırasında gidiş suyu sıcaklığı çok hızlı artıyor. Yetersiz sirkülasyon"
+    },
+    {
+      "kod": "H.02.00",
+      "aciklama": "Sıfırlama (reset) devam ediyor."
+    },
+    {
+      "kod": "H.02.02",
+      "aciklama": "Yapılandırma ayarlarının girilmesi bekleniyor."
+    },
+    {
+      "kod": "H.02.03",
+      "aciklama": "Yapılandırma ayarları hatalı"
+    },
+    {
+      "kod": "H.02.04",
+      "aciklama": "PCB ayarları okunamıyor."
+    },
+    {
+      "kod": "H.02.05",
+      "aciklama": "Ayar belleği kombi ile uyumlu değil."
+    },
+    {
+      "kod": "H.02.07",
+      "aciklama": "Isıtma devresinde düşük su basıncı uyarısı"
+    },
+    {
+      "kod": "H.02.09",
+      "aciklama": "Kombinin kısmen durması (antifiriz fonksiyonu aktif). Engelleme girişi gösteren sinyal. Yapılandırma hatası."
+    },
+    {
+      "kod": "H.02.10",
+      "aciklama": "Kombinin tamamen durması (antifiriz fonksiyonu aktif değil). Engelleme girişi gösteren sinyal. Yapılandırma hatası."
+    },
+    {
+      "kod": "H.02.70",
+      "aciklama": "Dış ünite ısı geri kazanım testi başarısız oldu."
+    },
+    {
+      "kod": "H.03.00",
+      "aciklama": "Kombi güvenlik cihazı için tanımlanmış veri yok."
+    },
+    {
+      "kod": "H.03.02",
+      "aciklama": "Geçici alev kaybı"
+    },
+    {
+      "kod": "H.03.05",
+      "aciklama": "Şebeke giriş gerilimi çok düşük"
+    },
+    {
+      "kod": "H.03.54",
+      "aciklama": "Geçici alev kaybı. Güç kaynağı voltajının çok düşük olması nedeniyle kapanma"
+    },
+    {
+      "kod": "E.00.04",
+      "aciklama": "Dönüş sıcaklık sensörü bağlı değil."
+    },
+    {
+      "kod": "E.00.05",
+      "aciklama": "Dönüş sıcaklık sensörü kısa devre"
+    },
+    {
+      "kod": "E.00.16",
+      "aciklama": "Kullanım sıcak suyu boyleri sıcaklık sensörü bağlı değil"
+    },
+    {
+      "kod": "E.00.17",
+      "aciklama": "Kullanım sıcak suyu boyleri sıcaklık sensörü kısa devre"
+    },
+    {
+      "kod": "E.00.20",
+      "aciklama": "Baca gazı sıcaklık sensörü kısa devrede veya değer aralığının altında bir sıcaklık ölçüyor."
+    },
+    {
+      "kod": "E.00.21",
+      "aciklama": "Baca gazı sıcaklık sensörü kısa devrede veya değer aralığının üzerinde bir sıcaklık ölçüyor."
+    },
+    {
+      "kod": "E.01.04",
+      "aciklama": "24 saatte 5 defa alev kaybı algılanmış"
+    },
+    {
+      "kod": "E.01.12",
+      "aciklama": "Geri dönüş sensörü tarafından algılanan sıcaklık besleme sıcaklığından daha yüksek"
+    },
+    {
+      "kod": "E.01.17",
+      "aciklama": "Su sirkülasyonu eksikliği"
+    },
+    {
+      "kod": "E.01.20",
+      "aciklama": "Baca gazı sıcaklığı için maksimum değere ulaşılmış"
+    },
+    {
+      "kod": "E.02.13",
+      "aciklama": "Kombi tamamen durması (antifriz fonksiyonu aktif değil). Bağlantı konnektöründe kısa devre."
+    },
+    {
+      "kod": "E.02.17",
+      "aciklama": "Gaz vanası ve kombi kartı arasında kalıcı iletişim eksikliği"
+    },
+    {
+      "kod": "E.02.35",
+      "aciklama": "Kritik güvenlik cihazlarının bağlantısı kesilmiş."
+    },
+    {
+      "kod": "E.02.39",
+      "aciklama": "6 dakikalık otomatik doldurmadan sonra minimum basınca ulaşılamadı. Otomatik dolum hatası."
+    },
+    {
+      "kod": "E.02.47",
+      "aciklama": "Harici cihaz ile bağlantı başarılı olmamış, Elektrik bağlantı hatası."
+    },
+    {
+      "kod": "E.04.00",
+      "aciklama": "Seviye 5 güvenlik yapılandırma ayarları hatalı"
+    },
+    {
+      "kod": "E.04.01",
+      "aciklama": "Besleme sıcaklık sensörü kısa devrede"
+    },
+    {
+      "kod": "E.04.02",
+      "aciklama": "Besleme sıcaklık sensörü bağlı değil"
+    },
+    {
+      "kod": "E.04.03",
+      "aciklama": "Besleme maksimum sıcaklık aşımı"
+    },
+    {
+      "kod": "E.04.08",
+      "aciklama": "Maksimum güvenlik sıcaklığı değerine ulaşılmış"
+    },
+    {
+      "kod": "E.04.10",
+      "aciklama": "Brülör ateşlemesi 4 deneme sonrası başarısız"
+    },
+    {
+      "kod": "E.04.12",
+      "aciklama": "Parazit alevi tespiti nedeniyle ateşleme başarısız"
+    },
+    {
+      "kod": "E.04.13",
+      "aciklama": "Fan motoru arızası"
+    },
+    {
+      "kod": "E.04.17",
+      "aciklama": "Gaz vanası kumdan devresi arızası"
+    },
+    {
+      "kod": "E.04.18",
+      "aciklama": "Akış sıcaklığı minimum sıcaklıktan düşük, Sensör bağlantı problemi."
+    },
+    {
+      "kod": "E.04.23",
+      "aciklama": "Gaz kontrol vanasının iç blokajı"
+    },
+    {
+      "kod": "E.04.254",
+      "aciklama": "Gaz vanası kontrol devresi hatası"
+    },
+    {
+      "kod": "A.00.34",
+      "aciklama": "Dış sıcaklık sensörü bekleniyor ancak algılanmadı."
+    },
+    {
+      "kod": "A.02.06",
+      "aciklama": "Isıtma devresi düşük basınç"
+    },
+    {
+      "kod": "A.02.36",
+      "aciklama": "Fonksiyonel cihazın bağlantısı kesildi."
+    },
+    {
+      "kod": "A.02.37",
+      "aciklama": "Pasif fonksiyonel cihazın bağlantısı kesildi."
+    },
+    {
+      "kod": "A.02.45",
+      "aciklama": "Bağlantı hatası"
+    },
+    {
+      "kod": "A.02.46",
+      "aciklama": "Cihaz önceliği hatası"
+    },
+    {
+      "kod": "A.02.48",
+      "aciklama": "Ünite işlevi yapılandırma hatası"
+    },
+    {
+      "kod": "A.02.49",
+      "aciklama": "Başarısız döngü başlatma"
+    },
+    {
+      "kod": "A.02.54",
+      "aciklama": "“Opentherm Bus” güç kaynağı hatası"
+    },
+    {
+      "kod": "A.02.55",
+      "aciklama": "Yanlış veya eksik seri numarası"
+    },
+    {
+      "kod": "A.02.76",
+      "aciklama": "Ayarların tamamen özelleştirilmesi için ayrılmış dahili bellek. Başka değişiklik yapılamaz."
+    }
+  ],
+  "ham_icerik": "H.00.42 Basınç sensörü arızası veya hatası -Sensör kontrolü ve bağlantı kablolarını kontrol edin. H.01.00 Geçici PCB bağlantı hatası -Hata kendi kendine çözülür H.01.05 Gidiş dönüş sıcaklıkları arasındaki maksimum sıcaklık değerine ulaşıldı.Yetersiz sirkülasyon -Kombi/tesisat sirkülasyonunu kontrol edin. -Manuel havalandırma prosesini etkinleştirin. -Kurulum basıncını kontrol edin. -Eşanjörün temizliğini kontrol edin. -Sıcaklık sensörlerinin çalışmasını kontrol edin. -Sıcaklık sensörü bağlantısını kontrol edin. H.01.08 Çıkış sıcaklığına çok yakın sürede ulaşıldı. Yetersiz sirkülasyon -Kombi/tesisat sirkülasyonunu kontrol edin. -Manuel havalandırma prosesini etkinleştirin. -Kurulum basıncını kontrol edin. -Eşanjörün temizliğini kontrol edin. -Sıcaklık sensörlerinin çalışmasını kontrol edin. -Sıcaklık sensörü bağlantısını kontrol edin. H.01.14 Maksimum çıkış veya giriş sıcaklık değerine ulaşıldı.Yetersiz sirkülasyon -Kombi/tesisat sirkülasyonunu kontrol edin. -Manuel havalandırma prosesini etkinleştirin. H.01.18 Su sirkülasyon yok (geçici) Yetersiz sirkülasyon -Kombi/tesisat sirkülasyonunu kontrol edin. -Manuel havalandırma prosesini etkinleştirin. Kurulum basıncını kontrol edin. -Eşanjörün temizliğini kontrol edin. -Sıcaklık sensörlerinin çalışmasını kontrol edin. -Sıcaklık sensörü bağlantısını kontrol edin. H.01.21 Kullanım sıcak suyu çalışması sırasında gidiş suyu sıcaklığı çok hızlı artıyor. Yetersiz sirkülasyon -Kombi/tesisat sirkülasyonunu kontrol edin. -Manuel havalandırma prosesini etkinleştirin. -Kurulum basıncını kontrol edin. -Eşanjörün temizliğini kontrol edin. -Sıcaklık sensörlerinin çalışmasını kontrol edin. -Sıcaklık sensörü bağlantısını kontrol edin. H.02.00 Sıfırlama (reset) devam ediyor. -Hata kendi kendine çözülür. H.02.02 Yapılandırma ayarlarının girilmesi bekleniyor. -Yapılandırma eksik. H.02.03 Yapılandırma ayarları hatalı -Yapılandırma ayarlarını doğru girin. H.02.04 PCB ayarları okunamıyor. -Yapılandırma ayarlarını kontrol edin. -Anakart arızası H.02.05 Ayar belleği kombi ile uyumlu değil. S H.02.07 Isıtma devresinde düşük su basıncı uyarısı -Tesisat basıncını kontrol edin. -Genleşme tankı basıncını kontrol edin. -Kombi/tesisat sızıntılarını kontrol edin. H.02.09 Kombinin kısmen durması (antifiriz fonksiyonu aktif)Engelleme girişi gösteren sinyal. -Bağlı cihaz kontrolü yapılması lazım. Yapılandırma hatası. H.02.10 Kombinin tamamen durması (antifiriz fonksiyonu aktif değil)Engelleme girişi gösteren sinyal. -Bağlı cihaz kontrolü yapılması lazım. -Yapılandırma hatası. H.02.70 Dış ünite ısı geri kazanım testi başarısız oldu. -PCB aksesuar arızası. H.03.00 Kombi güvenlik cihazı için tanımlanmış veri yok. -PCB hatası. H.03.02 Geçici alev kaybı -Elektrot bağlantısını ve kablo yapısını kontrol edin. -Elektrot durumunu kontrol edin. -Gaz besleme basıncını kontrol edin. -Gaz vanasını kalibrasyonunu kontrol edin. -Boruları ve terminali kontrol edin. H.03.05 Şebeke giriş gerilimi çok düşük -Elektrik besleme gerilimini kontrol edin. H.03.54 Geçici alev kaybı. -Güç kaynağı voltajının çok düşük olması nedeniyle kapanma -Elektrot bağlantısını ve kablo yapısını kontrol edin. -Elektrot durumunu kontrol edin. -Gaz besleme basıncını kontrol edin. -Gaz vanasını kalibrasyonunu kontrol edin. -Hava girişi ve baca gazı egzoz terminalini kontrol edin. -Güç kaynağı voltajını kontrol edin. E.00.04 Dönüş sıcaklık sensörü bağlı değil. -Sıcaklık sensörünün çalışmasını kontrol edin. -Sensör, kart bağlantısını kontrol edin. E.00.05 Dönüş sıcaklık sensörü kısa devre -Sıcaklık sensörünün çalışmasını kontrol edin. -Sensör, kart bağlantısını kontrol edin. E.00.16 Kullanım sıcak suyu boyleri sıcaklık sensörü bağlı değil -Sıcaklık sensörünün çalışmasını kontrol edin. -Sensör, kart bağlantısını kontrol edin. -Yapılandırma ayarlarını kontrol edin. E.00.17 Kullanım sıcak suyu boyleri sıcaklık sensörü kısa devre -Sıcaklık sensörünün çalışmasını kontrol edin. -Sensör, kart bağlantısını kontrol edin. -Sensör arızalı ise değiştirin. E.00.20 Baca gazı sıcaklık sensörü kısa devrede veya değer aralığının altında bir sıcaklık ölçüyor. -Sensörün çalışmasını kontrol edin. -Sensör/kart bağlantılarını kontrol edin. E.00.21 Baca gazı sıcaklık sensörü kısa devrede veya değer aralığının üzerinde bir sıcaklık ölçüyor. -Sensörün çalışmasını kontrol edin. -Sensör/kart bağlantılarını kontrol edin. E.01.04 24 saatte 5 defa alev kaybı algılanmış -Gaz basıncını kontrol edin. -Gaz vanası kalibrasyonunu kontrol edin. -Elektrot bağlantısını ve kablolamayı kontrol edin. -Elektrodun durumunu kontrol edin. -Hava girişi ve baca gazı egzoz borularını kontrol edin. -Güç kaynağı voltajını kontrol edin. E.01.12 Geri dönüş sensörü tarafından algılanan sıcaklık besleme sıcaklığından daha yüksek -Sensörlerin pozisyonunun ters çevrilmesini kontrol edin. -Besleme sensörünün doğru pozisyonunu kontrol edin. -Kombiye geri dönüş sıcaklığını kontrol edin. -Sensörlerin çalışmasını kontrol edin. E.01.17 Su sirkülasyonu eksikliği -Kurulum basıncını kontrol edin. -Manuel havalandırma döngüsünü etkinleştirin. -Pompanın çalışmasını kontrol edin. -Kombi/tesisat sirkülasyonunu kontrol edin. -Sıcaklık sensörlerinin çalışmasını kontrol edin. -Sıcaklık sensörü bağlantısını kontrol edin. E.01.20 Baca gazı sıcaklığı için maksimum değere ulaşılmış -Baca gazı tarafı ısı eşanjörü tıkalı olabilir. -Eşanjörün temizliğini kontrol edin. E.02.13 Kombi tamamen durması (antifriz fonksiyonu aktif değil) Bağlantı konnektöründe kısa devre. -Bağlı cihazları kontrol edin. -Yapılandırma ayarlarını kontrol edin. E.02.17 Gaz vanası ve kombi kartı arasında kalıcı iletişim eksikliği -Anakart arızası. -Olası elektromanyetik parazitleri kontrol edin. E.02.35 Kritik güvenlik cihazlarının bağlantısı kesilmiş. -Haberleşme hatası. - Otomatik algılama işlevini başlatın. E.02.39 6 dakikalık otomatik doldurmadan sonra minimum basınca ulaşılamadı. Otomatik dolum hatası. -Otomatik doldurmanın çalışıp çalışmadığını kontrol edin. E.02.47 Harici cihaz ile bağlantı başarılı olmamış, Elektrik bağlantı hatası. -Otomatik algılama işlevini başlatın. -Harici cihazların elektrik bağlantılarını kontrol edin. E.04.00 Seviye 5 güvenlik yapılandırma ayarları hatalı -Kombi anakart hatası. E.04.01 Besleme sıcaklık sensörü kısa devrede -Sensör/kart bağlantısını kontrol edin. -Sensörün çalışmasını kontrol edin. E.04.02 Besleme sıcaklık sensörü bağlı değil -Sensör/kart bağlantısını kontrol edin. -Sensörün çalışmasını kontrol edin. E.04.03 Besleme maksimum sıcaklık aşımı -Kombi/tesisat sirkülasyonunu kontrol edin. -Manuel havalandırma döngüsünü etkinleştirin. -Sensörlerin çalışmasını kontrol edin. E.04.08 Maksimum güvenlik sıcaklığı değerine ulaşılmış -Kurulumdaki basıncı kontrol edin. -Manuel hava giderme işlevini açın. -Pompanın çalışırlığını kontrol edin. -Kombi/tesisat sirkülasyonunu kontrol edin. -Emniyet termostatı bağlantısını kontrol edin. -Emniyet termostatının doğru çalıştığını kontrol edin. E.04.10 Brülör ateşlemesi 4 deneme sonrası başarısız -Gaz besleme basıncını kontrol edin. -Gaz vanasının elektrik bağlantısını kontrol edin. -Gaz vanası ayarlarını kontrol edin. -Gaz vanasının çalışmasını kontrol edin. -Elektrot elektrik bağlantılarını kontrol edin. -Elektrot durumunu kontrol edin. -Fanın çalışmasını kontrol edin. -Baca gazı çıkışının durumunu kontrol edin. E.04.12 Parazit alevi tespiti nedeniyle ateşleme başarısız -Toprak devresini kontrol edin. -Elektrik besleme gerilimini kontrol edin. E.04.13 Fan motoru arızası -Fan ile kart bağlantısını kontrol edin. E.04.17 Gaz vanası kumdan devresi arızası -Anakartı hatası. E.04.18 Akış sıcaklığı minimum sıcaklıktan düşük, Sensör bağlantı problemi. -Sensör/pcb bağlantısını kontrol edin. -Sensörün çalışmasını kontrol edin. E.04.23 Gaz kontrol vanasının iç blokajı -Kombi elektrik bağlantısını çıkarıp tekrar takın. E.04.254 Gaz vanası kontrol devresi hatası -Gaz vanası kablo bağlantısını kontrol edin. -Gaz vanasını veya kartı değiştirin. A.00.34 Dış sıcaklık sensörü bekleniyor ancak algılanmadı. -Dış mekan sensörünü yanlış bağlanmış. A.02.06 Isıtma devresi düşük basınç -Kurulum basıncını kontrol edin. -Genleşme tankı basıncını kontrol edin. -Kombi/tesisat sızıntılarını kontrol edin. A.02.36 Fonksiyonel cihazın bağlantısı kesildi. Otomatik algılama işlevini başlatın. Bağlı cihazların bağlantısını kontrol edin. A.02.37 Pasif fonksiyonel cihazın bağlantısı kesildi. Otomatik algılama işlevini başlatın. Bağlı cihazların bağlantısını kontrol edin. A.02.45 Bağlantı hatası Otomatik algılama işlevini başlatın. A.02.46 Cihaz önceliği hatası Otomatik algılama işlevini başlatın. A.02.48 Ünite işlevi yapılandırma hatası Otomatik algılama işlevini başlatın. Bağlı cihazların bağlantısını kontrol edin. A.02.49 Başarısız döngü başlatma Otomatik algılama işlevini başlatın. Bağlı cihazların bağlantısını kontrol edin. A.02.54 “Opentherm Bus” güç kaynağı hatası Bağlı cihazları kontrol edin. A.02.55 Yanlış veya eksik seri numarası A.02.76 Ayarların tamamen özelleştirilmesi için ayrılmış dahili bellek. Başka değişiklik yapılamaz.",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:14Z"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "marka": "Şofbenler",
+  "model": "Ariston Next Sft 14",
+  "slug": "ariston-next-sft-14",
+  "ariza_kodu_sayisi": 7,
+  "ariza_kodlari": [
+    {
+      "kod": "A1",
+      "aciklama": "Ateşleme Arızası"
+    },
+    {
+      "kod": "A2",
+      "aciklama": "Aşırı Isınma"
+    },
+    {
+      "kod": "A3",
+      "aciklama": "Fan Prosestad Arızası"
+    },
+    {
+      "kod": "A4",
+      "aciklama": "Besleme voltajı dengesizliği, iyonizasyon hatası, kart arızası veya gaz valfi arızası nedeniyle şofben A4 hatası verebilir"
+    },
+    {
+      "kod": "A5",
+      "aciklama": "Fan Devir Arızası"
+    },
+    {
+      "kod": "A6",
+      "aciklama": "Sıcak Su NTC Arızası"
+    },
+    {
+      "kod": "A7",
+      "aciklama": "Soğuk Su NTC Arızası"
+    }
+  ],
+  "ham_icerik": "Ariston Şofben A1 Hatası : Ateşleme Arızası Ariston Şofben A2 Hatası : Aşırı Isınma Ariston Şofben A3 Hatası : Fan Prosestad Arızası Ariston Şofben A4 Hatası : Üretici Tarafından Böyle Bir Arıza Tanımlanmamış! Ancak besleme voltajı dengesizliği, iyonizasyon hatası, kart arızası veya gaz valfi arızası nedeniyle şofben A4 hatası verebilir. Ariston Şofben A5 Hatası : Fan Devir Arızası Ariston Şofben A6 Hatası : Sıcak Su NTC Arızası Ariston Şofben A7 Hatası : Soğuk Su NTC Arızası",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:49Z"
+  }
+}

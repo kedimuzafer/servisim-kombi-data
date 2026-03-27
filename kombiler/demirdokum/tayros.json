@@ -1,0 +1,38 @@
+{
+  "marka": "DEMİRDÖKÜM",
+  "model": "Tayros",
+  "slug": "tayros",
+  "ariza_kodu_sayisi": 6,
+  "ariza_kodlari": [
+    {
+      "kod": "30 Ledi Yanıp Sönüyor",
+      "aciklama": "Kalorifer Ntc Sensörü Problemi"
+    },
+    {
+      "kod": "40 Ledi Yanıp Sönüyor",
+      "aciklama": "Kullanım Suyu Sensörü Problemi"
+    },
+    {
+      "kod": "50 Ledi Yanıp Sönüyor",
+      "aciklama": "Düşük Su Basıncı Problemi"
+    },
+    {
+      "kod": "60 Ledi Yanıp Sönüyor",
+      "aciklama": "Hava Akışı Sorunu"
+    },
+    {
+      "kod": "70 Ledi Yanıp Sönüyor",
+      "aciklama": "Aşırı Isınma Problemi"
+    },
+    {
+      "kod": "80 Ledi Yanıp Sönüyor",
+      "aciklama": "Başarısız Ateşleme Sorunu"
+    }
+  ],
+  "ham_icerik": "Tayros 30 Ledi Yanıp Sönüyor : Kalorifer Ntc Sensörü Problemi. Tayros 40 Ledi Yanıp Sönüyor : Kullanım Suyu Sensörü Problemi. Tayros 50 Ledi Yanıp Sönüyor : Düşük Su Basıncı Problemi. Tayros 60 Ledi Yanıp Sönüyor : Hava Akışı Sorunu. Tayros 70 Ledi Yanıp Sönüyor : Aşırı Isınma Problemi. Tayros 80 Ledi Yanıp Sönüyor : Başarısız Ateşleme Sorunu.",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:29Z"
+  }
+}

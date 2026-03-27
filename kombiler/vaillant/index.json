@@ -1,0 +1,56 @@
+{
+  "marka": "VAILLANT",
+  "slug": "vaillant",
+  "modeller": [
+    {
+      "model": "EcoFIT Start",
+      "slug": "ecofit-start",
+      "ariza_kodu_sayisi": 7
+    },
+    {
+      "model": "EcoTEC",
+      "slug": "ecotec",
+      "ariza_kodu_sayisi": 22
+    },
+    {
+      "model": "ecoTEC INTRO",
+      "slug": "ecotec-intro",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "atmoTEC",
+      "slug": "atmotec",
+      "ariza_kodu_sayisi": 27
+    },
+    {
+      "model": "Vck",
+      "slug": "vck",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "turboTEC",
+      "slug": "turbotec",
+      "ariza_kodu_sayisi": 27
+    },
+    {
+      "model": "TurboTEC Plus, Pro",
+      "slug": "turbotec-plus-pro",
+      "ariza_kodu_sayisi": 26
+    },
+    {
+      "model": "Vuw Pro",
+      "slug": "vuw-pro",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "Vuw Plus",
+      "slug": "vuw-plus",
+      "ariza_kodu_sayisi": 16
+    },
+    {
+      "model": "ecoTEC PRO",
+      "slug": "ecotec-pro",
+      "ariza_kodu_sayisi": 33
+    }
+  ]
+}

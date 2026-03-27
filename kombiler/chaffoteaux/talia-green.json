@@ -1,0 +1,26 @@
+{
+  "marka": "CHAFFOTEAUX",
+  "model": "Talia Green",
+  "slug": "talia-green",
+  "ariza_kodu_sayisi": 3,
+  "ariza_kodlari": [
+    {
+      "kod": "Aşırı ısınma hatası",
+      "aciklama": "Aşırı ısınma hatası, reset ışığı yanar. Tesisat ve petek vanalarını kontrol ederek, kapalı olan vanaları açın. Daha sonra kombiyi resetleyin. Resetleme sonrasında arıza durumunda düzelme olmuyor ise; Limit termostat, kalorifer filtresi, sirkülasyon pompası, sensörler ve elektronik kart arızalanmış olabilir."
+    },
+    {
+      "kod": "Hava basınç prosestetı hatası",
+      "aciklama": "Hava basınç prosestatı hatası, Anakart, hava basınç prosestatı veya fan arızalanmış olabilir. Fan kirli olabilir."
+    },
+    {
+      "kod": "103 veya 104",
+      "aciklama": "Chaffoteaux kombi sirkülasyon arızası veya düşük su basıncı. Basınç göstergesi 1 barın altındaysa, su doldurma musluğu yardımıyla basıncı 1,5 bara kadar yükseltiniz. Su basıncı 1,5 barda olmasına rağmen arıza durumunda düzelme olmaz ise. Kombinin su basınç sondası, Manometre, sirkilasyon pompası, dönüş suyu sensörü, kalorifer filtresi ve sistem havası kontrol edilmelidir."
+    }
+  ],
+  "ham_icerik": "Chaffoteaux Talia Green 101 arıza kodu :Aşırı ısınma hatası, reset ışığı yanar. Tesisat ve petek vanalarını kontrol ederek, kapalı olan vanaları açın. Daha sonra kombiyi resetleyin. Resetleme sonrasında arıza durumunda düzelme olmuyor ise; Limit termostat, kalorifer filtresi, sirkülasyon pompası, sensörler ve elektronik kart arızalanmış olabilir. Chaffoteaux Talia Green 102 arıza kodu :Hava basınç prosestetı hatası, Anakart, hava basınç prosestatı veya fan arızalanmış olabilir. Fan kirli olabilir. Chaffoteaux Talia Green 103 veya 104 arıza kodu :Chaffoteaux kombi sirkülasyon arızası veya düşük su basıncı. Basınç göstergesi 1 barın altındaysa, su doldurma musluğu yardımıyla basıncı 1,5 bara kadar yükseltiniz. Su basıncı 1,5 barda olmasına rağmen arıza durumunda düzelme olmaz ise. Kombinin su basınç sondası, Manometre, sirkilasyon pompası, dönüş suyu sensörü, kalorifer filtresi ve sistem havası kontrol edilmelidir.",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:21Z"
+  }
+}

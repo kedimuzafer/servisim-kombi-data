@@ -1,0 +1,94 @@
+{
+  "marka": "VIESSMANN",
+  "model": "Vitodens 100",
+  "slug": "vitodens-100",
+  "ariza_kodu_sayisi": 20,
+  "ariza_kodlari": [
+    {
+      "kod": "0b",
+      "aciklama": "Isıtma suyu debisi düşük."
+    },
+    {
+      "kod": "OC",
+      "aciklama": "Şebeke gerilimi düşük."
+    },
+    {
+      "kod": "10 / 18",
+      "aciklama": "Dış hava sıcaklık sensöründe sorun."
+    },
+    {
+      "kod": "30 / 38",
+      "aciklama": "Kombi ısı sensöründe sorun."
+    },
+    {
+      "kod": "50 / 58",
+      "aciklama": "Kullanım suyu sensöründe sorun."
+    },
+    {
+      "kod": "51 / 59",
+      "aciklama": "Kalorifer Gidiş sıcaklık sensöründe sorun."
+    },
+    {
+      "kod": "A9",
+      "aciklama": "A9 Arıza Kodu."
+    },
+    {
+      "kod": "E4",
+      "aciklama": "Besleme gerilim sorunu."
+    },
+    {
+      "kod": "E6",
+      "aciklama": "Düşük su basınç sorunu."
+    },
+    {
+      "kod": "B5 / E5 / F0",
+      "aciklama": "Dahili iç hata olduğunu belirten arıza kodlarıdır."
+    },
+    {
+      "kod": "F2",
+      "aciklama": "Aşırı ısınma sorunu."
+    },
+    {
+      "kod": "F3",
+      "aciklama": "Yanlış Alev."
+    },
+    {
+      "kod": "F4",
+      "aciklama": "Ateşleme Hatası."
+    },
+    {
+      "kod": "F5",
+      "aciklama": "Hava Prosestat Hatası."
+    },
+    {
+      "kod": "F7",
+      "aciklama": "Su basınç sensör arızası."
+    },
+    {
+      "kod": "F8",
+      "aciklama": "Gaz valfi Arızası."
+    },
+    {
+      "kod": "F9",
+      "aciklama": "Fan Arızası."
+    },
+    {
+      "kod": "FA",
+      "aciklama": "Fan motoru sürekli çalışıyor."
+    },
+    {
+      "kod": "Fd",
+      "aciklama": "Elektronik kart sorunu."
+    },
+    {
+      "kod": "FE",
+      "aciklama": "Elektrik devresinde sorun. Kart hatası."
+    }
+  ],
+  "ham_icerik": "Viessmann Vitodens 100 0b Arıza Kodu : Isıtma suyu debisi düşük. Viessmann Vitodens 100 OC Arıza Kodu : Şebeke gerilimi düşük. Viessmann Vitodens 100 10 / 18 Arıza Kodu : Dış hava sıcaklık sensöründe sorun. Viessmann Vitodens 100 30 / 38 Arıza Kodu : Kombi ısı sensöründe sorun. Viessmann Vitodens 100 50 / 58 Arıza Kodu : Kullanım suyu sensöründe sorun. Viessmann Vitodens 100 51 / 59 Arıza Kodu : Kalorifer Gidiş sıcaklık sensöründe sorun. Viessmann Vitodens 100 A9 Arıza Kodu : Viessmann Vitodens 100 E4 Arıza Kodu : Besleme gerilim sorunu Viessmann Vitodens 100 E6 Arıza Kodu : Düşük su basınç sorunu. Viessmann Vitodens 100 B5 / E5 / F0 Arıza Kodu : Dahili iç hata olduğunu belirten arıza kodlarıdır. Viessmann Vitodens 100 F2 Arıza Kodu : Aşırı ısınma sorunu. Viessmann Vitodens 100 F3 Arıza Kodu : Yanlış Alev Viessmann Vitodens 100 F4 Arıza Kodu : Ateşleme Hatası Viessmann Vitodens 100 F5 Arıza Kodu : Hava Prosestat Hatası Viessmann Vitodens 100 F7 Arıza Kodu : Su basınç sensör arızası. Viessmann Vitodens 100 F8 Arıza Kodu : Gaz valfi Arızası Viessmann Vitodens 100 F9 Arıza Kodu : Fan Arızası Viessmann Vitodens 100 FA Arıza Kodu : Fan motoru sürekli çalışıyor. Viessmann Vitodens 100 Fd Arıza Kodu : Elektronik kart sorunu. Viessmann Vitodens 100 FE Arıza Kodu : Elektrik devresinde sorun. Kart hatası",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:33:00Z"
+  }
+}

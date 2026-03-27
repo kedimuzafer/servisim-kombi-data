@@ -1,0 +1,30 @@
+{
+  "marka": "ARISTON",
+  "model": "Alteas One Net",
+  "slug": "alteas-one-net",
+  "ariza_kodu_sayisi": 4,
+  "ariza_kodlari": [
+    {
+      "kod": "E01",
+      "aciklama": "Aşırı Isınma Sorunu"
+    },
+    {
+      "kod": "F31",
+      "aciklama": "Ateşleme Sorunu"
+    },
+    {
+      "kod": "10",
+      "aciklama": "Yetersiz Su Dolaşımı"
+    },
+    {
+      "kod": "A1",
+      "aciklama": "Elektronik Kart Sorunu"
+    }
+  ],
+  "ham_icerik": "Ariston Alteas One Net 101 Arıza Kodu : Aşırı Isınma Sorunu Ariston Alteas One Net 501 Arıza Kodu : Ateşleme Sorunu Ariston Alteas One Net 103/104/105/106/107/108 Arıza Kodu : Yetersiz Su Dolaşımı. Ariston Alteas One Net 305/306/307 Arıza Kodu : Elektronik Kart Sorunu",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:02Z"
+  }
+}

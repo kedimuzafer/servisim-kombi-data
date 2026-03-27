@@ -1,0 +1,61 @@
+{
+  "marka": "BUDERUS",
+  "slug": "buderus",
+  "modeller": [
+    {
+      "model": "FC",
+      "slug": "fc",
+      "ariza_kodu_sayisi": 1
+    },
+    {
+      "model": "Logomax",
+      "slug": "logomax",
+      "ariza_kodu_sayisi": 18
+    },
+    {
+      "model": "Logamax Plus GB012",
+      "slug": "logamax-plus-gb012",
+      "ariza_kodu_sayisi": 9
+    },
+    {
+      "model": "Logomax GB062",
+      "slug": "logomax-gb062",
+      "ariza_kodu_sayisi": 14
+    },
+    {
+      "model": "GB 072",
+      "slug": "gb-072",
+      "ariza_kodu_sayisi": 9
+    },
+    {
+      "model": "GB 122i",
+      "slug": "gb-122i",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "Logamax U042",
+      "slug": "logamax-u042",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "Logomax GB022i",
+      "slug": "logomax-gb022i",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "Heiztechnik",
+      "slug": "heiztechnik",
+      "ariza_kodu_sayisi": 1
+    },
+    {
+      "model": "GB 022",
+      "slug": "gb-022",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "GB 0162",
+      "slug": "gb-0162",
+      "ariza_kodu_sayisi": 0
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "marka": "Şofbenler",
+  "model": "Copa",
+  "slug": "copa",
+  "ariza_kodu_sayisi": 6,
+  "ariza_kodlari": [
+    {
+      "kod": "E1",
+      "aciklama": "Ateşleme Arızası"
+    },
+    {
+      "kod": "E2",
+      "aciklama": "Fan/Prosestat Arızası"
+    },
+    {
+      "kod": "E3",
+      "aciklama": "Aşırı Isınma Arızası"
+    },
+    {
+      "kod": "E4",
+      "aciklama": "NTC Arızası"
+    },
+    {
+      "kod": "E5",
+      "aciklama": "Aşırı Yüksek Su Sıcaklığı"
+    },
+    {
+      "kod": "E6",
+      "aciklama": "İyonizasyon Arızası"
+    }
+  ],
+  "ham_icerik": "Copa Şofben E1 Hatası : Ateşleme Arızası Copa Şofben E2 Hatası : Fan/Prosestat Arızası Copa Şofben E3 Hatası : Aşırı Isınma Arızası Copa Şofben E4 Hatası : NTC Arızası Copa Şofben E5 Hatası : Aşırı Yüksek Su Sıcaklığı Copa Şofben E6 Hatası : İyonizasyon Arızası",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:50Z"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "marka": "E.C.A.",
+  "model": "Novastar",
+  "slug": "novastar",
+  "ariza_kodu_sayisi": 8,
+  "ariza_kodlari": [
+    {
+      "kod": "4 SN. 1 DEFA",
+      "aciklama": "Aşırı Isı Limiti"
+    },
+    {
+      "kod": "2 SN. 1 DEFA",
+      "aciklama": "İyonizasyon"
+    },
+    {
+      "kod": "SN. 1 DEFA",
+      "aciklama": "Yanlış İyonizasyon"
+    },
+    {
+      "kod": "2 SN. 1 DEFA",
+      "aciklama": "Fan Prosestat"
+    },
+    {
+      "kod": "1 SN. 3 YAN SÖN",
+      "aciklama": "Aşırı Isı Limit Reset"
+    },
+    {
+      "kod": "2 YAN SÖN",
+      "aciklama": "Ateşleme Hatası Reset"
+    },
+    {
+      "kod": "1 YAN SÖN",
+      "aciklama": "Yanlış Alev Reset"
+    },
+    {
+      "kod": "90C° YAN SÖN",
+      "aciklama": "Aşırı Isınma"
+    }
+  ],
+  "ham_icerik": "O 4 SN. 1 DEFA AŞIRI ISI LİMİTO 2 SN. 1 DEFA İYONİZASYONO SN. 1 DEFA YANLIŞ İYANİZASYONO SN. 2 DEFA FAN PROSESTATO 2 SN. 1 DEFA AŞIRI ISI LİMİT RESET 1 SN. 3 YAN SÖN 45C° YAN SÖN : AŞIRI ISI LİMİT RESET 1 SN. 2 YAN SÖN 60C° YAN SÖN : ATEŞLEME HATASI RESET 1 SN. 1 YAN SÖN 75C° YAN SÖN : YANLIŞ ALEV RESET 1 SN. 1 YAN SÖN 90C° YAN SÖN : FAN PROSESTAT 90C° YAN SÖN : AŞIRI ISINMA",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T09:30:03Z"
+  }
+}

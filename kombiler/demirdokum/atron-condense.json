@@ -1,0 +1,74 @@
+{
+  "marka": "DEMİRDÖKÜM",
+  "model": "Atron Condense",
+  "slug": "atron-condense",
+  "ariza_kodu_sayisi": 15,
+  "ariza_kodlari": [
+    {
+      "kod": "F01",
+      "aciklama": "Aşırı ısınma problemi."
+    },
+    {
+      "kod": "F02",
+      "aciklama": "Sıcak su NTC sensör arızası."
+    },
+    {
+      "kod": "F03",
+      "aciklama": "Gidiş devresi NTC sensör arızası."
+    },
+    {
+      "kod": "F04",
+      "aciklama": "Gaz yokluğu-ateşleme arızası."
+    },
+    {
+      "kod": "F05",
+      "aciklama": "Prosestat sorunu. Fan arızalı vea aşırı kirli olabilir. Bilezik uygun takılmamış olabilir Prosestat arızalı olabilir Anakart arızalı olabilir"
+    },
+    {
+      "kod": "F06",
+      "aciklama": "Dönüş devresi NTC sensör arızası."
+    },
+    {
+      "kod": "F07",
+      "aciklama": "Gaz vanası sorunu."
+    },
+    {
+      "kod": "F08",
+      "aciklama": "Dönüş devresi sensörü aşırı ısınmış."
+    },
+    {
+      "kod": "F09",
+      "aciklama": "Prosestat sorunu. Prosestat kabloları kısda devre olabilir Prosestat bozuk olabilir"
+    },
+    {
+      "kod": "F10",
+      "aciklama": "Tesisat basıncı ideal değerde değil."
+    },
+    {
+      "kod": "F11",
+      "aciklama": "Isıtma konumunda sıcak su sıcaklığı genliği çok yüksek."
+    },
+    {
+      "kod": "F12",
+      "aciklama": "Şebeke gerilimi çok düşük."
+    },
+    {
+      "kod": "F13",
+      "aciklama": "NTC sensörler bağlı değil veya doğru bağlanmamış."
+    },
+    {
+      "kod": "F14",
+      "aciklama": "Ateşleme bloke oluyor. Baca sisteminde sorun olabilir Yoğuşma tıkalı olabilir İyon Elektrodu kirli veya hasarlı olabilir Gaz valfi arızalı olabilir Anakart Arızalı olabilir"
+    },
+    {
+      "kod": "F15",
+      "aciklama": "Alev devre dışı, ateşleme bloke oluyor."
+    }
+  ],
+  "ham_icerik": "F01 Arızası Aşırı ısınma problemi. F02 Arızası Sıcak su NTC sensör arızası. F03 Arızası Gidiş devresi NTC sensör arızası. F04 Arızası Gaz yokluğu-ateşleme arızası. F05 Arızası Prosestat sorunu. Fan arızalı vea aşırı kirli olabilir. Bilezik uygun takılmamış olabilir Prosestat arızalı olabilir Anakart arızalı olabilir F06 Arızası Dönüş devresi NTC sensör arızası. F07 Arızası Gaz vanası sorunu. F08 Arızası Dönüş devresi sensörü aşırı ısınmış. F09 Arızası Prosestat sorunu. Prosestat kabloları kısda devre olabilir Prosestat bozuk olabilir F10 Arızası Tesisat basıncı ideal değerde değil. F11 Arızası Isıtma konumunda sıcak su sıcaklığı genliği çok yüksek. F12 Arızası Şebeke gerilimi çok düşük. F13 Arızası NTC sensörler bağlı değil veya doğru bağlanmamış. F14 Arızası Ateşleme bloke oluyor. Baca sisteminde sorun olabilir Yoğuşma tıkalı olabilir İyon Elektrodu kirli veya hasarlı olabilir Gaz valfi arızalı olabilir Anakart Arızalı olabilir F15 Arızası Alev devre dışı, ateşleme bloke oluyor.",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:32Z"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "marka": "BAYMAK",
+  "model": "BAXI Nuvola 240",
+  "slug": "baxi-nuvola-240",
+  "ariza_kodu_sayisi": 6,
+  "ariza_kodlari": [
+    {
+      "kod": "30 Derece Yanıp Sönüyor",
+      "aciklama": "Başarısız Ateşleme"
+    },
+    {
+      "kod": "40 Derece Yanıp Sönüyor",
+      "aciklama": "Aşırı Isınma"
+    },
+    {
+      "kod": "50 Derece Yanıp Sönüyor",
+      "aciklama": "Baca Sistem Arızası"
+    },
+    {
+      "kod": "60 Derece Yanıp Sönüyor",
+      "aciklama": "Yetersiz Su Basıncı veya Pompa Arızası"
+    },
+    {
+      "kod": "70 Derece Yanıp Sönüyor",
+      "aciklama": "Sıcak Su NTC hatası"
+    },
+    {
+      "kod": "80 Derece Yanıp Sönüyor",
+      "aciklama": "Kalorifer NTC Hatası"
+    }
+  ],
+  "ham_icerik": "30 Derece Yanıp Sönüyor : Başarısız Ateşleme 40 Derece Yanıp Sönüyor : Aşırı Isınma 50 Derece Yanıp Sönüyor : Baca Sistem Arızası 60 Derece Yanıp Sönüyor : Yetersiz Su Basıncı veya Pompa Arızası 70 Derece Yanıp Sönüyor : Sıcak Su NTC hatası 80 Derece Yanıp Sönüyor : Kalorifer NTC Hatası",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:06Z"
+  }
+}

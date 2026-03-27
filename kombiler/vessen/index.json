@@ -1,0 +1,16 @@
+{
+  "marka": "VESSEN",
+  "slug": "vessen",
+  "modeller": [
+    {
+      "model": "Vx",
+      "slug": "vx",
+      "ariza_kodu_sayisi": 7
+    },
+    {
+      "model": "Condense",
+      "slug": "condense",
+      "ariza_kodu_sayisi": 13
+    }
+  ]
+}

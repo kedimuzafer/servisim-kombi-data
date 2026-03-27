@@ -1,0 +1,26 @@
+{
+  "marka": "PROTHERM",
+  "model": "Jaguar Condens",
+  "slug": "jaguar-condens",
+  "ariza_kodu_sayisi": 3,
+  "ariza_kodlari": [
+    {
+      "kod": "F04",
+      "aciklama": "Alev hatası veya iyon arızasıdır"
+    },
+    {
+      "kod": "F05",
+      "aciklama": "Atık Gaz Sorunu"
+    },
+    {
+      "kod": "F10",
+      "aciklama": "Düşük Su Basıncı"
+    }
+  ],
+  "ham_icerik": "Protherm Jaguar Condens F04 Arızası : Alev hatası veya iyon arızasıdır Protherm Jaguar Condens F05 Arızası : Atık Gaz Sorunu Protherm Jaguar Condens F10 Arızası : Düşük Su Basıncı",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:45Z"
+  }
+}

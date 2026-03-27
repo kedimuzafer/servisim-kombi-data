@@ -1,0 +1,46 @@
+{
+  "marka": "BAYKAN",
+  "model": "Yıldız",
+  "slug": "yildiz",
+  "ariza_kodu_sayisi": 8,
+  "ariza_kodlari": [
+    {
+      "kod": "30°C",
+      "aciklama": "Kalorifer NTC Sorunu"
+    },
+    {
+      "kod": "40°C",
+      "aciklama": "Kullanım suyu sensör arızası"
+    },
+    {
+      "kod": "30+40°C",
+      "aciklama": "Gaz Valfi Arızası"
+    },
+    {
+      "kod": "50°C",
+      "aciklama": "Düşük Su Basıncı"
+    },
+    {
+      "kod": "60°C",
+      "aciklama": "Hava akış sorunu"
+    },
+    {
+      "kod": "70°C",
+      "aciklama": "Aşırı Isınma"
+    },
+    {
+      "kod": "60+80°C",
+      "aciklama": "Pompa arızası"
+    },
+    {
+      "kod": "80°C",
+      "aciklama": "Alev hatası veya iyon arızasıdır"
+    }
+  ],
+  "ham_icerik": "Baykan Yıldız 30°C Arızası : Kalorifer NTC Sorunu Baykan Yıldız 40°C Arızası : Kullanım suyu sensör arızası. Baykan Yıldız 30+40°C Arızası : Gaz Valfi Arızası Baykan Yıldız 50°C Arızası : Düşük Su Basıncı Baykan Yıldız 60°C Arızası : Hava akış sorunu. Baykan Yıldız 70°C Arızası : Aşırı Isınma Baykan Yıldız 60+80°C Arızası : Pompa arızası. Baykan Yıldız 70°C Arızası : Aşırı Isınma Baykan Yıldız 80°C Arızası : Alev hatası veya iyon arızasıdır",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:06Z"
+  }
+}

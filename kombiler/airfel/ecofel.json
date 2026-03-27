@@ -1,0 +1,74 @@
+{
+  "marka": "AIRFEL",
+  "model": "Ecofel",
+  "slug": "ecofel",
+  "ariza_kodu_sayisi": 15,
+  "ariza_kodlari": [
+    {
+      "kod": "Yeşil led hızlı yanıp sönüyor, 2. kırmızı led yanıyor",
+      "aciklama": "Düşük Su Basıncı"
+    },
+    {
+      "kod": "2. kırmızı led yanıyor",
+      "aciklama": "Alev Yok"
+    },
+    {
+      "kod": "1.yeşil led ve 2.kırmızı led yanıyor",
+      "aciklama": "Emniyet termostadı kapaması"
+    },
+    {
+      "kod": "2.kırmızı led ve 3.yeşil led yanıyor",
+      "aciklama": "Baca Sistemi Hatası"
+    },
+    {
+      "kod": "2.kırmızı led ve 3.yeşil led hızlı yanıp sönüyor",
+      "aciklama": "Kalorifer NTC arızası"
+    },
+    {
+      "kod": "1.yeşil led ve 2.kırmızı led hızlı yanıp sönüyor",
+      "aciklama": "Sıcak su NTC arızası"
+    },
+    {
+      "kod": "1.yeşil led ve 3.yeşil led hızlı yanıp sönüyor",
+      "aciklama": "Yanlış iyonizasyon sorunu"
+    },
+    {
+      "kod": "3 led de yanıyor",
+      "aciklama": "Pompa blokajı"
+    },
+    {
+      "kod": "3.yeşil led hızlı yanıp sönüyor",
+      "aciklama": "Kalorifer sistemi talebi"
+    },
+    {
+      "kod": "1.yeşil led hızlı yanıp sönüyor",
+      "aciklama": "Kullanım suyu talebi"
+    },
+    {
+      "kod": "1.yeşil led yanıp sönüyor",
+      "aciklama": "Arıza değil"
+    },
+    {
+      "kod": "1.yeşil led ve 3.yeşil led yanıyor",
+      "aciklama": "Arıza değil"
+    },
+    {
+      "kod": "3.yeşil led yanıyor",
+      "aciklama": "Arıza değilNormal çalışma durumudur. Kombinin kış konumunda olup sıcak su musluğunun kapalı olduğunu yani sıcak suyun kullanılmadığını belirtir."
+    },
+    {
+      "kod": "1.yeşil led yanıyor",
+      "aciklama": "Arıza değilNormal çalışma durumudur. Kombinin yaz konumunda yani sadece sıcak su konumunda olup musluğun açık vaziyette olduğunu ve sıcak su beklentisine yanıt alındığını belirtir."
+    },
+    {
+      "kod": "3 led de yanmıyor",
+      "aciklama": "Arıza değilNormal çalışma durumudur. 3 ledin de yanmıyor olması kombinin yaz konumunda olup sıcak su talebinin olmadığını yani sıcak su musluğunun açık durumda olmadığını belirtir."
+    }
+  ],
+  "ham_icerik": "1. Yeşil led hızlı yanıp sönüyor, 2. kırmızı led yanıyor : Düşük Su Basıncı Sadece 2. kırmızı led yanıyor : Alev Yok 1.yeşil led ve 2.kırmızı led yanıyor : Emniyet termostadı kapaması. 2.kırmızı led ve 3.yeşil led yanıyor : Baca Sistemi Hatası 2.kırmızı led ve 3.yeşil led hızlı yanıp sönüyor : Kalorifer NTC arızası. 1.yeşil led ve 2.kırmızı led hızlı yanıp sönüyor : Sıcak su NTC arızası. 1.yeşil led ve 3.yeşil led hızlı yanıp sönüyor : Yanlış iyonizasyon sorunu. 3 led de yanıyor : Pompa blokajı 3.yeşil led hızlı yanıp sönüyor : Kalorifer sistemi talebi. 1.yeşil led hızlı yanıp sönüyor : Kullanım suyu talebi. 1.yeşil led yanıp sönüyor : Arıza değil 1.yeşil led ve 3.yeşil led yanıyor : Arıza değil 3.yeşil led yanıyor : Arıza değilNormal çalışma durumudur. Kombinin kış konumunda olup sıcak su musluğunun kapalı olduğunu yani sıcak suyun kullanılmadığını belirtir. 1.yeşil led yanıyor : Arıza değilNormal çalışma durumudur. Kombinin yaz konumunda yani sadece sıcak su konumunda olup musluğun açık vaziyette olduğunu ve sıcak su beklentisine yanıt alındığını belirtir. 3 led de yanmıyor : Arıza değilNormal çalışma durumudur. 3 ledin de yanmıyor olması kombinin yaz konumunda olup sıcak su talebinin olmadığını yani sıcak su musluğunun açık durumda olmadığını belirtir.",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:31:54Z"
+  }
+}

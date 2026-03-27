@@ -1,0 +1,74 @@
+{
+  "marka": "TERMODİNAMİK",
+  "model": "Bluetech",
+  "slug": "bluetech",
+  "ariza_kodu_sayisi": 15,
+  "ariza_kodlari": [
+    {
+      "kod": "E0",
+      "aciklama": "Giriş suyu NTC hatası"
+    },
+    {
+      "kod": "E1",
+      "aciklama": "Düşük su basıncı"
+    },
+    {
+      "kod": "E2",
+      "aciklama": "Ateşleme veya alev kaybı hatası"
+    },
+    {
+      "kod": "E3",
+      "aciklama": "Kalorifer suyu NTC hatası"
+    },
+    {
+      "kod": "E4",
+      "aciklama": "Kullanım suyu NTC hatası"
+    },
+    {
+      "kod": "E6",
+      "aciklama": "Atık gaz hatası"
+    },
+    {
+      "kod": "E7",
+      "aciklama": "Aşırı ısınma"
+    },
+    {
+      "kod": "E1",
+      "aciklama": "Ateşleme Hatası"
+    },
+    {
+      "kod": "E2",
+      "aciklama": "Aşırı Isınma Hatası"
+    },
+    {
+      "kod": "E3",
+      "aciklama": "Fan veya Prosestat Hatası"
+    },
+    {
+      "kod": "E4",
+      "aciklama": "Düşük Su Basıncı"
+    },
+    {
+      "kod": "E6",
+      "aciklama": "Sıcak Su Sensör Hatası"
+    },
+    {
+      "kod": "E7",
+      "aciklama": "Kalorifer Sensör Hatası"
+    },
+    {
+      "kod": "E9",
+      "aciklama": "Don Korması Aktif"
+    },
+    {
+      "kod": "E10",
+      "aciklama": "Eşanjör Bakım Zamanı"
+    }
+  ],
+  "ham_icerik": "GENİS EKRANLI MODEL E0 Arızası : Giriş suyu NTC hatası E1 Arızası : Düşük su basıncı E2 Arızası : Ateşleme veya alev kaybı hatası E3 Arızası : Kalorifer suyu NTC hatası E4 Arızası : Kullanım suyu NTC hatası E6 Arızası : Atık gaz hatası E7 Arızası : Aşırı ısınma NORMAL EKRANLI MODEL E1 Arızası : Ateşleme Hatası E2 Arızası : Aşırı Isınma Hatası E3 Arızası : Fan veya Prosestat Hatası E4 Arızası : DüşükSu Basıncı E6 Arızası : Sıcak Su Sensör Hatası E7 Arızası : Kalorifer Sensör Hatası E9 Arızası : Don Korması Aktif E10 Arızası : Eşanjör Bakım Zamanı",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:53Z"
+  }
+}

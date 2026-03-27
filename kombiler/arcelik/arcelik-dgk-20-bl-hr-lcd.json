@@ -1,0 +1,54 @@
+{
+  "marka": "ARÇELİK",
+  "model": "Arçelik DGK 20 Bl – HR LCD",
+  "slug": "arcelik-dgk-20-bl-hr-lcd",
+  "ariza_kodu_sayisi": 10,
+  "ariza_kodlari": [
+    {
+      "kod": "E01",
+      "aciklama": "Başarısız ateşleme / gaz besleme hatası"
+    },
+    {
+      "kod": "E02",
+      "aciklama": "Aşırı ısınma emniyet termostatı hatası"
+    },
+    {
+      "kod": "E03",
+      "aciklama": "Hava basınç anahtarı arızası"
+    },
+    {
+      "kod": "E04",
+      "aciklama": "Alev kaybı nedeniyle emniyet hatası"
+    },
+    {
+      "kod": "E05",
+      "aciklama": "Kalorifer NTC sensör arızası"
+    },
+    {
+      "kod": "E06",
+      "aciklama": "Kullanım suyu NTC sensör arızası"
+    },
+    {
+      "kod": "E10",
+      "aciklama": "Düşük basınç arızası"
+    },
+    {
+      "kod": "E25 / E26",
+      "aciklama": "Muhtemel pompa blokaj arızası"
+    },
+    {
+      "kod": "E35",
+      "aciklama": "Alev oluşum arızası"
+    },
+    {
+      "kod": "E96",
+      "aciklama": "Düşük voltaj hatası"
+    }
+  ],
+  "ham_icerik": "E01 Hata Kodu : Başarısız ateşleme / gaz besleme hatası E02 Hata Kodu : Aşırı ısınma emniyet termostatı hatası E03 Hata Kodu : Hava basınç anahtarı arızası E04 Hata Kodu : Alev kaybı nedeniyle emniyet hatası E05 Hata Kodu : Kalorifer NTC sensör arızası E06 Hata Kodu : Kullanım suyu NTC sensör arızası E10 Hata Kodu : Düşük basınç arızası E25 / E26 Hata Kodu : Muhtemel pompa blokaj arızası E35 Hata Kodu : Alev oluşum arızası E96 Hata Kodu : Düşük voltaj hatası",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:01Z"
+  }
+}

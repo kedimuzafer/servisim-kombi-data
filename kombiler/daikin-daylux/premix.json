@@ -1,0 +1,222 @@
+{
+  "marka": "DAIKIN - DAYLUX",
+  "model": "Premix",
+  "slug": "premix",
+  "ariza_kodu_sayisi": 52,
+  "ariza_kodlari": [
+    {
+      "kod": "10-64",
+      "aciklama": "Gaz valfi devresi hatası"
+    },
+    {
+      "kod": "10-65",
+      "aciklama": "Gaz valfi akımı hatası"
+    },
+    {
+      "kod": "11-64",
+      "aciklama": "Alev oluşmaması"
+    },
+    {
+      "kod": "11-65",
+      "aciklama": "Alev stabilizasyonu hatası"
+    },
+    {
+      "kod": "11-66",
+      "aciklama": "Güvenlik süresinde alev kaybı"
+    },
+    {
+      "kod": "11-67",
+      "aciklama": "Kazan devredeyken alev kaybı"
+    },
+    {
+      "kod": "12-64",
+      "aciklama": "İyon kontrol sapması çok yüksek"
+    },
+    {
+      "kod": "12-65",
+      "aciklama": "SCOT sistem aktüatör hatası"
+    },
+    {
+      "kod": "12-66",
+      "aciklama": "İyon baz değerinin alt değeri aşması"
+    },
+    {
+      "kod": "12-67",
+      "aciklama": "İyon baz değerinin üst değeri aşması"
+    },
+    {
+      "kod": "12-68",
+      "aciklama": "İyon baz değerinin, bir önceki değere göre, fazla değişkenlik göstermesi"
+    },
+    {
+      "kod": "12-70",
+      "aciklama": "Ofset adaptasyonu uygulanamama hatası"
+    },
+    {
+      "kod": "13-64",
+      "aciklama": "Fan hızı hatası"
+    },
+    {
+      "kod": "13-65",
+      "aciklama": "Fan hızı hatası"
+    },
+    {
+      "kod": "16-64",
+      "aciklama": "Yüksek baca gazı sıcaklığı"
+    },
+    {
+      "kod": "1J-64",
+      "aciklama": "Limit termostat hatası"
+    },
+    {
+      "kod": "80-01",
+      "aciklama": "Dönüş sıcaklık sensörü hatası"
+    },
+    {
+      "kod": "81-01",
+      "aciklama": "Gidiş sıcaklık sensörü hatası"
+    },
+    {
+      "kod": "81-65",
+      "aciklama": "Solar sensör hatası"
+    },
+    {
+      "kod": "8A-46",
+      "aciklama": "Donmaya karşı koruma"
+    },
+    {
+      "kod": "8H-65",
+      "aciklama": "Yüksek gidiş-dönüş sıcaklık farkı"
+    },
+    {
+      "kod": "8H-68",
+      "aciklama": "Dönüş suyu sıcaklık sensörü takılma sorunu"
+    },
+    {
+      "kod": "E1-64",
+      "aciklama": "Yanlış alev sinyali"
+    },
+    {
+      "kod": "E1-65",
+      "aciklama": "Dahili SCOT sistem hatası"
+    },
+    {
+      "kod": "E1-66",
+      "aciklama": "Kalibrasyon hatası"
+    },
+    {
+      "kod": "E1-67",
+      "aciklama": "Kalibrasyon yapamama"
+    },
+    {
+      "kod": "E1-68",
+      "aciklama": "İyon baz değeri fabrika değeri dışında yada yanlış kaydedilmiş"
+    },
+    {
+      "kod": "E1-69",
+      "aciklama": "CRC parametre hatası"
+    },
+    {
+      "kod": "E1-70",
+      "aciklama": "CRC parametre hatası"
+    },
+    {
+      "kod": "E1-71",
+      "aciklama": "EK kilitlenme hatası"
+    },
+    {
+      "kod": "E1-73",
+      "aciklama": "Dahili kart hatası"
+    },
+    {
+      "kod": "H9-01",
+      "aciklama": "Dış hava sensörü hatası"
+    },
+    {
+      "kod": "HC-01",
+      "aciklama": "Kullanım sıcak suyu hatası"
+    },
+    {
+      "kod": "HJ-08",
+      "aciklama": "Yüksek sistem basıncı"
+    },
+    {
+      "kod": "HJ-09",
+      "aciklama": "Düşük sistem basıncı"
+    },
+    {
+      "kod": "HJ-10",
+      "aciklama": "Su basıncı sensörü hatası"
+    },
+    {
+      "kod": "6-01",
+      "aciklama": "Yüksek gidiş suyu sıcaklığı"
+    },
+    {
+      "kod": "J6-20",
+      "aciklama": "Yüksek dönüş suyu sıcaklığı"
+    },
+    {
+      "kod": "JJ-64",
+      "aciklama": "Baca gazı sıcaklık sensörü hatası"
+    },
+    {
+      "kod": "U2-01",
+      "aciklama": "Düşük besleme voltajı hatası"
+    },
+    {
+      "kod": "U2-01",
+      "aciklama": "Yüksek besleme voltajı hatası"
+    },
+    {
+      "kod": "U4-65",
+      "aciklama": "Opentherm bağlantı hatası"
+    },
+    {
+      "kod": "U4-66",
+      "aciklama": "CAN-Bus iletişimi zaman aşımı"
+    },
+    {
+      "kod": "U4-67",
+      "aciklama": "Reset denetimi"
+    },
+    {
+      "kod": "UA-64",
+      "aciklama": "BCC güncellemesi sırasında kapanma"
+    },
+    {
+      "kod": "UA-65",
+      "aciklama": "BCC güncellemesi gerekiyor"
+    },
+    {
+      "kod": "UA-66",
+      "aciklama": "Dahili EEPROM – BCC-ID uyuşmazlığı"
+    },
+    {
+      "kod": "UA-67",
+      "aciklama": "BCC yerine takılı değil"
+    },
+    {
+      "kod": "UA-68",
+      "aciklama": "Uyumsuz BCC hatası"
+    },
+    {
+      "kod": "UA-69",
+      "aciklama": "Uyumsuz BCC versiyonu hatası"
+    },
+    {
+      "kod": "UA-70",
+      "aciklama": "BCC güncelleme hatası"
+    },
+    {
+      "kod": "UH-08",
+      "aciklama": "Tarih ve zaman ayarlanmadı"
+    }
+  ],
+  "ham_icerik": "10-64 Gaz valfi devresi hatası 10-65 Gaz valfi akımı hatası 11-64 Alev oluşmaması 11-65 Alev stabilizasyonu hatası 11-66 Güvenlik süresinde alev kaybı 11-67 Kazan devredeyken alev kaybı 12-64 İyon kontrol sapması çok yüksek 12-65 SCOT sistem aktüatör hatası 12-66 İyon baz değerinin alt değeri aşması 12-67 İyon baz değerinin üst değeri aşması 12-68 İyon baz değerinin, bir önceki değere göre, fazla değişkenlik göstermesi 12-70 Ofset adaptasyonu uygulanamama hatas 13-64 Fan hızı hatası 13-65 Fan hızı hatas 16-64 Yüksek baca gazı sıcaklığı 1J-64 Limit termostat hatası 80-01 Dönüş sıcaklık sensörü hatası 81-01 Gidiş sıcaklık sensörü hatası 81-65 Solar sensör hatası 8A-46 Donmaya karşı koruma 8H-65 Yüksek gidiş-dönüş sıcaklık farkı 8H-68 Arızası Dönüş suyu sıcaklık sensörü takılma sorunu. E1-64 Yanlış alev sinyali E1-65 Dahili SCOT sistem hatası E1-66 Kalibrasyon hatası E1-67 Kalibrasyon yapamama E1-68 İyon baz değeri fabrika değeri dışında yada yanlış kaydedilmiş E1-69 CRC parametre hatası E1-70 CRC parametre hatası E1-71 EK kilitlenme hatası E1-73 Dahili kart hatası H9-01 Dış hava sensörü hatası HC-01 Kullanım sıcak suyu hatası HJ-08 Yüksek sistem basıncı HJ-09 Düşük sistem basıncı HJ-10 Su basıncı sensörü hatası 6-01 Yüksek gidiş suyu sıcaklığı J6-20 Yüksek dönüş suyu sıcaklığı JJ-64 Baca gazı sıcaklık sensörü hatası U2-01 Düşük besleme voltajı hatası U2-01 Yüksek besleme voltajı hatası U4-65 Opentherm bağlantı hatası U4-66 CAN-Bus iletişimi zaman aşımı U4-67 Reset denetimi UA-64 BCC güncellemesi sırasında kapanma UA-65 BCC güncellemesi gerekiyor UA-66 Dahili EEPROM – BCC-ID uyuşmazlığı UA-67 BCC yerine takılı deği UA-68 Uyumsuz BCC hatası UA-69 Uyumsuz BCC versiyonu hatası UA-70 BCC güncelleme hatası UH-08 Tarih ve zaman ayarlanmadı",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:25Z"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "marka": "TERMOTEKNİK",
+  "model": "Termostel",
+  "slug": "termostel",
+  "ariza_kodu_sayisi": 9,
+  "ariza_kodlari": [
+    {
+      "kod": "F0",
+      "aciklama": "Düşük Su Basıncı"
+    },
+    {
+      "kod": "F1",
+      "aciklama": "Aşırı ısınma sorunu"
+    },
+    {
+      "kod": "F2",
+      "aciklama": "Kullanım suyu sensör arızası"
+    },
+    {
+      "kod": "F3",
+      "aciklama": "Kalorifer gidiş-dönüş suyu sensör arızası"
+    },
+    {
+      "kod": "F4",
+      "aciklama": "Ateşleme İyonizasyon Arızası"
+    },
+    {
+      "kod": "F5",
+      "aciklama": "Baca sıcaklık sensörü kısa devre ya da açık devre sorunu"
+    },
+    {
+      "kod": "F8",
+      "aciklama": "Fan hız aralığı dışına çıkmış"
+    },
+    {
+      "kod": "F6",
+      "aciklama": "Dış hava sensörü kısa devre ya da açık devre sorunu"
+    },
+    {
+      "kod": "F9",
+      "aciklama": "Parametreler programlanmış"
+    }
+  ],
+  "ham_icerik": "Kombi FF Arıza Kodu : Donanım/topraklama/işlemci sorunu F0 Arıza Kodu : Düşük Su Basıncı F1 Arıza Kodu : Aşırı ısınma sorunu F2 Arıza Kodu : Kullanım suyu sensör arızası F3 Arıza Kodu : Kalorifer gidiş-dönüş suyu sensör arızası F4 Arıza Kodu : Ateşleme İyonizasyon Arızası F5 Arıza Kodu : Baca sıcaklık sensörü kısa devre ya da açık devre sorunu F8 Arıza Kodu : Fan hız aralığı dışına çıkmış F6 Arıza Kodu : Dış hava sensörü kısa devre ya da açık devre sorunu F9 Arıza Kodu : Parametreler programlanmış",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:54Z"
+  }
+}

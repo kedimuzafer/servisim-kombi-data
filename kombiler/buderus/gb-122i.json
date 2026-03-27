@@ -1,0 +1,362 @@
+{
+  "marka": "BUDERUS",
+  "model": "GB 122i",
+  "slug": "gb-122i",
+  "ariza_kodu_sayisi": 87,
+  "ariza_kodlari": [
+    {
+      "kod": "200",
+      "aciklama": "Cihaz ısıtma modunda."
+    },
+    {
+      "kod": "201",
+      "aciklama": "Cihaz kullanım suyu işletmesinde."
+    },
+    {
+      "kod": "202",
+      "aciklama": "Cihaz çalışma optimizasyonu programında çalışıyor: Brülörün tekrar devreye girmesi için zaman aralığına henüz ulaşılmadı."
+    },
+    {
+      "kod": "203",
+      "aciklama": "Cihaz işletmeye hazır durumda, bir ısı ihtiyacı yok."
+    },
+    {
+      "kod": "204",
+      "aciklama": "Güncel gidiş suyu sıcaklığı, gidiş suyu ayarsıcaklığından daha yüksek. Brülör devre dışı bırakıldı."
+    },
+    {
+      "kod": "207",
+      "aciklama": "Sistem basıncı çok düşük"
+    },
+    {
+      "kod": "208",
+      "aciklama": "Cihaz, bacacı çalışma modundadır. Bacacı çalışma modu 30 dakika sonra otomatik olarak devre dışı bırakılır."
+    },
+    {
+      "kod": "212",
+      "aciklama": "Emniyet veya kazan akış sensöründe sıkcaklık artışı çok hızlı"
+    },
+    {
+      "kod": "214",
+      "aciklama": "Fan, emniyet süresi içerisinde kapatılıyor."
+    },
+    {
+      "kod": "215",
+      "aciklama": "Fan çok hızlı"
+    },
+    {
+      "kod": "224",
+      "aciklama": "Atık gaz sıcaklık sınırlayıcı veya ısı bloğu sıcaklık sınırlayıcı devreye girdi."
+    },
+    {
+      "kod": "227",
+      "aciklama": "Alev algılanmıyor."
+    },
+    {
+      "kod": "228",
+      "aciklama": "Brülör kapalı olmasına rağmen alev sinyali."
+    },
+    {
+      "kod": "259",
+      "aciklama": "Elektronik kart sistem arızası."
+    },
+    {
+      "kod": "262",
+      "aciklama": "Elektronik kart sistem arızası."
+    },
+    {
+      "kod": "263",
+      "aciklama": "Elektronik kart sistem arızası."
+    },
+    {
+      "kod": "264",
+      "aciklama": "Çalışma aşamasında hava iletimi devre dışı kaldı"
+    },
+    {
+      "kod": "265",
+      "aciklama": "Isı ihtiyacı, verilen enerjiden daha az."
+    },
+    {
+      "kod": "268",
+      "aciklama": "Bileşen test modu"
+    },
+    {
+      "kod": "269",
+      "aciklama": "Alev denetimi."
+    },
+    {
+      "kod": "270",
+      "aciklama": "Isıtma cihazı devreye sokuluyor."
+    },
+    {
+      "kod": "273",
+      "aciklama": "Çalışma kesintisi: 24 saat kesintisiz işletim sonrası görsel kontrol."
+    },
+    {
+      "kod": "275",
+      "aciklama": "Test kod anahtarı tespit edildi."
+    },
+    {
+      "kod": "281",
+      "aciklama": "Pompa takılmış veya havada çalışıyor"
+    },
+    {
+      "kod": "305",
+      "aciklama": "Kazan, boyler önceliğine göre geçici olarak devreye giremiyor."
+    },
+    {
+      "kod": "306",
+      "aciklama": "Gaz kesildikten sonra: Alev algılanıyor."
+    },
+    {
+      "kod": "323",
+      "aciklama": "Kumanda cihazı iletişim hatası"
+    },
+    {
+      "kod": "328",
+      "aciklama": "Şebeke geriliminde kısa süreli kesinti."
+    },
+    {
+      "kod": "341",
+      "aciklama": "Isıtma cihazı sıcaklık artışı çok hızlı."
+    },
+    {
+      "kod": "342",
+      "aciklama": "Boyler işletmesindeki sıcaklık artışı çok hızlı"
+    },
+    {
+      "kod": "350",
+      "aciklama": "Gidiş suyu sıcaklık sensöründe kısa devre."
+    },
+    {
+      "kod": "351",
+      "aciklama": "Gidiş suyu sıcaklık sensöründe kesinti."
+    },
+    {
+      "kod": "356",
+      "aciklama": "Isıtma cihazı için besleme gerilimi çok düşük."
+    },
+    {
+      "kod": "357",
+      "aciklama": "Hava alma programı."
+    },
+    {
+      "kod": "358",
+      "aciklama": "Blokaj koruması etkin."
+    },
+    {
+      "kod": "360",
+      "aciklama": "Yanlış kod anahtarı."
+    },
+    {
+      "kod": "362",
+      "aciklama": "Servis kod anahtarı tespit edildi."
+    },
+    {
+      "kod": "363",
+      "aciklama": "Elektronik kart sistem arızası: İyonizasyon sinyali testi sırasında hata oluştu."
+    },
+    {
+      "kod": "364",
+      "aciklama": "Solenoid valf EV2 sızdırıyor."
+    },
+    {
+      "kod": "365",
+      "aciklama": "Solenoid valf EV1 sızdırıyor."
+    },
+    {
+      "kod": "1075",
+      "aciklama": "Isı bloğu sıcaklık sınırlayıcı kısa devresi."
+    },
+    {
+      "kod": "1076",
+      "aciklama": "Isı bloğu sıcaklık sınırlayıcıdan sinyal yok."
+    },
+    {
+      "kod": "2051",
+      "aciklama": "Dahili hata."
+    },
+    {
+      "kod": "2052",
+      "aciklama": "Ateşleme trafosu maks. çalışma süresi aşıldı."
+    },
+    {
+      "kod": "2085",
+      "aciklama": "Brülör beyninde dahili hata."
+    },
+    {
+      "kod": "2908",
+      "aciklama": "Brülör beyninde dahili hata."
+    },
+    {
+      "kod": "2909",
+      "aciklama": "Cihaz elektroniği / temel kontrl ünitesi sistem"
+    },
+    {
+      "kod": "2910",
+      "aciklama": "Atık gaz donanımında hata var."
+    },
+    {
+      "kod": "2911",
+      "aciklama": "Kalibrasyon başarısız."
+    },
+    {
+      "kod": "2912",
+      "aciklama": "Kalibrasyon sırasında alev sinyali yok."
+    },
+    {
+      "kod": "2913",
+      "aciklama": "Kalibrasyon sırasında alev sinyali çok düşük."
+    },
+    {
+      "kod": "2914",
+      "aciklama": "Cihaz elektroniği sistem arızası."
+    },
+    {
+      "kod": "2915",
+      "aciklama": "Elektronik kart sistem arızası."
+    },
+    {
+      "kod": "2916",
+      "aciklama": "Cihaz elektroniği sistem arızası."
+    },
+    {
+      "kod": "2917",
+      "aciklama": "Yanma regülasyonu kontrolü sırasında alev sinyali yok"
+    },
+    {
+      "kod": "2918",
+      "aciklama": "Atık gaz yolunda arıza."
+    },
+    {
+      "kod": "2920",
+      "aciklama": "Alev denetimi arızası."
+    },
+    {
+      "kod": "2921",
+      "aciklama": "Cihaz test modundadır"
+    },
+    {
+      "kod": "2922",
+      "aciklama": "Dahili brülör kumandası hatası"
+    },
+    {
+      "kod": "2923",
+      "aciklama": "Elektronik kart sistem arızası."
+    },
+    {
+      "kod": "2924",
+      "aciklama": "Elektronik kart sistem arızası."
+    },
+    {
+      "kod": "2925",
+      "aciklama": "Elektronik kart sistem arızası."
+    },
+    {
+      "kod": "2926",
+      "aciklama": "Elektronik kart sistem arızası."
+    },
+    {
+      "kod": "2950",
+      "aciklama": "Başlatma işlemi sonrası alev sinyali yok."
+    },
+    {
+      "kod": "2951",
+      "aciklama": "Çok fazla sayıda alev kesintisi var."
+    },
+    {
+      "kod": "2952",
+      "aciklama": "İyonizasyon sinyali testi sırasında dahili hata oluştu"
+    },
+    {
+      "kod": "2953",
+      "aciklama": "Düşük kapasitede alev sinyali yok."
+    },
+    {
+      "kod": "2954",
+      "aciklama": "Yüksek kapasitede alev sinyali yok."
+    },
+    {
+      "kod": "2955",
+      "aciklama": "Hidrolik konfigürasyon için ayarlanmış parametreler ısıtma cihazı tarafından desteklenmiyor"
+    },
+    {
+      "kod": "2956",
+      "aciklama": "Isıtma cihazında hidrolik konfigürasyon etkin."
+    },
+    {
+      "kod": "2957",
+      "aciklama": "Elektronik kart sistem arızası."
+    },
+    {
+      "kod": "2958",
+      "aciklama": "Elektronik kart sistem arızası."
+    },
+    {
+      "kod": "2959",
+      "aciklama": "Elektronik kart sistem arızası."
+    },
+    {
+      "kod": "2960",
+      "aciklama": "Elektronik kart sistem arızası."
+    },
+    {
+      "kod": "2961",
+      "aciklama": "Fan sinyali yok."
+    },
+    {
+      "kod": "2962",
+      "aciklama": "Fan sinyali yok."
+    },
+    {
+      "kod": "2963",
+      "aciklama": "Isı bloğu sıcaklık sınırlayıcı ve gidiş suyu sıcaklık sensörü sinyali, müsaade edilen aralığın dışındadır"
+    },
+    {
+      "kod": "2964",
+      "aciklama": "Isı bloğundak debi çok düşük."
+    },
+    {
+      "kod": "2965",
+      "aciklama": "Gidiş suyu sıcaklığı çok yüksek."
+    },
+    {
+      "kod": "2966",
+      "aciklama": "Isı bloğundaki gidiş suyu sıcaklığı çok hızlı yükseliyor"
+    },
+    {
+      "kod": "2967",
+      "aciklama": "Gidiş suyu sıcaklık sensörü ile ısı bloğı sıcaklık sınırlayıcı arasındaki sıcaklık farkı çok fazla."
+    },
+    {
+      "kod": "2968",
+      "aciklama": "Sisteme ek dolum yapılıyor."
+    },
+    {
+      "kod": "2969",
+      "aciklama": "Sisteme ek dolum yapılıyor."
+    },
+    {
+      "kod": "2971",
+      "aciklama": "Çalışma basıncı çok düşük."
+    },
+    {
+      "kod": "2972",
+      "aciklama": "Şebeke gerilimi çok düşük."
+    },
+    {
+      "kod": "2973",
+      "aciklama": "Cihaz elektroniği / temel kontrl ünitesi sistem arızası"
+    },
+    {
+      "kod": "2974",
+      "aciklama": "Dahili hata."
+    }
+  ],
+  "ham_icerik": "200 Arıza Kodu Cihaz ısıtma modunda. 201 Arıza Kodu Cihaz kullanım suyu işletmesinde. 202 Arıza Kodu Cihaz çalışma optimizasyonu programında çalışıyor: Brülörün tekrar devreye girmesi için zaman aralığına henüz ulaşılmadı. 203 Arıza Kodu Cihaz işletmeye hazır durumda, bir ısı ihtiyacı yok. 204 Arıza Kodu Güncel gidiş suyu sıcaklığı, gidiş suyu ayarsıcaklığından daha yüksek. Brülör devre dışı bırakıldı. 207 Arıza Kodu Sistem basıncı çok düşük 208 Arıza Kodu Cihaz, bacacı çalışma modundadır. Bacacı çalışma modu 30 dakika sonra otomatik olarak devre dışı bırakılır. 212 Arıza Kodu Emniyet veya kazan akış sensöründe sıkcaklık artışı çok hızlı 214 Arıza Kodu Fan, emniyet süresi içerisinde kapatılıyor. 215 Arıza Kodu Fan çok hızlı 224 Arıza Kodu Atık gaz sıcaklık sınırlayıcı veya ısı bloğu sıcaklık sınırlayıcı devreye girdi. 227 Arıza Kodu Alev algılanmıyor. 228 Arıza Kodu Brülör kapalı olmasına rağmen alev sinyali. 259 Arıza Kodu Elektronik kart sistem arızası. 262 Arıza Kodu Elektronik kart sistem arızası. 263 Arıza Kodu Elektronik kart sistem arızası. 264 Arıza Kodu Çalışma aşamasında hava iletimi devre dışı kaldı 265 Arıza Kodu Isı ihtiyacı, verilen enerjiden daha az. 268 Arıza Kodu Bileşen test modu 269 Arıza Kodu Alev denetimi. 270 Arıza Kodu Isıtma cihazı devreye sokuluyor. 273 Arıza Kodu Çalışma kesintisi: 24 saat kesintisiz işletim sonrası görsel kontrol. 275 Arıza Kodu Test kod anahtarı tespit edildi. 281 Arıza Kodu Pompa takılmış veya havada çalışıyor 305 Arıza Kodu Kazan, boyler önceliğine göre geçici olarak devreye giremiyor. 306 Arıza Kodu Gaz kesildikten sonra: Alev algılanıyor. 323 Arıza Kodu Kumanda cihazı iletişim hatası 328 Arıza Kodu Şebeke geriliminde kısa süreli kesinti. 341 Arıza Kodu Isıtma cihazı sıcaklık artışı çok hızlı. 342 Arıza Kodu Boyler işletmesindeki sıcaklık artışı çok hızlı 350 Arıza Kodu Gidiş suyu sıcaklık sensöründe kısa devre. 351 Arıza Kodu Gidiş suyu sıcaklık sensöründe kesinti. 356 Arıza Kodu Isıtma cihazı için besleme gerilimi çok düşük. 357 Arıza Kodu Hava alma programı. 358 Arıza Kodu Blokaj koruması etkin. 360 Arıza Kodu Yanlış kod anahtarı. 362 Arıza Kodu Servis kod anahtarı tespit edildi. 363 Arıza Kodu Elektronik kart sistem arızası: İyonizasyon sinyali testi sırasında hata oluştu. 364 Arıza Kodu Solenoid valf EV2 sızdırıyor. 365 Arıza Kodu Solenoid valf EV1 sızdırıyor. 1075 Arıza Kodu Isı bloğu sıcaklık sınırlayıcı kısa devresi. 1076 Arıza Kodu Isı bloğu sıcaklık sınırlayıcıdan sinyal yok. 2051 Arıza Kodu Dahili hata. 2052 Arıza Kodu Ateşleme trafosu maks. çalışma süresi aşıldı. 2085 Arıza Kodu Brülör beyninde dahili hata. 2908 Arıza Kodu Brülör beyninde dahili hata. 2909 Arıza Kodu Cihaz elektroniği / temel kontrl ünitesi sistem 2910 Arıza Kodu Atık gaz donanımında hata var. 2911 Arıza Kodu Kalibrasyon başarısız. 2912 Arıza Kodu Kalibrasyon sırasında alev sinyali yok. 2913 Arıza Kodu Kalibrasyon sırasında alev sinyali çok düşük. 2914 Arıza Kodu Cihaz elektroniği sistem arızası. 2915 Arıza Kodu Elektronik kart sistem arızası. 2916 Arıza Kodu Cihaz elektroniği sistem arızası. 2917 Arıza Kodu Yanma regülasyonu kontrolü sırasında alev sinyali yok 2918 Arıza Kodu Atık gaz yolunda arıza. 2920 Arıza Kodu Alev denetimi arızası. 2921 Arıza Kodu Cihaz test modundadır 2922 Arıza Kodu Dahili brülör kumandası hatası 2923 Arıza Kodu Elektronik kart sistem arızası. 2924 Arıza Kodu Elektronik kart sistem arızası. 2925 Arıza Kodu Elektronik kart sistem arızası. 2926 Arıza Kodu Elektronik kart sistem arızası. 2950 Arıza Kodu Başlatma işlemi sonrası alev sinyali yok. 2951 Arıza Kodu Çok fazla sayıda alev kesintisi var. 2952 Arıza Kodu İyonizasyon sinyali testi sırasında dahili hata oluştu 2953 Arıza Kodu Düşük kapasitede alev sinyali yok. 2954 Arıza Kodu Yüksek kapasitede alev sinyali yok. 2955 Arıza Kodu Hidrolik konfigürasyon için ayarlanmış parametreler ısıtma cihazı tarafından desteklenmiyor 2956 Arıza Kodu Isıtma cihazında hidrolik konfigürasyon etkin. 2957 Arıza Kodu Elektronik kart sistem arızası. 2958 Arıza Kodu Elektronik kart sistem arızası. 2959 Arıza Kodu Elektronik kart sistem arızası. 2960 Arıza Kodu Elektronik kart sistem arızası. 2961 Arıza Kodu Fan sinyali yok. 2962 Arıza Kodu Fan sinyali yok. 2963 Arıza Kodu Isı bloğu sıcaklık sınırlayıcı ve gidiş suyu sıcaklık sensörü sinyali, müsaade edilen aralığın dışındadır 2964 Arıza Kodu Isı bloğundak debi çok düşük. 2965 Arıza Kodu Gidiş suyu sıcaklığı çok yüksek. 2966 Arıza Kodu Isı bloğundaki gidiş suyu sıcaklığı çok hızlı yükseliyor 2967 Arıza Kodu Gidiş suyu sıcaklık sensörü ile ısı bloğı sıcaklık sınırlayıcı arasındaki sıcaklık farkı çok fazla. 2968 Arıza Kodu Sisteme ek dolum yapılıyor. 2969 Arıza Kodu Sisteme ek dolum yapılıyor. 2971 Arıza Kodu Çalışma basıncı çok düşük. 2972 Arıza Kodu Şebeke gerilimi çok düşük. 2973 Arıza Kodu Cihaz elektroniği / temel kontrl ünitesi sistem arızası 2974 Arıza Kodu Dahili hata",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:21Z"
+  }
+}

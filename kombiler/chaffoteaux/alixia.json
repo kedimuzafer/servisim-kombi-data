@@ -1,0 +1,34 @@
+{
+  "marka": "CHAFFOTEAUX",
+  "model": "Alixia",
+  "slug": "alixia",
+  "ariza_kodu_sayisi": 5,
+  "ariza_kodlari": [
+    {
+      "kod": "LED i Yanıyor",
+      "aciklama": "Aşırı Isınma"
+    },
+    {
+      "kod": "LED leri Yanıp Sönüyor",
+      "aciklama": "Düşük Su Basıncı"
+    },
+    {
+      "kod": "LED i Yanıp Sönüyor",
+      "aciklama": "Ana PCB sorunu"
+    },
+    {
+      "kod": "Kırmızı LED Yanıyor",
+      "aciklama": "Ateşleme arızası"
+    },
+    {
+      "kod": "Sarı LED Yanıyor",
+      "aciklama": "Atık gaz tahliye sorunu"
+    }
+  ],
+  "ham_icerik": "Alixia 90 LED i Yanıyor : Aşırı Isınma 40 ve 50 LED leri Yanıp Sönüyor : Düşük Su Basıncı 80 LED i Yanıp Sönüyor : Ana PCB sorunu Alixia Alev Üzerine X İşareti Olan Kırmızı LED Yanıyor : Ateşleme arızası Alixia Baca Simgeli Sarı LED Yanıyor : Atık gaz tahliye sorunu",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:20Z"
+  }
+}

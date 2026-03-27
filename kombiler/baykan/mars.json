@@ -1,0 +1,50 @@
+{
+  "marka": "BAYKAN",
+  "model": "Mars",
+  "slug": "mars",
+  "ariza_kodu_sayisi": 9,
+  "ariza_kodlari": [
+    {
+      "kod": "E01",
+      "aciklama": "Alev hatası veya iyon arızasıdır Gaz yokluğu Anakart arızası Gaz Valfi arızası Elektrot arızası Prosestat"
+    },
+    {
+      "kod": "E02",
+      "aciklama": "Hava akış sorunu. Fan arızası veya kirli fan Anakart arızası Prosestat"
+    },
+    {
+      "kod": "E03",
+      "aciklama": "Kalorifer NTC Sorunu"
+    },
+    {
+      "kod": "E04",
+      "aciklama": "Kullanım suyu sensör arızası."
+    },
+    {
+      "kod": "E05",
+      "aciklama": "Gaz Valfi Arızası"
+    },
+    {
+      "kod": "E06",
+      "aciklama": "Aşırı Isınma"
+    },
+    {
+      "kod": "E07",
+      "aciklama": "Pompa arızası."
+    },
+    {
+      "kod": "E08",
+      "aciklama": "Düşük Su Basıncı"
+    },
+    {
+      "kod": "E09",
+      "aciklama": "Aşırı Isınma"
+    }
+  ],
+  "ham_icerik": "Baykan Mars E01 Arızası : Alev hatası veya iyon arızasıdır Gaz yokluğu Anakart arızası Gaz Valfi arızası Elektrot arızası Prosestat Baykan Mars E02 Arızası : Hava akış sorunu. Fan arızası veya kirli fan Anakart arızası Prosestat Baykan Mars E03 Arızası : Kalorifer NTC Sorunu Baykan Mars E04 Arızası : Kullanım suyu sensör arızası. Baykan Mars E05 Arızası : Gaz Valfi Arızası Baykan Mars E06 Arızası : Aşırı Isınma Baykan Mars E07 Arızası : Pompa arızası. Baykan Mars E08 Arızası : Düşük Su Basıncı Baykan Mars E09 Arızası : Aşırı Isınma",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:05Z"
+  }
+}

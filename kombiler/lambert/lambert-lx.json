@@ -1,0 +1,54 @@
+{
+  "marka": "LAMBERT",
+  "model": "Lambert Lx",
+  "slug": "lambert-lx",
+  "ariza_kodu_sayisi": 10,
+  "ariza_kodlari": [
+    {
+      "kod": "A01",
+      "aciklama": "Başarısız Ateşleme Sorunudur."
+    },
+    {
+      "kod": "E01",
+      "aciklama": "Başarısız Ateşleme Sorunudur."
+    },
+    {
+      "kod": "E02",
+      "aciklama": "Emniyet Termostat Aşırı Isınma Problemidir."
+    },
+    {
+      "kod": "A03",
+      "aciklama": "Emniyet Termostat Aşırı Isınma Problemidir."
+    },
+    {
+      "kod": "E03",
+      "aciklama": "Hava Basınç Anahtarı Sorunudur."
+    },
+    {
+      "kod": "E05",
+      "aciklama": "Kalorifer Gidiş Suyu Sensör Arızası"
+    },
+    {
+      "kod": "E06",
+      "aciklama": "Sıcak Su Sensöründeki Sorunu Belirtir."
+    },
+    {
+      "kod": "E10",
+      "aciklama": "Düşük Tesisat Su Basıncı Arızasıdır."
+    },
+    {
+      "kod": "E26",
+      "aciklama": "Aşırı Isınma-Maksimum Sıcaklık Uyarısıdır."
+    },
+    {
+      "kod": "A82",
+      "aciklama": "Atık gaz hatası"
+    }
+  ],
+  "ham_icerik": "A01 / E01 Arıza Kodu ve Çözümü : Başarısız Ateşleme Sorunudur. Anakart arızalı olabilir Gaz Valfi arızalı olabilir Elektrodlar arızalı olabilir Prosestat arızalı olabilir E02 A03 Arıza Kodu ve Çözümü : Emniyet Termostat Aşırı Isınma Problemidir. Emniyet termostatı arızalı olabilir Pampa arızalı olabilir Eşanjör tıklalı olabilir Tesisat filtresi tıkalı olabilir 3 yoll arızalı olabilir E03 Arıza Kodu ve Çözümü : Hava Basınç Anahtarı Sorunudur. Fan kirli olabilir Anakart arızalı olabilir Prosestat arızalı olabilir E05 Arıza Kodu ve Çözümü : Kalorifer Gidiş Suyu Sensör Arızası Kalorifer Gidiş NTC Arızalı Olabilir Kalorifer gidiş NTC Kablolarında kopukluk olabilir Kalorifer Gidiş NTC Soketlerinde oksitlenme olabilir E06 Arıza Kodu ve Çözümü : Sıcak Su Sensöründeki Sorunu Belirtir. E10 Arıza Kodu ve Çözümü : Düşük Tesisat Su Basıncı Arızasıdır. E26 Arıza Kodu ve Çözümü : Aşırı Isınma-Maksimum Sıcaklık Uyarısıdır. A82 Arıza Kodu ve Çözümü : Atık gaz hatası Fan kirli olabilir Anakart arızalı olabilir Prosestat arızalı olabilir",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:43Z"
+  }
+}

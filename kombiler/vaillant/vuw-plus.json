@@ -1,0 +1,78 @@
+{
+  "marka": "VAILLANT",
+  "model": "Vuw Plus",
+  "slug": "vuw-plus",
+  "ariza_kodu_sayisi": 16,
+  "ariza_kodlari": [
+    {
+      "kod": "F00",
+      "aciklama": "Kalorifer gidiş suyu sensörü bağlantılarında kopma."
+    },
+    {
+      "kod": "F01",
+      "aciklama": "Kalorifer dönüş suyu sensörü bağlantılarında kopma."
+    },
+    {
+      "kod": "F05",
+      "aciklama": "(yalnızca bacalı modelde) Atık gaz sensörü sorunu."
+    },
+    {
+      "kod": "F06",
+      "aciklama": "(yalnızca bacalı modelde) Atık gaz sensörü bağlantı sorunu."
+    },
+    {
+      "kod": "F10",
+      "aciklama": "Kalorifer gidiş suyu sensöründe kısa devre."
+    },
+    {
+      "kod": "F11",
+      "aciklama": "Kalorifer dönüş suyu sensöründe kısa devre."
+    },
+    {
+      "kod": "F15",
+      "aciklama": "(yalnızca bacalı) Dış atık gaz sensöründe kısa devre."
+    },
+    {
+      "kod": "F16",
+      "aciklama": "(yalnızca bacalı) İç atık gaz sensöründe kısa devre."
+    },
+    {
+      "kod": "F20",
+      "aciklama": "Sıcaklık maksimum ısı seviyesine ulaşmış."
+    },
+    {
+      "kod": "F22",
+      "aciklama": "Kuru yanma sorunu."
+    },
+    {
+      "kod": "F27",
+      "aciklama": "Gaz grubunun kapalı olmasına karşın iyon algılanıyor."
+    },
+    {
+      "kod": "F28",
+      "aciklama": "Alev oluşmuyor."
+    },
+    {
+      "kod": "F29",
+      "aciklama": "Cihaz çalışır durumda iken alev sönüyor."
+    },
+    {
+      "kod": "F36",
+      "aciklama": "3 deneme sonrasında atık gaz çıkışı algılanmıyor."
+    },
+    {
+      "kod": "F42/F43",
+      "aciklama": "Kablo demeti sorunu."
+    },
+    {
+      "kod": "F60/F69",
+      "aciklama": "Elektronik kart sorunu."
+    }
+  ],
+  "ham_icerik": "F00 Arıza Kodu : Kalorifer gidiş suyu sensörü bağlantılarında kopma. F01 Arıza Kodu : Kalorifer dönüş suyu sensörü bağlantılarında kopma. F05 Arıza Kodu : (yalnızca bacalı modelde) Atık gaz sensörü sorunu. F06 Arıza Kodu : (yalnızca bacalı modelde) Atık gaz sensörü bağlantı sorunu. F10 Arıza Kodu : Kalorifer gidiş suyu sensöründe kısa devre. F11 Arıza Kodu : Kalorifer dönüş suyu sensöründe kısa devre. F15 Arıza Kodu : (yalnızca bacalı) Dış atık gaz sensöründe kısa devre. F16 Arıza Kodu : (yalnızca bacalı) İç atık gaz sensöründe kısa devre. F20 Arıza Kodu : Sıcaklık maksimum ısı seviyesine ulaşmış. F22 Arıza Kodu : Kuru yanma sorunu. F27 Arıza Kodu : Gaz grubunun kapalı olmasına karşın iyon algılanıyor. F28 Arıza Kodu : Alev oluşmuyor. F29 Arıza Kodu : Cihaz çalışır durumda iken alev sönüyor. F36 Arıza Kodu : 3 deneme sonrasında atık gaz çıkışı algılanmıyor. F42/F43 Arıza Kodu : Kablo demeti sorunu. F60/F69 Arıza Kodu : Elektronik kart sorunu.",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:58Z"
+  }
+}

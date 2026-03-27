@@ -1,0 +1,38 @@
+{
+  "marka": "ARISTON",
+  "model": "Egis Plus",
+  "slug": "egis-plus",
+  "ariza_kodu_sayisi": 6,
+  "ariza_kodlari": [
+    {
+      "kod": "Err 101",
+      "aciklama": "Aşırı Isınma"
+    },
+    {
+      "kod": "Err 103/ 104 / 105 / 106 / 107 / 108",
+      "aciklama": "Düşük Su Basıncı / Yetersiz Dolaşım"
+    },
+    {
+      "kod": "Err 117",
+      "aciklama": "Harici Arıza"
+    },
+    {
+      "kod": "Err 305 / 306 / 307",
+      "aciklama": "Anakart Arızası"
+    },
+    {
+      "kod": "Err 501",
+      "aciklama": "Alev Yok"
+    },
+    {
+      "kod": "Err 601",
+      "aciklama": "Baca Sensör Hatası"
+    }
+  ],
+  "ham_icerik": "Err 101 Hatası : Aşırı Isınma Err 103/ 104 / 105 / 106 / 107 / 108 Hatası : Düşük Su Basıncı / Yetersiz Dolaşım Err 117 Hatası : Harici Arıza Err 305 / 306 / 307 Hatası : Anakart Arızası Err 501 Hatası : Alev Yok Err 601 Hatası : Baca Sensör Hatası",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:03Z"
+  }
+}

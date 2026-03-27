@@ -1,0 +1,362 @@
+{
+  "marka": "BOSCH",
+  "model": "Condens 2300i W",
+  "slug": "condens-2300i-w",
+  "ariza_kodu_sayisi": 87,
+  "ariza_kodlari": [
+    {
+      "kod": "200",
+      "aciklama": "Cihaz ısıtma modunda."
+    },
+    {
+      "kod": "201",
+      "aciklama": "Cihaz kullanım suyu işletmesinde."
+    },
+    {
+      "kod": "202",
+      "aciklama": "Cihaz çalışma optimizasyonu programında çalışıyor: Brülörün tekrar devreye girmesi için zaman aralığına henüz ulaşılmadı."
+    },
+    {
+      "kod": "203",
+      "aciklama": "Cihaz işletmeye hazır durumda, bir ısı ihtiyacı yok."
+    },
+    {
+      "kod": "204",
+      "aciklama": "Güncel gidiş suyu sıcaklığı, gidiş suyu ayarsıcaklığından daha yüksek. Brülör devre dışı bırakıldı."
+    },
+    {
+      "kod": "207",
+      "aciklama": "Sistem basıncı çok düşük. Sistemi doldurun ve boşaltın. Gerekirse basınç sensörünü değiştirin."
+    },
+    {
+      "kod": "208",
+      "aciklama": "Cihaz, bacacı çalışma modundadır. Bacacı çalışma modu 30 dakika sonra otomatik olarak devre dışı bırakılır."
+    },
+    {
+      "kod": "212",
+      "aciklama": "Emniyet veya kazan akış sensöründe sıkcaklık artışı çok hızlı. Kapatma vanalarını açın."
+    },
+    {
+      "kod": "214",
+      "aciklama": "Fan, emniyet süresi içerisinde kapatılıyor. Fanı kontrol edin, gerektiğinde değiştirin. Şebeke gerilimini kontrol edin."
+    },
+    {
+      "kod": "215",
+      "aciklama": "Fan çok hızlı. Fanı değiştirin. Şebeke gerilimi varsayılan değer ile aynı olmalıdır."
+    },
+    {
+      "kod": "224",
+      "aciklama": "Atık gaz sıcaklık sınırlayıcı veya ısı bloğu sıcaklık sınırlayıcı devreye girdi. Isıtma devresinde vana konumunu kontrol edin, gerektiğinde vanayı açın. Su basıncını kontrol edin ve gerektiğinde öngörülen basınca ulaşılana kadar su ilave edin. Isı bloğu sıcaklık sınırlayıcısını ve bağlantı kablosunu kopukluk bakımından kontrol edin, gerekirse değiştirin. Atık gaz sıcaklık sınırlayıcısını ve bağlantı kablosunu kopukluk bakımından kontrol edin, gerekirse değiştirin. 4-A1 servis fonksiyonu ile cihazın havasını alın."
+    },
+    {
+      "kod": "227",
+      "aciklama": "Alev algılanmıyor. Bloke edici arıza, 5. ateşleme denemesinden sonra kilitleyici bir arızaya dönüşür. Gaz vanasının açık olup olmadığını kontrol edin. Gaz bağlantı basıncını kontrol edin. İyonizasyon sinyalini kontrol edin. Şebeke bağlantısını kontrol edin. Elektrotları kabloları ile birlikte kontrol edin, gerekirse değiştirin. Atık gaz sistemini kontrol edin, gerekirse temizleyin veya onarın. Gaz-hava oranını kontrol edin, gerektiğinde düzeltin. Isı bloğunu temizleyin. Gaz armatürünü kontrol edin, gerektiğinde değiştirin. Brülör ayarını kontrol edin, gerektiğinde düzeltin."
+    },
+    {
+      "kod": "228",
+      "aciklama": "Brülör kapalı olmasına rağmen alev sinyali. Alev olup olmadığını kontrol edin. Elektrotları ve bağlantı kablosunu kontrol edin, gerekirse değiştirin. Gaz armatürünü kontrol edin, gerektiğinde değiştirin. Cihaz elektroniğini kontrol edin, gerekirse değiştirin."
+    },
+    {
+      "kod": "259",
+      "aciklama": "Elektronik kart sistem arızası. Cihaz elektroniğini sıfırlayın. Elektrik bağlantılarını kontrol edin. Cihaz elektroniğini değiştirin."
+    },
+    {
+      "kod": "262",
+      "aciklama": "Elektronik kart sistem arızası. Cihaz elektroniğini sıfırlayın. Elektrik bağlantılarını kontrol edin. Cihaz elektroniğini değiştirin."
+    },
+    {
+      "kod": "263",
+      "aciklama": "Elektronik kart sistem arızası. Cihaz elektroniğini sıfırlayın. Elektrik bağlantılarını kontrol edin. Cihaz elektroniğini değiştirin."
+    },
+    {
+      "kod": "264",
+      "aciklama": "Çalışma aşamasında hava iletimi devre dışı kaldı. Soketi düzgün bir şekilde tekrar bağlayın, kilidini açın. Fanı değiştirin. Şebeke gerilimi varsayılan değer ile aynı olmalıdır. Atık gaz donanımındaki tıkanıklıkları giderin. Hava basınç denetleyicisini tekrar bağlayın. Hava basınç denetleyicisini değiştirin. Basınç hortumunu tekrar bağlayın. Basınç hortumunu değiştirin."
+    },
+    {
+      "kod": "265",
+      "aciklama": "Isı ihtiyacı, verilen enerjiden daha az."
+    },
+    {
+      "kod": "268",
+      "aciklama": "Bileşen test modu. Geçerli değil, durum mesajıdır."
+    },
+    {
+      "kod": "269",
+      "aciklama": "Alev denetimi. Cihaz elektroniğini sıfırlayın. Cihaz elektroniğini değiştirin."
+    },
+    {
+      "kod": "270",
+      "aciklama": "Isıtma cihazı devreye sokuluyor."
+    },
+    {
+      "kod": "273",
+      "aciklama": "Çalışma kesintisi: 24 saat kesintisiz işletim sonrası görsel kontrol."
+    },
+    {
+      "kod": "275",
+      "aciklama": "Test kod anahtarı tespit edildi."
+    },
+    {
+      "kod": "281",
+      "aciklama": "Pompa takılmış veya havada çalışıyor. Pompayı değiştirin. Sistemin havasını alın."
+    },
+    {
+      "kod": "305",
+      "aciklama": "Kazan, boyler önceliğine göre geçici olarak devreye giremiyor."
+    },
+    {
+      "kod": "306",
+      "aciklama": "Gaz kesildikten sonra: Alev algılanıyor. Gaz armatürünü kontrol edin, gerektiğinde değiştirin. Elektrotları ve bağlantı kablosunu kontrol edin, gerekirse değiştirin. Cihaz elektroniğini değiştirin."
+    },
+    {
+      "kod": "323",
+      "aciklama": "Kumanda cihazı iletişim hatası."
+    },
+    {
+      "kod": "328",
+      "aciklama": "Şebeke geriliminde kısa süreli kesinti. Binadaki elektrik tesisatını, ısıtma cihazına doğru hatlarda gerilim kesintisine yönelik kontrol edin."
+    },
+    {
+      "kod": "341",
+      "aciklama": "Isıtma cihazı sıcaklık artışı çok hızlı. Bakım vanalarını açın. Bağlantı soketini sirkülasyon pompasına takın. Sirkülasyon pompasını değiştirin. Karakteristik eğrileri/pompa kademesini sisteme uygun ayarlayın."
+    },
+    {
+      "kod": "342",
+      "aciklama": "Boyler işletmesindeki sıcaklık artışı çok hızlı. Su basıncı çok düşük olduğunda, su ilave edin ve tesisatın havasını alın. Boyler devresindeki bakım vanalarını açın. Dağıtıcı vanayı/boyler pompasını değiştirin."
+    },
+    {
+      "kod": "350",
+      "aciklama": "Gidiş suyu sıcaklık sensöründe kısa devre. Gidiş suyu sıcaklık sensörünü değiştirin. Gidiş suyu sıcaklık sensörüne giden bağlantı kablosunu değiştirin. Kumanda cihazını/ brülör beynini değiştirin."
+    },
+    {
+      "kod": "351",
+      "aciklama": "Gidiş suyu sıcaklık sensöründe kesinti. Bağlantı soketini gidiş suyu sıcaklık sensörüne takın. Gidiş suyu sıcaklık sensörünü değiştirin. Gidiş suyu sıcaklık sensörüne giden bağlantı kablosunu değiştirin. Kumanda cihazını/ brülör beynini değiştirin."
+    },
+    {
+      "kod": "356",
+      "aciklama": "Isıtma cihazı için besleme gerilimi çok düşük. En az 196 VAC besleme gerilimi oluşturun."
+    },
+    {
+      "kod": "357",
+      "aciklama": "Hava alma programı. En az 196 VAC besleme gerilimi oluşturun."
+    },
+    {
+      "kod": "358",
+      "aciklama": "Blokaj koruması etkin. En az 196 VAC besleme gerilimi oluşturun."
+    },
+    {
+      "kod": "360",
+      "aciklama": "Yanlış kod anahtarı. Kod anahtarını kontrol edin, gerektiğinde değiştirin."
+    },
+    {
+      "kod": "362",
+      "aciklama": "Servis kod anahtarı tespit edildi. Kod anahtarını kontrol edin, gerektiğinde değiştirin."
+    },
+    {
+      "kod": "363",
+      "aciklama": "Elektronik kart sistem arızası: İyonizasyon sinyali testi sırasında hata oluştu. Cihaz elektroniğini sıfırlayın, gerektiğinde değiştirin."
+    },
+    {
+      "kod": "364",
+      "aciklama": "Solenoid valf EV2 sızdırıyor. Gaz armatürünü kontrol edin, gerektiğinde değiştirin. Elektrotları ve bağlantı kablosunu kontrol edin, gerekirse değiştirin. Cihaz elektroniğini değiştirin."
+    },
+    {
+      "kod": "365",
+      "aciklama": "Solenoid valf EV1 sızdırıyor. Gaz armatürünü kontrol edin, gerektiğinde değiştirin. Elektrotları ve bağlantı kablosunu kontrol edin, gerekirse değiştirin. Cihaz elektroniğini değiştirin."
+    },
+    {
+      "kod": "1075",
+      "aciklama": "Isı bloğu sıcaklık sınırlayıcı kısa devresi. Isı bloğu sıcaklık sınırlayıcıyı kontrol edin, gerektiğinde değiştirin. Bağlantı kablosunu kısa devreye yönelik kontrol edin, gerektiğinde değiştirin. Cihaz elektroniğini değiştirin."
+    },
+    {
+      "kod": "1076",
+      "aciklama": "Isı bloğu sıcaklık sınırlayıcıdan sinyal yok. Bağlantı soketini kontrol edin, gerektiğinde doğru takın. Isı bloğu sıcaklık sınırlayıcıyı kontrol edin, gerektiğinde değiştirin. Bağlantı kablosunu kopukluğa yönelik kontrol edin, gerektiğinde değiştirin. Cihaz elektroniğini değiştirin."
+    },
+    {
+      "kod": "2051",
+      "aciklama": "Dahili hata. Tesisatı 30 saniye süreliğine gerilimsiz duruma getirin. Brülör beynini (SAFe) değiştirin. Müşteri hizmetlerine başvurun."
+    },
+    {
+      "kod": "2052",
+      "aciklama": "Ateşleme trafosu maks. çalışma süresi aşıldı. Sıvı yakıt beslemesindeki hatayı kontrol edin, gerektiğinde giderin. Brülör bileşenlerini kontrol edin, gerektiğinde değiştirin. Brülör beynini kontrol edin, gerektiğinde değiştirin."
+    },
+    {
+      "kod": "2085",
+      "aciklama": "Brülör beyninde dahili hata. Cihazı sıfırlayın. Sıfırlama sonrası arıza devam ettiği takdirde, brülör beyni arızalıdır ve değiştirilmelidir."
+    },
+    {
+      "kod": "2908",
+      "aciklama": "Brülör beyninde dahili hata. Cihazı sıfırlayın. Sıfırlama sonrası arıza devam ettiği takdirde, brülör beyni arızalıdır ve değiştirilmelidir."
+    },
+    {
+      "kod": "2909",
+      "aciklama": "Cihaz elektroniği / temel kontrl ünitesi sistem arızası. Sıfırlama sonrası arıza devam ettiği takdirde, brülör beyni veya harici brülör modülü arızalıdır ve değiştirilmelidir."
+    },
+    {
+      "kod": "2910",
+      "aciklama": "Atık gaz donanımında hata var. Atık gaz donanımının bağlanmış olduğunu kontrol edin, gerektiğinde donanımı monte edin. Atık gaz donanımını tıkanmaya yönelik kontrol edin, gerektiğinde sedimantasyonu giderin."
+    },
+    {
+      "kod": "2911",
+      "aciklama": "Kalibrasyon başarısız. Arızalı bileşeni değiştirin."
+    },
+    {
+      "kod": "2912",
+      "aciklama": "Kalibrasyon sırasında alev sinyali yok. Arızalı bileşeni değiştirin."
+    },
+    {
+      "kod": "2913",
+      "aciklama": "Kalibrasyon sırasında alev sinyali çok düşük. İyonizasyon çubuğunu değiştirin."
+    },
+    {
+      "kod": "2914",
+      "aciklama": "Cihaz elektroniği sistem arızası. Sıfırlama sonrası arıza devam ettiği takdirde, cihaz kumandası veya brülör modülü arızalıdır ve değiştirilmelidir."
+    },
+    {
+      "kod": "2915",
+      "aciklama": "Elektronik kart sistem arızası. Cihazı sıfırlayın. Sıfırlama sonrası arıza devam ettiği takdirde, brülör beyni arızalıdır ve değiştirilmelidir."
+    },
+    {
+      "kod": "2916",
+      "aciklama": "Cihaz elektroniği sistem arızası. Cihazı sıfırlayın. Isı isteği verin. Isı isteğini bitirin. Eğer bundan sonra arıza tekrar görülürse brülör kumandası arızalıdır ve değiştirilmesi gerekir."
+    },
+    {
+      "kod": "2917",
+      "aciklama": "Yanma regülasyonu kontrolü sırasında alev sinyali yok. Cihaza güç döngüsü yaptırın. Isı isteği verin. 5 dakika bekleyin. Bu süre içerisinde hata tekrar oluşursa, gücü kesmeden cihazı sıfırlayın. Bu işlem iyonizasyon devrelerinin kalibre edilmesini tetikler. Kalibrasyondan sonra hata tekrar oluşursa, brülör kumandası arızalıdır ve değiştirilmesi gerekir."
+    },
+    {
+      "kod": "2918",
+      "aciklama": "Atık gaz yolunda arıza. Sifonu temizleyin ve cihazdan suyu tahliye edin (gaz tarafında)."
+    },
+    {
+      "kod": "2920",
+      "aciklama": "Alev denetimi arızası. Elektrotları ve bağlantı kablosunu kontrol edin, gerektiğinde değiştirin. Cihaz elektroniğini kontrol edin, gerektiğinde değiştirin."
+    },
+    {
+      "kod": "2921",
+      "aciklama": "Cihaz test modundadır."
+    },
+    {
+      "kod": "2922",
+      "aciklama": "Dahili brülör kumandası hatası. Brülör kumanda cihazını değiştirin."
+    },
+    {
+      "kod": "2923",
+      "aciklama": "Elektronik kart sistem arızası. Cihazı sıfırlayın. Sıfırlama sonrası arıza devam ettiği takdirde, cihaz elektroniği arızalıdır ve değiştirilmelidir."
+    },
+    {
+      "kod": "2924",
+      "aciklama": "Elektronik kart sistem arızası. Cihazı sıfırlayın. Sıfırlama sonrası arıza devam ettiği takdirde, cihaz elektroniği arızalıdır ve değiştirilmelidir."
+    },
+    {
+      "kod": "2925",
+      "aciklama": "Elektronik kart sistem arızası. Gaz armatürünü kontrol edin, gerektiğinde değiştirin. Cihaz elektroniğini kontrol edin, gerektiğinde değiştirin."
+    },
+    {
+      "kod": "2926",
+      "aciklama": "Elektronik kart sistem arızası. Gaz armatürünü kontrol edin, gerektiğinde değiştirin. Cihaz elektroniğini kontrol edin, gerektiğinde değiştirin."
+    },
+    {
+      "kod": "2950",
+      "aciklama": "Başlatma işlemi sonrası alev sinyali yok. Brülör, çalkalama sonrası otomatik olarak yeniden başlatılır. Gaz-hava oranını kontrol edin, gerektiğinde düzeltin."
+    },
+    {
+      "kod": "2951",
+      "aciklama": "Çok fazla sayıda alev kesintisi var. Bu kilitleme hatasına neden olan engelleme hatasını/hatalarını görün. Kilitleme hatasını (service menu L1-A2’den)Görünüz. Güncel arızayı L1-A2 servis menüsünden kontrol ediniz. İlk önce cihazı resetleyip hatanın giderilip giderilmediğini kontrol ediniz. Cihazın reset tuşuna basarak hatanın giderilip giderilmediğini kontrol ediniz. İyonizasyon kablosunu ve soket bağlantılarını kontrol ediniz, ayrıca L1-C1 servis menüsünden iyonizasyon akımının değerini kontrol ederek hatalı olup olmadığını kontrol ediniz. Hatanın devam etmesi halinde öncelik olarak cihazın gaz giriş basıncını kontrol ediniz, cihazın gaz ayarlarını kontrol ediniz ve eğer gaz valfi arızalı ise değiştiriniz. aşağıdakileri kontrol ediniz; Cihazın fanını kontrol ediniz, eğer fan çalışmıyor ise; elektronik kart üzerinden fan’a enerji çıkışını kontrol ediniz ve enerji olmasına rağmen fan çalışmıyor ise fan’ı değiştiriniz. * İonizasyon ( ionizasyon kablosu, soketi, kart bağlantı noktası ) * Gaz Yolu * Fan"
+    },
+    {
+      "kod": "2952",
+      "aciklama": "İyonizasyon sinyali testi sırasında dahili hata oluştu. Brülör kumandasını sıfırlayın. Brülör kumandasını değiştirin."
+    },
+    {
+      "kod": "2953",
+      "aciklama": "Düşük kapasitede alev sinyali yok. Tahliye sonrasında brülör otomatik olarak tekrar başlar. Bu hata daha sık görünürse CO2 ayarını kontrol edin."
+    },
+    {
+      "kod": "2954",
+      "aciklama": "Yüksek kapasitede alev sinyali yok. Tahliye sonrasında brülör otomatik olarak tekrar başlar. Brülör contalarını değiştirin. Brülörün yükünü azaltın."
+    },
+    {
+      "kod": "2955",
+      "aciklama": "Hidrolik konfigürasyon için ayarlanmış parametreler ısıtma cihazı tarafından desteklenmiyor. Hidrolik konfigürasyonunu kontrol edin, gerektiğinde düzeltin."
+    },
+    {
+      "kod": "2956",
+      "aciklama": "Isıtma cihazında hidrolik konfigürasyon etkin."
+    },
+    {
+      "kod": "2957",
+      "aciklama": "Elektronik kart sistem arızası. Cihaz elektroniğini sıfırlayın. Elektrik bağlantılarını kontrol edin. Cihaz elektroniğini değiştirin."
+    },
+    {
+      "kod": "2958",
+      "aciklama": "Elektronik kart sistem arızası. Cihaz elektroniğini sıfırlayın. Elektrik bağlantılarını kontrol edin. Cihaz elektroniğini değiştirin."
+    },
+    {
+      "kod": "2959",
+      "aciklama": "Elektronik kart sistem arızası. Kod anahtarını güncelleyin."
+    },
+    {
+      "kod": "2960",
+      "aciklama": "Elektronik kart sistem arızası. Kod anahtarını güncelleyin."
+    },
+    {
+      "kod": "2961",
+      "aciklama": "Fan sinyali yok. Fanı kontrol edin, gerektiğinde değiştirin. Şebeke gerilimini kontrol edin."
+    },
+    {
+      "kod": "2962",
+      "aciklama": "Fan sinyali yok. Fanı kontrol edin, gerektiğinde değiştirin. Şebeke gerilimini kontrol edin."
+    },
+    {
+      "kod": "2963",
+      "aciklama": "Isı bloğu sıcaklık sınırlayıcı ve gidiş suyu sıcaklık sensörü sinyali, müsaade edilen aralığın dışındadır. Isı bloğu sıcaklık sınırlayıcıyı kontrol edin, gerektiğinde değiştirin. Gidiş suyu sıcaklık sensörünü kontrol edin, gerektiğinde değiştirin. Bağlantı soketini kontrol edin, gerektiğinde doğru takın. Bağlantı kablosunu kopukluğa yönelik kontrol edin, gerektiğinde değiştirin."
+    },
+    {
+      "kod": "2964",
+      "aciklama": "Isı bloğundak debi çok düşük. Gidiş suyu sıcaklık sensörünün montaj pozisyonunu kontrol edin, gerektiğinde sensörü doğru monte edin. Su basıncını kontrol edin ve gerektiğinde öngörülen basınca ulaşılana kadar su ilave edin. Pompayı kontrol edin. Isıtma devresinde vana konumunu kontrol edin, gerektiğinde vanayı açın."
+    },
+    {
+      "kod": "2965",
+      "aciklama": "Gidiş suyu sıcaklığı çok yüksek. Su basıncını kontrol edin ve gerektiğinde öngörülen basınca ulaşılana kadar su ilave edin. Pompayı kontrol edin. Isıtma devresinde vana konumunu kontrol edin, gerektiğinde vanayı açın."
+    },
+    {
+      "kod": "2966",
+      "aciklama": "Isı bloğundaki gidiş suyu sıcaklığı çok hızlı yükseliyor. Su basıncını kontrol edin ve gerektiğinde öngörülen basınca ulaşılana kadar su ilave edin. Pompayı kontrol edin. Isıtma devresinde vana konumunu kontrol edin, gerektiğinde vanayı açın."
+    },
+    {
+      "kod": "2967",
+      "aciklama": "Gidiş suyu sıcaklık sensörü ile ısı bloğı sıcaklık sınırlayıcı arasındaki sıcaklık farkı çok fazla. Gidiş suyu sıcaklık sensörünün montaj pozisyonunu kontrol edin, gerektiğinde sensörü doğru monte edin. Su basıncını kontrol edin ve gerektiğinde öngörülen basınca ulaşılana kadar su ilave edin. Pompayı kontrol edin. Isıtma devresinde vana konumunu kontrol edin, gerektiğinde vanayı açın."
+    },
+    {
+      "kod": "2968",
+      "aciklama": "Sisteme ek dolum yapılıyor."
+    },
+    {
+      "kod": "2969",
+      "aciklama": "Sisteme ek dolum yapılıyor."
+    },
+    {
+      "kod": "2971",
+      "aciklama": "Çalışma basıncı çok düşük. Isıtma tesisatının havasını alın. Su basıncını kontrol edin ve gerektiğinde öngörülen basınca ulaşılana kadar su ilave edin. Basınç sensörünü kontrol edin, gerektiğinde değiştirin."
+    },
+    {
+      "kod": "2972",
+      "aciklama": "Şebeke gerilimi çok düşük. Doğru gerilim beslemesini oluşturun."
+    },
+    {
+      "kod": "2973",
+      "aciklama": "Cihaz elektroniği / temel kontrl ünitesi sistem arızası. Sıfırlama uygulayın. Brülör beynini değiştirin."
+    },
+    {
+      "kod": "2974",
+      "aciklama": "Dahili hata. Cihazı yeniden başlatın. Brülör kumanda cihazını değiştirin."
+    }
+  ],
+  "ham_icerik": "ARIZA KODU TANIM ÇÖZÜM 200 Cihaz ısıtma modunda. 201 Cihaz kullanım suyu işletmesinde. 202 Cihaz çalışma optimizasyonu programında çalışıyor: Brülörün tekrar devreye girmesi için zaman aralığına henüz ulaşılmadı. 203 Cihaz işletmeye hazır durumda, bir ısı ihtiyacı yok. 204 Güncel gidiş suyu sıcaklığı, gidiş suyu ayarsıcaklığından daha yüksek. Brülör devre dışı bırakıldı. 207 Sistem basıncı çok düşük ▶ Sistemi doldurun ve boşaltın. ▶ Gerekirse basınç sensörünü değiştirin. 208 Cihaz, bacacı çalışma modundadır. Bacacı çalışma modu 30 dakika sonra otomatik olarak devre dışı bırakılır. 212 Emniyet veya kazan akış sensöründe sıkcaklık artışı çok hızlı ▶ Kapatma vanalarını açın. 214 Fan, emniyet süresi içerisinde kapatılıyor. ▶ Fanı kontrol edin, gerektiğinde değiştirin. ▶ Şebeke gerilimini kontrol edin. 215 Fan çok hızlı ▶ Fanı değiştirin. ▶ Şebeke gerilimi varsayılan değer ile aynı olmalıdır. 224 Atık gaz sıcaklık sınırlayıcı veya ısı bloğu sıcaklık Bloke edici arıza uzun bir süre devam ettiğinde, bloke edici arıza, kilitleyici arızaya dönüşür. sınırlayıcı devreye girdi. ▶ Isıtma devresinde vana konumunu kontrol edin, gerektiğinde vanayı açın. ▶ Su basıncını kontrol edin ve gerektiğinde öngörülen basınca ulaşılana kadar su ilave edin. ▶ Isı bloğu sıcaklık sınırlayıcısını ve bağlantı kablosunu kopukluk bakımından kontrol edin, gerekirse değiştirin. ▶ Atık gaz sıcaklık sınırlayıcısını ve bağlantı kablosunu kopukluk bakımından kontrol edin, gerekirse değiştirin. ▶ 4-A1 servis fonksiyonu ile cihazın havasını alın. 227 Alev algılanmıyor. Bloke edici arıza, 5. ateşleme denemesinden sonra kilitleyici bir arızaya dönüşür. ▶ Gaz vanasının açık olup olmadığını kontrol edin. ▶ Gaz bağlantı basıncını kontrol edin. ▶ İyonizasyon sinyalini kontrol edin. ▶ Şebeke bağlantısını kontrol edin. ▶ Elektrotları kabloları ile birlikte kontrol edin, gerekirse değiştirin. ▶ Atık gaz sistemini kontrol edin, gerekirse temizleyin veya onarın. ▶ Gaz-hava oranını kontrol edin, gerektiğinde düzeltin. ▶ Isı bloğunu temizleyin. ▶ Gaz armatürünü kontrol edin, gerektiğinde değiştirin. ▶ Brülör ayarını kontrol edin, gerektiğinde düzeltin. 228 Brülör kapalı olmasına rağmen alev sinyali. ▶ Alev olup olmadığını kontrol edin. ▶ Elektrotları ve bağlantı kablosunu kontrol edin, gerektiğinde değiştirin. ▶ Gaz armatürünü kontrol edin, gerektiğinde değiştirin. ▶ Cihaz elektroniğini kontrol edin, gerektiğinde değiştirin. 259 Elektronik kart sistem arızası. ▶ Cihaz elektroniğini sıfırlayın. ▶ Elektrik bağlantılarını kontrol edin. ▶ Cihaz elektroniğini değiştirin. 262 Elektronik kart sistem arızası. ▶ Cihaz elektroniğini sıfırlayın. ▶ Elektrik bağlantılarını kontrol edin. ▶ Cihaz elektroniğini değiştirin. 263 Elektronik kart sistem arızası. ▶ Cihaz elektroniğini sıfırlayın. ▶ Elektrik bağlantılarını kontrol edin. ▶ Cihaz elektroniğini değiştirin. 264 Çalışma aşamasında hava iletimi devre dışı ▶ Soketi düzgün bir şekilde tekrar bağlayın, kilidini açın. kaldı. ▶ Fanı değiştirin. ▶ Şebeke gerilimi varsayılan değer ile aynı olmalıdır. ▶ Atık gaz donanımındaki tıkanıklıkları giderin. ▶ Hava basıncı denetleyicisini tekrar bağlayın. ▶ Hava basınç denetleyicisini değiştirin. ▶ Basınç hortumunu tekrar bağlayın. ▶ Basınç hortumunu değiştirin. 265 Isı ihtiyacı, verilen enerjiden daha az. 268 Bileşen test modu Geçerli değil, durum mesajıdır. 269 Alev denetimi. ▶ Cihaz elektroniğini sıfırlayın. ▶ Cihaz elektroniğini değiştirin. 270 Isıtma cihazı devreye sokuluyor. 273 Çalışma kesintisi: 24 saat kesintisiz işletim sonrası görsel kontrol. 275 Test kod anahtarı tespit edildi. 281 Pompa takılmış veya havada çalışıyor ▶ Pompayı değiştirin. ▶ Sistemin havasını alın. 305 Kazan, boyler önceliğine göre geçici olarak devreye giremiyor. 306 Gaz kesildikten sonra: Alev algılanıyor. ▶ Gaz armatürünü kontrol edin, gerektiğinde değiştirin. ▶ Elektrotları ve bağlantı kablosunu kontrol edin, gerektiğinde değiştirin. ▶ Cihaz elektroniğini değiştirin. 323 Kumanda cihazı iletişim hatası 328 Şebeke geriliminde kısa süreli kesinti. ▶ Binadaki elektrik tesisatını, ısıtma cihazına doğru hatlarda gerilim kesintisine yönelik kontrol edin. 341 Isıtma cihazı sıcaklık artışı çok hızlı. ▶ Bakım vanalarını açın. ▶ Bağlantı soketini sirkülasyon pompasına takın. ▶ Sirkülasyon pompasını değiştirin. ▶ Karakteristik eğrileri/pompa kademesini sisteme uygun ayarlayın. 342 Boyler işletmesindeki sıcaklık artışı çok hızlı ▶ Su basıncı çok düşük olduğunda, su ilave edin ve tesisatın havasını alın. ▶ Boyler devresindeki bakım vanalarını açın. ▶ Dağıtıcı vanayı/boyler pompasını değiştirin. 350 Gidiş suyu sıcaklık sensöründe kısa devre. ▶ Gidiş suyu sıcaklık sensörünü değiştirin. ▶ Gidiş suyu sıcaklık sensörüne giden bağlantı kablosunu değiştirin. ▶ Kumanda cihazını/ brülör beynini değiştirin. 351 Gidiş suyu sıcaklık sensöründe kesinti. ▶ Bağlantı soketini gidiş suyu sıcaklık sensörüne takın. ▶ Gidiş suyu sıcaklık sensörünü değiştirin. ▶ Gidiş suyu sıcaklık sensörüne giden bağlantı kablosunu değiştirin. ▶ Kumanda cihazını/ brülör beynini değiştirin. 356 Isıtma cihazı için besleme gerilimi çok düşük. ▶ En az 196 VAC besleme gerilimi oluşturun. 357 Hava alma programı. ▶ En az 196 VAC besleme gerilimi oluşturun. 358 Blokaj koruması etkin. ▶ En az 196 VAC besleme gerilimi oluşturun. 360 Yanlış kod anahtarı. ▶ Kod anahtarını kontrol edin, gerektiğinde değiştirin. 362 Servis kod anahtarı tespit edildi. ▶ Kod anahtarını kontrol edin, gerektiğinde değiştirin. 363 Elektronik kart sistem arızası: İyonizasyon ▶ Cihaz elektroniğini sıfırlayın, gerektiğinde değiştirin. sinyali testi sırasında hata oluştu. 364 Solenoid valf EV2 sızdırıyor. ▶ Gaz armatürünü kontrol edin, gerektiğinde değiştirin. ▶ Elektrotları ve bağlantı kablosunu kontrol edin, gerektiğinde değiştirin. ▶ Cihaz elektroniğini değiştirin. 365 Solenoid valf EV1 sızdırıyor. ▶ Gaz armatürünü kontrol edin, gerektiğinde değiştirin. ▶ Elektrotları ve bağlantı kablosunu kontrol edin, gerektiğinde değiştirin. ▶ Cihaz elektroniğini değiştirin. 1075 Isı bloğu sıcaklık sınırlayıcı kısa devresi. ▶ Isı bloğu sıcaklık sınırlayıcıyı kontrol edin, gerektiğinde değiştirin. ▶ Bağlantı kablosunu kısa devreye yönelik kontrol edin, gerektiğinde değiştirin. ▶ Cihaz elektroniğini değiştirin. 1076 Isı bloğu sıcaklık sınırlayıcıdan sinyal yok. ▶ Bağlantı soketini kontrol edin, gerektiğinde doğru takın. ▶ Isı bloğu sıcaklık sınırlayıcıyı kontrol edin, gerektiğinde değiştirin. ▶ Bağlantı kablosunu kopukluğa yönelik kontrol edin, gerektiğinde değiştirin. ▶ Cihaz elektroniğini değiştirin. 2051 Dahili hata. ▶ Tesisatı 30 saniye süreliğine gerilimsiz duruma getirin. ▶ Brülör beynini (SAFe) değiştirin. ▶ Müşteri hizmetlerine başvurun. 2052 Ateşleme trafosu maks. çalışma süresi aşıldı. ▶ Sıvı yakıt beslemesindeki hatayı kontrol edin, gerektiğinde giderin. ▶ Brülör bileşenlerini kontrol edin, gerektiğinde değiştirin. ▶ Brülör beynini kontrol edin, gerektiğinde değiştirin. 2085 Brülör beyninde dahili hata. ▶ Cihazı sıfırlayın. ▶ Sıfırlama sonrası arıza devam ettiği takdirde, brülör beyni arızalıdır ve değiştirilmelidir. 2908 Brülör beyninde dahili hata. ▶ Cihazı sıfırlayın. ▶ Sıfırlama sonrası arıza devam ettiği takdirde, brülör beyni arızalıdır ve değiştirilmelidir. 2909 Cihaz elektroniği / temel kontrl ünitesi sistem ▶ Sıfırlama sonrası arıza devam ettiği takdirde, brülör beyni veya harici brülör modülü arızalıdır ve değiştirilmelidir. arızası. 2910 Atık gaz donanımında hata var. ▶ Atık gaz donanımının bağlanmış olduğunu kontrol edin, gerektiğinde donanımı monte edin. ▶ Atık gaz donanımını tıkanmaya yönelik kontrol edin, gerektiğinde sedimantasyonu giderin. 2911 Kalibrasyon başarısız. ▶ Arızalı bileşeni değiştirin. 2912 Kalibrasyon sırasında alev sinyali yok. ▶ Arızalı bileşeni değiştirin. 2913 Kalibrasyon sırasında alev sinyali çok düşük. ▶ İyonizasyon çubuğunu değiştirin. 2914 Cihaz elektroniği sistem arızası. ▶ Sıfırlama sonrası arıza devam ettiği takdirde, cihaz kumandası veya brülör modülü arızalıdır ve değiştirilmelidir. 2915 Elektronik kart sistem arızası. ▶ Cihazı sıfırlayın. ▶ Sıfırlama sonrası arıza devam ettiği takdirde, brülör beyni arızalıdır ve değiştirilmelidir. 2916 Cihaz elektroniği sistem arızası. ▶ Cihazı sıfırlayın. ▶ Isı isteği verin. ▶ Isı isteğini bitirin. Eğer bundan sonra arıza tekrar görülürse brülör kumandası arızalıdır ve değiştirilmesi gerekir. 2917 Yanma regülasyonu kontrolü sırasında alev ▶ Cihaza güç döngüsü yaptırın. sinyali yok. ▶ Isı isteği verin. ▶ 5 dakika bekleyin. ▶ Bu süre içerisinde hata tekrar oluşursa, gücü kesmeden cihazı sıfırlayın. Bu işlem iyonizasyon devrelerinin kalibre edilmesini tetikler. ▶ Kalibrasyondan sonra hata tekrar oluşursa, brülör kumandası arızalıdır ve değiştirilmesi gerekir. 2918 Atık gaz yolunda arıza. ▶ Sifonu temizleyin ve cihazdan suyu tahliye edin (gaz tarafında). 2920 Alev denetimi arızası. ▶ Elektrotları ve bağlantı kablosunu kontrol edin, gerektiğinde değiştirin. ▶ Cihaz elektroniğini kontrol edin, gerektiğinde değiştirin. 2921 Cihaz test modundadır 2922 Dahili brülör kumandası hatası ▶ Brülör kumanda cihazını değiştirin. 2923 Elektronik kart sistem arızası. ▶ Cihazı sıfırlayın. ▶ Sıfırlama sonrası arıza devam ettiği takdirde, cihaz elektroniği arızalıdır ve değiştirilmelidir. 2924 Elektronik kart sistem arızası. ▶ Cihazı sıfırlayın. ▶ Sıfırlama sonrası arıza devam ettiği takdirde, cihaz elektroniği arızalıdır ve değiştirilmelidir. 2925 Elektronik kart sistem arızası. ▶ Gaz armatürünü kontrol edin, gerektiğinde değiştirin. ▶ Cihaz elektroniğini kontrol edin, gerektiğinde değiştirin. 2926 Elektronik kart sistem arızası. ▶ Gaz armatürünü kontrol edin, gerektiğinde değiştirin. ▶ Cihaz elektroniğini kontrol edin, gerektiğinde değiştirin. 2950 Başlatma işlemi sonrası alev sinyali yok. Brülör, çalkalama sonrası otomatik olarak yeniden başlatılır. ▶ Gaz-hava oranını kontrol edin, gerektiğinde düzeltin. 2951 * Çok fazla sayıda alev kesintisi var. ▶ Bu kilitleme hatasına neden olan engelleme hatasını/hatalarını görün. * Kilitleme hatasını (service menu L1-A2’den)Görünüz. ▶ Güncel arızayı L1-A2 servis menüsünden kontrol ediniz. * İlk önce cihazı resetleyip hatanın giderilip ▶ Cihazın reset tuşuna basarak hatanın giderilip giderilmediğini kontrol ediniz.▶ İyonizasyon kablosunu ve soket bağlantılarını kontrol ediniz, ayrıca L1-C1 servis menüsünden iyonizasyon akımının değerini kontrol ederek hatalı olup olmadığını giderilmediğini kontrol ediniz. kontrol ediniz. * Hatanın devam etmesi halinde öncelik olarak ▶ Cihazın gaz giriş basıncını kontrol ediniz, cihazın gaz ayarlarını kontrol ediniz ve eğer gaz valfi arızalı ise değiştiriniz. aşağıdakileri kontrol ediniz; ▶ Cihazın fanını kontrol ediniz, eğer fan çalışmıyor ise; elektronik kart üzerinden fan’a * İonizasyon ( ionizasyon kablosu, soketi, kart enerji çıkışını kontrol ediniz ve enerji olmasına rağmen fan çalışmıyor ise fan’ı bağlantı noktası ) değiştiriniz. * Gaz Yolu * Fan 2952 İyonizasyon sinyali testi sırasında dahili hata ▶ Brülör kumandasını sıfırlayın. oluştu. ▶ Brülör kumandasını değiştirin. 2953 Düşük kapasitede alev sinyali yok. Tahliye sonrasında brülör otomatik olarak tekrar başlar. ▶ Bu hata daha sık görünürse CO2 ayarını kontrol edin. 2954 Yüksek kapasitede alev sinyali yok. Tahliye sonrasında brülör otomatik olarak tekrar başlar. ▶ Brülör contalarını değiştirin. ▶ Brülörün yükünü azaltın. 2955 Hidrolik konfigürasyon için ayarlanmış ▶ Hidrolik konfigürasyonunu kontrol edin, gerektiğinde düzeltin. parametreler ısıtma cihazı tarafından desteklenmiyor. 2956 Isıtma cihazında hidrolik konfigürasyon etkin. 2957 Elektronik kart sistem arızası. ▶ Cihaz elektroniğini sıfırlayın. ▶ Elektrik bağlantılarını kontrol edin. ▶ Cihaz elektroniğini değiştirin. 2958 Elektronik kart sistem arızası. ▶ Cihaz elektroniğini sıfırlayın. ▶ Elektrik bağlantılarını kontrol edin. ▶ Cihaz elektroniğini değiştirin. 2959 Elektronik kart sistem arızası. ▶ Kod anahtarını güncelleyin. 2960 Elektronik kart sistem arızası. ▶ Kod anahtarını güncelleyin. 2961 Fan sinyali yok. ▶ Fanı kontrol edin, gerektiğinde değiştirin. ▶ Şebeke gerilimini kontrol edin. 2962 Fan sinyali yok. ▶ Fanı kontrol edin, gerektiğinde değiştirin. ▶ Şebeke gerilimini kontrol edin. 2963 Isı bloğu sıcaklık sınırlayıcı ve gidiş suyu sıcaklık ▶ Isı bloğu sıcaklık sınırlayıcıyı kontrol edin, gerektiğinde değiştirin. sensörü sinyali, müsaade edilen aralığın ▶ Gidiş suyu sıcaklık sensörünü kontrol edin, gerektiğinde değiştirin. dışındadır. ▶ Bağlantı soketini kontrol edin, gerektiğinde doğru takın. ▶ Bağlantı kablosunu kopukluğa yönelik kontrol edin, gerektiğinde değiştirin. 2964 Isı bloğundak debi çok düşük. ▶ Gidiş suyu sıcaklık sensörünün montaj pozisyonunu kontrol edin, gerektiğinde sensörü doğru monte edin. ▶ Su basıncını kontrol edin ve gerektiğinde öngörülen basınca ulaşılana kadar su ilave edin. ▶ Pompayı kontrol edin. ▶ Isıtma devresinde vana konumunu kontrol edin, gerektiğinde vanayı açın. 2965 Gidiş suyu sıcaklığı çok yüksek. ▶ Su basıncını kontrol edin ve gerektiğinde öngörülen basınca ulaşılana kadar su ilave edin. ▶ Pompayı kontrol edin. ▶ Isıtma devresinde vana konumunu kontrol edin, gerektiğinde vanayı açın. 2966 Isı bloğundaki gidiş suyu sıcaklığı çok hızlı ▶ Su basıncını kontrol edin ve gerektiğinde öngörülen basınca ulaşılana kadar su ilave yükseliyor. edin. ▶ Pompayı kontrol edin. ▶ Isıtma devresinde vana konumunu kontrol edin, gerektiğinde vanayı açın. 2967 Gidiş suyu sıcaklık sensörü ile ısı bloğı sıcaklık ▶ Gidiş suyu sıcaklık sensörünün montaj pozisyonunu kontrol edin, gerektiğinde sensörü doğru monte edin. sınırlayıcı arasındaki sıcaklık farkı çok fazla. ▶ Su basıncını kontrol edin ve gerektiğinde öngörülen basınca ulaşılana kadar su ilave edin. ▶ Pompayı kontrol edin. ▶ Isıtma devresinde vana konumunu kontrol edin, gerektiğinde vanayı açın. 2968 Sisteme ek dolum yapılıyor. 2969 Sisteme ek dolum yapılıyor. 2971 Çalışma basıncı çok düşük. ▶ Isıtma tesisatının havasını alın. ▶ Su basıncını kontrol edin ve gerektiğinde öngörülen basınca ulaşılana kadar su ilave edin. ▶ Basınç sensörünü kontrol edin, gerektiğinde değiştirin. 2972 Şebeke gerilimi çok düşük. ▶ Doğru gerilim beslemesini oluşturun. 2973 Cihaz elektroniği / temel kontrl ünitesi sistem ▶ Sıfırlama uygulayın. arızası. ▶ Brülör beynini değiştirin. 2974 Dahili hata ▶ Cihazı yeniden başlatın. ▶ Brülör kumanda cihazını değiştirin.",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:25Z"
+  }
+}

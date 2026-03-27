@@ -1,0 +1,74 @@
+{
+  "marka": "VIESSMANN",
+  "model": "Vitodens 50",
+  "slug": "vitodens-50",
+  "ariza_kodu_sayisi": 15,
+  "ariza_kodlari": [
+    {
+      "kod": "F10",
+      "aciklama": "Sabit işletme Dış hava sıcaklık sensöründe kısa devre Dış hava sıcaklık sensörünü ve kablosunu kontrol edin"
+    },
+    {
+      "kod": "F18",
+      "aciklama": "Sabit işletme Dış hava sıcaklık sensöründe temassızlık Dış hava sıcaklık sensörünü ve kablosunu kontrol edin"
+    },
+    {
+      "kod": "F30",
+      "aciklama": "Brülör blokajı Kazan sıcaklık sensöründe kısa devre Kazan sıcaklık sensörünü kontrol edin"
+    },
+    {
+      "kod": "F38",
+      "aciklama": "Brülör blokajı Kazan sıcaklık sensöründe temassızlık Kazan sıcaklık sensörünü kontrol edin"
+    },
+    {
+      "kod": "F51",
+      "aciklama": "Sıcak su hazırlanamıyor. Çıkış sıcaklık sensöründe kısa devre. Sensörü kontrol edin."
+    },
+    {
+      "kod": "FOA",
+      "aciklama": "Brülör blokajı Debi sensöründe kısa devre veya temassızlık. Bağlantıları ve kabloyu kontrol edin, gerektiğinde sensörü değiştirin."
+    },
+    {
+      "kod": "F59",
+      "aciklama": "Sıcak su hazırlanamıyor Çıkış sıcaklık sen-söründe temassızlık Sensörü kontrol edin."
+    },
+    {
+      "kod": "Fb0",
+      "aciklama": "Brülör blokajı Baca gazı sıcaklık sensöründe kısa devre Sensörü kontrol edin."
+    },
+    {
+      "kod": "Fb8",
+      "aciklama": "Brülör blokajıBaca gazı sıcaklık sensöründe temassızlık Sensörü kontrol edin."
+    },
+    {
+      "kod": "FF1",
+      "aciklama": "Brülör arızaya geçer. Maks. baca gazı sıcaklığı aşıldı Isıtma sisteminin doluluk durumunu kontrol edin.Sirkülasyon pompasını kontrol edin. Sistemin havasını alın."
+    },
+    {
+      "kod": "F02",
+      "aciklama": "Brülör arızaya geçer Emniyet termostatı atmıştır. Isıtma sisteminin doluluk durumunu kontrol edin. Sirkülasyon pompasını kontrol edin. Sistemin havasını alın. Emniyet termostatını ve bağlantı kablolarını kontrol edin. Kombiyi resetleyin."
+    },
+    {
+      "kod": "F03",
+      "aciklama": "Brülör arızaya geçer Brülör çalıştırılma-dan önce alev sin-yali mevcutİyonizasyon elektrodunuve bağlantı kablosunukontrol edin. Kombiyi resetleyin."
+    },
+    {
+      "kod": "F04",
+      "aciklama": "Brülör arızaya geçer Alev sinyali mevcut değilAteşleme/iyonizasyonelektrodunu ve bağlantıkablosunu, gaz basıncını,kombine gaz regülatörünü, ateşlemeyi, ateşleme modülünü, yoğuşma suyu tahliyesini kontrol edin. Kombiyi resetleyin."
+    },
+    {
+      "kod": "F06",
+      "aciklama": "Brülör arızaya geçer Brülör çalışmayabaşladığında havabasınç şalteri açılmadı veya ateşleme yüküne ulaşıldığında kapanmadı.Baca gazı hava giriş sis-temini, hava basınç şalteri hortumlarını, hava basınç şalterini ve bağlantı kablolarını kontrol edin. Kombiyi resetleyin."
+    },
+    {
+      "kod": "06",
+      "aciklama": "Brülör arızaya geçer. Isıtma sistemi basıncı çok düşük Isıtma sisteminin doluluk durumunu kontrol edin. Gerekirse su ilave edin."
+    }
+  ],
+  "ham_icerik": "Viessmann Vitodens 050 Kombi F10 Arıza Kodu : Sabit işletme Dış hava sıcaklık sensöründe kısa devre Dış hava sıcaklık sensörünü ve kablosunu kontrol edin Viessmann Vitodens 050 Kombi F18 Arıza Kodu : Sabit işletme Dış hava sıcaklık sensöründe temassızlık Dış hava sıcaklık sensörünü ve kablosunu kontrol edin Viessmann Vitodens 050 Kombi F30 Arıza Kodu : Brülör blokajı Kazan sıcaklık sensöründe kısa devre Kazan sıcaklık sensörünü kontrol edin Viessmann Vitodens 050 Kombi F38 Arıza Kodu : Brülör blokajı Kazan sıcaklık sensöründe temassızlık Kazan sıcaklık sensörünü kontrol edin Viessmann Vitodens 050 Kombi F51 Arıza Kodu : Sıcak su hazırlanamıyor. Çıkış sıcaklık sensöründe kısa devre. Sensörü kontrol edin. Viessmann Vitodens 050 Kombi FOA Arıza Kodu : Brülör blokajı Debi sensöründe kısa devre veya temassızlık. Bağlantıları ve kabloyu kontrol edin, gerektiğinde sensörü değiştirin. Viessmann Vitodens 050 Kombi F59 Arıza Kodu : Sıcak su hazırlanamıyor Çıkış sıcaklık sen-söründe temassızlık Sensörü kontrol edin. Viessmann Vitodens 050 Kombi Fb0 Arıza Kodu : Brülör blokajı Baca gazı sıcaklık sensöründe kısa devre Sensörü kontrol edin. Viessmann Vitodens 050 Kombi Fb8 Arıza Kodu : Brülör blokajıBaca gazı sıcaklık sensöründe temassızlık Sensörü kontrol edin. FF1Brülör arızaya geçer. Maks. baca gazı sıcaklığı aşıldı Isıtma sisteminin doluluk durumunu kontrol edin.Sirkülasyon pompasını kontrol edin. Sistemin havasını alın. Viessmann Vitodens 050 Kombi F02 Arıza Kodu : Brülör arızaya geçer Emniyet termostatı atmıştır. Isıtma sisteminin doluluk durumunu kontrol edin. Sirkülasyon pompasını kontrol edin. Sistemin havasını alın. Emniyet termostatını ve bağlantı kablolarını kontrol edin. Kombiyi resetleyin. Viessmann Vitodens 050 Kombi F03 Arıza Kodu : Brülör arızaya geçer Brülör çalıştırılma-dan önce alev sin-yali mevcutİyonizasyon elektrodunuve bağlantı kablosunukontrol edin. Kombiyi resetleyin. Viessmann Vitodens 050 Kombi F04 Arıza Kodu : Brülör arızaya geçer Alev sinyali mevcut değilAteşleme/iyonizasyonelektrodunu ve bağlantıkablosunu, gaz basıncını,kombine gaz regülatörünü, ateşlemeyi, ateşleme modülünü, yoğuşma suyu tahliyesini kontrol edin. Kombiyi resetleyin. Viessmann Vitodens 050 Kombi F06 Arıza Kodu : Brülör arızaya geçer Brülör çalışmayabaşladığında havabasınç şalteri açılmadı veya ateşleme yüküne ulaşıldığında kapanmadı.Baca gazı hava giriş sis-temini, hava basınç şalteri hortumlarını, hava basınç şalterini ve bağlantı kablolarını kontrol edin. Kombiyi resetleyin. Viessmann Vitodens 050 Kombi 06 Arıza Kodu : Brülör arızaya geçer. Isıtma sistemi basıncı çok düşük Isıtma sisteminin doluluk durumunu kontrol edin. Gerekirse su ilave edin.",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:33:02Z"
+  }
+}

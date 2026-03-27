@@ -1,0 +1,106 @@
+{
+  "marka": "SANİCA",
+  "model": "Energy Gold",
+  "slug": "energy-gold",
+  "ariza_kodu_sayisi": 23,
+  "ariza_kodlari": [
+    {
+      "kod": "E01",
+      "aciklama": "Ateşleme Yok"
+    },
+    {
+      "kod": "E02",
+      "aciklama": "Hava Basıncı / Baca Termostatı Alarmı"
+    },
+    {
+      "kod": "E03",
+      "aciklama": "MI NTC Sensör Arızası"
+    },
+    {
+      "kod": "E04",
+      "aciklama": "Sıcak Su NTC Arızası"
+    },
+    {
+      "kod": "E05",
+      "aciklama": "Modülasyon Hatası"
+    },
+    {
+      "kod": "E06",
+      "aciklama": "MI Aşırı Isınma"
+    },
+    {
+      "kod": "E07",
+      "aciklama": "Hava Basıncı Sıkışmış"
+    },
+    {
+      "kod": "E08",
+      "aciklama": "Düşük Su Basıncı"
+    },
+    {
+      "kod": "E09",
+      "aciklama": "Limit Termostat Alarmı"
+    },
+    {
+      "kod": "E10",
+      "aciklama": "Yüksek Su Basıncı"
+    },
+    {
+      "kod": "E11",
+      "aciklama": "Transdücer Arızası"
+    },
+    {
+      "kod": "E12",
+      "aciklama": "Uzaktan Reset Yapılamıyor"
+    },
+    {
+      "kod": "E13",
+      "aciklama": "Eeprom Arızası"
+    },
+    {
+      "kod": "E15",
+      "aciklama": "Hava Basıncı Açık"
+    },
+    {
+      "kod": "E17",
+      "aciklama": "Baca Sensörü Arızası"
+    },
+    {
+      "kod": "E23",
+      "aciklama": "Dış Hava Sensörü Arızası"
+    },
+    {
+      "kod": "E24",
+      "aciklama": "Dönüş Sensörü Arızası"
+    },
+    {
+      "kod": "E25",
+      "aciklama": "Sistem Donması"
+    },
+    {
+      "kod": "E30",
+      "aciklama": "Devir Sinyali Yok"
+    },
+    {
+      "kod": "E31",
+      "aciklama": "TCF Arızası: Sıcaklık kontrol özelliği, emniyet sensörü arızasıdır"
+    },
+    {
+      "kod": "E33",
+      "aciklama": "TCF Değer Arızası: Bağımsız olarak ölçülen değerden düzensiz değişmesi"
+    },
+    {
+      "kod": "E88",
+      "aciklama": "OT Arızası: Oda termostatı iletişim kaybı"
+    },
+    {
+      "kod": "E99",
+      "aciklama": "Yanma Odası Arızası"
+    }
+  ],
+  "ham_icerik": "E01 Arıza Kodu: Ateşleme Yok E02 Arıza Kodu: Hava Basıncı / Baca Termostatı Alarmı. E03 Arıza Kodu:MI NTC Sensör Arızası E04 Arıza Kodu: Sıcak Su NTC Arızası E05 Arıza Kodu: Modülasyon Hatası E06 Arıza Kodu: MI Aşırı Isınma E07 Arıza Kodu: Hava Basıncı Sıkışmış E08 Arıza Kodu: Düşük Su Basıncı E09 Arıza Kodu: Limit Termostat Alarmı E10 Arıza Kodu: Yüksek Su Basıncı E11 Arıza Kodu: Transdücer Arızası E12 Arıza Kodu: Uzaktan Reset Yapılamıyor E13 Arıza Kodu: Eeprom Arızası E15 Arıza Kodu: Hava Basıncı Açık E17 Arıza Kodu: Baca Sensörü Arızası E23 Arıza Kodu: Dış Hava Sensörü Arızası E24 Arıza Kodu: Dönüş Sensörü Arızası E25 Arıza Kodu: Sistem Donması E30 Arıza Kodu: Devir Sinyali Yok E31 Arıza Kodu: TCF Arızası: Sıcaklık kontrol özelliği, emniyet sensörü arızasıdır. E33 Arıza Kodu: TCF Değer Arızası: Bağımsız olarak ölçülen değerden düzensiz değişmesi E88 Arıza Kodu: OT Arızası: Oda termostatı iletişim kaybı E99 Arıza Kodu: Yanma Odası Arızası",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:48Z"
+  }
+}

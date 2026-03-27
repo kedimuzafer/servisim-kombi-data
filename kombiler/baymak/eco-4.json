@@ -1,0 +1,58 @@
+{
+  "marka": "BAYMAK",
+  "model": "Eco 4",
+  "slug": "eco-4",
+  "ariza_kodu_sayisi": 11,
+  "ariza_kodlari": [
+    {
+      "kod": "E01",
+      "aciklama": "Ateşleme hatası"
+    },
+    {
+      "kod": "E02",
+      "aciklama": "Emniyet termostat arızası"
+    },
+    {
+      "kod": "E03",
+      "aciklama": "Prosestat sorunu"
+    },
+    {
+      "kod": "E05",
+      "aciklama": "Çıkış suyu ntc arızsı"
+    },
+    {
+      "kod": "E06",
+      "aciklama": "Kullanım suyu ntc arızası"
+    },
+    {
+      "kod": "E10",
+      "aciklama": "Tesisat su basıncı çok düşük"
+    },
+    {
+      "kod": "E25/E26",
+      "aciklama": "Pompa blokaj arızası"
+    },
+    {
+      "kod": "E35",
+      "aciklama": "Alev algılamama sorunu"
+    },
+    {
+      "kod": "E80",
+      "aciklama": "Anakart Problemi"
+    },
+    {
+      "kod": "E97",
+      "aciklama": "Düşük Voltaj"
+    },
+    {
+      "kod": "E98/99",
+      "aciklama": "Anakart Problemi"
+    }
+  ],
+  "ham_icerik": "E01 Hata Kodu : Ateşleme hatası E02 Hata Kodu : Emniyet termostat arızası E03 Hata Kodu : Prosestat sorunu E05 Hata Kodu : Çıkış suyu ntc arızsı E06 Hata Kodu : Kullanım suyu ntc arızası E10 Hata Kodu : Tesisat su basıncı çok düşük E25/E26 Hata Kodu : Pompa blokaj arızası E35 Hata Kodu : Alev algılamama sorunu E80 Hata Kodu : Anakart Problemi E97 Hata Kodu : Düşük Voltaj E98/99 Hata Kodu : Anakart Problemi",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:07Z"
+  }
+}

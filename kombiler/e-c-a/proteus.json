@@ -1,0 +1,46 @@
+{
+  "marka": "E.C.A.",
+  "model": "Proteus",
+  "slug": "proteus",
+  "ariza_kodu_sayisi": 8,
+  "ariza_kodlari": [
+    {
+      "kod": "Led1, Led2, Led3 Ve Led4 Hızlı Yanıp Sönüyor",
+      "aciklama": "Anakart Ile Iletişim Kesintisi"
+    },
+    {
+      "kod": "Led1, Led3 Ve Led4 Yanmıyor Led2 Yanıyor",
+      "aciklama": "Brülörde Yanma Yok"
+    },
+    {
+      "kod": "Led1 Hızlı Yanıp Sönüyor, Led2 Yanıyor, Led3 Ve Led4 Yanmıyor",
+      "aciklama": "Kalorifer Isı Sensörü Arızası"
+    },
+    {
+      "kod": "Led1 Ve Led4 Yanmıyor, Led2 Yanıyor Ve Led3 Hızlı Yanıp Sönüyor",
+      "aciklama": "Sıcak Su Sensörü Arızası"
+    },
+    {
+      "kod": "Led1, Led3 Ve Led4 Yanmıyor, Led2 Hızlı Yanıp Sönüyor",
+      "aciklama": "Aşırı Sıcaklık Kilitlenmesidir"
+    },
+    {
+      "kod": "Led1 Ve Led3 Yanmıyor, Led2 Yanıyor Ve Led4 Hızlı Yanıp Sönüyor",
+      "aciklama": "Hava Basınç Anahtarı Arızası"
+    },
+    {
+      "kod": "Led1 Yanmıyor, Led2 Yanıyor, Led3 Ve Led4 Hızlı Yanıp Sönüyor",
+      "aciklama": "Düşük Su Basınç Sorunu"
+    },
+    {
+      "kod": "Led1 ,Led3 Ve Led4 Yanıyor, Led2 Hızlı Yanıp Sönüyor",
+      "aciklama": "Elektronik Kart Sorunu"
+    }
+  ],
+  "ham_icerik": "Led1, Led2, Led3 Ve Led4 Hızlı Yanıp Sönüyor Ise : Anakart Ile Iletişim Kesintisi Led1, Led3 Ve Led4 Yanmıyor Led2 Yanıyor Ise : Brülörde Yanma Yok Led1 Hızlı Yanıp Sönüyor, Led2 Yanıyor, Led3 Ve Led4 Yanmıyor Ise : Kalorifer Isı Sensörü Arızası Led1 Ve Led4 Yanmıyor, Led2 Yanıyor Ve Led3 Hızlı Yanıp Sönüyor Ise : Sıcak Su Sensörü Arızası Led1, Led3 Ve Led4 Yanmıyor, Led2 Hızlı Yanıp Sönüyor Ise : Aşırı Sıcaklık Kilitlenmesidir Led1 Ve Led3 Yanmıyor, Led2 Yanıyor Ve Led4 Hızlı Yanıp Sönüyor Ise : Hava Basınç Anahtarı Arızası Led1 Yanmıyor, Led2 Yanıyor, Led3 Ve Led4 Hızlı Yanıp Sönüyor Ise : Düşük Su Basınç Sorunu Led1 ,Led3 Ve Led4 Yanıyor, Led2 Hızlı Yanıp Sönüyor Ise : Elektronik Kart Sorunu.",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:36Z"
+  }
+}

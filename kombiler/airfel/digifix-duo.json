@@ -1,0 +1,50 @@
+{
+  "marka": "AIRFEL",
+  "model": "Digifix Duo",
+  "slug": "digifix-duo",
+  "ariza_kodu_sayisi": 9,
+  "ariza_kodlari": [
+    {
+      "kod": "AF",
+      "aciklama": "Baca Prosestatı Devrede"
+    },
+    {
+      "kod": "HB",
+      "aciklama": "Kalorifer Sensörü Arızası"
+    },
+    {
+      "kod": "HL / Ht",
+      "aciklama": "Aşırı Isınma"
+    },
+    {
+      "kod": "DB",
+      "aciklama": "Sıcak Su Sensörü Arızası"
+    },
+    {
+      "kod": "BC",
+      "aciklama": "Brülörde Kontrol Sorunu Ya Da Ateşleme Görülmedi"
+    },
+    {
+      "kod": "C1",
+      "aciklama": "Gaz Valfi Modülasyon Arızası"
+    },
+    {
+      "kod": "A5",
+      "aciklama": "Prosestat Kapalı / Kararsızlık Var"
+    },
+    {
+      "kod": "FR",
+      "aciklama": "Donma Tehlikesi"
+    },
+    {
+      "kod": "LP",
+      "aciklama": "Düşük Su Basncı"
+    }
+  ],
+  "ham_icerik": "Digifix Duo AF Arıza Kodu : Baca Prosestatı Devrede Digifix Duo HB Arıza Kodu : Kalorifer Sensörü Arızası Digifix Duo HL / Ht Arıza Kodu : Aşırı Isınma Digifix Duo DB Arıza Kodu : Sıcak Su Sensörü Arızası Digifix Duo BC Arıza Kodu : Brülörde Kontrol Sorunu Ya Da Ateşleme Görülmedi. Digifix Duo C1 Arıza Kodu : Gaz Valfi Modülasyon Arızası Digifix Duo A5 Arıza Kodu : Prosestat Kapalı / Kararsızlık Var Digifix Duo FR Arıza Kodu : Donma Tehlikesi Digifix Duo LP Arıza Kodu : Düşük Su Basncı",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:31:54Z"
+  }
+}

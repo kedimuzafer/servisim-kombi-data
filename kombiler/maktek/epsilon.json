@@ -1,0 +1,38 @@
+{
+  "marka": "MAKTEK",
+  "model": "Epsilon",
+  "slug": "epsilon",
+  "ariza_kodu_sayisi": 6,
+  "ariza_kodlari": [
+    {
+      "kod": "F1",
+      "aciklama": "İyonizasyon Hatası"
+    },
+    {
+      "kod": "F2",
+      "aciklama": "Aşırı Isı Limiti"
+    },
+    {
+      "kod": "F4",
+      "aciklama": "Su Basınç Hatası"
+    },
+    {
+      "kod": "F5",
+      "aciklama": "Kalorifer Sensörü"
+    },
+    {
+      "kod": "F6",
+      "aciklama": "Sıcak Su Sensörü"
+    },
+    {
+      "kod": "F12",
+      "aciklama": "Sıcak Su Sensörü"
+    }
+  ],
+  "ham_icerik": "F1 İYONİZASYONF2 AŞIRI ISI LİMİTF4 SU BASINÇ HATASIF5 KALORİFER SENSÖRÜF6 SICAK SU SENSÖRÜF12 SICAK SU SENSÖRÜ",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:44Z"
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "marka": "ARISTON",
+  "model": "Microgenus",
+  "slug": "microgenus",
+  "ariza_kodu_sayisi": 17,
+  "ariza_kodlari": [
+    {
+      "kod": "A01",
+      "aciklama": "Alev Yok"
+    },
+    {
+      "kod": "E02",
+      "aciklama": "Pompa Blokajı"
+    },
+    {
+      "kod": "A03",
+      "aciklama": "Aşırı Isınma"
+    },
+    {
+      "kod": "E04",
+      "aciklama": "Sıcak su NTC Hatası"
+    },
+    {
+      "kod": "E06",
+      "aciklama": "Kalorifer NTC Hatası"
+    },
+    {
+      "kod": "E07",
+      "aciklama": "Kalorifer NTC Kısa Devre"
+    },
+    {
+      "kod": "E08",
+      "aciklama": "Kalorifer Dönüş NTC Hatası"
+    },
+    {
+      "kod": "E09",
+      "aciklama": "Kalorifer dönüş NTC Kısa Devre"
+    },
+    {
+      "kod": "E20",
+      "aciklama": "Yanlış Alev"
+    },
+    {
+      "kod": "E32",
+      "aciklama": "Fan Prosestat Arızası"
+    },
+    {
+      "kod": "E33",
+      "aciklama": "Fan Prosestat Arızası"
+    },
+    {
+      "kod": "E34",
+      "aciklama": "Fan Prosestat Arızası"
+    },
+    {
+      "kod": "E68",
+      "aciklama": "Atık Gaz Sıcaklığı Yüksek"
+    },
+    {
+      "kod": "E80",
+      "aciklama": "Oda Termostatı Sensörü Açık veya Kısa Devre"
+    },
+    {
+      "kod": "E99",
+      "aciklama": "Reset Kilitlenmesi"
+    },
+    {
+      "kod": "S30",
+      "aciklama": "Dış Ortam Sensörü Hatası"
+    },
+    {
+      "kod": "S31",
+      "aciklama": "Dış Ortam Sensörü Hatası"
+    }
+  ],
+  "ham_icerik": "Ariston Microgenus A01 Arıza Kodu : Alev Yok Ariston Microgenus E02 Arıza Kodu : Pompa Blokajı Ariston Microgenus A03 Arıza Kodu : Aşırı Isınma Ariston Microgenus E04 Arıza Kodu : Sıcak su NTC Hatası Ariston Microgenus E06 Arıza Kodu : Kalorifer NTC Hatası Ariston Microgenus E07 Arıza Kodu : Kalorifer NTC Kısa Devre Ariston Microgenus E08 Arıza Kodu : Kalorifer Dönüş NTC Hatası Ariston Microgenus E09 Arıza Kodu : Kalorifer dönüş NTC Kısa Devre Ariston Microgenus E20 Arıza Kodu : Yanlış Alev Ariston Microgenus E32 Arıza Kodu : Fan Prosestat Arızası. Ariston Microgenus E33 Arıza Kodu : Fan Prosestat Arızası. Ariston Microgenus E34 Arıza Kodu : Fan Prosestat Arızası. Ariston Microgenus E68 Arıza Kodu : Atık Gaz Sıcaklığı Yüksek Ariston Microgenus E80 Arıza Kodu : Oda Termostatı Sensörü Açık veya Kısa Devre Ariston Microgenus E99 Arıza Kodu : Reset Kilitlenmesi Ariston Microgenus S30 Arıza Kodu : Dış Ortam Sensörü Hatası Ariston Microgenus S31 Arıza Kodu : Dış Ortam Sensörü Hatası",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:06Z"
+  }
+}

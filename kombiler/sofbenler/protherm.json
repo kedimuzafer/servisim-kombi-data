@@ -1,0 +1,46 @@
+{
+  "marka": "Şofbenler",
+  "model": "Protherm",
+  "slug": "protherm",
+  "ariza_kodu_sayisi": 8,
+  "ariza_kodlari": [
+    {
+      "kod": "E",
+      "aciklama": "Don Koruması"
+    },
+    {
+      "kod": "F1",
+      "aciklama": "Aşırı Isınma Sensör Hatası"
+    },
+    {
+      "kod": "F2",
+      "aciklama": "NTC Sensör Hatası"
+    },
+    {
+      "kod": "F4",
+      "aciklama": "Ateşleme – İyonizasyon Hatası"
+    },
+    {
+      "kod": "F5",
+      "aciklama": "Presostat Hatası"
+    },
+    {
+      "kod": "F6",
+      "aciklama": "Düşük voltaj Hatası"
+    },
+    {
+      "kod": "F7",
+      "aciklama": "Gaz valfi geri besleme hatası"
+    },
+    {
+      "kod": "F9",
+      "aciklama": "Presostat kısa devre hatası"
+    }
+  ],
+  "ham_icerik": "Protherm Hermetik şofben E Arızası : Don Koruması Protherm Hermetik şofben F1 Arızası : Aşırı Isınma Sensör Hatası Protherm Hermetik şofben F2 Arızası : NTC Sensör Hatası Protherm Hermetik şofben F4 Arızası : Ateşleme – İyonizasyon Hatası Protherm Hermetik şofben F5 Arızası : Presostat Hatası Protherm Hermetik şofben F6 Arızası : Düşük voltaj Hatası Protherm Hermetik şofben F7 Arızası : Gaz valfi geri besleme hatası Protherm Hermetik şofben F9 Arızası : Presostat kısa devre hatası",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:51Z"
+  }
+}

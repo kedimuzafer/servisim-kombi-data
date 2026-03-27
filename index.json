@@ -1,0 +1,324 @@
+[
+  {
+    "marka": "AIRFEL",
+    "slug": "airfel",
+    "kategori": "kombiler",
+    "model_sayisi": 18,
+    "klasor": "kombiler/airfel"
+  },
+  {
+    "marka": "ALARKO",
+    "slug": "alarko",
+    "kategori": "kombiler",
+    "model_sayisi": 15,
+    "klasor": "kombiler/alarko"
+  },
+  {
+    "marka": "ALTUS",
+    "slug": "altus",
+    "kategori": "kombiler",
+    "model_sayisi": 3,
+    "klasor": "kombiler/altus"
+  },
+  {
+    "marka": "ARISTON",
+    "slug": "ariston",
+    "kategori": "kombiler",
+    "model_sayisi": 14,
+    "klasor": "kombiler/ariston"
+  },
+  {
+    "marka": "ARÇELİK",
+    "slug": "arcelik",
+    "kategori": "kombiler",
+    "model_sayisi": 8,
+    "klasor": "kombiler/arcelik"
+  },
+  {
+    "marka": "AS ROYAL",
+    "slug": "as-royal",
+    "kategori": "kombiler",
+    "model_sayisi": 1,
+    "klasor": "kombiler/as-royal"
+  },
+  {
+    "marka": "AUER",
+    "slug": "auer",
+    "kategori": "kombiler",
+    "model_sayisi": 2,
+    "klasor": "kombiler/auer"
+  },
+  {
+    "marka": "BAYKAN",
+    "slug": "baykan",
+    "kategori": "kombiler",
+    "model_sayisi": 5,
+    "klasor": "kombiler/baykan"
+  },
+  {
+    "marka": "BAYMAK",
+    "slug": "baymak",
+    "kategori": "kombiler",
+    "model_sayisi": 29,
+    "klasor": "kombiler/baymak"
+  },
+  {
+    "marka": "BEKO",
+    "slug": "beko",
+    "kategori": "kombiler",
+    "model_sayisi": 6,
+    "klasor": "kombiler/beko"
+  },
+  {
+    "marka": "BERETTA",
+    "slug": "beretta",
+    "kategori": "kombiler",
+    "model_sayisi": 3,
+    "klasor": "kombiler/beretta"
+  },
+  {
+    "marka": "BOSCH",
+    "slug": "bosch",
+    "kategori": "kombiler",
+    "model_sayisi": 11,
+    "klasor": "kombiler/bosch"
+  },
+  {
+    "marka": "BUDERUS",
+    "slug": "buderus",
+    "kategori": "kombiler",
+    "model_sayisi": 11,
+    "klasor": "kombiler/buderus"
+  },
+  {
+    "marka": "BUGATTİ",
+    "slug": "bugatti",
+    "kategori": "kombiler",
+    "model_sayisi": 1,
+    "klasor": "kombiler/bugatti"
+  },
+  {
+    "marka": "CHAFFOTEAUX",
+    "slug": "chaffoteaux",
+    "kategori": "kombiler",
+    "model_sayisi": 4,
+    "klasor": "kombiler/chaffoteaux"
+  },
+  {
+    "marka": "COPA",
+    "slug": "copa",
+    "kategori": "kombiler",
+    "model_sayisi": 4,
+    "klasor": "kombiler/copa"
+  },
+  {
+    "marka": "DAIKIN - DAYLUX",
+    "slug": "daikin-daylux",
+    "kategori": "kombiler",
+    "model_sayisi": 3,
+    "klasor": "kombiler/daikin-daylux"
+  },
+  {
+    "marka": "DEMİRDÖKÜM",
+    "slug": "demirdokum",
+    "kategori": "kombiler",
+    "model_sayisi": 23,
+    "klasor": "kombiler/demirdokum"
+  },
+  {
+    "marka": "De Dietrich",
+    "slug": "de-dietrich",
+    "kategori": "kombiler",
+    "model_sayisi": 1,
+    "klasor": "kombiler/de-dietrich"
+  },
+  {
+    "marka": "DİZAYN",
+    "slug": "dizayn",
+    "kategori": "kombiler",
+    "model_sayisi": 4,
+    "klasor": "kombiler/dizayn"
+  },
+  {
+    "marka": "E.C.A.",
+    "slug": "e-c-a",
+    "kategori": "kombiler",
+    "model_sayisi": 20,
+    "klasor": "kombiler/e-c-a"
+  },
+  {
+    "marka": "ECODENSE",
+    "slug": "ecodense",
+    "kategori": "kombiler",
+    "model_sayisi": 2,
+    "klasor": "kombiler/ecodense"
+  },
+  {
+    "marka": "ETNA",
+    "slug": "etna",
+    "kategori": "kombiler",
+    "model_sayisi": 1,
+    "klasor": "kombiler/etna"
+  },
+  {
+    "marka": "FERROLI",
+    "slug": "ferroli",
+    "kategori": "kombiler",
+    "model_sayisi": 11,
+    "klasor": "kombiler/ferroli"
+  },
+  {
+    "marka": "FONDİTAL",
+    "slug": "fondital",
+    "kategori": "kombiler",
+    "model_sayisi": 5,
+    "klasor": "kombiler/fondital"
+  },
+  {
+    "marka": "HEXEL",
+    "slug": "hexel",
+    "kategori": "kombiler",
+    "model_sayisi": 1,
+    "klasor": "kombiler/hexel"
+  },
+  {
+    "marka": "IMMERGAS",
+    "slug": "immergas",
+    "kategori": "kombiler",
+    "model_sayisi": 8,
+    "klasor": "kombiler/immergas"
+  },
+  {
+    "marka": "KİTURAMİ",
+    "slug": "kiturami",
+    "kategori": "kombiler",
+    "model_sayisi": 1,
+    "klasor": "kombiler/kiturami"
+  },
+  {
+    "marka": "LAMBERT",
+    "slug": "lambert",
+    "kategori": "kombiler",
+    "model_sayisi": 3,
+    "klasor": "kombiler/lambert"
+  },
+  {
+    "marka": "LİEBE",
+    "slug": "liebe",
+    "kategori": "kombiler",
+    "model_sayisi": 1,
+    "klasor": "kombiler/liebe"
+  },
+  {
+    "marka": "MAKTEK",
+    "slug": "maktek",
+    "kategori": "kombiler",
+    "model_sayisi": 4,
+    "klasor": "kombiler/maktek"
+  },
+  {
+    "marka": "PROTHERM",
+    "slug": "protherm",
+    "kategori": "kombiler",
+    "model_sayisi": 9,
+    "klasor": "kombiler/protherm"
+  },
+  {
+    "marka": "SANİCA",
+    "slug": "sanica",
+    "kategori": "kombiler",
+    "model_sayisi": 3,
+    "klasor": "kombiler/sanica"
+  },
+  {
+    "marka": "SÜSLER",
+    "slug": "susler",
+    "kategori": "kombiler",
+    "model_sayisi": 1,
+    "klasor": "kombiler/susler"
+  },
+  {
+    "marka": "TEKNİK BİLGİLER",
+    "slug": "teknik-bilgiler",
+    "kategori": "teknik-bilgiler",
+    "model_sayisi": 6,
+    "klasor": "teknik-bilgiler/teknik-bilgiler"
+  },
+  {
+    "marka": "TERMODİNAMİK",
+    "slug": "termodinamik",
+    "kategori": "kombiler",
+    "model_sayisi": 4,
+    "klasor": "kombiler/termodinamik"
+  },
+  {
+    "marka": "TERMOSTAR",
+    "slug": "termostar",
+    "kategori": "kombiler",
+    "model_sayisi": 1,
+    "klasor": "kombiler/termostar"
+  },
+  {
+    "marka": "TERMOTEKNİK",
+    "slug": "termoteknik",
+    "kategori": "kombiler",
+    "model_sayisi": 4,
+    "klasor": "kombiler/termoteknik"
+  },
+  {
+    "marka": "THERMEX",
+    "slug": "thermex",
+    "kategori": "kombiler",
+    "model_sayisi": 2,
+    "klasor": "kombiler/thermex"
+  },
+  {
+    "marka": "UNICAL",
+    "slug": "unical",
+    "kategori": "kombiler",
+    "model_sayisi": 3,
+    "klasor": "kombiler/unical"
+  },
+  {
+    "marka": "VAILLANT",
+    "slug": "vaillant",
+    "kategori": "kombiler",
+    "model_sayisi": 10,
+    "klasor": "kombiler/vaillant"
+  },
+  {
+    "marka": "VESSEN",
+    "slug": "vessen",
+    "kategori": "kombiler",
+    "model_sayisi": 2,
+    "klasor": "kombiler/vessen"
+  },
+  {
+    "marka": "VESTEL",
+    "slug": "vestel",
+    "kategori": "kombiler",
+    "model_sayisi": 1,
+    "klasor": "kombiler/vestel"
+  },
+  {
+    "marka": "VIESSMANN",
+    "slug": "viessmann",
+    "kategori": "kombiler",
+    "model_sayisi": 5,
+    "klasor": "kombiler/viessmann"
+  },
+  {
+    "marka": "WARMHAUS",
+    "slug": "warmhaus",
+    "kategori": "kombiler",
+    "model_sayisi": 9,
+    "klasor": "kombiler/warmhaus"
+  },
+  {
+    "marka": "Şofbenler",
+    "slug": "sofbenler",
+    "kategori": "kombiler",
+    "model_sayisi": 27,
+    "klasor": "kombiler/sofbenler"
+  }
+]

@@ -1,0 +1,34 @@
+{
+  "marka": "Şofbenler",
+  "model": "Berussa H16",
+  "slug": "berussa-h16",
+  "ariza_kodu_sayisi": 5,
+  "ariza_kodlari": [
+    {
+      "kod": "EO",
+      "aciklama": "Sistem Arızası"
+    },
+    {
+      "kod": "E2",
+      "aciklama": "Alev Arızası"
+    },
+    {
+      "kod": "E4",
+      "aciklama": "NTC Sensör Arızası"
+    },
+    {
+      "kod": "E6",
+      "aciklama": "Atık Gaz Sistemi Arızası"
+    },
+    {
+      "kod": "E7",
+      "aciklama": "Aşırı Isınma Arızası"
+    }
+  ],
+  "ham_icerik": "Berussa Şofben EO Hatası : Sistem Arızası Berussa Şofben E2 Hatası : Alev Arızası Berussa Şofben E4 Hatası : NTC Sensör Arızası Berussa Şofben E6 Hatası : Atık Gaz Sistemi Arızası Berussa Şofben E7 Hatası : Aşırı Isınma Arızası",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:50Z"
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "marka": "DİZAYN",
+  "model": "KombiTech",
+  "slug": "kombitech",
+  "ariza_kodu_sayisi": 32,
+  "ariza_kodlari": [
+    {
+      "kod": "E01",
+      "aciklama": "Baca termostatı problemi"
+    },
+    {
+      "kod": "E02",
+      "aciklama": "Düşük tesisat basıncı"
+    },
+    {
+      "kod": "E03",
+      "aciklama": "Yüksek tesisat basıncı"
+    },
+    {
+      "kod": "E04",
+      "aciklama": "Kullanım suyu sensör arızası"
+    },
+    {
+      "kod": "E05",
+      "aciklama": "Tesisat sensör arızası"
+    },
+    {
+      "kod": "E06",
+      "aciklama": "Ateşleme problemi"
+    },
+    {
+      "kod": "E07",
+      "aciklama": "Emniyet termostatı problemi"
+    },
+    {
+      "kod": "E08",
+      "aciklama": "İyonizasyon arızası"
+    },
+    {
+      "kod": "E09",
+      "aciklama": "Pompa arızası"
+    },
+    {
+      "kod": "E10",
+      "aciklama": "Harici sensör arızası"
+    },
+    {
+      "kod": "E11",
+      "aciklama": "Gaz valfi modülasyon arızası"
+    },
+    {
+      "kod": "E12",
+      "aciklama": "Harici depo kullanımında kullanım suyu sensör arızası"
+    },
+    {
+      "kod": "E13",
+      "aciklama": "Baca aşırı sıcaklık arızası"
+    },
+    {
+      "kod": "E14",
+      "aciklama": "Baca sıcaklık sensörü arızası"
+    },
+    {
+      "kod": "E15",
+      "aciklama": "Baca arızası"
+    },
+    {
+      "kod": "E16",
+      "aciklama": "Tesisat dönüş devresi sensör arızası"
+    },
+    {
+      "kod": "E17",
+      "aciklama": "Tesisat devresinde iki sensör için aşırı fark"
+    },
+    {
+      "kod": "E28",
+      "aciklama": "Fazla işlem tekrarı"
+    },
+    {
+      "kod": "E37",
+      "aciklama": "Çok düşük voltaj"
+    },
+    {
+      "kod": "E40",
+      "aciklama": "Elektrikte frekans arızası"
+    },
+    {
+      "kod": "E41",
+      "aciklama": "Ateşlemenin 6 defa devreye girmemesi (Gaz Yok)"
+    },
+    {
+      "kod": "E42",
+      "aciklama": "Düğme yada tuş arızası"
+    },
+    {
+      "kod": "E43",
+      "aciklama": "Dış hava sensör arızası"
+    },
+    {
+      "kod": "E44",
+      "aciklama": "Gaz valfi arızası"
+    },
+    {
+      "kod": "E62",
+      "aciklama": "Kalibrasyon ihtiyacı"
+    },
+    {
+      "kod": "E72",
+      "aciklama": "Ateşlemede sıcaklık arızası"
+    },
+    {
+      "kod": "E74",
+      "aciklama": "İkinci tesisat sensör arızası"
+    },
+    {
+      "kod": "E80",
+      "aciklama": "Gaz vanası kapalı"
+    },
+    {
+      "kod": "E81",
+      "aciklama": "Ateşleme problemi (Gaz Yok)"
+    },
+    {
+      "kod": "E82",
+      "aciklama": "Yanma problemi"
+    },
+    {
+      "kod": "E83",
+      "aciklama": "Geçici yanma arızası"
+    },
+    {
+      "kod": "E88",
+      "aciklama": "Sistem / Elektronik kart arızası"
+    }
+  ],
+  "ham_icerik": "E01 Arıza Kodu : Baca termostatı problemiE02 Arıza Kodu : Düşük tesisat basıncıE03 Arıza Kodu : Yüksek tesisat basıncıE04 Arıza Kodu : Kullanım suyu sensör arızasıE05 Arıza Kodu : Tesisat sensör arızasırE06 Arıza Kodu : Ateşleme problemirE07 Arıza Kodu : Emniyet termostatı problemirE08 Arıza Kodu : İyonizasyon arızasıE09 Arıza Kodu : Pompa arızasıE10 Arıza Kodu : Harici sensör arızasıE11 Arıza Kodu : Gaz valfi modülasyon arızasıE12 Arıza Kodu : Harici depo kullanımında kullanım suyu sensör arızasırE13 Arıza Kodu : Baca aşırı sıcaklık arızasıE14 Arıza Kodu : Baca sıcaklık sensörü arızasıE15 Arıza Kodu : Baca arızasıE16 Arıza Kodu : Tesisat dönüş devresi sensör arızasıE17 Arıza Kodu : Tesisat devresinde iki sensör için aşırı farkrE28 Arıza Kodu : Fazla işlem tekrarıE37 Arıza Kodu : Çok düşük voltajE40 Arıza Kodu : Elektrikte frekans arızasırE41 Arıza Kodu : Ateşlemenin 6 defa devreye girmemesi (Gaz Yok)E42 Arıza Kodu : Düğme yada tuş arızasıE43 Arıza Kodu : Dış hava sensör arızasırE44 Arıza Kodu : Gaz valfi arızasıE62 Arıza Kodu : Kalibrasyon ihtiyacırE72 Arıza Kodu : Ateşlemede sıcaklık arızasıE74 Arıza Kodu : İkinci tesisat sensör arızasırE80 Arıza Kodu : Gaz vanası kapalırE81 Arıza Kodu : Ateşleme problemi (Gaz Yok)rE82 Arıza Kodu : Yanma problemiE83 Arıza Kodu : Geçici yanma arızasırE88 Arıza Kodu : Sistem / Elektronik kart arızası",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:32Z"
+  }
+}

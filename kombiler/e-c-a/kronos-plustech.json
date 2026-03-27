@@ -1,0 +1,78 @@
+{
+  "marka": "E.C.A.",
+  "model": "Kronos (Plustech)",
+  "slug": "kronos-plustech",
+  "ariza_kodu_sayisi": 16,
+  "ariza_kodlari": [
+    {
+      "kod": "F1",
+      "aciklama": "Aşırı Isınma"
+    },
+    {
+      "kod": "F2",
+      "aciklama": "Sıcak Su NTC Arızası"
+    },
+    {
+      "kod": "F3",
+      "aciklama": "Kalorifer NTC Sensörü Arızası"
+    },
+    {
+      "kod": "F4",
+      "aciklama": "Alev Yok"
+    },
+    {
+      "kod": "F5",
+      "aciklama": "Hava Basınç Sensörü Hatası"
+    },
+    {
+      "kod": "F6",
+      "aciklama": "Dış Hava Sensör Arızası"
+    },
+    {
+      "kod": "F7",
+      "aciklama": "Düşük Su Basıncı Uyarısı"
+    },
+    {
+      "kod": "F8",
+      "aciklama": "Düşük Voltaj İkazı"
+    },
+    {
+      "kod": "F9",
+      "aciklama": "Gaz Valfi Geri Bildirim Arızası"
+    },
+    {
+      "kod": "F10",
+      "aciklama": "Baca Gazı Sensörü Aşırı Sıcaklık Uyarısı"
+    },
+    {
+      "kod": "F11",
+      "aciklama": "Sifon Blokaj Hatası"
+    },
+    {
+      "kod": "F12",
+      "aciklama": "Fan Geri Bildirim Hatası"
+    },
+    {
+      "kod": "F13",
+      "aciklama": "Kalorifer Devresi Dönüş Sensör Arızası"
+    },
+    {
+      "kod": "F14",
+      "aciklama": "Baca Gazı Sensör Arızası"
+    },
+    {
+      "kod": "F15",
+      "aciklama": "Yüksek Su Basıncı"
+    },
+    {
+      "kod": "F16",
+      "aciklama": "Üç Yollu Vana Arızası"
+    }
+  ],
+  "ham_icerik": "F1 Hata Kodu : Aşırı Isınma F2 Hata Kodu : Sıcak Su NTC Arızası F3 Hata Kodu : Kalorifer NTC Sensörü Arızası F4 Hata Kodu : Alev Yok F5 Hata Kodu : Hava Basınç Sensörü Hatası F6 Hata Kodu : Dış Hava Sensör Arızası F7 Hata Kodu : Düşük Su Basıncı Uyarısı F8 Hata Kodu : Düşük Voltaj İkazı F9 Hata Kodu : Gaz Valfi Geri Bildirim Arızası F10 Hata Kodu : Baca Gazı Sensörü Aşırı Sıcaklık Uyarısı F11 Hata Kodu : Sifon Blokaj Hatası F12 Hata Kodu : Fan Geri Bildirim Hatası F13 Hata Kodu : Kalorifer Devresi Dönüş Sensör Arızası F14 Hata Kodu : Baca Gazı Sensör Arızası F15 Hata Kodu : Yüksek Su Basıncı F16 Hata Kodu : Üç Yollu Vana Arızası",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:34Z"
+  }
+}

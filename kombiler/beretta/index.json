@@ -1,0 +1,21 @@
+{
+  "marka": "BERETTA",
+  "slug": "beretta",
+  "modeller": [
+    {
+      "model": "Süper Exlusive",
+      "slug": "super-exlusive",
+      "ariza_kodu_sayisi": 7
+    },
+    {
+      "model": "Mynute",
+      "slug": "mynute",
+      "ariza_kodu_sayisi": 6
+    },
+    {
+      "model": "Arte",
+      "slug": "arte",
+      "ariza_kodu_sayisi": 0
+    }
+  ]
+}

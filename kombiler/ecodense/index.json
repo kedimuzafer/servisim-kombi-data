@@ -1,0 +1,16 @@
+{
+  "marka": "ECODENSE",
+  "slug": "ecodense",
+  "modeller": [
+    {
+      "model": "WT-S ONE Premiks",
+      "slug": "wt-s-one-premiks",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "wt-s serisi Duvar Tipi Kazan",
+      "slug": "wt-s-serisi-duvar-tipi-kazan",
+      "ariza_kodu_sayisi": 0
+    }
+  ]
+}

@@ -1,0 +1,290 @@
+{
+  "marka": "De Dietrich",
+  "model": "De Dietrich",
+  "slug": "de-dietrich",
+  "ariza_kodu_sayisi": 69,
+  "ariza_kodlari": [
+    {
+      "kod": "B00",
+      "aciklama": "Yapılandırma Hatası"
+    },
+    {
+      "kod": "B01",
+      "aciklama": "Limit"
+    },
+    {
+      "kod": "B02",
+      "aciklama": "Limit"
+    },
+    {
+      "kod": "B07",
+      "aciklama": "Sensörler Arası Aşırı Isı Farkı"
+    },
+    {
+      "kod": "B08",
+      "aciklama": "Terminal Blokundaki Bl Girişi Pcu Elektronik Kart Açık"
+    },
+    {
+      "kod": "B09",
+      "aciklama": "Servis Arıza Durdurma Aktif"
+    },
+    {
+      "kod": "B10",
+      "aciklama": "Terminal Blokundaki Bl Girişi Pcu Elektronik Kart Açık"
+    },
+    {
+      "kod": "B11",
+      "aciklama": "Terminal Blokundaki Bl Girişi Pcu Elektronik Kart Açık"
+    },
+    {
+      "kod": "B13",
+      "aciklama": "İletişim Hatası"
+    },
+    {
+      "kod": "B14",
+      "aciklama": "Düşük Su Basıncı"
+    },
+    {
+      "kod": "B15",
+      "aciklama": "Düşük Gaz Basıncı"
+    },
+    {
+      "kod": "B16",
+      "aciklama": "Su (Anahtar) Modülü Hatası"
+    },
+    {
+      "kod": "B17",
+      "aciklama": "Psu (Ana Kart) Hatası"
+    },
+    {
+      "kod": "B18",
+      "aciklama": "Psu (Ana Kart) Hatası"
+    },
+    {
+      "kod": "B19",
+      "aciklama": "Kazan Yapilandirilmamış"
+    },
+    {
+      "kod": "B21",
+      "aciklama": "Anahtar Ve Ana Kart Yapilandirilmamış"
+    },
+    {
+      "kod": "B22",
+      "aciklama": "İyonizasyon"
+    },
+    {
+      "kod": "B25",
+      "aciklama": "Dahili Hata Su Kim Hatası"
+    },
+    {
+      "kod": "B26",
+      "aciklama": "Boyler Sensörü Hatası"
+    },
+    {
+      "kod": "B27",
+      "aciklama": "Plaka Bağlantisi Veya Sensör Cihaz Beklemede Kaliyor"
+    },
+    {
+      "kod": "D11",
+      "aciklama": "Oda Sensörü Hatası"
+    },
+    {
+      "kod": "D12",
+      "aciklama": "Oda Sensörü Hatası"
+    },
+    {
+      "kod": "D13",
+      "aciklama": "Oda Sensörü Hatası"
+    },
+    {
+      "kod": "D14",
+      "aciklama": "Scu Kart Ve Kazan Kartı İletişim Hatası"
+    },
+    {
+      "kod": "D15",
+      "aciklama": "Sensör Hatası"
+    },
+    {
+      "kod": "D16",
+      "aciklama": "Sensör Hatası"
+    },
+    {
+      "kod": "D17",
+      "aciklama": "Sensör Hatası"
+    },
+    {
+      "kod": "D27",
+      "aciklama": "Pcu Ve Scu Bağlanti Hatası"
+    },
+    {
+      "kod": "D32",
+      "aciklama": "5 Denemede Sistemin Devreye Girememesi"
+    },
+    {
+      "kod": "D37",
+      "aciklama": "Titan Active Sistem Hatası"
+    },
+    {
+      "kod": "D38",
+      "aciklama": "Titan Active Sistem Hatası"
+    },
+    {
+      "kod": "D99",
+      "aciklama": "Ucs Pcu Sistemini Tanımıyor"
+    },
+    {
+      "kod": "DO3",
+      "aciklama": "B,C Prob Hatası"
+    },
+    {
+      "kod": "DO5",
+      "aciklama": "Dış Hava Sensörü Hatası"
+    },
+    {
+      "kod": "DO7",
+      "aciklama": "Sistem Probu Hatası"
+    },
+    {
+      "kod": "DO9",
+      "aciklama": "Sıcak Su Sensörü"
+    },
+    {
+      "kod": "LO0",
+      "aciklama": "Psu Kartı Bağli Değil"
+    },
+    {
+      "kod": "LO1",
+      "aciklama": "Güvenlik Ayari Yanliş"
+    },
+    {
+      "kod": "LO2",
+      "aciklama": "Kalorifer Sensörü"
+    },
+    {
+      "kod": "LO4",
+      "aciklama": "Kalorifer Sensörü"
+    },
+    {
+      "kod": "LO5",
+      "aciklama": "Kazan Sıcakliği Çok Düşük"
+    },
+    {
+      "kod": "LO6",
+      "aciklama": "Kazan Sıcakliği Çok Yüksek"
+    },
+    {
+      "kod": "LO7",
+      "aciklama": "Kalorifer Dönüş Sensörü"
+    },
+    {
+      "kod": "LO8",
+      "aciklama": "Kalorifer Dönüş Sensörü"
+    },
+    {
+      "kod": "LO9",
+      "aciklama": "Dönüş Sıcakliği Çok Düşük"
+    },
+    {
+      "kod": "L10",
+      "aciklama": "Dönüş Sıcakliği Çok Yüksek"
+    },
+    {
+      "kod": "L11",
+      "aciklama": "Ntc'ler Arası Isı Farkı"
+    },
+    {
+      "kod": "L12",
+      "aciklama": "Ntc'ler Arası Isı Farkı"
+    },
+    {
+      "kod": "L14",
+      "aciklama": "Limit"
+    },
+    {
+      "kod": "L15",
+      "aciklama": "5 Başarisiz Brülör Hatası"
+    },
+    {
+      "kod": "L16",
+      "aciklama": "İyon Parazitlenmesi"
+    },
+    {
+      "kod": "L17",
+      "aciklama": "Su Elektrik Kart Hatası"
+    },
+    {
+      "kod": "L34",
+      "aciklama": "Fan Devir Hatası"
+    },
+    {
+      "kod": "L35",
+      "aciklama": "Fan Devir Hatası"
+    },
+    {
+      "kod": "L36",
+      "aciklama": "İyonizasyon"
+    },
+    {
+      "kod": "L37",
+      "aciklama": "Su Elektronik Kart İletişim Hatası"
+    },
+    {
+      "kod": "L38",
+      "aciklama": "Pcu Ve Scu Bağlanti Hatası"
+    },
+    {
+      "kod": "L39",
+      "aciklama": "Bl Girişi Açık"
+    },
+    {
+      "kod": "L40",
+      "aciklama": "Sensör Test Hatası"
+    },
+    {
+      "kod": "L250",
+      "aciklama": "Düşük Su Basıncı"
+    },
+    {
+      "kod": "L251",
+      "aciklama": "Yüksek Su Basıncı"
+    },
+    {
+      "kod": "M04",
+      "aciklama": "Bakim Hatası"
+    },
+    {
+      "kod": "M05",
+      "aciklama": "A,B,C Konumu Revizyon Aramasi"
+    },
+    {
+      "kod": "M06",
+      "aciklama": "A,B,C Konumu Revizyon Aramasi"
+    },
+    {
+      "kod": "M07",
+      "aciklama": "A,B,C Konumu Revizyon Aramasi"
+    },
+    {
+      "kod": "M20",
+      "aciklama": "Kazan Süpürme Modu Aktif"
+    },
+    {
+      "kod": "M23",
+      "aciklama": "Dış Hava Sensörü"
+    },
+    {
+      "kod": "M30",
+      "aciklama": "Mod Bus Kart İletişim Arıza"
+    },
+    {
+      "kod": "M31",
+      "aciklama": "Mod Bus Yanliş Yapılandırma"
+    }
+  ],
+  "ham_icerik": "B00 YAPILANDIRMA HATASI B01 LİMİT B02 LİMİT B07 SENSÖRLER ARASI AŞIRI ISI FARKI B08 TERMİNAL BLOĞUNDAKİ BL GİRİŞİ PCU ELEKTRONİK KART AÇIK B09 SERVİS ARIZASI DURDURMA AKTİF B10 TERMİNAL BLOĞUNDAKİ BL GİRİŞİ PCU ELEKTRONİK KART AÇIK B11 TERMİNAL BLOĞUNDAKİ BL GİRİŞİ PCU ELEKTRONİK KART AÇIK B13 İLETİŞİM HATASI B14 DÜŞÜK SU BASINCI B15 DÜŞÜK GAZ BASINCI B16 SU(ANAHTAR) MODÜLÜ HATASI B17 PSU (ANA KART) HATASI B18 PSU (ANA KART) HATASI B19 KAZAN YAPILANDIRILMAMIŞ B21 ANAHTAR VE ANA KART YAPILANDIRLMAMIŞB22 İYONİZASYON B25 DAHİLİ HATA SU KİM HATASI B26 BOYLER SENSÖRÜ HATASI B27 PLAKA BAĞLANTISI VEYA SENSÖR CİHAZ BEKLEMEDE KALIYOR D11 ODA SENSÖRÜ HATASID12 ODA SENSÖRÜ HATASID13 ODA SENSÖRÜ HATASID14 SCU KART VE KAZAN KARTI İLETİŞİM HATASID15 SENSÖR HATASID16 SENSÖR HATASID17 SENSÖR HATASID27 PCU VE SCU BAĞLANTI HATASID32 5 DENEMEDE SİSTEMİN DEVREYE GİREMEMESİD37 TİTAN ACTİVE SİSTEM HATASID38 TİTAN ACTİVE SİSTEM HATASID99 UCS PCU SİSTEMİNİ TANIMIYORDO3 B,C PROB HATASIDO5 DIŞ HAVA SENSÖRÜ HATASIDO7 SİSTEM PROBU HATASIDO9 SICAK SU SENSÖRÜLOO PSU KARTI BAĞLI DEĞİL LO1 GÜVENLİK AYARI YANLIŞ LO2 KALORİFER SENSÖRÜ LO4 KALORİFER SENSÖRÜ LO5 KAZAN SICAKLIĞI ÇOK DÜŞÜK LO6 KAZAN SICAKLIĞI ÇOK YÜKSEK LO7 KALORİFER DÖNÜŞ SENSÖRÜLO8 KALORİFER DÖNÜŞ SENSÖRÜ LO9 DÖNÜŞ SICAKLIĞI ÇOK DÜŞÜK L10 DÖNÜŞ SICAKLIĞI ÇOK YÜKSEK L11 NTC'LER ARASI ISI FARKI L12 NTC'LER ARASI ISI FARKI L14 LİMİT L15 5 BAŞARISIZ BRÜLÖR HATASI L16 İYON PARAZİTLENMESİ L17 SU ELEKTRİK KART HATASI L34 FAN DEVİR HATASIL35 FAN DEVİR HATASIL36 İYONİZASYONL37 SU ELEKTRONİK KART İLETİŞİM HATASIL38 PCU VE SCU BAĞLANTI HATASIL39 BL GİRİŞİ AÇIKL40 SENSÖR TEST HATASIL250 DÜŞÜK SU BASINCIL251 YÜKSEK SU BASINCIM04 BAKIM HATASI M05 A,B,C KONUMU REVİZYON ARAMASI M06 A,B,C KONUMU REVİZYON ARAMASI M07 A,B,C KONUMU REVİZYON ARAMASI M20 KAZAN SÜPÜRME MODU AKTİF M23 DIŞ HAVA SENSÖRÜ M30 MOD BUS KART İLETİŞİM ARIZASI M31 MOD BUS YANLIŞ YAPILANDIRMA",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T09:29:58Z"
+  }
+}

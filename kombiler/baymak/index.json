@@ -1,0 +1,151 @@
+{
+  "marka": "BAYMAK",
+  "slug": "baymak",
+  "modeller": [
+    {
+      "model": "Baxi Main",
+      "slug": "baxi-main",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "Brötje Energy Digit",
+      "slug": "brotje-energy-digit",
+      "ariza_kodu_sayisi": 13
+    },
+    {
+      "model": "Brötje Star Bridge",
+      "slug": "brotje-star-bridge",
+      "ariza_kodu_sayisi": 13
+    },
+    {
+      "model": "Dolcevita DPY",
+      "slug": "dolcevita-dpy",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "Dolcevita Felice",
+      "slug": "dolcevita-felice",
+      "ariza_kodu_sayisi": 9
+    },
+    {
+      "model": "Dolcevita Felice 240",
+      "slug": "dolcevita-felice-240",
+      "ariza_kodu_sayisi": 13
+    },
+    {
+      "model": "Duo Tec",
+      "slug": "duo-tec",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "Eco CT Yoğuşmalı",
+      "slug": "eco-ct-yogusmali",
+      "ariza_kodu_sayisi": 18
+    },
+    {
+      "model": "Eco",
+      "slug": "eco",
+      "ariza_kodu_sayisi": 7
+    },
+    {
+      "model": "Eco 3",
+      "slug": "eco-3",
+      "ariza_kodu_sayisi": 10
+    },
+    {
+      "model": "Eco 4",
+      "slug": "eco-4",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "Eco 5",
+      "slug": "eco-5",
+      "ariza_kodu_sayisi": 7
+    },
+    {
+      "model": "Energy Plus 240",
+      "slug": "energy-plus-240",
+      "ariza_kodu_sayisi": 10
+    },
+    {
+      "model": "Falke",
+      "slug": "falke",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "Falke HT",
+      "slug": "falke-ht",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "Falke Master",
+      "slug": "falke-master",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "Falke Condense",
+      "slug": "falke-condense",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "Idee",
+      "slug": "idee",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "Lectus",
+      "slug": "lectus",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "Luna 240",
+      "slug": "luna-240",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "Luna Avant",
+      "slug": "luna-avant",
+      "ariza_kodu_sayisi": 12
+    },
+    {
+      "model": "Luna 3 Avant",
+      "slug": "luna-3-avant",
+      "ariza_kodu_sayisi": 13
+    },
+    {
+      "model": "Luna 5",
+      "slug": "luna-5",
+      "ariza_kodu_sayisi": 6
+    },
+    {
+      "model": "Lunatec",
+      "slug": "lunatec",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "BAXI Nuvola 240",
+      "slug": "baxi-nuvola-240",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "Novadens",
+      "slug": "novadens",
+      "ariza_kodu_sayisi": 13
+    },
+    {
+      "model": "Nuvola Comfort",
+      "slug": "nuvola-comfort",
+      "ariza_kodu_sayisi": 20
+    },
+    {
+      "model": "Novadens Extra ( Yeni model )",
+      "slug": "novadens-extra-yeni-model",
+      "ariza_kodu_sayisi": 15
+    },
+    {
+      "model": "Brötje Startec Premix",
+      "slug": "brotje-startec-premix",
+      "ariza_kodu_sayisi": 0
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "marka": "UNICAL",
+  "model": "Eve",
+  "slug": "eve",
+  "ariza_kodu_sayisi": 5,
+  "ariza_kodlari": [
+    {
+      "kod": "A5",
+      "aciklama": "Baca Sistem Hatası"
+    },
+    {
+      "kod": "HE",
+      "aciklama": "Aşırı Isınma / Hızlı Isınma"
+    },
+    {
+      "kod": "AF",
+      "aciklama": "Atık Gaz Tahliyesinde Sorun"
+    },
+    {
+      "kod": "LP",
+      "aciklama": "Düşük Su Basıncı"
+    },
+    {
+      "kod": "HL",
+      "aciklama": "Aşırı Isınma"
+    }
+  ],
+  "ham_icerik": "A5 ( AS ) Hata Kodu : Baca Sistem Hatası HE ( Ht ) Hata Kodu : Aşırı Isınma / Hızlı Isınma AF Hata Kodu : Atık Gaz Tahliyesinde Sorun LP Hata Kodu : Düşük Su Basıncı HL Hata Kodu : Aşırı Isınma",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:54Z"
+  }
+}

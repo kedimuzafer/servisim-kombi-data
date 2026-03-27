@@ -1,0 +1,50 @@
+{
+  "marka": "PROTHERM",
+  "model": "Leopar",
+  "slug": "leopar",
+  "ariza_kodu_sayisi": 9,
+  "ariza_kodlari": [
+    {
+      "kod": "eco Ledi",
+      "aciklama": "Tesisat devresi gidiş-dönüş suyu sensör sorunu."
+    },
+    {
+      "kod": "40 Ledi",
+      "aciklama": "Kullanım suyu sensör sorunu."
+    },
+    {
+      "kod": "50 Ledi",
+      "aciklama": "Hava akış anahtarı sorunu."
+    },
+    {
+      "kod": "60 Ledi",
+      "aciklama": "Aşırı ısınma problemi Eşanjör hava yapmış veya tıkalı olabilir Limit sensör arızalı olabilir Pompa arızalı olabilir Anakart arızalı olabilir"
+    },
+    {
+      "kod": "70 Ledi",
+      "aciklama": "İyonizasyon-ateşleme sorunu."
+    },
+    {
+      "kod": "80 Ledi",
+      "aciklama": "Tesisat devresi su basınç hatası."
+    },
+    {
+      "kod": "70 ve 80 Ledi",
+      "aciklama": "Sirkülasyon problemi."
+    },
+    {
+      "kod": "60 ve 80 Ledi",
+      "aciklama": "Düşük voltaj sorunu."
+    },
+    {
+      "kod": "50 ve 80 Ledi",
+      "aciklama": "Gaz valfi geri besleme problemi."
+    }
+  ],
+  "ham_icerik": "eco Ledi Yanıp Sönüyor ise: Tesisat devresi gidiş-dönüş suyu sensör sorunu. 40 Ledi Yanıp Sönüyor ise: Kullanım suyu sensör sorunu. 50 Ledi Yanıp Sönüyor ise: Hava akış anahtarı sorunu. 60 Ledi Yanıp Sönüyor ise: Aşırı ısınma problemi Eşanjör hava yapmış veya tıkalı olabilir Limit sensör arızalı olabilir Pompa arızalı olabilir Anakart arızalı olabilir 70 Ledi Yanıp Sönüyor ise: İyonizasyon-ateşleme sorunu. 80 Ledi Yanıp Sönüyor ise: Tesisat devresi su basınç hatası. 70 ve 80 Ledi Yanıp Sönüyor ise: Sirkülasyon problemi. 60 ve 80 Ledi Yanıp Sönüyor ise: Düşük voltaj sorunu. 50 ve 80 Ledi Yanıp Sönüyor ise: Gaz valfi geri besleme problemi.",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:45Z"
+  }
+}

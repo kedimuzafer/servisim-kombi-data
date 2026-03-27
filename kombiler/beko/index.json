@@ -1,0 +1,36 @@
+{
+  "marka": "BEKO",
+  "slug": "beko",
+  "modeller": [
+    {
+      "model": "BK 20 HR LCD",
+      "slug": "bk-20-hr-lcd",
+      "ariza_kodu_sayisi": 3
+    },
+    {
+      "model": "BK 20 HP LCD",
+      "slug": "bk-20-hp-lcd",
+      "ariza_kodu_sayisi": 5
+    },
+    {
+      "model": "BK 20/24/28 Y PRMX",
+      "slug": "bk-20-24-28-y-prmx",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "BK YP 25/33 PRMX",
+      "slug": "bk-yp-25-33-prmx",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "SMART LOGIC 24 / 30 / 35",
+      "slug": "smart-logic-24-30-35",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "bk 20 hl LEDLİ",
+      "slug": "bk-20-hl-ledli",
+      "ariza_kodu_sayisi": 0
+    }
+  ]
+}

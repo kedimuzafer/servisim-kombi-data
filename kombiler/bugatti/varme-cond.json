@@ -1,0 +1,78 @@
+{
+  "marka": "BUGATTİ",
+  "model": "Varme Cond",
+  "slug": "varme-cond",
+  "ariza_kodu_sayisi": 16,
+  "ariza_kodlari": [
+    {
+      "kod": "E 01",
+      "aciklama": "Brülör ateşlemesi yok.Herhangi bir nedenle kombiye gaz girmediğinde veya ateşleme meydana gelmediğinde anakart bu hatayı verir"
+    },
+    {
+      "kod": "E 02",
+      "aciklama": "Emniyet termostatı devreye girdi.Isıtma suyu çıkışı sıcaklığı 100 ºС üzerindeyse, güvenlik amacıyla emniyet termostatı devreye girer ve ekranda hata kodu belirir."
+    },
+    {
+      "kod": "Е 03",
+      "aciklama": "Baca gazı sensörü tetiklendi.Baca gazı sensörü 3 saniye boyunca devre dışı kalırsa bloke olur."
+    },
+    {
+      "kod": "Е 04",
+      "aciklama": "Isıtma devresinde düşük su basıncı.Isıtma sistemindeki su basıncı 0,5 bar'ın altına düştüğünde bir arıza mesajı belirir. Manometre 1,5 bar su basıncınıgösterene kadar su basın."
+    },
+    {
+      "kod": "Е 05",
+      "aciklama": "Isıtma sistemi çıkış hattı NTC sensörü arızası.Isıtma devresindeki sıcaklık sensörününarızalanması durumunda oluşur."
+    },
+    {
+      "kod": "Е 06",
+      "aciklama": "Sıcak kullanım suyu NTC sensörü arızası.Sıcak kullanım suyu sıcaklık sensörünün arızalanması durumunda oluşur."
+    },
+    {
+      "kod": "Е 15",
+      "aciklama": "Isıtma devresi dönüş hattındaki NTC sıcaklık sensörü arızası.Isıtma devresindeki sıcaklık sensörünün arızalanması durumunda belirir."
+    },
+    {
+      "kod": "Е 16",
+      "aciklama": "Fandan gelen dönüş sinyali mevcut değil.Fan çalıştırıldıktan sonra 5 saniye içinde fandan sinyal alınmazsa bloke olur."
+    },
+    {
+      "kod": "Е 25",
+      "aciklama": "Donma.Isıtma sistemi NTC sensörü 10 saniye boyunca sıcaklığı 1°C altında ölçtüğünde, anakart hata verir ve ana ısı eşanjörünü \"donmuş\" olarak tanımlar. Brülör devre dışı kalır. Pompa etkinleştirilmez. Sıcaklık + 3°C'ye yükseldiğinde, normal çalışma otomatik olarak başlar."
+    },
+    {
+      "kod": "Е 26",
+      "aciklama": "Sıcaklık 95°C’yi aşıyor.Bu hata, ısıtma devresi NTC sıcaklık sensörü 95°C’yi aştığında meydana gelir, sıcaklık 85°C’ye düştüğünde kombi otomatik olarak yeniden çalışmaya başlar."
+    },
+    {
+      "kod": "Е 40",
+      "aciklama": "Fan sinyali kabul edilebilir aralık dışında.Ölçülen devir sayısı 60 saniye içinde belirli aralıktaki hedef devir sayısından farklı olursa, bloke olur."
+    },
+    {
+      "kod": "Е 41",
+      "aciklama": "\"Sahte\" (parazitik) alev.Brülör aktif olmadığı halde en az 10 saniye süreyle alev algılanırsa hata kodu belirir. Alev sinyali en az 2 saniye boyunca normal aralıkta kalırsa, kombi çalışmaya devam eder."
+    },
+    {
+      "kod": "Е 42",
+      "aciklama": "İyonizasyon elektrodu arızası. Alev algılama sinyali 15 saniye boyunca kapsama alanı dışında kalırsa, hata kodu belirir. Alev algılama sinyali 2 saniye boyunca normal çalışma aralığına dönerse, kombi çalışmaya devam eder."
+    },
+    {
+      "kod": "Е 44",
+      "aciklama": "Baca gazı NTC sensörü hatası.Hata, NTC baca gazı sensöründe (açık/kısa devre) bir sorun olduğunda belirir. Bu hata sırasında hem sıcak su hem de ısıtma talebi durdurulur."
+    },
+    {
+      "kod": "Е 45",
+      "aciklama": "95°C’u aşan baca gazı sıcaklığı.NTC baca gazı sıcaklık sensörü 3 saniye boyunca 95°C’nin üstüne çıkarsa, bloke olur."
+    },
+    {
+      "kod": "Е 46",
+      "aciklama": "Gaz valfi geri besleme hatası.Gaz valfi aktüatörü ve geri dönüş kontrol devresi ile ilgili bir hata oluşması durumunda, bloke olur."
+    }
+  ],
+  "ham_icerik": "Е 01 : Brülör ateşlemesi yok.Herhangi bir nedenle kombiye gaz girmediğinde veya ateşleme meydana gelmediğinde anakart bu hatayı verir Е 02 : Emniyet termostatı devreye girdiIsıtma suyu çıkışı sıcaklığı 100 ºС üzerindeyse, güvenlik amacıyla emniyet termostatı devreye girer ve ekranda hata kodu belirir. Е 03 : Baca gazı sensörü tetiklendi.Baca gazı sensörü 3 saniye boyunca devre dışı kalırsa bloke olur. Е 04 : Isıtma devresinde düşük su basıncı.Isıtma sistemindeki su basıncı 0,5 bar'ın altına düştüğünde bir arıza mesajı belirir. Manometre 1,5 bar su basıncınıgösterene kadar su basın. Е 05 : Isıtma sistemi çıkış hattı NTC sensörü arızası.Isıtma devresindeki sıcaklık sensörününarızalanması durumunda oluşur. Е 06 : Sıcak kullanım suyu NTC sensörü arızası.Sıcak kullanım suyu sıcaklık sensörünün arızalanması durumunda oluşur. Е 15 : Isıtma devresi dönüş hattındaki NTC sıcaklık sensörü arızası.Isıtma devresindeki sıcaklık sensörünün arızalanması durumunda belirir. Е 16 : Fandan gelen dönüş sinyali mevcut değil.Fan çalıştırıldıktan sonra 5 saniye içinde fandan sinyal alınmazsa bloke olur. Е 25 : DonmaIsıtma sistemi NTC sensörü 10 saniye boyunca sıcaklığı 1°C altında ölçtüğünde, anakart hata verir ve ana ısı eşanjörünü \"donmuş\" olarak tanımlar. Brülör devre dışı kalır. Pompa etkinleştirilmez. Sıcaklık + 3°C'ye yükseldiğinde, normal çalışma otomatik olarak başlar.• Kombideki suyu boşaltın.• Şalteri kapatın.• Gaz vanasını kapatın.• Ana ısı eşanjöründeki sıcaklık +3 ºС ulaşanakadar bekleyin. Ardından kombiye tekrar subasın ve çalıştırmayı deneyin.• Arıza tekrarlanırsa Federica Bugatti YetkiliServis Merkezi ile iletişime geçin.Donma. Arıza ortadan kalktığında kombiotomatik olarak yeniden çalışır. Е 26 : Sıcaklık 95°C’yi aşıyor.Bu hata, ısıtma devresi NTC sıcaklık sensörü 95°C’yi aştığında meydana gelir, sıcaklık 85°C’ye düştüğünde kombi otomatik olarak yeniden çalışmaya başlar. Е 40 : Fan sinyali kabul edilebilir aralık dışında.Ölçülen devir sayısı 60 saniye içinde belirli aralıktaki hedef devir sayısından farklı olursa, bloke olur. Е 41 : \"Sahte\" (parazitik) alev.Brülör aktif olmadığı halde en az 10 saniye süreyle alev algılanırsa hata kodu belirir. Alev sinyali en az 2 saniye boyunca normal aralıkta kalırsa, kombi çalışmaya devam eder. Е 42 : İyonizasyon elektrodu arızası. Alev algılama sinyali 15 saniye boyunca kapsama alanı dışında kalırsa, hata kodu belirir. Alev algılama sinyali 2 saniye boyunca normal çalışma aralığına dönerse, kombi çalışmaya devam eder. Е 44 : Baca gazı NTC sensörü hatası.Hata, NTC baca gazı sensöründe (açık/kısa devre) bir sorun olduğunda belirir. Bu hata sırasında hem sıcak su hem de ısıtma talebi durdurulur. Е 45 : 95°C’u aşan baca gazı sıcaklığı.NTC baca gazı sıcaklık sensörü 3 saniye boyunca 95°C’nin üstüne çıkarsa, bloke olur. Е 46 : Gaz valfi geri besleme hatası.Gaz valfi aktüatörü ve geri dönüş kontrol devresi ile ilgili bir hata oluşması durumunda, bloke olur.",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:21Z"
+  }
+}

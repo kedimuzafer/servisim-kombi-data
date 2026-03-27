@@ -1,0 +1,62 @@
+{
+  "marka": "BAYMAK",
+  "model": "Eco 3",
+  "slug": "eco-3",
+  "ariza_kodu_sayisi": 12,
+  "ariza_kodlari": [
+    {
+      "kod": "E01",
+      "aciklama": "Ateşleme Hatası Ateşleme / İyon Elektrodlarında sorun olabilir Prosestat arızalı olabilir Anakart arızalı olabilir Gaz Valfi arızalı olabilir"
+    },
+    {
+      "kod": "E02",
+      "aciklama": "Aşırı Isınma"
+    },
+    {
+      "kod": "E03",
+      "aciklama": "Baca Prosestat Hatası"
+    },
+    {
+      "kod": "F05",
+      "aciklama": "Kalorifer NTC Hatası"
+    },
+    {
+      "kod": "F06",
+      "aciklama": "Sıcak Su NTC Hatası"
+    },
+    {
+      "kod": "E10",
+      "aciklama": "Düşük Su Basıncı"
+    },
+    {
+      "kod": "E25",
+      "aciklama": "Aşırı Isınma"
+    },
+    {
+      "kod": "E35",
+      "aciklama": "Alev oluşumunda sorun iyonizasyon çubuğunda, anakartta ya da gaz grubunda sorun olabilir."
+    },
+    {
+      "kod": "E80",
+      "aciklama": "Anakart Arızası"
+    },
+    {
+      "kod": "E97",
+      "aciklama": "Düşük Voltaj"
+    },
+    {
+      "kod": "E98",
+      "aciklama": "Anakart Arızası"
+    },
+    {
+      "kod": "E99",
+      "aciklama": "Anakart Arızası"
+    }
+  ],
+  "ham_icerik": "E01 Arıza kodu : Ateşleme Hatası Ateşleme / İyon Elektrodlarında sorun olabilir Prosestat arızalı olabilir Anakart arızalı olabilir Gaz Valfi arızalı olabilir E02 Arıza Kodu : Aşırı Isınma E03 Arıza Kodu : Baca Prosestat Hatası F05 Arıza Kodu : Kalorifer NTC Hatası F06 Arıza Kodu : Sıcak Su NTC Hatası E10 Arıza Kodu : Düşük Su Basıncı E25 Arıza Kodu : Aşırı Isınma E35 Arıza Kodu : Alev oluşumunda sorun iyonizasyon çubuğunda, anakartta ya da gaz grubunda sorun olabilir. E80 Arıza Kodu : Anakart Arızası E97 Arıza Kodu : Düşük Voltaj E98, E99 Arıza Kodları : Anakart Arızası",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:07Z"
+  }
+}

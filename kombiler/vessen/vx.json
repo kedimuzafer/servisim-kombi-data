@@ -1,0 +1,42 @@
+{
+  "marka": "VESSEN",
+  "model": "Vx",
+  "slug": "vx",
+  "ariza_kodu_sayisi": 7,
+  "ariza_kodlari": [
+    {
+      "kod": "A01",
+      "aciklama": "Başarısız Ateşleme Arızası"
+    },
+    {
+      "kod": "A03",
+      "aciklama": "Emniyet termostatı arızası"
+    },
+    {
+      "kod": "E03",
+      "aciklama": "Hava basınç anahtar arızası"
+    },
+    {
+      "kod": "E05",
+      "aciklama": "Çıkış suyu sensör arızası"
+    },
+    {
+      "kod": "E06",
+      "aciklama": "Kullanım suyu sensor arızası"
+    },
+    {
+      "kod": "E10",
+      "aciklama": "Düşük su basıncı arızası"
+    },
+    {
+      "kod": "E26",
+      "aciklama": "Aşırı Isınma Arızası"
+    }
+  ],
+  "ham_icerik": "Vessen A01 Arıza Kodu : Başarısız Ateşleme Arızası. Vessen A03 Arıza Kodu : Emniyet termostatı arızası. Vessen E03 Arıza Kodu : Hava basınç anahtar arızası. Vessen E05 Arıza Kodu : Çıkış suyu sensör arızası. Vessen E06 Arıza Kodu : Kullanım suyu sensor arızası. Vessen E10 Arıza Kodu : Düşük su basıncı arızası. Vessen E26 Arıza Kodu : Aşırı Isınma Arızası.",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:58Z"
+  }
+}

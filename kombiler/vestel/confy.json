@@ -1,0 +1,62 @@
+{
+  "marka": "VESTEL",
+  "model": "Confy",
+  "slug": "confy",
+  "ariza_kodu_sayisi": 12,
+  "ariza_kodlari": [
+    {
+      "kod": "L1 Yanıyor, L2, L3 ve L4 Yanmıyor",
+      "aciklama": "Stand-by yani bekleme modudur."
+    },
+    {
+      "kod": "L1 Hızlı Yanıp Sönüyor, L2, L3 ve L4 Yanmıyor",
+      "aciklama": "Merkezi ısıtma çevrim dışı zaman aktif."
+    },
+    {
+      "kod": "L2 Yanmıyor, L1, L3 ve L4 Yanıyor",
+      "aciklama": "Kalorifer sistemi devrede demektir. Brülörün çalıştığını belirtir."
+    },
+    {
+      "kod": "L2 Yanmıyor, L1 ve L3 Yanıyor, L4 Hızlı Yanıp Sönüyor",
+      "aciklama": "Brülör devrede ve sıcak su alınıyor demektir."
+    },
+    {
+      "kod": "Tüm Ledler Hızlı Yanıp Sönüyor",
+      "aciklama": "Anakart ile iletişim kesildi."
+    },
+    {
+      "kod": "L2 Yanıyor, L1, L3 ve L4 Yanmıyor",
+      "aciklama": "Brülörde alev oluşmuyor.Kombinin ateşleme yapamadığını belirtir."
+    },
+    {
+      "kod": "L1 Hızlı Yanıp Sönüyor, L2 Yanıyor, L3 ve L4 Yanmıyor",
+      "aciklama": "Kalorifer Sensör Sorunu."
+    },
+    {
+      "kod": "L3 Hızlı Yanıp Sönüyor, L2 Yanıyor, L1 ve L4 Yanmıyor",
+      "aciklama": "Sıcak Su Sensör Sorunu."
+    },
+    {
+      "kod": "L2 Hızlı Yanıp Sönüyor, L1, L3 ve L4 Yanmıyor",
+      "aciklama": "Aşırı Isınma Hatası."
+    },
+    {
+      "kod": "L4 Hızlı Yanıp Sönüyor, L2 Yanıyor, L1 ve L3 Yanmıyor",
+      "aciklama": "Baca Arızası."
+    },
+    {
+      "kod": "L3 ve L4 Hızlı Yanıp Sönüyor, L2 Yanıyor, L1 Yanmıyor",
+      "aciklama": "Su basıncı Düşük."
+    },
+    {
+      "kod": "L2 Hızlı Yanıp Sönüyor, L1, L3 ve L4 Yanıyor",
+      "aciklama": "Harici arıza."
+    }
+  ],
+  "ham_icerik": "1.LED çalışma ledidir, L1 diye adlandıracağız.2.LED alev üzerine / işaretli simgedir, L2 diye adlandıracağız.3.LED alev simgeli leddir, L3 olarak adlandıracağız.4.LED petek simgeli leddir, L4 olarak adlandıracağız. Arıza Olmayan Durum Bildirimleri L1 Yanıyor, L2, L3 ve L4 Yanmıyor ise Stand-by yani bekleme modudur. Bir süre sonra ayarlanan ısı ve çalışma moduna (kış ya da yaz) göre ledler yanacaktır. L1 Hızlı Yanıp Sönüyor, L2, L3 ve L4 Yanmıyor ise Merkezi ısıtma çevrim dışı zaman aktif. Fabrika ayarları yapılır, bir süre sonra L1 hızlı yanıp sönmeye başlar. L2 Yanmıyor, L1, L3 ve L4 Yanıyor ise Kalorifer sistemi devrede demektir. Brülörün çalıştığını belirtir. L2 Yanmıyor, L1 ve L3 Yanıyor, L4 Hızlı Yanıp Sönüyor ise Brülör devrede ve sıcak su alınıyor demektir. Hiçbir led yanmıyor ise Açma-kapama yani ON/OFF düğmesi OFF konumunda demektir. ON konumuna getirerek cihazı çalıştırmalısınız. Kalorifer konumunda ısıtmaya geçildiğinde L4 lambası sadece yanar. Musluk açıldığında ise yani sıcak su talebinde L4 lambası yanıp söner ve kalorifer devresini iptal edip sıcak su talebine karşılık verdiğini belirtir. Arıza Durumları Tüm Ledler Hızlı Yanıp Sönüyor ise Anakart ile iletişim kesildi.Bu durumda ilk önce “R” konumlu düğmeye 2 sn kadar basılı tutarak resetleme işlemi uygulamalısınız. Sorun devam ettiği sürece işlemi birkaç kez daha tekrar edebilirsiniz. Anakart tamiri veya değişimi gerekebilir. L2 Yanıyor, L1, L3 ve L4 Yanmıyor ise Brülörde alev oluşmuyor.Kombinin ateşleme yapamadığını belirtir. Bu arıza durumunda önce kombi gaz girişlerine bakın. Kombi gaz vanası kapalı olabilir. Gaz vanalarını kontrol edin ve kapalı görürseniz mutlaka açın. Gaz girişlerinde sorun yok ve kombinize gaz gelmekte ise bu durumda birkaç resetleme işlemi uygulayın. “R” konumlu düğmeye birkaç saniye basılı tutarak resetleme işlemi yapabilirsiniz. Resetleme sonrasında da sorunda düzelme olmaz ise İyonizasyon ateşleme çubuklarında, gaz valfinde veya elektronik kartta sorun olabilir. L1 Hızlı Yanıp Sönüyor, L2 Yanıyor, L3 ve L4 Yanmıyor ise Kalorifer Sensör Sorunu.Kalorifer sensörü olarak adlandırabileceğimiz bu arıza durumunda kaloriferleriniz ısınmaz veya beklenen şekilde ısı sağlamaz. Bu durumda kalorifer sensörü arızalı olabilir, sensör bağlantılarında kopma-kısa devre olabilir, sensör borularında nem durumu olabilir. . L3 Hızlı Yanıp Sönüyor, L2 Yanıyor, L1 ve L4 Yanmıyor ise Sıcak Su Sensör Sorunu.Sıcak su sensöründe arıza olabileceğini bildirir. Bu durumda sorun sıcak su sensörünün yanı sıra sensör kablolarında ve borularında da olabilmektedir. L2 Hızlı Yanıp Sönüyor, L1, L3 ve L4 Yanmıyor ise Aşırı Isınma HatasıLimit termostatın aşırı ısı algılayarak cihazı bloke ettiğini belirten arıza kodudur. Cihaz kış konumunda çalışmakta ise kaloriferlerin açık olduğundan emin olun. Vanalar kapalı ise ya da kombi altındaki vanalar kapalı ise mutlaka açın. Vanaları kontrol ettiniz ve açık durumda ise “R” konumlu reset düğmesine birkaç saniye kadar basılı tutarak kombiyi resetleyin. İşlemi sorun devam ettiği sürece birkaç kez daha uygulayabilirsiniz. Sorunda yine de düzelme durumu olmaz ise; kalorifer tesisatında, ana eşanjörde, kalorifer filtresinde tıkanma olabilir, üç yollu vana konum değiştiriyor olabilir ya da pompa sıkışıklığı sebebi ile bu sorun yaşanıyor olabilir. L4 Hızlı Yanıp Sönüyor, L2 Yanıyor, L1 ve L3 Yanmıyor ise Baca Arızası.Confy model kombilerin hermetik ve bacalı çeşitleri vardır. Baca hava akışı da çeşitlere bağlı değiştiğinden arızalı parçalar da farklı olabilmektedir.Confy hermetik kombilerde bu sorunla karşılaşıldığında fan, anakart ya da prosestat arızalı olabilir. Confy bacalı kombilerde bu sorunla karşılaşıldığında baca sensörü arızalı olabilir, baca tıkalı veya çekmiyor olabilir. L3 ve L4 Hızlı Yanıp Sönüyor, L2 Yanıyor, L1 Yanmıyor ise Su basıncı DüşükKalorifer devresindeki su basıncının düşük olduğunu bildirir.Gösterge 1 barın altındadır. kombinin sağ altında bulunan mavi doldurma musluğunu sola doğru çevirerek 1,5 bar kadar su basın. Su basma işleminden sonra arıza düzelecektir. Düzelme olmaz ise “R” konumlu reset düğmesine basarak kombiyi resetleyin. Düzelmiyor ise basınç sondası arızalı olabilir. L2 Hızlı Yanıp Sönüyor, L1, L3 ve L4 Yanıyor ise Harici arıza.Genellikle elektronik kartta sorun olabilmektedir.",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:33:00Z"
+  }
+}

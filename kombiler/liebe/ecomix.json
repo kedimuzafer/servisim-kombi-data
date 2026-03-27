@@ -1,0 +1,114 @@
+{
+  "marka": "LİEBE",
+  "model": "Ecomix",
+  "slug": "ecomix",
+  "ariza_kodu_sayisi": 25,
+  "ariza_kodlari": [
+    {
+      "kod": "E02",
+      "aciklama": "Düşük tesisat basıncı"
+    },
+    {
+      "kod": "E04",
+      "aciklama": "Kullanım suyu sensör arızası"
+    },
+    {
+      "kod": "E05",
+      "aciklama": "Tesisat sensör arızası"
+    },
+    {
+      "kod": "E14",
+      "aciklama": "Baca sıcaklık sensör arızası"
+    },
+    {
+      "kod": "E13",
+      "aciklama": "Baca aşırı sıcaklık arızası"
+    },
+    {
+      "kod": "E06",
+      "aciklama": "Ateşleme problemi"
+    },
+    {
+      "kod": "E07",
+      "aciklama": "Emniyet termostatı arızası"
+    },
+    {
+      "kod": "E08",
+      "aciklama": "İyonizasyon arızası"
+    },
+    {
+      "kod": "E09",
+      "aciklama": "Pompa arızası"
+    },
+    {
+      "kod": "E10",
+      "aciklama": "Harici sensör arızası"
+    },
+    {
+      "kod": "E11",
+      "aciklama": "Gaz valf modulasyon arızası"
+    },
+    {
+      "kod": "E12",
+      "aciklama": "Harici depo kullanımında kullanım suyu sensör arızası"
+    },
+    {
+      "kod": "E17",
+      "aciklama": "Tesisat devresinde iki sensör için aşırı fark"
+    },
+    {
+      "kod": "E28",
+      "aciklama": "Fazla işlem tekrarı"
+    },
+    {
+      "kod": "E37",
+      "aciklama": "Çok düşük voltaj"
+    },
+    {
+      "kod": "E40",
+      "aciklama": "Elektrikte frekans arızası"
+    },
+    {
+      "kod": "E41",
+      "aciklama": "Ateşlemenin 6 defa devreye girmemesi (gaz yok)"
+    },
+    {
+      "kod": "E42",
+      "aciklama": "Düğme yada tuş arızası"
+    },
+    {
+      "kod": "E43",
+      "aciklama": "Dış hava sensör arızası"
+    },
+    {
+      "kod": "E44",
+      "aciklama": "Gaz valfi arızası"
+    },
+    {
+      "kod": "E62",
+      "aciklama": "Kalibrasyon ihtiyacı"
+    },
+    {
+      "kod": "E72",
+      "aciklama": "Ateşlemede sıcaklık arızası"
+    },
+    {
+      "kod": "E74",
+      "aciklama": "Tesisattaki ikinci sensörün arızası"
+    },
+    {
+      "kod": "E88",
+      "aciklama": "Elektronik kart arızası"
+    },
+    {
+      "kod": "E99",
+      "aciklama": "Sistem arızası"
+    }
+  ],
+  "ham_icerik": "E02 : Düşük tesisat basıncı E04 : Kullanım suyu sensör arızası E05 : Tesisat sensör arızası E14 : Baca sıcaklık sensör arızası E13 : Baca aşırı sıcaklık arızası гE06 : Ateşleme problemi rE07 : Emniyet termostatı arızası rE08 : İyonizasyon arızası E09 : Pompa arızası E10 : Harici sensör arızası E11 : Gaz valf modulasyon arızası E12 : Harici depo kullanımında kullanım suyu sensör arızası E17 : Tesisat devresinde iki sensör için aşırı fark rE28 : Fazla işlem tekrarı E37 : Çok düşük voltaj E40 : Elektrikte frekans arızası Re41 : Ateşlemenin 6 defa devreye girmemesi (gaz yok) E42 : Düğme yada tuş arızası E43 : Dış hava sensör arızası Re44 : Gaz valfi arızası Re E62 : Kalibrasyon ihtiyacı rE72 : Ateşlemede sıcaklık arızası E74 : Tesisattaki ikinci sensörün arızası rE88 : Elektronik kart arızası rE99 : Sistem arızası Ariza esnasında reset işareti olursa, reset düğmesine basarak çalıştırınız. rE işareti yanmaya devam ederse, kilitlenme olabilir. Bu durumda yaz-kış pozisyon düğmesine basarak kilitlenmeyi açabilirsiniz.",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:46Z"
+  }
+}

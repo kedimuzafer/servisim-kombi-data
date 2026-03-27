@@ -1,0 +1,94 @@
+{
+  "marka": "DEMİRDÖKÜM",
+  "model": "Vinto",
+  "slug": "vinto",
+  "ariza_kodu_sayisi": 20,
+  "ariza_kodlari": [
+    {
+      "kod": "F01",
+      "aciklama": "Başarısız Ateşleme"
+    },
+    {
+      "kod": "F04",
+      "aciklama": "Başarısız Ateşleme"
+    },
+    {
+      "kod": "F02",
+      "aciklama": "Baca sisteminde sorun"
+    },
+    {
+      "kod": "F03",
+      "aciklama": "Atık gaz sistem sorunu devam ediyor"
+    },
+    {
+      "kod": "F05",
+      "aciklama": "Aşırı Isınma Sorunu"
+    },
+    {
+      "kod": "F06",
+      "aciklama": "Kalorifer devresi sensörü arızası"
+    },
+    {
+      "kod": "F08",
+      "aciklama": "Mikrofast sensör problemi"
+    },
+    {
+      "kod": "F09",
+      "aciklama": "Su basınç sensör hatası"
+    },
+    {
+      "kod": "F11",
+      "aciklama": "Anakart arızası"
+    },
+    {
+      "kod": "F12",
+      "aciklama": "Ekran kartında veya uzaktan kumanda panelinde problem"
+    },
+    {
+      "kod": "F13",
+      "aciklama": "Ana devre problemi"
+    },
+    {
+      "kod": "F14",
+      "aciklama": "Kalorifer devresinde giden su sıcaklığı 95°C üzerinde"
+    },
+    {
+      "kod": "F15",
+      "aciklama": "Step motor problemi"
+    },
+    {
+      "kod": "F16",
+      "aciklama": "Gaz valfi problemi"
+    },
+    {
+      "kod": "F17",
+      "aciklama": "Şebeke gerilimi düşük"
+    },
+    {
+      "kod": "F18",
+      "aciklama": "Kullanıcı arayüz sorunu"
+    },
+    {
+      "kod": "F19",
+      "aciklama": "Kullanım suyu sensörü hatası"
+    },
+    {
+      "kod": "F20",
+      "aciklama": "Ekran kartı kombiye uygun değil"
+    },
+    {
+      "kod": "F21",
+      "aciklama": "Tesisat su basıncı çok düşük"
+    },
+    {
+      "kod": "F22",
+      "aciklama": "Tesisat su basıncı çok yüksek"
+    }
+  ],
+  "ham_icerik": "F01 – F04 Hata Kodu : Başarısız Ateşleme F02 Hata Kodu : Baca sisteminde sorun. F03 Hata Kodu : Atık gaz sistem sorunu devam ediyor F05 Hata Kodu : Aşırı Isınma Sorunu F06 Hata Kodu : Kalorifer devresi sensörü arızası F08 Hata Kodu : Mikrofast sensör problemi F09 Hata Kodu : Su basınç sensör hatası F11 Hata Kodu : Anakart arızası F12 Hata Kodu : Ekran kartında veya uzaktan kumanda panelinde problem F13 Hata Kodu : Ana devre problemi F14 Hata Kodu : Kalorifer devresinde giden su sıcaklığı 95°C üzerinde F15 Hata Kodu : Step motor problemi F16 Hata Kodu : Gaz valfi problemi F17 Hata Kodu : Şebeke gerilimi düşük F18 Hata Kodu : Kullanıcı arayüz sorunu F19 Hata Kodu : Kullanım suyu sensörü hatası F20 Hata Kodu : Ekran kart kombiye uygun değil F21 Hata Kodu : Tesisat su basıncı çok düşük F22 Hata Kodu : Tesisat su basıncı çok yüksek",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:31Z"
+  }
+}

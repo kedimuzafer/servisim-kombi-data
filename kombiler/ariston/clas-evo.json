@@ -1,0 +1,34 @@
+{
+  "marka": "ARISTON",
+  "model": "Clas Evo",
+  "slug": "clas-evo",
+  "ariza_kodu_sayisi": 5,
+  "ariza_kodlari": [
+    {
+      "kod": "E01",
+      "aciklama": "Aşırı Isınma Sorunu"
+    },
+    {
+      "kod": "F31",
+      "aciklama": "Ateşleme Sorunu"
+    },
+    {
+      "kod": "A1",
+      "aciklama": "Yetersiz Su Dolaşımı"
+    },
+    {
+      "kod": "LED",
+      "aciklama": "Atık Gaz Tahliye Sorunu"
+    },
+    {
+      "kod": "10",
+      "aciklama": "Elektronik Kart Sorunu"
+    }
+  ],
+  "ham_icerik": "Ariston Clas Evo 101 Arıza Kodu : Aşırı Isınma Sorunu Ariston Clas Evo 501 Arıza Kodu : Ateşleme Sorunu Ariston Clas Evo 103/104/105/106/107/108 Arıza Kodu : Yetersiz Su Dolaşımı. Ariston Clas Evo 601 Arıza Kodu : Atık Gaz Tahliye Sorunu Ariston Clas Evo 305/306/307 Arıza Kodu : Elektronik Kart Sorunu",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:03Z"
+  }
+}

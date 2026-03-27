@@ -1,0 +1,42 @@
+{
+  "marka": "Şofbenler",
+  "model": "Sunfire Micro",
+  "slug": "sunfire-micro",
+  "ariza_kodu_sayisi": 7,
+  "ariza_kodlari": [
+    {
+      "kod": "E0",
+      "aciklama": "NTC Sensör Hatası"
+    },
+    {
+      "kod": "E1",
+      "aciklama": "Ateşleme Hatası"
+    },
+    {
+      "kod": "E2",
+      "aciklama": "Yanlış Alev"
+    },
+    {
+      "kod": "E3",
+      "aciklama": "Aşırı Isınma"
+    },
+    {
+      "kod": "E5",
+      "aciklama": "Fan Hatası"
+    },
+    {
+      "kod": "E6",
+      "aciklama": "Yüksek Sıcaklık"
+    },
+    {
+      "kod": "E7",
+      "aciklama": "Gaz Valfi Arızası"
+    }
+  ],
+  "ham_icerik": "Sunfire Micro Şofben E0 Arızası : NTC Sensör Hatası Sunfire Micro Şofben E1 Arızası : Ateşleme Hatası Sunfire Micro Şofben E2 Arızası : Yanlış Alev Sunfire Micro Şofben E3 Arızası : Aşırı Isınma Sunfire Micro Şofben E5 Arızası : Fan Hatası Sunfire Micro Şofben E6 Arızası : Yüksek Sıcaklık Sunfire Micro Şofben E7 Arızası : Gaz Valfi Arızası",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:52Z"
+  }
+}

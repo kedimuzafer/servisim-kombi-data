@@ -1,0 +1,94 @@
+{
+  "marka": "IMMERGAS",
+  "model": "Victrix Tera",
+  "slug": "victrix-tera",
+  "ariza_kodu_sayisi": 20,
+  "ariza_kodlari": [
+    {
+      "kod": "01",
+      "aciklama": "Brülörde Ateşleme Olmuyor"
+    },
+    {
+      "kod": "02",
+      "aciklama": "Aşırı Isınma Problemi"
+    },
+    {
+      "kod": "03",
+      "aciklama": "Baca Termostat Hatası"
+    },
+    {
+      "kod": "05",
+      "aciklama": "Kalorifer Ntc Sensör Problemi"
+    },
+    {
+      "kod": "06",
+      "aciklama": "Sıcak Su Ntc Sensör Problemi"
+    },
+    {
+      "kod": "08",
+      "aciklama": "Reset Selektör Arızası"
+    },
+    {
+      "kod": "09",
+      "aciklama": "Dar Ayar İşlevi Aktif Durumda"
+    },
+    {
+      "kod": "10",
+      "aciklama": "Tesisat Su Basıncı Düşük"
+    },
+    {
+      "kod": "15",
+      "aciklama": "Konfigurasyon arızası"
+    },
+    {
+      "kod": "16",
+      "aciklama": "Fan Arızası"
+    },
+    {
+      "kod": "20",
+      "aciklama": "Alev Oluşmuyor"
+    },
+    {
+      "kod": "24",
+      "aciklama": "Tuş Takımı Anormalliği"
+    },
+    {
+      "kod": "27",
+      "aciklama": "Sirkülasyon Sorunu"
+    },
+    {
+      "kod": "29",
+      "aciklama": "Atık Gaz Sensörü Arızası"
+    },
+    {
+      "kod": "31",
+      "aciklama": "Kumanda Paneli Arızası"
+    },
+    {
+      "kod": "37",
+      "aciklama": "Düşük Voltaj Problemi"
+    },
+    {
+      "kod": "38",
+      "aciklama": "Alev Kopması Arızası"
+    },
+    {
+      "kod": "43",
+      "aciklama": "Tekrarlanan Alev Kopması Arızası"
+    },
+    {
+      "kod": "44",
+      "aciklama": "Gaz Valfinin Maksimum Açık Kalma Süresinin Aşılması Arızası"
+    },
+    {
+      "kod": "96",
+      "aciklama": "Baca Sistemi Arızası"
+    }
+  ],
+  "ham_icerik": "01 Arıza Kodu : Brülörde Ateşleme Olmuyor 02 Hata Kodu : Aşırı Isınma Problemi 03 Hata Kodu : Baca Termostat Hatası 05 Hata Kodu : Kalorifer Ntc Sensör Problemi 06 Hata Kodu : Sıcak Su Ntc Sensör Problemi 08 Hata Kodu : Reset Selektör Arızası 09 Hata Kodu : Dar Ayar İşlevi Aktif Durumda. 10 Hata Kodu : Tesisat Su Basıncı Düşük 15 Hata Kodu : Konfigurasyon arızası 16 Hata Kodu : Fan Arızası 20 Hata Kodu : Alev Oluşmuyor 24 Hata Kodu : Tuş Takımı Anormalliği 27 Hata Kodu : Sirkülasyon Sorunu 29 Hata Kodu : Atık Gaz Sensörü Arızası 31 Hata Kodu : Kumanda Paneli Arızası. 37 Hata Kodu : Düşük Voltaj Problemi 38 Hata Kodu : Alev Kopması Arızası 43 Hata Kodu : Tekrarlanan Alev Kopması Arızası 44 Hata Kodu : Gaz Valfinin Maksimum Açık Kalma Süresinin Aşılması Arızası 96 Hata Kodu : Baca Sistemi Arızası",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:43Z"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "marka": "CHAFFOTEAUX",
+  "model": "Maury",
+  "slug": "maury",
+  "ariza_kodu_sayisi": 12,
+  "ariza_kodlari": [
+    {
+      "kod": "90 Arıza Ledi + Kırmızı Işık",
+      "aciklama": "Ana eşanjörde aşırı ısınma. Limit termostat, ara kablolar, ısı sensörleri ve elektronik kart kontrol edilmelidir."
+    },
+    {
+      "kod": "40 ve 50 Arıza Ledi + Sarı Işık",
+      "aciklama": "Kombi sirkülasyon arızası veya düşük su basıncı. Kalorifer tesisat filtresi, vanalar, ısı sensörleri, sirkülasyon pompası ve elektronik kart kontrol edilmelidir."
+    },
+    {
+      "kod": "60 ve 70 Arıza Ledi + Sarı Işık",
+      "aciklama": "Kalorifer çıkış suyu sensör arızası veya kısa devre. Gidiş ısı sensörü, elektronik kart ve ara bağlantıları kontrol edilmelidir."
+    },
+    {
+      "kod": "70 ve 80 Arıza Ledi + Sarı Işık",
+      "aciklama": "Kalorifer dönüş suyu sensör arızası veya kısa devre. Dönüş sensörü, elektronik kart ve ara bağlantıları kontrol edilmelidir."
+    },
+    {
+      "kod": "70 Arıza Ledi + Sarı Işık",
+      "aciklama": "Elektronik kart arızası. Şebeke elektrik besleme veya topraklama hatası ölçülmelidir."
+    },
+    {
+      "kod": "80 Arıza Ledi + Sarı Işık",
+      "aciklama": "Elektronik kart iletişim arızası. Hatalı soket bağlantısı, bağlantılar kontrol edilmelidir."
+    },
+    {
+      "kod": "Kırmızı Işık",
+      "aciklama": "Reset düğmesine 5 defa basılması. Genel olarak cihaz kontrol edilmelidir."
+    },
+    {
+      "kod": "70 Arıza Ledi + Kırmızı Işık",
+      "aciklama": "Elektronik kart hatası. Şebeke elektriği ölçülmelidir."
+    },
+    {
+      "kod": "Kırmızı Işık (Alixia)",
+      "aciklama": "İyonizasyon arızası. Ön ateşleme gaz basıncı, iyonizasyon elektrodu, ara kablolar ve kart kontrol edilmelidir."
+    },
+    {
+      "kod": "50-60-70 Arıza Ledi + Sarı Işık",
+      "aciklama": "Gaz vanası kapalı iken alev algılanması. Kombi gaz valfi ve anakart kontrol edilmelidir."
+    },
+    {
+      "kod": "60-70-80 Arıza Ledi + Sarı Işık",
+      "aciklama": "Alev kesintisi. Kombi baca bağlantıları, gaz giriş basıncı, gaz valfi ve elektronik kart kontrol edilmelidir."
+    },
+    {
+      "kod": "Sarı Işık",
+      "aciklama": "Hava prosestat basınç arızası. Besleme voltajı, fan motoru, prosestat, elektronik kart ve ara bağlantılar kontrol edilmelidir."
+    }
+  ],
+  "ham_icerik": "Chaffoteaux Maury 90 arıza ledi ve kırmızı ışık yanıyor : Ana eşanjörde aşırı ısınma, Limit termostatın yüksek sıcaklık ölçünce kontağı açar ve bu arıza oluşur. Limit termostat, ara kablolar, ısı sensörleri ve elektronik kart kontrol edilmelidir. Chaffoteaux Maury 40 ve 50 arıza ledi ile sarı ışık yanıyor : Kombi sirkülasyon arızası veya düşük su basıncı, Kalorifer tesisat filtresi, vanalar, ısı sensörleri, sirkülasyon pompası ve elektronik kart kontrol edilmelidir. Chaffoteaux Maury 60 ve 70 arıza ledi ile sarı ışık yanıyor :Kalorifer çıkış suyu sensör arızası veya kısa devre, Gidiş ısı sensörü, elektronik kart ve ara bağlantıları kontrol edilmelidir. Chaffoteaux Maury 70 ve 80 arıza ledi ile sarı ışık yanıyor :Kalorifer dönüş suyu sensör arızası veya kısa devre, Dönüş sensörü, elektronik kart ve ara bağlantıları kontrol edilmelidir. Chaffoteaux Maury 70 arıza ledi ve sarı ışık yanıyor :Chaffoteaux kombi elektronik kart arızası, Şebeke elektrik besleme veya topraklama hatası, Ölçüm yapılmalıdır. Chaffoteaux Maury 80 arıza ledi ve sarı ışık yanıyor :Elektronik kart iletişim arızası, Hatalı soket bağlantısı, bağlantılar kontrol edilmelidir. Chaffoteaux Maury Chaffoteaux kombi kırmızı ışık yanıyor :Reset düğmesine 5 defa basılması, Genel olarak cihaz kontrol edilmelidir. Chaffoteaux Maury 70 arıza ledi ve kırmızı ışık yanıyor :Elektronik kart hatası, Şebeke elektriği ölçülmelidir. Chaffoteaux Maury Alixia kombi kırmızı ışık yanıyor :İyonizasyon arızası, ön ateşleme gaz basıncı, iyonizasyon elektrodu, ara kablolar ve kart kontrol edilmelidir. Chaffoteaux Maury 50, 60, 70 arıza ledi ve sarı ışık yanıyor :Gaz vanası kapalı iken alev algılanması, Kombi gaz valfi ve anakart kontrol edilmelidir. Chaffoteaux Maury 60, 70, 80 arıza ledi ve sarı ışık yanıyor :Alev kesintisi, Kombi baca bağlantıları, gaz giriş basıncı, gaz valfi, elektronik kart ve gaz valfi emniyet ventili kontrol edilmelidir. Chaffoteaux Maury kombi sarı ışık yanıyor :Hava prosestat basınç arızası, Besleme voltajı, fan motoru, prosestat, elektronik kart ve ara bağlantılar kontrol edilmelidir.",
+  "parse_meta": {
+    "method": "llm+manual",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:29Z"
+  }
+}

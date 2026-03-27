@@ -1,0 +1,54 @@
+{
+  "marka": "ALTUS",
+  "model": "AL 24 KH Plus",
+  "slug": "al-24-kh-plus",
+  "ariza_kodu_sayisi": 10,
+  "ariza_kodlari": [
+    {
+      "kod": "E1",
+      "aciklama": "Ateşleme Problemi"
+    },
+    {
+      "kod": "E2",
+      "aciklama": "Aşırı Sıcaklık Hatası"
+    },
+    {
+      "kod": "E3",
+      "aciklama": "Baca Sensör Hatası"
+    },
+    {
+      "kod": "E4",
+      "aciklama": "Düşük Su Basıncı"
+    },
+    {
+      "kod": "E5",
+      "aciklama": "Gaz Valfi Arızası"
+    },
+    {
+      "kod": "E6 - E7",
+      "aciklama": "Sıcak Su Sensörü Arızası"
+    },
+    {
+      "kod": "E8",
+      "aciklama": "Aşırı Isınma Arızası"
+    },
+    {
+      "kod": "E9",
+      "aciklama": "Ana Kumanda Dahili Ayar Düğmesi Sorunu"
+    },
+    {
+      "kod": "E0",
+      "aciklama": "Bağlantı Sorunu"
+    },
+    {
+      "kod": "EA",
+      "aciklama": "Isıtma Suyu Dönüş Sistemi Sensörü Arızası"
+    }
+  ],
+  "ham_icerik": "Altus E1 Hata Kodu : Ateşleme Problemi Altus E2 Hata Kodu : Aşırı Sıcaklık Hatası Altus E3 Hata Kodu : Baca Sensör Hatası Altus E4 Hata Kodu : Düşük Su Basıncı Altus E5 Hata Kodu : Gaz Valfi Arızası Altus E6 - E7 Hata Kodu : Sıcak Su Sensörü Arızası Altus E8 Hata Kodu : Aşırı Isınma Arızası Altus E9 Hata Kodu : Ana Kumanda Dahili Ayar Düğmesi Sorunu Altus E0 Hata Kodu : Bağlantı Sorunu Altus EA Hata Kodu : Isıtma Suyu Dönüş Sistemi Sensörü Arızası",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:01Z"
+  }
+}

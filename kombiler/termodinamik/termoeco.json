@@ -1,0 +1,46 @@
+{
+  "marka": "TERMODİNAMİK",
+  "model": "TermoEco",
+  "slug": "termoeco",
+  "ariza_kodu_sayisi": 8,
+  "ariza_kodlari": [
+    {
+      "kod": "E1",
+      "aciklama": "Ateşleme Hatası"
+    },
+    {
+      "kod": "E2",
+      "aciklama": "Aşırı Isınma Hatası"
+    },
+    {
+      "kod": "E3",
+      "aciklama": "Fan veya Prosestat Hatası"
+    },
+    {
+      "kod": "E4",
+      "aciklama": "Düşük Su Basıncı"
+    },
+    {
+      "kod": "E6",
+      "aciklama": "Sıcak Su Sensör Hatası"
+    },
+    {
+      "kod": "E7",
+      "aciklama": "Kalorifer Sensör Hatası"
+    },
+    {
+      "kod": "E9",
+      "aciklama": "Don Koruması Aktif"
+    },
+    {
+      "kod": "E10",
+      "aciklama": "Eşanjör Bakım Zamanı"
+    }
+  ],
+  "ham_icerik": "E1 Arızası : Ateşleme Hatası E2 Arızası : Aşırı Isınma Hatası E3 Arızası : Fan veya Prosestat Hatası E4 Arızası : DüşükSu Basıncı E6 Arızası : Sıcak Su Sensör Hatası E7 Arızası : Kalorifer Sensör Hatası E9 Arızası : Don Koruması Aktif E10 Arızası : Eşanjör Bakım Zamanı",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:53Z"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "marka": "LİEBE",
+  "slug": "liebe",
+  "modeller": [
+    {
+      "model": "Ecomix",
+      "slug": "ecomix",
+      "ariza_kodu_sayisi": 0
+    }
+  ]
+}

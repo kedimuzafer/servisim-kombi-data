@@ -1,0 +1,106 @@
+{
+  "marka": "BOSCH",
+  "model": "Condens 2500 W",
+  "slug": "condens-2500-w",
+  "ariza_kodu_sayisi": 23,
+  "ariza_kodlari": [
+    {
+      "kod": "A7",
+      "aciklama": "Sıcak kullanım suyu sıcaklık sensörü bozuk."
+    },
+    {
+      "kod": "Ad",
+      "aciklama": "WBC…DE tipi cihazlar: Boyler sıcaklık sensörü tanınmadı."
+    },
+    {
+      "kod": "A8",
+      "aciklama": "İletişimi kesildi."
+    },
+    {
+      "kod": "b2",
+      "aciklama": "Dahili veri arızası."
+    },
+    {
+      "kod": "b3",
+      "aciklama": "Dahili veri arızası."
+    },
+    {
+      "kod": "b4",
+      "aciklama": "Dahili veri arızası."
+    },
+    {
+      "kod": "b5",
+      "aciklama": "Dahili veri arızası."
+    },
+    {
+      "kod": "b6",
+      "aciklama": "Dahili veri arızası."
+    },
+    {
+      "kod": "b7",
+      "aciklama": "Dahili veri arızası."
+    },
+    {
+      "kod": "C4",
+      "aciklama": "Diferansiyel basınç şalteri fan kapalı durumdayken açılmıyor."
+    },
+    {
+      "kod": "C6",
+      "aciklama": "Fan çalışmıyor."
+    },
+    {
+      "kod": "CC",
+      "aciklama": "Dış hava sıcaklık sensörü algılanmadı."
+    },
+    {
+      "kod": "CE",
+      "aciklama": "Isıtma tesisatının doldurma basıncı çok düşük."
+    },
+    {
+      "kod": "d3",
+      "aciklama": "Harici şalt kontağı tetiklendi."
+    },
+    {
+      "kod": "E2",
+      "aciklama": "Gidiş suyu sıcaklık sensörü hatalı."
+    },
+    {
+      "kod": "E9",
+      "aciklama": "Yanma gövdesi sıcaklık sınırlayıcısı veya atık gaz sınırlayıcısı devreye girdi."
+    },
+    {
+      "kod": "EA",
+      "aciklama": "Alev algılanmıyor."
+    },
+    {
+      "kod": "F0",
+      "aciklama": "Dahili arıza."
+    },
+    {
+      "kod": "F1",
+      "aciklama": "Dahili veri arızası."
+    },
+    {
+      "kod": "F7",
+      "aciklama": "Brülör kapalı olmasına rağmen alev algılanıyor."
+    },
+    {
+      "kod": "FA",
+      "aciklama": "Gaz kesildikten sonra: Alev algılanıyor."
+    },
+    {
+      "kod": "Fd",
+      "aciklama": "Tuşa yanlışlıkla uzun süre basılmış (30 saniyeden uzun)."
+    },
+    {
+      "kod": "P",
+      "aciklama": "Cihaz tanımlanmamış."
+    }
+  ],
+  "ham_icerik": "Bosch Condens 2500 W A7 Arıza Kodu Sıcak kullanım suyu sıcaklık sensörü bozuk. ▶ Sıcaklık sensörünü ve bağlantı kablosunu kopukluk ve kısa devre bakımından kontrol edin, gerekirse değiştirin. Bosch Condens 2500 W Ad Arıza Kodu WBC…DE tipi cihazlar: Boyler sıcaklık sensörü tanınmadı. ▶ Boyler sıcaklık sensörünü ve bağlantı kablosunu kontrol edin, gerekirse değiştirin. Bosch Condens 2500 W A8 Arıza Kodu İletişimi kesildi. ▶ BUS katılımcılarının bağlantı kablosunu kontrol edin, gerekirse değiştirin. ▶ Kontrol elemanını kontrol edin ve gerekiyorsa değiştirin. Bosch Condens 2500 W b2 Arıza Kodu Dahili veri arızası. ▶ Elektronik sistemi temel ayara geri getirin, servis fonksiyonu. Bosch Condens 2500 W b3 Arıza Kodu Dahili veri arızası. ▶ Elektronik sistemi temel ayara geri getirin, servis fonksiyonu. Bosch Condens 2500 W b4 Arıza Kodu Dahili veri arızası. ▶ Elektronik sistemi temel ayara geri getirin, servis fonksiyonu. Bosch Condens 2500 W b5 Arıza Kodu Dahili veri arızası. ▶ Elektronik sistemi temel ayara geri getirin, servis fonksiyonu. Bosch Condens 2500 W b6 Arıza Kodu Dahili veri arızası. ▶ Elektronik sistemi temel ayara geri getirin, servis fonksiyonu. Bosch Condens 2500 W b7 Arıza Kodu Dahili veri arızası. ▶ Elektronik sistemi temel ayara geri getirin, servis fonksiyonu. Bosch Condens 2500 W C4 Arıza Kodu Diferansiyel basınç şalteri fan kapalı durumdayken açılmıyor. ▶ Diferansiyel basınç şalterini ve kablo bağlantılarını kontrol edin, bağlantı hortumlarını kontrol edin. ▶ Atık gaz sistemini kontrol edin, gerekirse temizleyin veya onarın. Bosch Condens 2500 W C6 Arıza Kodu Fan çalışmıyor. ▶ Fişli fan kablosunu ve fanı kontrol edin, gerekirse değiştirin. Bosch Condens 2500 W CC Arıza Kodu Dış hava sıcaklık sensörü algılanmadı. ▶ Dış hava sıcaklık sensörünü ve bağlantı kablosunu kopukluk bakımından kontrol edin, gerekirse değiştirin. ▶ Dış hava sıcaklık sensörünü A ve F bağlantı klemenslerine doğru bağlayın. Bosch Condens 2500 W CE Arıza Kodu Isıtma tesisatının doldurma basıncı çok düşük. ▶ Su ilave edin. Bosch Condens 2500 W d3 Arıza Kodu Harici şalt kontağı tetiklendi. ▶ Harici şalt kontağını ve bağlantı kablosunu kopukluk ve kısa devre bakımından kontrol edin, gerekirse değiştirin. ▶ Köprüyü monte edin. Bosch Condens 2500 W E2 Arıza Kodu Gidiş suyu sıcaklık sensörü hatalı. ▶ Sıcaklık sensörünü ve bağlantı kablosunu kopukluk ve kısa devre bakımından kontrol edin, gerekirse değiştirin. Bosch Condens 2500 W E9 Arıza Kodu Yanma gövdesi sıcaklık sınırlayıcısı veya atık gaz sınırlayıcısı devreye girdi. ▶ Isı bloğu sıcaklık sınırlayıcısını ve bağlantı kablosunu kopukluk bakımından kontrol edin, gerekirse değiştirin. ▶ Atık gaz sıcaklık sınırlayıcısını ve bağlantı kablosunu kopukluk bakımından kontrol edin, gerekirse değiştirin. ▶ Isıtma sisteminin çalışma basıncını kontrol edin. ▶ Sıcaklık sınırlayıcısını kontrol edin, gerekirse değiştirin. ▶ Pompanın çalışmasını kontrol edin, gerekirse pompayı değiştirin. ▶ Sigortayı kontrol edin, gerekirse değiştirin ( Sayfa 21). ▶ Cihazın havasını alın. ▶ Isı bloğunun su tarafını kontrol edin, gerekirse değiştirin. ▶ Yanma gövdesinin atık gaz yönlendiricisi bulunan cihazlarda: Atık gaz yönlendiricisinin takılı olup olmadığını kontrol edin. ▶ Diferansiyel basınç şalterini ve kablo bağlantılarını kontrol edin, bağlantı hortumlarını kontrol edin. Bosch Condens 2500 W EA Arıza Kodu Alev algılanmıyor. ▶ Koruyucu toprak iletkeninin düzgün bir şekilde bağlanmış olup olmadığını kontrol edin. ▶ Gaz vanasının açık olup olmadığını kontrol edin. ▶ Gaz bağlantı basıncını kontrol edin, gerekirse düzeltin. ▶ Şebeke bağlantısını kontrol edin. ▶ Elektrodları kabloları ile birlikte kontrol edin, gerekirse değiştirin. ▶ Atık gaz sistemini kontrol edin, gerekirse temizleyin veya onarın. ▶ Gaz-hava oranını kontrol edin, gerektiğinde düzeltin. ▶ Doğalgazda: Harici gaz akış denetleyicisini kontrol edin, gerekirse değiştirin. ▶ Oda havasına bağlı çalışma şeklinde, yanma havası grubunu veya havalandırma deliklerini kontrol edin. ▶ Kondens suyu sifonunun tahliyesini temizleyin. ▶ Fanın karıştırma ünitesindeki membranı sökün ve çatlama veya kirlenme bakımından kontrol edin. ▶ Isı bloğunu temizleyin. ▶ Gaz armatürünü kontrol edin, gerektiğinde değiştirin. ▶ 2 fazlı şebeke (IT): Devre kartının şebeke bağlantısındaki PE ve N arasına 2 M direnç takın. Bosch Condens 2500 W F0 Arıza Kodu Dahili arıza. ▶ İlgili kalorifer tuşunu en az 5 saniye basılı tutun (= sıfırlama) ve ardından serbest bırakın. Tuş serbest bırakıldıktan sonra cihaz yeniden çalışmaya başlar. ▶ Geçmeli elektrik kontaklarını ve ateşleme kablolarını kontrol edin, gerektiğinde devre kartını değiştirin. ▶ Gaz-hava oranını kontrol edin, gerektiğinde düzeltin. Bosch Condens 2500 W F1 Arıza Kodu Dahili veri arızası. ▶ Elektronik sistemi temel ayara geri getirin, servis fonksiyonu. Bosch Condens 2500 W F7 Arıza Kodu Brülör kapalı olmasına rağmen alev algılanıyor. ▶ Elektrodları kirlenme açısından kontrol edin, gerekirse değiştirin. ▶ Atık gaz sistemini kontrol edin, gerekirse temizleyin veya onarın. ▶ Elektronik devre kartını ıslaklığa yönelik kontrol edin, gerektiğinde kurutun. Bosch Condens 2500 W FA Arıza Kodu Gaz kesildikten sonra: Alev algılanıyor. ▶ Gaz armatürünü kontrol edin, gerektiğinde değiştirin. ▶ Kondens suyu sifonunu temizleyin. ▶ Elektrodları ve bağlantı kablosunu kontrol edin, gerektiğinde değiştirin. ▶ Atık gaz sistemini kontrol edin, gerekirse temizleyin veya onarın. Bosch Condens 2500 W Fd Arıza Kodu Tuşa yanlışlıkla uzun süre basılmış (30 saniyeden uzun). ▶ İlgili kalorifer tuşunu 3 saniye basılı tutun. ▶ STB ve gaz armatürünün kablo demetini topraklama hatasına yönelik kontrol edin. Bosch Condens 2500 W P Arıza Kodu Cihaz tanımlanmamış. ▶ Cihaz tiplerini ayarlayın. Servis fonksiyonu.",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:16Z"
+  }
+}

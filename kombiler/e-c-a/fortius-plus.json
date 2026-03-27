@@ -1,0 +1,102 @@
+{
+  "marka": "E.C.A.",
+  "model": "Fortius Plus",
+  "slug": "fortius-plus",
+  "ariza_kodu_sayisi": 22,
+  "ariza_kodlari": [
+    {
+      "kod": "01",
+      "aciklama": "Aşırı Isınma"
+    },
+    {
+      "kod": "04",
+      "aciklama": "Alev Yok"
+    },
+    {
+      "kod": "05",
+      "aciklama": "Alev kaybı sorunu"
+    },
+    {
+      "kod": "06",
+      "aciklama": "Aşırı ısınma uyarısı"
+    },
+    {
+      "kod": "11",
+      "aciklama": "Alev devresi arızası. Yanlış alev."
+    },
+    {
+      "kod": "12",
+      "aciklama": "Kalorifer devresi gidiş suyu NTC sensör arızası."
+    },
+    {
+      "kod": "14",
+      "aciklama": "Sıcak su NTC sensör arızası"
+    },
+    {
+      "kod": "20",
+      "aciklama": "Gaz grubu sorunu"
+    },
+    {
+      "kod": "24",
+      "aciklama": "Hava basınç anahtarı arızası"
+    },
+    {
+      "kod": "30",
+      "aciklama": "CRP uzman parametre arızası"
+    },
+    {
+      "kod": "31",
+      "aciklama": "Güvenlik parametre arızası"
+    },
+    {
+      "kod": "32",
+      "aciklama": "Güç kaynağı arızası. Düşük voltaj."
+    },
+    {
+      "kod": "34",
+      "aciklama": "CRC-BCC-ID sorunu"
+    },
+    {
+      "kod": "35",
+      "aciklama": "BCC algılanmıyor. BCC nin çıkarıldığını veya takılmadığını belirtir"
+    },
+    {
+      "kod": "36",
+      "aciklama": "CRC-BCC data arızası. BCC deki parametrelerin değiştiğini veya EEPROM değerini kaybettiğini ifade eden arıza kodudur"
+    },
+    {
+      "kod": "37",
+      "aciklama": "Değişik BCC yazılım arızası. Anakartın program yazılımı ile BCC yazılımının denk gelmediğini yani aynı olmadığını belirten arıza kodudur"
+    },
+    {
+      "kod": "38",
+      "aciklama": "Yanlış BCC-ID numarası. Yanlış bir BCC takıldığını ve bu sebeple BCC nin kazan ile uyumlu olmadığını belirten arıza kodudur"
+    },
+    {
+      "kod": "39",
+      "aciklama": "Yanlış BCC montajı. BCC montajının yanlış yapıldığını belirten arıza kodudur. Yeniden montaj işlemi gerekir"
+    },
+    {
+      "kod": "40",
+      "aciklama": "Tesisat su basıncı düşük"
+    },
+    {
+      "kod": "50",
+      "aciklama": "BCC aktivasyon sorunu. BCC aktivasyon prosedürünün tamamlanmadığını belirtir"
+    },
+    {
+      "kod": "52",
+      "aciklama": "BCC kopyalama durumu. BCC aktivasyon prosedürü tamamlamadığını belirtir"
+    },
+    {
+      "kod": "99",
+      "aciklama": "Sistem arızası. Elektronik kartta sorun olabilir."
+    }
+  ],
+  "ham_icerik": "01 Hata Kodu : Aşırı Isınma 04 Hata Kodu : Alev Yok 05 Hata Kodu : Alev kaybı sorunu 06 Hata Kodu : Aşırı ısınma uyarısı 11 Hata Kodu : Alev devresi arızası. Yanlış alev. 12 Hata Kodu : Kalorifer devresi gidiş suyu NTC sensör arızası. 14 Hata Kodu : Sıcak su NTC sensör arızası 20 Hata Kodu : Gaz grubu sorunu 24 Hata Kodu : Hava basınç anahtarı arızası 30 Hata Kodu : CRP uzman parametre arızası 31 Hata Kodu : Güvenlik parametre arızası 32 Hata Kodu : Güç kaynağı arızası. Düşük voltaj. 34 Hata Kodu : CRC-BCC-ID sorunu 35 Hata Kodu : BCC algılanmıyor. BCC nin çıkarıldığını veya takılmadığını belirtir 36 Hata Kodu : CRC-BCC data arızası. BCC deki parametrelerin değiştiğini veya EEPROM değerini kaybettiğini ifade eden arıza kodudur 37 Hata Kodu : Değişik BCC yazılım arızası. Anakartın program yazılımı ile BCC yazılımının denk gelmediğini yani aynı olmadığını belirten arıza kodudur 38 Hata Kodu : Yanlış BCC-ID numarası. Yanlış bir BCC takıldığını ve bu sebeple BCC nin kazan ile uyumlu olmadığını belirten arıza kodudur 39 Hata Kodu : Yanlış BCC montajı. BCC montajının yanlış yapıldığını belirten arıza kodudur. Yeniden montaj işlemi gerekir 40 Hata Kodu : Tesisat su basıncı düşük 50 Hata Kodu : BCC aktivasyon sorunu. BCC aktivasyon prosedürünün tamamlanmadığını belirtir 52 Hata Kodu : BCC kopyalama durumu. BCC aktivasyon prosedürü tamamlamadığını belirtir 99 Hata Kodu : Sistem arızası. Elektronik kartta sorun olabilir.",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:35Z"
+  }
+}

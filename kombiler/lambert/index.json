@@ -1,0 +1,21 @@
+{
+  "marka": "LAMBERT",
+  "slug": "lambert",
+  "modeller": [
+    {
+      "model": "Lambert Lx",
+      "slug": "lambert-lx",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "Lambert Attivo",
+      "slug": "lambert-attivo",
+      "ariza_kodu_sayisi": 5
+    },
+    {
+      "model": "Lambert LPY / Premix",
+      "slug": "lambert-lpy-premix",
+      "ariza_kodu_sayisi": 25
+    }
+  ]
+}

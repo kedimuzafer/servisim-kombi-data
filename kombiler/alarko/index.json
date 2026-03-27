@@ -1,0 +1,81 @@
+{
+  "marka": "ALARKO",
+  "slug": "alarko",
+  "modeller": [
+    {
+      "model": "ATAG",
+      "slug": "atag",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "Harmony-D",
+      "slug": "harmony-d",
+      "ariza_kodu_sayisi": 6
+    },
+    {
+      "model": "Minea",
+      "slug": "minea",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "Serena",
+      "slug": "serena",
+      "ariza_kodu_sayisi": 13
+    },
+    {
+      "model": "Serena ( ekransız )",
+      "slug": "serena-ekransiz",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "Seradens",
+      "slug": "seradens",
+      "ariza_kodu_sayisi": 6
+    },
+    {
+      "model": "Seradens Süper Plus",
+      "slug": "seradens-super-plus",
+      "ariza_kodu_sayisi": 7
+    },
+    {
+      "model": "Seradens Premix",
+      "slug": "seradens-premix",
+      "ariza_kodu_sayisi": 8
+    },
+    {
+      "model": "Smart FIT",
+      "slug": "smart-fit",
+      "ariza_kodu_sayisi": 8
+    },
+    {
+      "model": "Süper Comfort",
+      "slug": "super-comfort",
+      "ariza_kodu_sayisi": 12
+    },
+    {
+      "model": "SuperFit SUF",
+      "slug": "superfit-suf",
+      "ariza_kodu_sayisi": 8
+    },
+    {
+      "model": "Trendy",
+      "slug": "trendy",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "Trendy-D",
+      "slug": "trendy-d",
+      "ariza_kodu_sayisi": 4
+    },
+    {
+      "model": "Wolf",
+      "slug": "wolf",
+      "ariza_kodu_sayisi": 3
+    },
+    {
+      "model": "Wolf FGB Yoğuşmalı",
+      "slug": "wolf-fgb-yogusmali",
+      "ariza_kodu_sayisi": 23
+    }
+  ]
+}

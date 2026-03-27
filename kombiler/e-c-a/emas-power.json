@@ -1,0 +1,38 @@
+{
+  "marka": "E.C.A.",
+  "model": "EMAS POWER",
+  "slug": "emas-power",
+  "ariza_kodu_sayisi": 6,
+  "ariza_kodlari": [
+    {
+      "kod": "LED SN. 1 KEZ YAN SÖN",
+      "aciklama": "İyonizasyon - Ana Kart Hatası"
+    },
+    {
+      "kod": "LED SN. 2 KEZ YAN SÖN",
+      "aciklama": "Gaz Valfi Hatası"
+    },
+    {
+      "kod": "LED SN. 3 KEZ YAN SÖN",
+      "aciklama": "Aşırı Isı Hatası"
+    },
+    {
+      "kod": "LED SN. 4 KEZ YAN SÖN",
+      "aciklama": "Hava Prosestat - Fan"
+    },
+    {
+      "kod": "LED SN. 5 KEZ YAN SÖN",
+      "aciklama": "Ntc Lerdan Biri Hatalı"
+    },
+    {
+      "kod": "LED SABİT YANIYOR",
+      "aciklama": "Ana Kart - Voltaj - Valf"
+    }
+  ],
+  "ham_icerik": "LED KONUMU AÇIKLAMA☼ SN. 1 KEZ YAN SÖN İYONİZASYON - ANA KART HATASI☼ SN. 2 KEZ YAN SÖN GAZ VALFİ HATASI☼ SN. 3 KEZ YAN SÖN AŞIRI ISI HATASI☼ SN. 4 KEZ YAN SÖN HAVA PROSESTAT - FAN☼ SN. 5 KEZ YAN SÖN NTC LERDEN BİRİ HATALI● SABİT YANIYOR ANA KART - VOLTAJ - VALF",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T09:30:00Z"
+  }
+}

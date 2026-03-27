@@ -1,0 +1,82 @@
+{
+  "marka": "IMMERGAS",
+  "model": "Eolo Mini",
+  "slug": "eolo-mini",
+  "ariza_kodu_sayisi": 17,
+  "ariza_kodlari": [
+    {
+      "kod": "E01",
+      "aciklama": "Brülörde yanma olmuyor."
+    },
+    {
+      "kod": "E02",
+      "aciklama": "Aşırı ısı limit termostat problemi."
+    },
+    {
+      "kod": "E03",
+      "aciklama": "Baca fanı arızası (hava akış problemi)."
+    },
+    {
+      "kod": "E04",
+      "aciklama": "Anakartta genel arıza."
+    },
+    {
+      "kod": "E05",
+      "aciklama": "Anakart gönderme arızası."
+    },
+    {
+      "kod": "E06",
+      "aciklama": "Kullanım suyu sensör arızası."
+    },
+    {
+      "kod": "E08",
+      "aciklama": "Maksimum reset sorunu."
+    },
+    {
+      "kod": "E10",
+      "aciklama": "Düşük su basınç hatası."
+    },
+    {
+      "kod": "E11",
+      "aciklama": "Baca prosestat arızası."
+    },
+    {
+      "kod": "E15",
+      "aciklama": "Konfigurasyon arızası."
+    },
+    {
+      "kod": "E20",
+      "aciklama": "Parazit alev sorunu."
+    },
+    {
+      "kod": "E24",
+      "aciklama": "Tuş takımı arızası."
+    },
+    {
+      "kod": "E27",
+      "aciklama": "Yetersiz devir daim arızası."
+    },
+    {
+      "kod": "E31",
+      "aciklama": "Kumanda paneli ile iletişim sorunu."
+    },
+    {
+      "kod": "E37",
+      "aciklama": "Düşük voltaj problemi."
+    },
+    {
+      "kod": "E38",
+      "aciklama": "Alev sinyali kaybı yaşanıyor."
+    },
+    {
+      "kod": "E43",
+      "aciklama": "Alev sinyali kaybını engelleme durumu."
+    }
+  ],
+  "ham_icerik": "E01 Hata Kodu : Brülörde yanma olmuyor. E02 Hata Kodu : Aşırı ısı limit termostat problemi. E03 Hata Kodu : Baca fanı arızası (hava akış problemi). E04 Hata Kodu : Anakartta genel arıza ( sizlerden gelen ) Anakart arızalı olabilir Gaz valfi arızalı olabilir E05 Hata Kodu : Anakart gönderme arızası. E06 Hata Kodu : Kullanım suyu sensör arızası. E08 Hata Kodu : Maksimum reset sorunu. E10 Hata Kodu : Düşük su basınç hatası. E11 Hata Kodu : Baca prosestat arızası. E15 Hata Kodu : Konfigurasyon arızası. E20 Hata Kodu : Parazit alev sorunu. E24 Hata Kodu : Tuş takımı arızası. E27 Hata Kodu : Yetersiz devir daim arızası. E31 Hata Kodu : Kumanda paneli ile iletişim sorunu. E37 Hata Kodu : Düşük voltaj problemi. E38 Hata Kodu : Alev sinyali kaybı yaşanıyor. E43 Hata Kodu : Alev sinyali kaybını engelleme durumu.",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:41Z"
+  }
+}

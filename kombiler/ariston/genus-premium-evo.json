@@ -1,0 +1,42 @@
+{
+  "marka": "ARISTON",
+  "model": "Genus Premium Evo",
+  "slug": "genus-premium-evo",
+  "ariza_kodu_sayisi": 7,
+  "ariza_kodlari": [
+    {
+      "kod": "101",
+      "aciklama": "Aşırı Isınma Sorunu"
+    },
+    {
+      "kod": "103/104/105/106/107",
+      "aciklama": "Yetersiz Su Dolaşımı"
+    },
+    {
+      "kod": "305/306/307",
+      "aciklama": "Elektronik Kart Sorunu"
+    },
+    {
+      "kod": "501",
+      "aciklama": "Ateşleme Sorunu"
+    },
+    {
+      "kod": "601",
+      "aciklama": "Atık Gaz Tahliye Sorunu"
+    },
+    {
+      "kod": "Sp3",
+      "aciklama": "Ateşleme Sorunu Yoğuşma sifon tıkanması baca bağlantı problemi gaz valfi arızası gaz basınç düşüklüğü anakart iyonizasyon sorunu"
+    },
+    {
+      "kod": "3p9",
+      "aciklama": "Bakım uyarısı"
+    }
+  ],
+  "ham_icerik": "101 Arıza Kodu : Aşırı Isınma Sorunu 103/104/105/106/107 Arıza Kodu : Yetersiz Su Dolaşımı. 305/306/307 Arıza Kodu : Elektronik Kart Sorunu 501 Arıza Kodu : Ateşleme Sorunu 601 Arıza Kodu : Atık Gaz Tahliye Sorunu Sp3 Hata Kodu : Ateşleme Sorunu Yoğuşma sifon tıkanması baca bağlantı problemi gaz valfi arızası gaz basınç düşüklüğü anakart iyonizasyon sorunu ( Ankara teknik Talha Usta ) 3p9 Hata Kodu : bakım uyarısı Kaldırmak için menü tuşu ok işareti tuşu ile aynı anda basılacak ekrana 3 lu kod geliyor oraya servis kodu 234 yapıp ok diyoruz 851 kodunu bulup orda 1 yazanı 0 yaptığımızda bakım uyarısı kalkıyor ( SİZLERDEN GELEN )",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:04Z"
+  }
+}

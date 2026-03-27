@@ -1,0 +1,146 @@
+{
+  "marka": "E.C.A.",
+  "model": "Scot",
+  "slug": "scot",
+  "ariza_kodu_sayisi": 33,
+  "ariza_kodlari": [
+    {
+      "kod": "Er 03",
+      "aciklama": "Baca Gazı Aşırı Sıcaklık Kilitlenmesidir"
+    },
+    {
+      "kod": "Er 04",
+      "aciklama": "Donma Sorunudur"
+    },
+    {
+      "kod": "Er 05",
+      "aciklama": "Sensör Konum Sorunudur"
+    },
+    {
+      "kod": "Er 07",
+      "aciklama": "Aşırı Sıcaklık Uyarısıdır"
+    },
+    {
+      "kod": "Er 08 /09",
+      "aciklama": "Aşırı Sıcaklık Kilitlenmesidir"
+    },
+    {
+      "kod": "Er 11",
+      "aciklama": "Yanlış Alev Sinyalidir"
+    },
+    {
+      "kod": "Er 12/14/16",
+      "aciklama": "Yanma Sırasında Alev Kaybı Anlamına Gelir"
+    },
+    {
+      "kod": "Er 13",
+      "aciklama": "Alev Sinyalinin Olmadığını Belirtir"
+    },
+    {
+      "kod": "Er 15",
+      "aciklama": "Alev Oluşumunun Olmadığını Belirtir"
+    },
+    {
+      "kod": "Er 17",
+      "aciklama": "Gaz Valfi Devde Sorunudur"
+    },
+    {
+      "kod": "Er 18",
+      "aciklama": "Gaz Valfi Akım Sorunudur"
+    },
+    {
+      "kod": "Er 19/20",
+      "aciklama": "Fan Hızı Sorunudur"
+    },
+    {
+      "kod": "Er 21",
+      "aciklama": "Düşük Su Basınç Sorunudur"
+    },
+    {
+      "kod": "Er 22",
+      "aciklama": "Yüksek Su Basınç Sorunudur"
+    },
+    {
+      "kod": "Er 23",
+      "aciklama": "Kalorifer Gidiş Suyu Sensörü Sorunudur"
+    },
+    {
+      "kod": "Er 24",
+      "aciklama": "Kalorifer Dönüş Suyu Sensör Sorunudur"
+    },
+    {
+      "kod": "Er 25",
+      "aciklama": "Baca Gazı Sensör Sorunudur"
+    },
+    {
+      "kod": "Er 26",
+      "aciklama": "Boyler Sensör Sorunudur"
+    },
+    {
+      "kod": "Er 27",
+      "aciklama": "Dış Hava Sensör Sorunudur"
+    },
+    {
+      "kod": "Er 28",
+      "aciklama": "Su Basınç Anahtarı Sorunudur"
+    },
+    {
+      "kod": "Er 40",
+      "aciklama": "Akış Gradyanı Sorunudur"
+    },
+    {
+      "kod": "Er 41",
+      "aciklama": "Gidiş-Dönüş Sıcaklık Farkı Sorunudur"
+    },
+    {
+      "kod": "Er 61",
+      "aciklama": "İyon Kontrol Sapması Sorunudur"
+    },
+    {
+      "kod": "Er 62",
+      "aciklama": "Scot Aktuators Sorunudur"
+    },
+    {
+      "kod": "Er 63",
+      "aciklama": "Scot Sistem Sorunudur"
+    },
+    {
+      "kod": "Er 64/65/66/74",
+      "aciklama": "Kalibrasyon Sorunudur"
+    },
+    {
+      "kod": "Er 67",
+      "aciklama": "Geçersiz Iyon Bazı Anlamına Gelmektedir"
+    },
+    {
+      "kod": "Er 30/31",
+      "aciklama": "CkC Parametre Sorunudur"
+    },
+    {
+      "kod": "Er 32",
+      "aciklama": "230V Şebeke Voltaj Sorunudur"
+    },
+    {
+      "kod": "Er 36",
+      "aciklama": "EK Üretim Sorunudur"
+    },
+    {
+      "kod": "Er 95",
+      "aciklama": "Programlama Modu Demektir Sistem programlama modunda olduğunda ekranda bu hata kodu belirir Bu gibi durumlarda cihaz resetlenmelidir"
+    },
+    {
+      "kod": "Er 96",
+      "aciklama": "Reset Denetimi Demektir Kısa sürede sürekli reset butonuna basıldığında ekranda beliren hata kodudur Cihazı şalterinden kapatıp yeniden açın"
+    },
+    {
+      "kod": "Er 97",
+      "aciklama": "Bilinmeyen Sorundur"
+    }
+  ],
+  "ham_icerik": "Er 03 Arızası : Baca Gazı Aşırı Sıcaklık Kilitlenmesidir Er 04 Arızası : Donma Sorunudur Er 05 Arızası : Sensör Konum Sorunudur Er 07 Arızası : Aşırı Sıcaklık Uyarısıdır Er 08 /09 Arızası : Aşırı Sıcaklık Kilitlenmesidir Er 11 Arızası : Yanlış Alev Sinyalidir Er 12/14/16 Arızası : Yanma Sırasında Alev Kaybı Anlamına Gelir Er 13 Arızası : Alev Sinyalinin Olmadığını Belirtir Er 15 Arızası : Alev Oluşumunun Olmadığını Belirtir Er 17 Arızası : Gaz Valfi Devde Sorunudur Er 18 Arızası : Gaz Valfi Akım Sorunudur Er 19/20 Arızası : Fan Hızı Sorunudur Er 21 Arızası : Düşük Su Basınç Sorunudur Er 22 Arızası : Yüksek Su Basınç Sorunudur Er 23 Arızası : Kalorifer Gidiş Suyu Sensörü Sorunudur Er 24 Arızası : Kalorifer Dönüş Suyu Sensör Sorunudur Er 25 Arızası : Baca Gazı Sensör Sorunudur Er 26 Arızası : Boyler Sensör Sorunudur Er 27 Arızası : Dış Hava Sensör Sorunudur Er 28 Arızası : Su Basınç Anahtarı Sorunudur Er 40 Arızası : Akış Gradyanı Sorunudur Er 41 Arızası : Gidiş-Dönüş Sıcaklık Farkı Sorunudur Er 61 Arızası : İyon Kontrol Sapması Sorunudur Er 62 Arızası : Scot Aktuators Sorunudur Er 63 Arızası : Scot Sistem Sorunudur Er 64/65/66/74 Arızası : Kalibrasyon Sorunudur Er 67 Arızası : Geçersiz Iyon Bazı Anlamına Gelmektedir Er 30/31 Arızası : CkC Parametre Sorunudur Er 32 Arızası : 230V Şebeke Voltaj Sorunudur Er 36 Arızası : EK Üretim Sorunudur Er 95 Arızası : Programlama Modu Demektir. Sistem programlama modunda olduğunda ekranda bu hata kodu belirir. Bu gibi durumlarda cihaz resetlenmelidir. ECA Scot Kombi Er 96 Arızası : Reset Denetimi Demektir. Kısa sürede sürekli reset butonuna basıldığında ekranda beliren hata kodudur. Cihazı şalterinden kapatıp yeniden açın. Er 97 Arızası : Bilinmeyen Sorundur",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:37Z"
+  }
+}

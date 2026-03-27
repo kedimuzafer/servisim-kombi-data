@@ -1,0 +1,36 @@
+{
+  "marka": "TEKNİK BİLGİLER",
+  "slug": "teknik-bilgiler",
+  "modeller": [
+    {
+      "model": "Baymak Brötje Star Bridge Parametre Ayarları",
+      "slug": "baymak-brotje-star-bridge-parametre-ayarlari",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "Kombi Gaz Basınç Değerleri",
+      "slug": "kombi-gaz-basinc-degerleri",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "Demirdöküm Atron Oda Termostatı Parametre",
+      "slug": "demirdokum-atron-oda-termostati-parametre",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "Demirdöküm Neva Termostat Parametre Ayarı",
+      "slug": "demirdokum-neva-termostat-parametre-ayari",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "NİTRON Kombi Parametreleri",
+      "slug": "nitron-kombi-parametreleri",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "Warmhause Ewa Parametreler",
+      "slug": "warmhause-ewa-parametreler",
+      "ariza_kodu_sayisi": 0
+    }
+  ]
+}

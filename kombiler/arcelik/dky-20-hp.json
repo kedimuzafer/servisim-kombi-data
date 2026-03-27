@@ -1,0 +1,70 @@
+{
+  "marka": "ARÇELİK",
+  "model": "DKY 20 HP",
+  "slug": "dky-20-hp",
+  "ariza_kodu_sayisi": 14,
+  "ariza_kodlari": [
+    {
+      "kod": "E01",
+      "aciklama": "Başarısız Ateşleme"
+    },
+    {
+      "kod": "E02-F02",
+      "aciklama": "Yanlış Alev"
+    },
+    {
+      "kod": "E03",
+      "aciklama": "Aşırı Isınma"
+    },
+    {
+      "kod": "E04-E05-E06-F23",
+      "aciklama": "Hava Prosestat Sorunu"
+    },
+    {
+      "kod": "E08-E82",
+      "aciklama": "İyonizasyon Sorunu"
+    },
+    {
+      "kod": "E09",
+      "aciklama": "Gaz valfi Hatası"
+    },
+    {
+      "kod": "E12-E21-F25",
+      "aciklama": "Ana Kart Arızası"
+    },
+    {
+      "kod": "F13",
+      "aciklama": "Aşırı Reset Hatası"
+    },
+    {
+      "kod": "F22",
+      "aciklama": "Düşük Voltaj Sorunu"
+    },
+    {
+      "kod": "F31",
+      "aciklama": "Kalorifer Sensör Sorunu"
+    },
+    {
+      "kod": "F32",
+      "aciklama": "Dış Hava Sensör Sorunu"
+    },
+    {
+      "kod": "F33",
+      "aciklama": "Sıcak Su Sensör Sorunu"
+    },
+    {
+      "kod": "F37",
+      "aciklama": "Düşük Su Basıncı"
+    },
+    {
+      "kod": "F59",
+      "aciklama": "Gaz Valfi Sorunu"
+    }
+  ],
+  "ham_icerik": "E01 Arızası : Başarısız Ateşleme E02-F02 Arızası : Yanlış Alev E03 Arızası : Aşırı Isınma E04-E05-E06-F23 Arızası : Hava Prosestat Sorunu. E08-E82 Arızası : İyonizasyon Sorunu E09 Arızası : Gaz valfi Hatası E12-E21-F25 Arızası : Ana Kart Arızası F13 Arızası : Aşırı Reset Hatası F22 Arızası : Düşük Voltaj Sorunu. F31 Arızası : Kalorifer Sensör Sorunu. F32 Arızası : Dış Hava Sensör Sorunu. F33 Arızası : Sıcak Su Sensör Sorunu. F37 Arızası : Düşük Su Basıncı F59 Arızası : Gaz Valfi Sorunu.",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:03Z"
+  }
+}

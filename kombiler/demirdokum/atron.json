@@ -1,0 +1,66 @@
+{
+  "marka": "DEMİRDÖKÜM",
+  "model": "Atron",
+  "slug": "atron",
+  "ariza_kodu_sayisi": 13,
+  "ariza_kodlari": [
+    {
+      "kod": "F1",
+      "aciklama": "Aşırı Isınma"
+    },
+    {
+      "kod": "F2",
+      "aciklama": "Sıcak Su NTC Hatası"
+    },
+    {
+      "kod": "F3",
+      "aciklama": "Kalorifer Gidiş NTC Hatası"
+    },
+    {
+      "kod": "F4",
+      "aciklama": "Ateşleme Hatası"
+    },
+    {
+      "kod": "F5",
+      "aciklama": "Hava Prosestat Sorunu"
+    },
+    {
+      "kod": "F6",
+      "aciklama": "Kalorife Dönüş NTC Hatası"
+    },
+    {
+      "kod": "F7",
+      "aciklama": "Gaz valfi Arızası"
+    },
+    {
+      "kod": "F8",
+      "aciklama": "Kalorifer NTC Dönüş Aşırı Isınma"
+    },
+    {
+      "kod": "F9",
+      "aciklama": "Kısa devre sorunu olduğunu belirten hata kodudur"
+    },
+    {
+      "kod": "F10",
+      "aciklama": "Düşük su basıncı"
+    },
+    {
+      "kod": "F11",
+      "aciklama": "Sirkülasyon Problemi"
+    },
+    {
+      "kod": "F12",
+      "aciklama": "Daireye gelen voltajın 165 v altında olduğunu belirten arıza kodudur"
+    },
+    {
+      "kod": "F13",
+      "aciklama": "Kalorifer gidiş ve dönüş sensörlerinin arasındaki sıcaklık farkında problem olduğunu belirten kombi arıza kodudur"
+    }
+  ],
+  "ham_icerik": "Atron F1 arıza kodu: Aşırı Isınma Atron F2 arıza kodu: Sıcak Su NTC Hatası Atron F3 arıza kodu: Kalorifer Gidiş NTC Hatası Atron F4 arıza kodu: Ateşleme Hatası Atron F5 arıza kodu: Hava Prosestat Sorunu Atron F6 arıza kodu: Kalorife Dönüş NTC Hatası Atron F7 arıza kodu: Gaz valfi Arızası Atron F8 arıza kodu: Kalorifer NTC Dönüş Aşırı Isınma Atron F9 arıza kodu: Kısa devre sorunu olduğunu belirten hata kodudur. Atron F10 arıza kodu: Düşük su basıncı Atron F11 arıza kodu: Sirkülasyon Problemi Atron F12 arıza kodu: Daireye gelen voltajın 165 v altında olduğunu belirten arıza kodudur. Atron F13 arıza kodu: Demirdöküm atron kombinin kalorifer gidiş ve dönüş sensörlerinin arasındaki sıcaklık farkında problem olduğunu belirten kombi arıza kodudur.",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:26Z"
+  }
+}

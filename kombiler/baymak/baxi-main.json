@@ -1,0 +1,38 @@
+{
+  "marka": "BAYMAK",
+  "model": "Baxi Main",
+  "slug": "baxi-main",
+  "ariza_kodu_sayisi": 6,
+  "ariza_kodlari": [
+    {
+      "kod": "30 Derece Yanıp Sönüyor",
+      "aciklama": "Başarısız AteşlemeAnakart, gaz valfi ya da elektrotlarda sorun olabilmektedir."
+    },
+    {
+      "kod": "40 Derece Yanıp Sönüyor",
+      "aciklama": "Aşırı IsınmaAna eşanjörde, emniyet termostatında, üç yollu vanada ya da pompada sorun olabilir. Ayrıca kalorifer filtresinin tıkalı olması veya tesisatta vanaların kapalı olması halinde de bu sorun yaşanabilir."
+    },
+    {
+      "kod": "50 Derece Yanıp Sönüyor",
+      "aciklama": "Baca Sistem ArızasıHermetik cihazlarda bu sorun yaşandığı zaman; anakart, fan, prosestat arızalı olabilir. Dışarı uzanan hava akım borusunun yerinden çıkmış olması ya da boyutunun uzun olması sebebi ile de bu sorun yaşanabilmektedir. Bacalı cihazlarda bu sorun yaşandığı zaman; baca sensöründe problem olabilir, baca tıkalı olabilir ya da çekiş gücü yetersiz olabilir."
+    },
+    {
+      "kod": "60 Derece Yanıp Sönüyor",
+      "aciklama": "Yetersiz Su Basıncı veya Pompa Arızası"
+    },
+    {
+      "kod": "70 Derece Yanıp Sönüyor",
+      "aciklama": "Sıcak Su NTC hatası."
+    },
+    {
+      "kod": "80 Derece Yanıp Sönüyor",
+      "aciklama": "Kalorifer NTC Hatası."
+    }
+  ],
+  "ham_icerik": "Baymak Baxi Main 30 Derece Yanıp Sönüyor : Başarısız AteşlemeAnakart, gaz valfi ya da elektrotlarda sorun olabilmektedir. Baymak Baxi Main 40 Derece Yanıp Sönüyor : Aşırı IsınmaAna eşanjörde, emniyet termostatında, üç yollu vanada ya da pompada sorun olabilir. Ayrıca kalorifer filtresinin tıkalı olması veya tesisatta vanaların kapalı olması halinde de bu sorun yaşanabilir. Baymak Baxi Main 50 Derece Yanıp Sönüyor : Baca Sistem ArızasıBaymak Baxi Luna model kombiler hermetik ve bacalı olarak piyasaya sürülmüştür. Fi modeller hermetik olup i modeller bacalıdır. Hermetik cihazlarda bu sorun yaşandığı zaman; anakart, fan, prosestat arızalı olabilir. Dışarı uzanan hava akım borusunun yerinden çıkmış olması ya da boyutunun uzun olması sebebi ile de bu sorun yaşanabilmektedir. Bacalı cihazlarda bu sorun yaşandığı zaman; baca sensöründe problem olabilir, baca tıkalı olabilir ya da çekiş gücü yetersiz olabilir. Baymak Baxi Main 60 Derece Yanıp Sönüyor : Yetersiz Su Basıncı veya Pompa Arızası Baymak Baxi Main 70 Derece Yanıp Sönüyor : Sıcak Su NTC hatası. Baymak Baxi Main 80 Derece Yanıp Sönüyor : Kalorifer NTC Hatası.",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:06Z"
+  }
+}

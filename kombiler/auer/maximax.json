@@ -1,0 +1,42 @@
+{
+  "marka": "AUER",
+  "model": "Maximax",
+  "slug": "maximax",
+  "ariza_kodu_sayisi": 7,
+  "ariza_kodlari": [
+    {
+      "kod": "Düşük Su Basıncı Arızası",
+      "aciklama": "Düşük Su Basıncı Arızası"
+    },
+    {
+      "kod": "Aşırı Isınma Arızası",
+      "aciklama": "Aşırı Isınma Arızası"
+    },
+    {
+      "kod": "Prosestat Arızası",
+      "aciklama": "Prosestat Arızası"
+    },
+    {
+      "kod": "Kalorifer Sensörü Arızası",
+      "aciklama": "Kalorifer Sensörü Arızası"
+    },
+    {
+      "kod": "Kullanım Suyu Sensörü Arızası",
+      "aciklama": "Kullanım Suyu Sensörü Arızası"
+    },
+    {
+      "kod": "Ateşleme Hatası",
+      "aciklama": "Ateşleme Hatası"
+    },
+    {
+      "kod": "C1",
+      "aciklama": "Düşük Voltaj Arızası"
+    }
+  ],
+  "ham_icerik": "Auer Maximax LP Arıza Kodu : Düşük Su Basıncı Arızası Auer Maximax HL Arıza Kodu : Aşırı Isınma Arızası Auer Maximax AF Arıza Kodu : Prosestat Arızası Auer Maximax Hb Arıza Kodu : Kalorifer Sensörü Arızası Auer Maximax db Arıza Kodu : Kullanım Suyu Sensörü Arızası Auer Maximax Anahtar ve Alev Üzerine / İşareti Arızası : Ateşleme Hatası Auer Maximax C1 Arıza Kodu : Düşük Voltaj Arızası",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:32:05Z"
+  }
+}

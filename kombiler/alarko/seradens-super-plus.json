@@ -1,0 +1,78 @@
+{
+  "marka": "ALARKO",
+  "model": "Seradens Süper Plus",
+  "slug": "seradens-super-plus",
+  "ariza_kodu_sayisi": 16,
+  "ariza_kodlari": [
+    {
+      "kod": "E01",
+      "aciklama": "Ateşleme Sorunu"
+    },
+    {
+      "kod": "E02",
+      "aciklama": "Limit Termostat Sorunu"
+    },
+    {
+      "kod": "E03",
+      "aciklama": "Atık Gaz Sistemi Sorunu"
+    },
+    {
+      "kod": "E04",
+      "aciklama": "Düşük Su Basınç Sorunu"
+    },
+    {
+      "kod": "E05",
+      "aciklama": "Kalorifer Gidiş Suyu Sensör Sorunu"
+    },
+    {
+      "kod": "E06",
+      "aciklama": "Kullanım Suyu Sensör Sorunu"
+    },
+    {
+      "kod": "E15",
+      "aciklama": "Kalorifer Dönüş Suyu Sensör Sorun"
+    },
+    {
+      "kod": "E16",
+      "aciklama": "Fan Sorunu"
+    },
+    {
+      "kod": "E22",
+      "aciklama": "Elektronik Kartta Mikro İşlemci Sorunu"
+    },
+    {
+      "kod": "E31",
+      "aciklama": "Uzaktan Kumanda Sorunu"
+    },
+    {
+      "kod": "E32",
+      "aciklama": "Ekran Kartı Sorunu"
+    },
+    {
+      "kod": "E35",
+      "aciklama": "Alev Algılama Sorunu"
+    },
+    {
+      "kod": "E46",
+      "aciklama": "Basınç Sensör Sorunu"
+    },
+    {
+      "kod": "E47",
+      "aciklama": "Yüksek Su Basınç Sorunu"
+    },
+    {
+      "kod": "E98",
+      "aciklama": "Ana Besleme Sorunu"
+    },
+    {
+      "kod": "E99",
+      "aciklama": "Güvenlik Sorunu"
+    }
+  ],
+  "ham_icerik": "Seradens Süper Plus E01 Arızası : Ateşleme Sorunu Seradens Süper Plus E02 Arızası : Limit Termostat Sorunu Seradens Süper Plus E03 Arızası : Atık Gaz Sistemi Sorunu Seradens Süper Plus E04 Arızası : Düşük Su Basınç Sorunu Seradens Süper Plus E05 Arızası : Kalorifer Gidiş Suyu Sensör Sorunu Seradens Süper Plus E06 Arızası : Kullanım Suyu Sensör Sorunu Seradens Süper Plus E15 Arızası : Kalorifer Dönüş Suyu Sensör Sorun Seradens Süper Plus E16 Arızası : Fan Sorunu Seradens Süper Plus E22 Arızası : Elektronik Kartta Mikro Işlemci Sorunu Seradens Süper Plus E31 Arızası : Uzaktan Kumanda Sorunu Seradens Süper Plus E32 Arızası : Ekran Kartı Sorunu Seradens Süper Plus E35 Arızası : Alev Algılama Sorunu Seradens Süper Plus E46 Arızası : Basınç Sensör Sorunu Seradens Süper Plus E47 Arızası :Yüksek Su Basınç Sorunu Seradens Süper Plus E98 Arızası : Ana Besleme Sorunu Seradens Süper Plus E99 Arızası : Güvenlik Sorunu Seradens Süper Plus — Arızası : Ana Güç Kaynağı Sorunu",
+  "parse_meta": {
+    "method": "llm",
+    "model": "gemini-fast",
+    "parsed_at": "2026-03-27T06:31:57Z"
+  }
+}

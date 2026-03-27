@@ -1,0 +1,46 @@
+{
+  "marka": "ARÇELİK",
+  "slug": "arcelik",
+  "modeller": [
+    {
+      "model": "Atria - Armor",
+      "slug": "atria-armor",
+      "ariza_kodu_sayisi": 9
+    },
+    {
+      "model": "DKY 20 HP",
+      "slug": "dky-20-hp",
+      "ariza_kodu_sayisi": 7
+    },
+    {
+      "model": "DGK Y 24 HP",
+      "slug": "dgk-y-24-hp",
+      "ariza_kodu_sayisi": 5
+    },
+    {
+      "model": "DGK Y 20 LCD Yoğuşmalı",
+      "slug": "dgk-y-20-lcd-yogusmali",
+      "ariza_kodu_sayisi": 5
+    },
+    {
+      "model": "DGK 20 EK LCD",
+      "slug": "dgk-20-ek-lcd",
+      "ariza_kodu_sayisi": 6
+    },
+    {
+      "model": "Massimus",
+      "slug": "massimus",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "Arçelik DGK 20 Bl – HR LCD",
+      "slug": "arcelik-dgk-20-bl-hr-lcd",
+      "ariza_kodu_sayisi": 0
+    },
+    {
+      "model": "Endor",
+      "slug": "endor",
+      "ariza_kodu_sayisi": 0
+    }
+  ]
+}
