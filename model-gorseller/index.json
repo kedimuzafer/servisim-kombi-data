@@ -1,0 +1,1572 @@
+{
+  "generated_from": "/home/mert/base.1-decompiled/resources/assets/Files",
+  "total_mapped": 163,
+  "total_unmatched": 16,
+  "models": {
+    "airfel/compy": {
+      "path": "airfel/compy.png",
+      "brand_slug": "airfel",
+      "brand": "AIRFEL",
+      "model_slug": "compy",
+      "model": "Compy",
+      "source_file": "1739353.json",
+      "source_image": "468400800img.png"
+    },
+    "airfel/dialog": {
+      "path": "airfel/dialog.png",
+      "brand_slug": "airfel",
+      "brand": "AIRFEL",
+      "model_slug": "dialog",
+      "model": "Dialog",
+      "source_file": "1739353.json",
+      "source_image": "876924252img.png"
+    },
+    "airfel/digifel-duo": {
+      "path": "airfel/digifel-duo.png",
+      "brand_slug": "airfel",
+      "brand": "AIRFEL",
+      "model_slug": "digifel-duo",
+      "model": "Digifel Duo",
+      "source_file": "1739353.json",
+      "source_image": "105347885img.png"
+    },
+    "airfel/digifel-premix": {
+      "path": "airfel/digifel-premix.png",
+      "brand_slug": "airfel",
+      "brand": "AIRFEL",
+      "model_slug": "digifel-premix",
+      "model": "Digifel Premix",
+      "source_file": "1739353.json",
+      "source_image": "461993784img.png"
+    },
+    "airfel/digifix-duo": {
+      "path": "airfel/digifix-duo.png",
+      "brand_slug": "airfel",
+      "brand": "AIRFEL",
+      "model_slug": "digifix-duo",
+      "model": "Digifix Duo",
+      "source_file": "1739353.json",
+      "source_image": "200133878img.png"
+    },
+    "airfel/ecofel": {
+      "path": "airfel/ecofel.png",
+      "brand_slug": "airfel",
+      "brand": "AIRFEL",
+      "model_slug": "ecofel",
+      "model": "Ecofel",
+      "source_file": "1739353.json",
+      "source_image": "873848488img.png"
+    },
+    "airfel/family-cond": {
+      "path": "airfel/family-cond.png",
+      "brand_slug": "airfel",
+      "brand": "AIRFEL",
+      "model_slug": "family-cond",
+      "model": "Family Cond",
+      "source_file": "1739353.json",
+      "source_image": "341265721img.png"
+    },
+    "airfel/integrity": {
+      "path": "airfel/integrity.png",
+      "brand_slug": "airfel",
+      "brand": "AIRFEL",
+      "model_slug": "integrity",
+      "model": "İntegrity",
+      "source_file": "1739353.json",
+      "source_image": "531974655img.png"
+    },
+    "airfel/integrity-plus": {
+      "path": "airfel/integrity-plus.png",
+      "brand_slug": "airfel",
+      "brand": "AIRFEL",
+      "model_slug": "integrity-plus",
+      "model": "İntegrity Plus",
+      "source_file": "1739353.json",
+      "source_image": "579498690img.png"
+    },
+    "airfel/logic": {
+      "path": "airfel/logic.png",
+      "brand_slug": "airfel",
+      "brand": "AIRFEL",
+      "model_slug": "logic",
+      "model": "Logic",
+      "source_file": "1739353.json",
+      "source_image": "383352043img.png"
+    },
+    "airfel/minimax": {
+      "path": "airfel/minimax.png",
+      "brand_slug": "airfel",
+      "brand": "AIRFEL",
+      "model_slug": "minimax",
+      "model": "Minimax",
+      "source_file": "1739353.json",
+      "source_image": "117580486img.png"
+    },
+    "airfel/mx2": {
+      "path": "airfel/mx2.png",
+      "brand_slug": "airfel",
+      "brand": "AIRFEL",
+      "model_slug": "mx2",
+      "model": "Mx2",
+      "source_file": "1739353.json",
+      "source_image": "586304377img.png"
+    },
+    "airfel/mx2-yogusmali": {
+      "path": "airfel/mx2-yogusmali.png",
+      "brand_slug": "airfel",
+      "brand": "AIRFEL",
+      "model_slug": "mx2-yogusmali",
+      "model": "Mx2 Yoğuşmalı",
+      "source_file": "1739353.json",
+      "source_image": "353213301img.png"
+    },
+    "alarko/atag": {
+      "path": "alarko/atag.png",
+      "brand_slug": "alarko",
+      "brand": "ALARKO",
+      "model_slug": "atag",
+      "model": "ATAG",
+      "source_file": "1739274.json",
+      "source_image": "590243144img.png"
+    },
+    "alarko/harmony-d": {
+      "path": "alarko/harmony-d.png",
+      "brand_slug": "alarko",
+      "brand": "ALARKO",
+      "model_slug": "harmony-d",
+      "model": "Harmony-D",
+      "source_file": "1739274.json",
+      "source_image": "309781911img.png"
+    },
+    "alarko/minea": {
+      "path": "alarko/minea.png",
+      "brand_slug": "alarko",
+      "brand": "ALARKO",
+      "model_slug": "minea",
+      "model": "Minea",
+      "source_file": "1739274.json",
+      "source_image": "761451799img.png"
+    },
+    "alarko/seradens": {
+      "path": "alarko/seradens.png",
+      "brand_slug": "alarko",
+      "brand": "ALARKO",
+      "model_slug": "seradens",
+      "model": "Seradens",
+      "source_file": "1739274.json",
+      "source_image": "776101623img.png"
+    },
+    "alarko/seradens-premix": {
+      "path": "alarko/seradens-premix.png",
+      "brand_slug": "alarko",
+      "brand": "ALARKO",
+      "model_slug": "seradens-premix",
+      "model": "Seradens Premix",
+      "source_file": "1739274.json",
+      "source_image": "853833574img.png"
+    },
+    "alarko/seradens-super-plus": {
+      "path": "alarko/seradens-super-plus.png",
+      "brand_slug": "alarko",
+      "brand": "ALARKO",
+      "model_slug": "seradens-super-plus",
+      "model": "Seradens Süper Plus",
+      "source_file": "1739274.json",
+      "source_image": "168276509img.png"
+    },
+    "alarko/serena": {
+      "path": "alarko/serena.png",
+      "brand_slug": "alarko",
+      "brand": "ALARKO",
+      "model_slug": "serena",
+      "model": "Serena",
+      "source_file": "1739274.json",
+      "source_image": "828239045img.png"
+    },
+    "alarko/super-comfort": {
+      "path": "alarko/super-comfort.png",
+      "brand_slug": "alarko",
+      "brand": "ALARKO",
+      "model_slug": "super-comfort",
+      "model": "Süper Comfort",
+      "source_file": "1739274.json",
+      "source_image": "830798276img.png"
+    },
+    "alarko/trendy": {
+      "path": "alarko/trendy.png",
+      "brand_slug": "alarko",
+      "brand": "ALARKO",
+      "model_slug": "trendy",
+      "model": "Trendy",
+      "source_file": "1739274.json",
+      "source_image": "614701691img.png"
+    },
+    "alarko/trendy-d": {
+      "path": "alarko/trendy-d.png",
+      "brand_slug": "alarko",
+      "brand": "ALARKO",
+      "model_slug": "trendy-d",
+      "model": "Trendy-D",
+      "source_file": "1739274.json",
+      "source_image": "842435028img.png"
+    },
+    "alarko/wolf": {
+      "path": "alarko/wolf.png",
+      "brand_slug": "alarko",
+      "brand": "ALARKO",
+      "model_slug": "wolf",
+      "model": "Wolf",
+      "source_file": "1739274.json",
+      "source_image": "630779764img.png"
+    },
+    "altus/al-24-kh-plus": {
+      "path": "altus/al-24-kh-plus.png",
+      "brand_slug": "altus",
+      "brand": "ALTUS",
+      "model_slug": "al-24-kh-plus",
+      "model": "AL 24 KH Plus",
+      "source_file": "1739355.json",
+      "source_image": "269324541img.png"
+    },
+    "altus/alr-25-premix": {
+      "path": "altus/alr-25-premix.png",
+      "brand_slug": "altus",
+      "brand": "ALTUS",
+      "model_slug": "alr-25-premix",
+      "model": "ALR 25 Premix",
+      "source_file": "1739355.json",
+      "source_image": "888714881img.png"
+    },
+    "altus/hk-20": {
+      "path": "altus/hk-20.png",
+      "brand_slug": "altus",
+      "brand": "ALTUS",
+      "model_slug": "hk-20",
+      "model": "HK 20",
+      "source_file": "1739355.json",
+      "source_image": "319804101img.png"
+    },
+    "arcelik/dgk-y-20-lcd-yogusmali": {
+      "path": "arcelik/dgk-y-20-lcd-yogusmali.png",
+      "brand_slug": "arcelik",
+      "brand": "ARÇELİK",
+      "model_slug": "dgk-y-20-lcd-yogusmali",
+      "model": "DGK Y 20 LCD",
+      "source_file": "1739356.json",
+      "source_image": "758428341img.png"
+    },
+    "arcelik/dgk-y-24-hp": {
+      "path": "arcelik/dgk-y-24-hp.png",
+      "brand_slug": "arcelik",
+      "brand": "ARÇELİK",
+      "model_slug": "dgk-y-24-hp",
+      "model": "DGK Y 24 HP",
+      "source_file": "1739356.json",
+      "source_image": "510874890img.png"
+    },
+    "arcelik/dky-20-hp": {
+      "path": "arcelik/dky-20-hp.png",
+      "brand_slug": "arcelik",
+      "brand": "ARÇELİK",
+      "model_slug": "dky-20-hp",
+      "model": "DKY 20 HP",
+      "source_file": "1739356.json",
+      "source_image": "391953257img.png"
+    },
+    "ariston/alteas-one-net": {
+      "path": "ariston/alteas-one-net.png",
+      "brand_slug": "ariston",
+      "brand": "ARISTON",
+      "model_slug": "alteas-one-net",
+      "model": "Alteas One Net",
+      "source_file": "1739358.json",
+      "source_image": "182882376img.png"
+    },
+    "ariston/cares": {
+      "path": "ariston/cares.png",
+      "brand_slug": "ariston",
+      "brand": "ARISTON",
+      "model_slug": "cares",
+      "model": "Cares",
+      "source_file": "1739358.json",
+      "source_image": "970846442img.png"
+    },
+    "ariston/clas": {
+      "path": "ariston/clas.png",
+      "brand_slug": "ariston",
+      "brand": "ARISTON",
+      "model_slug": "clas",
+      "model": "Clas",
+      "source_file": "1739358.json",
+      "source_image": "986736304img.png"
+    },
+    "ariston/clas-evo": {
+      "path": "ariston/clas-evo.png",
+      "brand_slug": "ariston",
+      "brand": "ARISTON",
+      "model_slug": "clas-evo",
+      "model": "Clas Evo",
+      "source_file": "1739358.json",
+      "source_image": "280596740img.png"
+    },
+    "ariston/egis": {
+      "path": "ariston/egis.png",
+      "brand_slug": "ariston",
+      "brand": "ARISTON",
+      "model_slug": "egis",
+      "model": "Egis",
+      "source_file": "1739358.json",
+      "source_image": "642946638img.png"
+    },
+    "ariston/egis-plus": {
+      "path": "ariston/egis-plus.png",
+      "brand_slug": "ariston",
+      "brand": "ARISTON",
+      "model_slug": "egis-plus",
+      "model": "Egis Plus",
+      "source_file": "1739358.json",
+      "source_image": "176208969img.png"
+    },
+    "ariston/genus": {
+      "path": "ariston/genus.png",
+      "brand_slug": "ariston",
+      "brand": "ARISTON",
+      "model_slug": "genus",
+      "model": "Genus",
+      "source_file": "1739358.json",
+      "source_image": "671565907img.png"
+    },
+    "ariston/genus-premium-evo": {
+      "path": "ariston/genus-premium-evo.png",
+      "brand_slug": "ariston",
+      "brand": "ARISTON",
+      "model_slug": "genus-premium-evo",
+      "model": "Genus Premium Evo",
+      "source_file": "1739358.json",
+      "source_image": "605557269img.png"
+    },
+    "ariston/matis": {
+      "path": "ariston/matis.png",
+      "brand_slug": "ariston",
+      "brand": "ARISTON",
+      "model_slug": "matis",
+      "model": "Matis",
+      "source_file": "1739358.json",
+      "source_image": "904859508img.png"
+    },
+    "ariston/microgenus": {
+      "path": "ariston/microgenus.png",
+      "brand_slug": "ariston",
+      "brand": "ARISTON",
+      "model_slug": "microgenus",
+      "model": "Microgenus",
+      "source_file": "1739358.json",
+      "source_image": "736938804img.png"
+    },
+    "ariston/uno": {
+      "path": "ariston/uno.png",
+      "brand_slug": "ariston",
+      "brand": "ARISTON",
+      "model_slug": "uno",
+      "model": "Uno",
+      "source_file": "1739358.json",
+      "source_image": "158714235img.png"
+    },
+    "baykan/ay": {
+      "path": "baykan/ay.png",
+      "brand_slug": "baykan",
+      "brand": "BAYKAN",
+      "model_slug": "ay",
+      "model": "Nayla",
+      "source_file": "1739376.json",
+      "source_image": "286693368img.png"
+    },
+    "baykan/gunes": {
+      "path": "baykan/gunes.png",
+      "brand_slug": "baykan",
+      "brand": "BAYKAN",
+      "model_slug": "gunes",
+      "model": "Güneş",
+      "source_file": "1739376.json",
+      "source_image": "817790300img.png"
+    },
+    "baykan/yildiz": {
+      "path": "baykan/yildiz.png",
+      "brand_slug": "baykan",
+      "brand": "BAYKAN",
+      "model_slug": "yildiz",
+      "model": "Yıldız",
+      "source_file": "1739376.json",
+      "source_image": "483087082img.png"
+    },
+    "baymak/baxi-main": {
+      "path": "baymak/baxi-main.png",
+      "brand_slug": "baymak",
+      "brand": "BAYMAK",
+      "model_slug": "baxi-main",
+      "model": "Baxi Main",
+      "source_file": "1739372.json",
+      "source_image": "738109600img.png"
+    },
+    "baymak/baxi-nuvola-240": {
+      "path": "baymak/baxi-nuvola-240.png",
+      "brand_slug": "baymak",
+      "brand": "BAYMAK",
+      "model_slug": "baxi-nuvola-240",
+      "model": "Baxi Nuvola",
+      "source_file": "1739372.json",
+      "source_image": "442001428img.png"
+    },
+    "baymak/brotje-energy-digit": {
+      "path": "baymak/brotje-energy-digit.png",
+      "brand_slug": "baymak",
+      "brand": "BAYMAK",
+      "model_slug": "brotje-energy-digit",
+      "model": "Brötje Energy Digit",
+      "source_file": "1739372.json",
+      "source_image": "675141152img.png"
+    },
+    "baymak/brotje-star-bridge": {
+      "path": "baymak/brotje-star-bridge.png",
+      "brand_slug": "baymak",
+      "brand": "BAYMAK",
+      "model_slug": "brotje-star-bridge",
+      "model": "Brötje Star Bridge",
+      "source_file": "1739372.json",
+      "source_image": "875780290img.png"
+    },
+    "baymak/dolcevita-felice": {
+      "path": "baymak/dolcevita-felice.png",
+      "brand_slug": "baymak",
+      "brand": "BAYMAK",
+      "model_slug": "dolcevita-felice",
+      "model": "Dolcevita Felice",
+      "source_file": "1739372.json",
+      "source_image": "294883976img.png"
+    },
+    "baymak/duo-tec": {
+      "path": "baymak/duo-tec.png",
+      "brand_slug": "baymak",
+      "brand": "BAYMAK",
+      "model_slug": "duo-tec",
+      "model": "Duo Tec",
+      "source_file": "1739372.json",
+      "source_image": "340056860img.png"
+    },
+    "baymak/eco": {
+      "path": "baymak/eco.png",
+      "brand_slug": "baymak",
+      "brand": "BAYMAK",
+      "model_slug": "eco",
+      "model": "Eco",
+      "source_file": "1739372.json",
+      "source_image": "119304311img.png"
+    },
+    "baymak/eco-3": {
+      "path": "baymak/eco-3.png",
+      "brand_slug": "baymak",
+      "brand": "BAYMAK",
+      "model_slug": "eco-3",
+      "model": "Eco 3",
+      "source_file": "1739372.json",
+      "source_image": "122004243img.png"
+    },
+    "baymak/eco-4": {
+      "path": "baymak/eco-4.png",
+      "brand_slug": "baymak",
+      "brand": "BAYMAK",
+      "model_slug": "eco-4",
+      "model": "Eco 4",
+      "source_file": "1739372.json",
+      "source_image": "198387919img.png"
+    },
+    "baymak/eco-5": {
+      "path": "baymak/eco-5.png",
+      "brand_slug": "baymak",
+      "brand": "BAYMAK",
+      "model_slug": "eco-5",
+      "model": "Eco 5",
+      "source_file": "1739372.json",
+      "source_image": "456381413img.png"
+    },
+    "baymak/falke": {
+      "path": "baymak/falke.png",
+      "brand_slug": "baymak",
+      "brand": "BAYMAK",
+      "model_slug": "falke",
+      "model": "Falke",
+      "source_file": "1739372.json",
+      "source_image": "607020812img.png"
+    },
+    "baymak/falke-condense": {
+      "path": "baymak/falke-condense.png",
+      "brand_slug": "baymak",
+      "brand": "BAYMAK",
+      "model_slug": "falke-condense",
+      "model": "Falke Condense",
+      "source_file": "1739372.json",
+      "source_image": "700958773img.png"
+    },
+    "baymak/falke-ht": {
+      "path": "baymak/falke-ht.png",
+      "brand_slug": "baymak",
+      "brand": "BAYMAK",
+      "model_slug": "falke-ht",
+      "model": "Falke HT",
+      "source_file": "1739372.json",
+      "source_image": "493455638img.png"
+    },
+    "baymak/falke-master": {
+      "path": "baymak/falke-master.png",
+      "brand_slug": "baymak",
+      "brand": "BAYMAK",
+      "model_slug": "falke-master",
+      "model": "Falke Master",
+      "source_file": "1739372.json",
+      "source_image": "336018382img.png"
+    },
+    "baymak/idee": {
+      "path": "baymak/idee.png",
+      "brand_slug": "baymak",
+      "brand": "BAYMAK",
+      "model_slug": "idee",
+      "model": "Idee",
+      "source_file": "1739372.json",
+      "source_image": "530680331img.png"
+    },
+    "baymak/lectus": {
+      "path": "baymak/lectus.png",
+      "brand_slug": "baymak",
+      "brand": "BAYMAK",
+      "model_slug": "lectus",
+      "model": "Lectus",
+      "source_file": "1739372.json",
+      "source_image": "955304734img.png"
+    },
+    "baymak/luna-240": {
+      "path": "baymak/luna-240.png",
+      "brand_slug": "baymak",
+      "brand": "BAYMAK",
+      "model_slug": "luna-240",
+      "model": "Luna 240",
+      "source_file": "1739372.json",
+      "source_image": "482592948img.png"
+    },
+    "baymak/luna-3-avant": {
+      "path": "baymak/luna-3-avant.png",
+      "brand_slug": "baymak",
+      "brand": "BAYMAK",
+      "model_slug": "luna-3-avant",
+      "model": "Luna 3 Avant",
+      "source_file": "1739372.json",
+      "source_image": "541505867img.png"
+    },
+    "baymak/luna-5": {
+      "path": "baymak/luna-5.png",
+      "brand_slug": "baymak",
+      "brand": "BAYMAK",
+      "model_slug": "luna-5",
+      "model": "Luna 5",
+      "source_file": "1739372.json",
+      "source_image": "165466960img.png"
+    },
+    "baymak/luna-avant": {
+      "path": "baymak/luna-avant.png",
+      "brand_slug": "baymak",
+      "brand": "BAYMAK",
+      "model_slug": "luna-avant",
+      "model": "Luna Avant",
+      "source_file": "1739372.json",
+      "source_image": "591488219img.png"
+    },
+    "baymak/novadens": {
+      "path": "baymak/novadens.png",
+      "brand_slug": "baymak",
+      "brand": "BAYMAK",
+      "model_slug": "novadens",
+      "model": "Novadens",
+      "source_file": "1739372.json",
+      "source_image": "629723578img.png"
+    },
+    "baymak/nuvola-comfort": {
+      "path": "baymak/nuvola-comfort.png",
+      "brand_slug": "baymak",
+      "brand": "BAYMAK",
+      "model_slug": "nuvola-comfort",
+      "model": "Nuvola Comfort",
+      "source_file": "1739372.json",
+      "source_image": "407252440img.png"
+    },
+    "beko/bk-20-hp-lcd": {
+      "path": "beko/bk-20-hp-lcd.png",
+      "brand_slug": "beko",
+      "brand": "BEKO",
+      "model_slug": "bk-20-hp-lcd",
+      "model": "BK 20 HP LCD",
+      "source_file": "1739378.json",
+      "source_image": "850939697img.png"
+    },
+    "beko/bk-20-hr-lcd": {
+      "path": "beko/bk-20-hr-lcd.png",
+      "brand_slug": "beko",
+      "brand": "BEKO",
+      "model_slug": "bk-20-hr-lcd",
+      "model": "BK 20 HR LCD",
+      "source_file": "1739378.json",
+      "source_image": "268999519img.png"
+    },
+    "beretta/arte": {
+      "path": "beretta/arte.png",
+      "brand_slug": "beretta",
+      "brand": "BERETTA",
+      "model_slug": "arte",
+      "model": "Arte",
+      "source_file": "1739383.json",
+      "source_image": "341796351img.png"
+    },
+    "beretta/mynute": {
+      "path": "beretta/mynute.png",
+      "brand_slug": "beretta",
+      "brand": "BERETTA",
+      "model_slug": "mynute",
+      "model": "Mynute",
+      "source_file": "1739383.json",
+      "source_image": "336407391img.png"
+    },
+    "beretta/super-exlusive": {
+      "path": "beretta/super-exlusive.png",
+      "brand_slug": "beretta",
+      "brand": "BERETTA",
+      "model_slug": "super-exlusive",
+      "model": "Süper Exlusive",
+      "source_file": "1739383.json",
+      "source_image": "863269803img.png"
+    },
+    "bosch/classic": {
+      "path": "bosch/classic.png",
+      "brand_slug": "bosch",
+      "brand": "BOSCH",
+      "model_slug": "classic",
+      "model": "Classic",
+      "source_file": "1739385.json",
+      "source_image": "545755942img.png"
+    },
+    "bosch/classic-condense": {
+      "path": "bosch/classic-condense.png",
+      "brand_slug": "bosch",
+      "brand": "BOSCH",
+      "model_slug": "classic-condense",
+      "model": "Classic Condense",
+      "source_file": "1739385.json",
+      "source_image": "883502317img.png"
+    },
+    "bosch/classic-plus": {
+      "path": "bosch/classic-plus.png",
+      "brand_slug": "bosch",
+      "brand": "BOSCH",
+      "model_slug": "classic-plus",
+      "model": "Classic Plus",
+      "source_file": "1739385.json",
+      "source_image": "826534593img.png"
+    },
+    "bosch/classic-silver": {
+      "path": "bosch/classic-silver.png",
+      "brand_slug": "bosch",
+      "brand": "BOSCH",
+      "model_slug": "classic-silver",
+      "model": "Classic Silver",
+      "source_file": "1739385.json",
+      "source_image": "391818930img.png"
+    },
+    "bosch/condens-2000": {
+      "path": "bosch/condens-2000.png",
+      "brand_slug": "bosch",
+      "brand": "BOSCH",
+      "model_slug": "condens-2000",
+      "model": "Condens 2000",
+      "source_file": "1739385.json",
+      "source_image": "637805187img.png"
+    },
+    "bosch/eurosmile": {
+      "path": "bosch/eurosmile.png",
+      "brand_slug": "bosch",
+      "brand": "BOSCH",
+      "model_slug": "eurosmile",
+      "model": "Eurosmile",
+      "source_file": "1739385.json",
+      "source_image": "343391627img.png"
+    },
+    "buderus/fc": {
+      "path": "buderus/fc.png",
+      "brand_slug": "buderus",
+      "brand": "BUDERUS",
+      "model_slug": "fc",
+      "model": "FC",
+      "source_file": "1739386.json",
+      "source_image": "367651926img.png"
+    },
+    "buderus/logomax": {
+      "path": "buderus/logomax.png",
+      "brand_slug": "buderus",
+      "brand": "BUDERUS",
+      "model_slug": "logomax",
+      "model": "Logomax",
+      "source_file": "1739386.json",
+      "source_image": "636243549img.png"
+    },
+    "chaffoteaux/alixia": {
+      "path": "chaffoteaux/alixia.png",
+      "brand_slug": "chaffoteaux",
+      "brand": "CHAFFOTEAUX",
+      "model_slug": "alixia",
+      "model": "Alixia",
+      "source_file": "1739387.json",
+      "source_image": "158837294img.png"
+    },
+    "chaffoteaux/compy": {
+      "path": "chaffoteaux/compy.png",
+      "brand_slug": "chaffoteaux",
+      "brand": "CHAFFOTEAUX",
+      "model_slug": "compy",
+      "model": "Compy",
+      "source_file": "1739387.json",
+      "source_image": "782184859img.png"
+    },
+    "chaffoteaux/maury": {
+      "path": "chaffoteaux/maury.png",
+      "brand_slug": "chaffoteaux",
+      "brand": "CHAFFOTEAUX",
+      "model_slug": "maury",
+      "model": "Maury",
+      "source_file": "1739387.json",
+      "source_image": "580734610img.png"
+    },
+    "chaffoteaux/talia-green": {
+      "path": "chaffoteaux/talia-green.png",
+      "brand_slug": "chaffoteaux",
+      "brand": "CHAFFOTEAUX",
+      "model_slug": "talia-green",
+      "model": "Talia Green",
+      "source_file": "1739387.json",
+      "source_image": "171541885img.png"
+    },
+    "daikin-daylux/condense": {
+      "path": "daikin-daylux/condense.png",
+      "brand_slug": "daikin-daylux",
+      "brand": "DAIKIN",
+      "model_slug": "condense",
+      "model": "Condense",
+      "source_file": "1739388.json",
+      "source_image": "891673600img.png"
+    },
+    "daikin-daylux/daylux-plus": {
+      "path": "daikin-daylux/daylux-plus.png",
+      "brand_slug": "daikin-daylux",
+      "brand": "DAIKIN",
+      "model_slug": "daylux-plus",
+      "model": "Daylux Plus",
+      "source_file": "1739388.json",
+      "source_image": "926879675img.png"
+    },
+    "daikin-daylux/premix": {
+      "path": "daikin-daylux/premix.png",
+      "brand_slug": "daikin-daylux",
+      "brand": "DAIKIN",
+      "model_slug": "premix",
+      "model": "Premix",
+      "source_file": "1739388.json",
+      "source_image": "251751853img.png"
+    },
+    "demirdokum/aden": {
+      "path": "demirdokum/aden.png",
+      "brand_slug": "demirdokum",
+      "brand": "DEMİRDÖKÜM",
+      "model_slug": "aden",
+      "model": "Aden",
+      "source_file": "1739389.json",
+      "source_image": "190258546img.png"
+    },
+    "demirdokum/adonis": {
+      "path": "demirdokum/adonis.png",
+      "brand_slug": "demirdokum",
+      "brand": "DEMİRDÖKÜM",
+      "model_slug": "adonis",
+      "model": "Adonis",
+      "source_file": "1739389.json",
+      "source_image": "592779000img.png"
+    },
+    "demirdokum/atromix": {
+      "path": "demirdokum/atromix.png",
+      "brand_slug": "demirdokum",
+      "brand": "DEMİRDÖKÜM",
+      "model_slug": "atromix",
+      "model": "Atromix",
+      "source_file": "1739389.json",
+      "source_image": "151106046img.png"
+    },
+    "demirdokum/atron": {
+      "path": "demirdokum/atron.png",
+      "brand_slug": "demirdokum",
+      "brand": "DEMİRDÖKÜM",
+      "model_slug": "atron",
+      "model": "Atron",
+      "source_file": "1739389.json",
+      "source_image": "313006365img.png"
+    },
+    "demirdokum/isofast": {
+      "path": "demirdokum/isofast.png",
+      "brand_slug": "demirdokum",
+      "brand": "DEMİRDÖKÜM",
+      "model_slug": "isofast",
+      "model": "İsofast",
+      "source_file": "1739389.json",
+      "source_image": "602021197img.png"
+    },
+    "demirdokum/kalisto": {
+      "path": "demirdokum/kalisto.png",
+      "brand_slug": "demirdokum",
+      "brand": "DEMİRDÖKÜM",
+      "model_slug": "kalisto",
+      "model": "Kalisto",
+      "source_file": "1739389.json",
+      "source_image": "363776987img.png"
+    },
+    "demirdokum/millennium-plus": {
+      "path": "demirdokum/millennium-plus.png",
+      "brand_slug": "demirdokum",
+      "brand": "DEMİRDÖKÜM",
+      "model_slug": "millennium-plus",
+      "model": "Millennium",
+      "source_file": "1739389.json",
+      "source_image": "434068097img.png"
+    },
+    "demirdokum/nanomix": {
+      "path": "demirdokum/nanomix.png",
+      "brand_slug": "demirdokum",
+      "brand": "DEMİRDÖKÜM",
+      "model_slug": "nanomix",
+      "model": "Nanomix",
+      "source_file": "1739389.json",
+      "source_image": "188262662img.png"
+    },
+    "demirdokum/nepto": {
+      "path": "demirdokum/nepto.png",
+      "brand_slug": "demirdokum",
+      "brand": "DEMİRDÖKÜM",
+      "model_slug": "nepto",
+      "model": "Nepto",
+      "source_file": "1739389.json",
+      "source_image": "702016360img.png"
+    },
+    "demirdokum/neva": {
+      "path": "demirdokum/neva.png",
+      "brand_slug": "demirdokum",
+      "brand": "DEMİRDÖKÜM",
+      "model_slug": "neva",
+      "model": "Neva",
+      "source_file": "1739389.json",
+      "source_image": "877434422img.png"
+    },
+    "demirdokum/nitromix": {
+      "path": "demirdokum/nitromix.png",
+      "brand_slug": "demirdokum",
+      "brand": "DEMİRDÖKÜM",
+      "model_slug": "nitromix",
+      "model": "Nitromix",
+      "source_file": "1739389.json",
+      "source_image": "789867901img.png"
+    },
+    "demirdokum/nitron": {
+      "path": "demirdokum/nitron.png",
+      "brand_slug": "demirdokum",
+      "brand": "DEMİRDÖKÜM",
+      "model_slug": "nitron",
+      "model": "Nitron",
+      "source_file": "1739389.json",
+      "source_image": "105399241img.png"
+    },
+    "demirdokum/nitron-condense": {
+      "path": "demirdokum/nitron-condense.png",
+      "brand_slug": "demirdokum",
+      "brand": "DEMİRDÖKÜM",
+      "model_slug": "nitron-condense",
+      "model": "Nitron Condense",
+      "source_file": "1739389.json",
+      "source_image": "553880851img.png"
+    },
+    "demirdokum/sargon-condense": {
+      "path": "demirdokum/sargon-condense.png",
+      "brand_slug": "demirdokum",
+      "brand": "DEMİRDÖKÜM",
+      "model_slug": "sargon-condense",
+      "model": "Sargon Condense",
+      "source_file": "1739389.json",
+      "source_image": "352791426img.png"
+    },
+    "demirdokum/sargon-premix": {
+      "path": "demirdokum/sargon-premix.png",
+      "brand_slug": "demirdokum",
+      "brand": "DEMİRDÖKÜM",
+      "model_slug": "sargon-premix",
+      "model": "Sargon Premix",
+      "source_file": "1739389.json",
+      "source_image": "628126912img.png"
+    },
+    "demirdokum/solaris": {
+      "path": "demirdokum/solaris.png",
+      "brand_slug": "demirdokum",
+      "brand": "DEMİRDÖKÜM",
+      "model_slug": "solaris",
+      "model": "Solaris",
+      "source_file": "1739389.json",
+      "source_image": "463314369img.png"
+    },
+    "demirdokum/tayros": {
+      "path": "demirdokum/tayros.png",
+      "brand_slug": "demirdokum",
+      "brand": "DEMİRDÖKÜM",
+      "model_slug": "tayros",
+      "model": "Tayros",
+      "source_file": "1739389.json",
+      "source_image": "546393155img.png"
+    },
+    "demirdokum/themafast": {
+      "path": "demirdokum/themafast.png",
+      "brand_slug": "demirdokum",
+      "brand": "DEMİRDÖKÜM",
+      "model_slug": "themafast",
+      "model": "Themafast",
+      "source_file": "1739389.json",
+      "source_image": "219788703img.png"
+    },
+    "demirdokum/vinto": {
+      "path": "demirdokum/vinto.png",
+      "brand_slug": "demirdokum",
+      "brand": "DEMİRDÖKÜM",
+      "model_slug": "vinto",
+      "model": "Vinto",
+      "source_file": "1739389.json",
+      "source_image": "318815699img.png"
+    },
+    "dizayn/ditroomix": {
+      "path": "dizayn/ditroomix.png",
+      "brand_slug": "dizayn",
+      "brand": "DİZAYN",
+      "model_slug": "ditroomix",
+      "model": "Ditroomix",
+      "source_file": "1739390.json",
+      "source_image": "584335366img.png"
+    },
+    "dizayn/kombimix": {
+      "path": "dizayn/kombimix.png",
+      "brand_slug": "dizayn",
+      "brand": "DİZAYN",
+      "model_slug": "kombimix",
+      "model": "Kombimix",
+      "source_file": "1739390.json",
+      "source_image": "555873154img.png"
+    },
+    "e-c-a/calora": {
+      "path": "e-c-a/calora.png",
+      "brand_slug": "e-c-a",
+      "brand": "E.C.A.",
+      "model_slug": "calora",
+      "model": "Calora",
+      "source_file": "1739392.json",
+      "source_image": "486455631img.png"
+    },
+    "e-c-a/calora-digital": {
+      "path": "e-c-a/calora-digital.png",
+      "brand_slug": "e-c-a",
+      "brand": "E.C.A.",
+      "model_slug": "calora-digital",
+      "model": "Calora ( Digital )",
+      "source_file": "1739392.json",
+      "source_image": "815150294img.png"
+    },
+    "e-c-a/calora-premix": {
+      "path": "e-c-a/calora-premix.png",
+      "brand_slug": "e-c-a",
+      "brand": "E.C.A.",
+      "model_slug": "calora-premix",
+      "model": "Calora Premix",
+      "source_file": "1739392.json",
+      "source_image": "741254257img.png"
+    },
+    "e-c-a/confeo": {
+      "path": "e-c-a/confeo.png",
+      "brand_slug": "e-c-a",
+      "brand": "E.C.A.",
+      "model_slug": "confeo",
+      "model": "Confeo",
+      "source_file": "1739392.json",
+      "source_image": "648776914img.png"
+    },
+    "e-c-a/confeo-plus": {
+      "path": "e-c-a/confeo-plus.png",
+      "brand_slug": "e-c-a",
+      "brand": "E.C.A.",
+      "model_slug": "confeo-plus",
+      "model": "Confeo Plus",
+      "source_file": "1739392.json",
+      "source_image": "860438766img.png"
+    },
+    "e-c-a/eurostar": {
+      "path": "e-c-a/eurostar.png",
+      "brand_slug": "e-c-a",
+      "brand": "E.C.A.",
+      "model_slug": "eurostar",
+      "model": "Eurostar",
+      "source_file": "1739392.json",
+      "source_image": "385675166img.png"
+    },
+    "e-c-a/fortius": {
+      "path": "e-c-a/fortius.png",
+      "brand_slug": "e-c-a",
+      "brand": "E.C.A.",
+      "model_slug": "fortius",
+      "model": "Fortius",
+      "source_file": "1739392.json",
+      "source_image": "974905166img.png"
+    },
+    "e-c-a/fortius-plus": {
+      "path": "e-c-a/fortius-plus.png",
+      "brand_slug": "e-c-a",
+      "brand": "E.C.A.",
+      "model_slug": "fortius-plus",
+      "model": "Fortius Plus",
+      "source_file": "1739392.json",
+      "source_image": "636048683img.png"
+    },
+    "e-c-a/kronos-plustech": {
+      "path": "e-c-a/kronos-plustech.png",
+      "brand_slug": "e-c-a",
+      "brand": "E.C.A.",
+      "model_slug": "kronos-plustech",
+      "model": "Kronos (Plustech)",
+      "source_file": "1739392.json",
+      "source_image": "249772258img.png"
+    },
+    "e-c-a/proteus": {
+      "path": "e-c-a/proteus.png",
+      "brand_slug": "e-c-a",
+      "brand": "E.C.A.",
+      "model_slug": "proteus",
+      "model": "Proteus",
+      "source_file": "1739392.json",
+      "source_image": "380613285img.png"
+    },
+    "e-c-a/proteus-premix": {
+      "path": "e-c-a/proteus-premix.png",
+      "brand_slug": "e-c-a",
+      "brand": "E.C.A.",
+      "model_slug": "proteus-premix",
+      "model": "Proteus Premix",
+      "source_file": "1739392.json",
+      "source_image": "313527146img.png"
+    },
+    "e-c-a/scot": {
+      "path": "e-c-a/scot.png",
+      "brand_slug": "e-c-a",
+      "brand": "E.C.A.",
+      "model_slug": "scot",
+      "model": "Scot",
+      "source_file": "1739392.json",
+      "source_image": "571597578img.png"
+    },
+    "e-c-a/white-plus-emas-effecta": {
+      "path": "e-c-a/white-plus-emas-effecta.png",
+      "brand_slug": "e-c-a",
+      "brand": "E.C.A.",
+      "model_slug": "white-plus-emas-effecta",
+      "model": "White Plus",
+      "source_file": "1739392.json",
+      "source_image": "155148773img.png"
+    },
+    "ferroli/divatech": {
+      "path": "ferroli/divatech.png",
+      "brand_slug": "ferroli",
+      "brand": "FERROLI",
+      "model_slug": "divatech",
+      "model": "Divatech",
+      "source_file": "1739406.json",
+      "source_image": "653256564img.png"
+    },
+    "ferroli/divatop": {
+      "path": "ferroli/divatop.png",
+      "brand_slug": "ferroli",
+      "brand": "FERROLI",
+      "model_slug": "divatop",
+      "model": "Divatop",
+      "source_file": "1739406.json",
+      "source_image": "577270317img.png"
+    },
+    "ferroli/domicompact": {
+      "path": "ferroli/domicompact.png",
+      "brand_slug": "ferroli",
+      "brand": "FERROLI",
+      "model_slug": "domicompact",
+      "model": "Domicompact",
+      "source_file": "1739406.json",
+      "source_image": "825400988img.png"
+    },
+    "ferroli/domicondens": {
+      "path": "ferroli/domicondens.png",
+      "brand_slug": "ferroli",
+      "brand": "FERROLI",
+      "model_slug": "domicondens",
+      "model": "Domicondens",
+      "source_file": "1739406.json",
+      "source_image": "230722476img.png"
+    },
+    "ferroli/econcept": {
+      "path": "ferroli/econcept.png",
+      "brand_slug": "ferroli",
+      "brand": "FERROLI",
+      "model_slug": "econcept",
+      "model": "Econcept",
+      "source_file": "1739406.json",
+      "source_image": "627776926img.png"
+    },
+    "fondital/formentera": {
+      "path": "fondital/formentera.png",
+      "brand_slug": "fondital",
+      "brand": "FONDİTAL",
+      "model_slug": "formentera",
+      "model": "Formentera",
+      "source_file": "1739408.json",
+      "source_image": "838677453img.png"
+    },
+    "immergas/alpha-eco": {
+      "path": "immergas/alpha-eco.png",
+      "brand_slug": "immergas",
+      "brand": "IMMERGAS",
+      "model_slug": "alpha-eco",
+      "model": "Alpha Eco",
+      "source_file": "1739410.json",
+      "source_image": "713775662img.png"
+    },
+    "immergas/eolo-mini": {
+      "path": "immergas/eolo-mini.png",
+      "brand_slug": "immergas",
+      "brand": "IMMERGAS",
+      "model_slug": "eolo-mini",
+      "model": "Eolo Mini",
+      "source_file": "1739410.json",
+      "source_image": "820847114img.png"
+    },
+    "immergas/eolo-star-eolo-mythos": {
+      "path": "immergas/eolo-star-eolo-mythos.png",
+      "brand_slug": "immergas",
+      "brand": "IMMERGAS",
+      "model_slug": "eolo-star-eolo-mythos",
+      "model": "Eolo Star",
+      "source_file": "1739410.json",
+      "source_image": "595762645img.png"
+    },
+    "immergas/nike-star": {
+      "path": "immergas/nike-star.png",
+      "brand_slug": "immergas",
+      "brand": "IMMERGAS",
+      "model_slug": "nike-star",
+      "model": "Nike Star",
+      "source_file": "1739410.json",
+      "source_image": "597825806img.png"
+    },
+    "immergas/victrix": {
+      "path": "immergas/victrix.png",
+      "brand_slug": "immergas",
+      "brand": "IMMERGAS",
+      "model_slug": "victrix",
+      "model": "Victrix",
+      "source_file": "1739410.json",
+      "source_image": "876715634img.png"
+    },
+    "immergas/victrix-tera": {
+      "path": "immergas/victrix-tera.png",
+      "brand_slug": "immergas",
+      "brand": "IMMERGAS",
+      "model_slug": "victrix-tera",
+      "model": "Victrix Tera",
+      "source_file": "1739410.json",
+      "source_image": "323932854img.png"
+    },
+    "protherm/jaguar-condens": {
+      "path": "protherm/jaguar-condens.png",
+      "brand_slug": "protherm",
+      "brand": "PROTHERM",
+      "model_slug": "jaguar-condens",
+      "model": "Jaguar Condens",
+      "source_file": "1739416.json",
+      "source_image": "389877625img.png"
+    },
+    "protherm/leon": {
+      "path": "protherm/leon.png",
+      "brand_slug": "protherm",
+      "brand": "PROTHERM",
+      "model_slug": "leon",
+      "model": "Leon",
+      "source_file": "1739416.json",
+      "source_image": "593373647img.png"
+    },
+    "protherm/leopard": {
+      "path": "protherm/leopard.png",
+      "brand_slug": "protherm",
+      "brand": "PROTHERM",
+      "model_slug": "leopard",
+      "model": "Leopard",
+      "source_file": "1739416.json",
+      "source_image": "680028479img.png"
+    },
+    "protherm/lynx": {
+      "path": "protherm/lynx.png",
+      "brand_slug": "protherm",
+      "brand": "PROTHERM",
+      "model_slug": "lynx",
+      "model": "Lynx",
+      "source_file": "1739416.json",
+      "source_image": "737883220img.png"
+    },
+    "protherm/panther": {
+      "path": "protherm/panther.png",
+      "brand_slug": "protherm",
+      "brand": "PROTHERM",
+      "model_slug": "panther",
+      "model": "Panther",
+      "source_file": "1739416.json",
+      "source_image": "665990688img.png"
+    },
+    "termodinamik/taurus": {
+      "path": "termodinamik/taurus.png",
+      "brand_slug": "termodinamik",
+      "brand": "TERMODİNAMİK",
+      "model_slug": "taurus",
+      "model": "Taurus",
+      "source_file": "1739423.json",
+      "source_image": "660809705img.png"
+    },
+    "termodinamik/termoeco": {
+      "path": "termodinamik/termoeco.png",
+      "brand_slug": "termodinamik",
+      "brand": "TERMODİNAMİK",
+      "model_slug": "termoeco",
+      "model": "TermoEco",
+      "source_file": "1739423.json",
+      "source_image": "342283240img.png"
+    },
+    "termoteknik/logic": {
+      "path": "termoteknik/logic.png",
+      "brand_slug": "termoteknik",
+      "brand": "TERMOTEKNİK",
+      "model_slug": "logic",
+      "model": "Logic",
+      "source_file": "1739425.json",
+      "source_image": "849670149img.png"
+    },
+    "termoteknik/termoslim": {
+      "path": "termoteknik/termoslim.png",
+      "brand_slug": "termoteknik",
+      "brand": "TERMOTEKNİK",
+      "model_slug": "termoslim",
+      "model": "Termoslim",
+      "source_file": "1739425.json",
+      "source_image": "961657329img.png"
+    },
+    "termoteknik/termostel": {
+      "path": "termoteknik/termostel.png",
+      "brand_slug": "termoteknik",
+      "brand": "TERMOTEKNİK",
+      "model_slug": "termostel",
+      "model": "Termostel",
+      "source_file": "1739425.json",
+      "source_image": "229768623img.png"
+    },
+    "unical/eve": {
+      "path": "unical/eve.png",
+      "brand_slug": "unical",
+      "brand": "UNICAL",
+      "model_slug": "eve",
+      "model": "Eve",
+      "source_file": "1739430.json",
+      "source_image": "677793704img.png"
+    },
+    "unical/xeta": {
+      "path": "unical/xeta.png",
+      "brand_slug": "unical",
+      "brand": "UNICAL",
+      "model_slug": "xeta",
+      "model": "Xeta",
+      "source_file": "1739430.json",
+      "source_image": "227656816img.png"
+    },
+    "vaillant/atmotec": {
+      "path": "vaillant/atmotec.png",
+      "brand_slug": "vaillant",
+      "brand": "VAILLANT",
+      "model_slug": "atmotec",
+      "model": "AtmoTEC",
+      "source_file": "1739431.json",
+      "source_image": "942277394img.png"
+    },
+    "vaillant/ecofit-start": {
+      "path": "vaillant/ecofit-start.png",
+      "brand_slug": "vaillant",
+      "brand": "VAILLANT",
+      "model_slug": "ecofit-start",
+      "model": "EcoFIT Start",
+      "source_file": "1739431.json",
+      "source_image": "540061180img.png"
+    },
+    "vaillant/ecotec": {
+      "path": "vaillant/ecotec.png",
+      "brand_slug": "vaillant",
+      "brand": "VAILLANT",
+      "model_slug": "ecotec",
+      "model": "EcoTEC",
+      "source_file": "1739431.json",
+      "source_image": "757782508img.png"
+    },
+    "vaillant/turbotec": {
+      "path": "vaillant/turbotec.png",
+      "brand_slug": "vaillant",
+      "brand": "VAILLANT",
+      "model_slug": "turbotec",
+      "model": "TurboTEC",
+      "source_file": "1739431.json",
+      "source_image": "898057561img.png"
+    },
+    "vaillant/vck": {
+      "path": "vaillant/vck.png",
+      "brand_slug": "vaillant",
+      "brand": "VAILLANT",
+      "model_slug": "vck",
+      "model": "Vck",
+      "source_file": "1739431.json",
+      "source_image": "436931943img.png"
+    },
+    "vaillant/vuw-pro": {
+      "path": "vaillant/vuw-pro.png",
+      "brand_slug": "vaillant",
+      "brand": "VAILLANT",
+      "model_slug": "vuw-pro",
+      "model": "Vuw Pro",
+      "source_file": "1739431.json",
+      "source_image": "123875693img.png"
+    },
+    "vessen/condense": {
+      "path": "vessen/condense.png",
+      "brand_slug": "vessen",
+      "brand": "VESSEN",
+      "model_slug": "condense",
+      "model": "Condense",
+      "source_file": "1739436.json",
+      "source_image": "642530110img.png"
+    },
+    "vessen/vx": {
+      "path": "vessen/vx.png",
+      "brand_slug": "vessen",
+      "brand": "VESSEN",
+      "model_slug": "vx",
+      "model": "Vx",
+      "source_file": "1739436.json",
+      "source_image": "981593434img.png"
+    },
+    "viessmann/vitodens-100": {
+      "path": "viessmann/vitodens-100.png",
+      "brand_slug": "viessmann",
+      "brand": "VIESSMANN",
+      "model_slug": "vitodens-100",
+      "model": "Vitodens 100",
+      "source_file": "1739433.json",
+      "source_image": "750581664img.png"
+    },
+    "viessmann/vitodens-50": {
+      "path": "viessmann/vitodens-50.png",
+      "brand_slug": "viessmann",
+      "brand": "VIESSMANN",
+      "model_slug": "vitodens-50",
+      "model": "Vitodens 50",
+      "source_file": "1739433.json",
+      "source_image": "206208373img.png"
+    },
+    "viessmann/vitopend100": {
+      "path": "viessmann/vitopend100.png",
+      "brand_slug": "viessmann",
+      "brand": "VIESSMANN",
+      "model_slug": "vitopend100",
+      "model": "Vitopend 100",
+      "source_file": "1739433.json",
+      "source_image": "221443904img.png"
+    },
+    "warmhaus/enerwa": {
+      "path": "warmhaus/enerwa.png",
+      "brand_slug": "warmhaus",
+      "brand": "WARMHAUS",
+      "model_slug": "enerwa",
+      "model": "Enerwa",
+      "source_file": "1739439.json",
+      "source_image": "208191416img.png"
+    },
+    "warmhaus/enerwa-plus": {
+      "path": "warmhaus/enerwa-plus.png",
+      "brand_slug": "warmhaus",
+      "brand": "WARMHAUS",
+      "model_slug": "enerwa-plus",
+      "model": "Enerwa Plus",
+      "source_file": "1739439.json",
+      "source_image": "935861853img.png"
+    },
+    "warmhaus/lawa": {
+      "path": "warmhaus/lawa.png",
+      "brand_slug": "warmhaus",
+      "brand": "WARMHAUS",
+      "model_slug": "lawa",
+      "model": "Lawa",
+      "source_file": "1739439.json",
+      "source_image": "314566545img.png"
+    },
+    "warmhaus/lawa-plus": {
+      "path": "warmhaus/lawa-plus.png",
+      "brand_slug": "warmhaus",
+      "brand": "WARMHAUS",
+      "model_slug": "lawa-plus",
+      "model": "Lawa Plus",
+      "source_file": "1739439.json",
+      "source_image": "579891920img.png"
+    },
+    "warmhaus/minerwa": {
+      "path": "warmhaus/minerwa.png",
+      "brand_slug": "warmhaus",
+      "brand": "WARMHAUS",
+      "model_slug": "minerwa",
+      "model": "Minerwa",
+      "source_file": "1739439.json",
+      "source_image": "910132075img.png"
+    },
+    "warmhaus/priwa": {
+      "path": "warmhaus/priwa.png",
+      "brand_slug": "warmhaus",
+      "brand": "WARMHAUS",
+      "model_slug": "priwa",
+      "model": "Priwa",
+      "source_file": "1739439.json",
+      "source_image": "320481805img.png"
+    },
+    "warmhaus/priwa-plus": {
+      "path": "warmhaus/priwa-plus.png",
+      "brand_slug": "warmhaus",
+      "brand": "WARMHAUS",
+      "model_slug": "priwa-plus",
+      "model": "Priwa Plus",
+      "source_file": "1739439.json",
+      "source_image": "937423490img.png"
+    },
+    "warmhaus/wiva": {
+      "path": "warmhaus/wiva.png",
+      "brand_slug": "warmhaus",
+      "brand": "WARMHAUS",
+      "model_slug": "wiva",
+      "model": "Wiva",
+      "source_file": "1739439.json",
+      "source_image": "328892430img.png"
+    }
+  },
+  "unmatched": [
+    {
+      "brand_slug": "arcelik",
+      "brand": "ARÇELİK",
+      "model": "DGK 22 EY PRMX",
+      "reason": "model slug not matched"
+    },
+    {
+      "brand_slug": "arcelik",
+      "brand": "ARÇELİK",
+      "model": "DKG 24 LCD",
+      "reason": "model slug not matched"
+    },
+    {
+      "brand_slug": "ariston",
+      "brand": "ARISTON",
+      "model": "Microtec",
+      "reason": "model slug not matched"
+    },
+    {
+      "brand_slug": "baymak",
+      "brand": "BAYMAK",
+      "model": "Dolcevita",
+      "reason": "model slug not matched"
+    },
+    {
+      "brand_slug": "baymak",
+      "brand": "BAYMAK",
+      "model": "Lambert Lx",
+      "reason": "model slug not matched"
+    },
+    {
+      "brand_slug": "baymak",
+      "brand": "BAYMAK",
+      "model": "Lambert LPY",
+      "reason": "model slug not matched"
+    },
+    {
+      "brand_slug": "baymak",
+      "brand": "BAYMAK",
+      "model": "Lambert Attivo",
+      "reason": "model slug not matched"
+    },
+    {
+      "brand_slug": "baykan",
+      "brand": "BAYKAN",
+      "model": "Lena",
+      "reason": "model slug not matched"
+    },
+    {
+      "brand_slug": "baykan",
+      "brand": "BAYKAN",
+      "model": "Luxurylena",
+      "reason": "model slug not matched"
+    },
+    {
+      "brand_slug": "baykan",
+      "brand": "BAYKAN",
+      "model": "Sky",
+      "reason": "model slug not matched"
+    },
+    {
+      "brand_slug": "beko",
+      "brand": "BEKO",
+      "model": "BK 20 HPT LCD",
+      "reason": "model slug not matched"
+    },
+    {
+      "brand_slug": "fondital",
+      "brand": "FONDİTAL",
+      "model": "Delfis",
+      "reason": "model slug not matched"
+    },
+    {
+      "brand_slug": "fondital",
+      "brand": "FONDİTAL",
+      "model": "Delfis Yoğuşmalı",
+      "reason": "model slug not matched"
+    },
+    {
+      "brand_slug": "fondital",
+      "brand": "FONDİTAL",
+      "model": "Panerea",
+      "reason": "model slug not matched"
+    },
+    {
+      "brand_slug": "fondital",
+      "brand": "FONDİTAL",
+      "model": "Formantera Yoğuşmalı",
+      "reason": "model slug not matched"
+    },
+    {
+      "brand_slug": "unical",
+      "brand": "UNICAL",
+      "model": "Dua Plus",
+      "reason": "model slug not matched"
+    }
+  ]
+}
